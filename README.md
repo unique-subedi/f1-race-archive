@@ -9,6 +9,7 @@ Explore **1,170 World Championship Grands Prix** from the 1950 British Grand Pri
 | [Sprint results](data/sprint_results.csv) | Sprint grids, finishes and timing |
 | [First findings](FINDINGS.md) | Wins and podiums by grid position, fastest qualifying laps and winning margins |
 | [Source verification](VERIFICATION.md) | Jolpica comparisons and checks against Formula 1 and FIA classifications |
+| [Sources and acknowledgments](ATTRIBUTION.md) | Credits, source links and data licenses |
 
 ### A weekend in the data
 
@@ -61,4 +62,4 @@ with open("data/grand_prix_results.csv", encoding="utf-8", newline="") as handle
 
 ### Data attribution
 
-The CSVs are derived from **F1DB v2026.21.0** by Marcel Overdijk and contributors, licensed under CC BY 4.0. This project joins tables, adds readable names, chooses single-lap qualifying times and calculates gaps to the classified winner. Qualifying timing corrections are documented in the verification report. [F1DB release](https://github.com/f1db/f1db/releases/tag/v2026.21.0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [verification report](VERIFICATION.md).
+The CSVs are derived from **F1DB v2026.21.0** by Marcel Overdijk and contributors under CC BY 4.0. **Jolpica-F1** supplied the broad cross-check, and official **Formula 1** and **FIA** classifications supplied spot checks and evidence for two qualifying corrections. [Full acknowledgments](ATTRIBUTION.md), [F1DB release](https://github.com/f1db/f1db/releases/tag/v2026.21.0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [verification report](VERIFICATION.md).

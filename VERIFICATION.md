@@ -1,6 +1,6 @@
 # Source verification
 
-Audit run on **November 27, 2026** against the archive built from F1DB v2026.21.0, through the 2026 Las Vegas Grand Prix.
+Audit run on **November 27, 2026** against the archive built from F1DB v2026.21.0, through the 2026 Las Vegas Grand Prix. [Source credits and terms](ATTRIBUTION.md).
 
 ## Automated cross-check against Jolpica
 

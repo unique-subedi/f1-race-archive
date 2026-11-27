@@ -1,0 +1,12 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+1088,alexander-albon,1,18,24934
+1088,charles-leclerc,1,18,23322
+1088,george-russell,1,15,22561
+1088,guanyu-zhou,1,17,22664
+1088,kevin-magnussen,1,17,23421
+1088,lewis-hamilton,1,17,22177
+1088,logan-sargeant,1,17,23776
+1088,nico-hulkenberg,1,17,23306
+1088,nyck-de-vries,1,17,24050
+1088,oscar-piastri,1,16,22588
+1088,yuki-tsunoda,1,18,22739

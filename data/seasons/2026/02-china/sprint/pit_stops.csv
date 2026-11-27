@@ -1,0 +1,13 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+1151,alexander-albon,1,13,24340
+1151,charles-leclerc,1,13,23200
+1151,franco-colapinto,1,13,23554
+1151,george-russell,1,13,23373
+1151,isack-hadjar,1,13,31170
+1151,kimi-antonelli,1,13,33682
+1151,lance-stroll,1,13,23059
+1151,lando-norris,1,13,22529
+1151,lewis-hamilton,1,13,27854
+1151,max-verstappen,1,13,24116
+1151,oscar-piastri,1,13,23514
+1151,sergio-perez,1,13,25793

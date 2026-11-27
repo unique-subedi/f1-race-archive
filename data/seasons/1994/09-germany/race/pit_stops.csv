@@ -1,0 +1,16 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+557,christian-fittipaldi,1,22,32285
+557,damon-hill,1,1,192227
+557,damon-hill,2,22,31181
+557,david-brabham,1,21,43953
+557,david-coulthard,1,1,95916
+557,david-coulthard,2,16,129563
+557,eric-bernard,1,23,31625
+557,erik-comas,1,21,37739
+557,gianni-morbidelli,1,14,33080
+557,gianni-morbidelli,2,29,29366
+557,jean-marc-gounon,1,22,60392
+557,martin-brundle,1,12,28948
+557,michael-schumacher,1,12,30019
+557,olivier-beretta,1,19,34628
+557,olivier-panis,1,22,30921

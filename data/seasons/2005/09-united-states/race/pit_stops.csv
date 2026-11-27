@@ -1,0 +1,14 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+740,christijan-albers,1,10,25413
+740,christijan-albers,2,31,42310
+740,christijan-albers,3,50,24413
+740,michael-schumacher,1,26,32866
+740,michael-schumacher,2,51,23615
+740,narain-karthikeyan,1,20,25162
+740,narain-karthikeyan,2,46,25190
+740,patrick-friesacher,1,19,27373
+740,patrick-friesacher,2,44,37141
+740,rubens-barrichello,1,24,25855
+740,rubens-barrichello,2,49,24056
+740,tiago-monteiro,1,22,24137
+740,tiago-monteiro,2,48,24071

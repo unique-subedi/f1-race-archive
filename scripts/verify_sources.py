@@ -118,48 +118,58 @@ def api_row(row, kind):
     }
 
 
-def read_dump(path):
-    def table(archive, name):
-        with archive.open(f"formula_one_{name}.csv") as member:
-            return {row["id"]: row for row in csv.DictReader(io.TextIOWrapper(member, encoding="utf-8"))}
+def dump_rows(archive, name):
+    with archive.open(f"formula_one_{name}.csv") as member:
+        yield from csv.DictReader(io.TextIOWrapper(member, encoding="utf-8"))
 
+
+def dump_table(archive, name):
+    return {row["id"]: row for row in dump_rows(archive, name)}
+
+
+def dump_driver_identity(entry, memberships, drivers):
+    driver = drivers[memberships[entry["team_driver_id"]]["driver_id"]]
+    return {
+        "driver_id": driver["reference"],
+        "name": driver["forename"] + " " + driver["surname"],
+        "family_name": driver["surname"],
+        "birth": driver["date_of_birth"],
+        "car": number(entry["car_number"]),
+    }
+
+
+def read_dump(path):
     groups = {kind: defaultdict(list) for kind in
               ("race", "qualifying", "sprint", "sprint_qualifying")}
     with ZipFile(path) as archive:
-        seasons = table(archive, "season")
-        rounds = table(archive, "round")
-        sessions = table(archive, "session")
-        drivers = table(archive, "driver")
-        teams = table(archive, "team")
-        memberships = table(archive, "teamdriver")
-        round_entries = table(archive, "roundentry")
-        session_entries = table(archive, "sessionentry")
+        seasons = dump_table(archive, "season")
+        rounds = dump_table(archive, "round")
+        sessions = dump_table(archive, "session")
+        drivers = dump_table(archive, "driver")
+        teams = dump_table(archive, "team")
+        memberships = dump_table(archive, "teamdriver")
+        round_entries = dump_table(archive, "roundentry")
+        session_entries = dump_table(archive, "sessionentry")
 
         qualifying_entries = {
             row["id"] for row in session_entries.values()
             if sessions[row["session_id"]]["type"].startswith(("Q", "SQ"))
         }
         lap_times = {}
-        with archive.open("formula_one_lap.csv") as member:
-            for lap in csv.DictReader(io.TextIOWrapper(member, encoding="utf-8")):
-                entry_id = lap["session_entry_id"]
-                if (entry_id in qualifying_entries and lap["time"]
-                        and lap["is_entry_fastest_lap"] == "t" and lap["is_deleted"] == "f"):
-                    time = milliseconds(lap["time"])
-                    lap_times[entry_id] = min(time, lap_times.get(entry_id, time))
+        for lap in dump_rows(archive, "lap"):
+            entry_id = lap["session_entry_id"]
+            if (entry_id in qualifying_entries and lap["time"]
+                    and lap["is_entry_fastest_lap"] == "t" and lap["is_deleted"] == "f"):
+                time = milliseconds(lap["time"])
+                lap_times[entry_id] = min(time, lap_times.get(entry_id, time))
 
     def identity(entry):
         membership = memberships[entry["team_driver_id"]]
-        driver = drivers[membership["driver_id"]]
         team = teams[membership["team_id"]]
         return {
-            "driver_id": driver["reference"],
-            "name": driver["forename"] + " " + driver["surname"],
-            "family_name": driver["surname"],
-            "birth": driver["date_of_birth"],
+            **dump_driver_identity(entry, memberships, drivers),
             "team": team["name"],
             "team_id": team["reference"],
-            "car": number(entry["car_number"]),
         }
 
     stages_by_entry = defaultdict(list)

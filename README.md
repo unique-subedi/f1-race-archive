@@ -7,6 +7,7 @@ Explore **1,170 World Championship Grands Prix** from the 1950 British Grand Pri
 | [Grand Prix results](data/grand_prix_results.csv) | Main qualifying and race results on the same row where both exist |
 | [Additional qualifying sessions](data/qualifying_sessions.csv) | Separate historical qualifying rounds, pre-qualifying and sprint qualifying as available |
 | [Sprint results](data/sprint_results.csv) | Sprint grids, finishes and timing |
+| [Race and Sprint timing](data/seasons/README.md) | Lap times, running positions, pit stops and weather by weekend |
 | [First findings](FINDINGS.md) | Grid position, qualifying pace, winning margins and a year-by-year driver versus constructor comparison |
 | [Champions and race-time dominance](CHAMPIONS.md) | Early-career percentiles, championship timing replays, and season and career dominance |
 | [Source verification](VERIFICATION.md) | Jolpica comparisons and checks against Formula 1 and FIA classifications |

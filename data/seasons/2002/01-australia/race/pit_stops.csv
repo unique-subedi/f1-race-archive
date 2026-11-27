@@ -1,0 +1,17 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+681,alex-yoong,1,37,32838
+681,eddie-irvine,1,37,31632
+681,enrique-bernoldi,1,2,26287
+681,heinz-harald-frentzen,1,7,27124
+681,jacques-villeneuve,1,10,26883
+681,jacques-villeneuve,2,13,17257
+681,juan-pablo-montoya,1,37,27999
+681,kimi-raikkonen,1,2,70122
+681,kimi-raikkonen,2,38,28290
+681,mark-webber,1,35,54025
+681,michael-schumacher,1,38,28281
+681,mika-salo,1,1,194314
+681,mika-salo,2,32,30069
+681,pedro-de-la-rosa,1,21,270135
+681,pedro-de-la-rosa,2,40,27246
+681,takuma-sato,1,11,69258

@@ -1,0 +1,13 @@
+event_id,driver_id,stop_number,lap_number,duration_ms
+669,david-coulthard,1,50,30786
+669,eddie-irvine,1,48,32322
+669,jean-alesi,1,43,33548
+669,jenson-button,1,39,34762
+669,jos-verstappen,1,23,32302
+669,jos-verstappen,2,45,32874
+669,kimi-raikkonen,1,46,41488
+669,luciano-burti,1,44,33429
+669,michael-schumacher,1,46,31684
+669,olivier-panis,1,44,33714
+669,pedro-de-la-rosa,1,36,35049
+669,rubens-barrichello,1,47,32136

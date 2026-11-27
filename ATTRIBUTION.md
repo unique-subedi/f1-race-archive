@@ -25,3 +25,7 @@ F1DB supplies season standings, championship-deciding rounds, entrant identities
 ## Chart typography
 
 The driver-versus-constructor and championship milestone charts use **Barlow and Barlow Condensed** by the Barlow Project Authors. The included font files are distributed under the SIL Open Font License 1.1. [Barlow project](https://github.com/jpt/barlow), [included license](analysis/fonts/OFL.txt).
+
+## Race and Sprint timing
+
+The detailed [timing sources and acknowledgments](data/seasons/README.md#sources-and-acknowledgments) credit Jolpica-F1 and Ergast for lap timing, F1DB for Grand Prix pit stops, OpenF1 for weather, and Formula 1 and the FIA for official checks.

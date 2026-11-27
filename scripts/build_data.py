@@ -131,6 +131,51 @@ def write_table(path, fields, rows):
         writer.writerows(rows)
 
 
+def race_data_path(race, session):
+    return Path("seasons") / race["year"] / f"{int(race['round']):02d}-{race['grandPrixId']}" / session
+
+
+def select_races(races, parser, season, round_number):
+    if round_number is not None and season is None:
+        parser.error("--round requires --season")
+    selected = [
+        race for race in races
+        if (season is None or int(race["year"]) == season)
+        and (round_number is None or int(race["round"]) == round_number)
+    ]
+    if not selected:
+        parser.error("no races match the requested selection in the F1DB snapshot")
+    return selected
+
+
+def completed_races(archive):
+    classified = {row["raceId"] for row in load_rows(archive, "races-race-results")}
+    return [race for race in load_rows(archive, "races") if race["id"] in classified]
+
+
+def write_race_coverage(output, staged, fields, coverage):
+    indexed = {}
+    if output.exists():
+        with output.open(encoding="utf-8", newline="") as handle:
+            indexed.update(((row["event_id"], row.get("session", "race")), row) for row in csv.DictReader(handle))
+    indexed.update(((row["event_id"], row["session"]), row) for row in coverage)
+    rows = sorted(indexed.values(), key=lambda row: (int(row["season"]), int(row["round"]), row.get("session", "race")))
+    write_table(staged, fields, rows)
+
+
+def publish_race_tables(output, stage, coverage_file, coverage, tables):
+    for row in coverage:
+        for name, row_count in tables.items():
+            path = Path(row["race_directory"]) / name
+            if not row[row_count] and (output / path).exists():
+                raise ValueError(f"The source has no rows for existing {path}; check the source snapshot")
+    for path in (stage / "seasons").glob("*/*/*/*.csv"):
+        target = output / path.relative_to(stage)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        path.replace(target)
+    (stage / coverage_file).replace(output / coverage_file)
+
+
 def build_tables(archive, output_dir):
     races = load_rows(archive, "races-race-results")
     qualifying = load_rows(archive, "races-qualifying-results")

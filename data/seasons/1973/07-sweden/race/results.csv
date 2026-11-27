@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,6,6,84625,84625,,,,7,6,6,1,1,7006049,0,,80,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,1,1,83810,83810,,,,2,1,1,2,2,7010079,4030,,80,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,2,2,83899,83899,,,,6,2,2,3,3,7020719,14670,,80,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,10,5,5,84489,84489,,,,10,5,5,4,4,7024119,18070,,80,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,3,3,83912,83912,,,,5,3,3,5,5,7032049,26000,,80,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,3,8,8,85604,85604,,,,3,8,8,6,6,,,1,79,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,8,7,7,84937,84937,,,,8,7,7,7,7,,,1,79,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,15,21,21,88580,88580,,,,15,21,21,8,8,,,3,77,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,19,12,12,85995,85995,,,,19,12,12,9,9,,,3,77,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,24,16,16,86255,86255,,,,24,16,16,10,10,,,3,77,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,25,11,11,85800,85800,,,,25,11,11,11,11,,,4,76,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,4,4,84084,84084,,,,1,4,4,12,12,,,,76,false,Gearbox
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,21,15,15,86211,86211,,,,21,15,15,13,13,,,5,75,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,16,19,19,86632,86632,,,,16,19,19,14,14,,,6,74,false,
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,20,9,9,85738,85738,,,,20,9,9,,DNF,,,,57,false,Engine
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,17,17,17,86305,86305,,,,17,17,17,,DNF,,,,50,false,Suspension
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,23,10,10,85776,85776,,,,23,10,10,,DNF,,,,41,false,Tyre
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jean-pierre-jarier,Jean-Pierre Jarier,march,March,,TWO_SESSION,14,20,20,86874,86874,,,,14,20,20,,DNF,,,,36,false,Throttle
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,12,18,18,86382,86382,,,,12,18,18,,DNF,,,,16,false,Ignition
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,11,13,13,86127,86127,,,,11,13,13,,DNF,,,,0,false,Accident
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,reine-wisell,Reine Wisell,march,March,,TWO_SESSION,27,14,14,86187,86187,,,,27,14,14,,DNS,,,,,false,Suspension
+227,1973,7,1973-06-17,Swedish Grand Prix,Anderstorp Raceway,anderstorp,tom-belso,Tom Belsø,iso-marlboro,Iso-Marlboro,,TWO_SESSION,26,22,22,88972,88972,,,,26,,,,DNS,,,,,false,Car raced by Ganley

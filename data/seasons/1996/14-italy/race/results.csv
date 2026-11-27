@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,3,3,84781,84781,,,,1,3,3,1,1,4663632,0,,53,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,3,6,6,85201,85201,,,,3,6,6,2,2,4681897,18265,,53,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,7,4,4,84939,84939,,,,7,4,4,3,3,4730267,66635,,53,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,martin-brundle,Martin Brundle,jordan,Jordan,,ONE_SESSION,12,9,9,86037,86037,,,,12,9,9,4,4,4748849,85217,,53,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,ONE_SESSION,11,10,10,86194,86194,,,,11,10,10,5,5,4749107,85475,,53,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-diniz,Pedro Diniz,ligier,Ligier,,ONE_SESSION,10,14,14,86726,86726,,,,10,14,14,6,6,,,1,52,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,6,2,2,84521,84521,,,,6,2,2,7,7,,,1,52,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jos-verstappen,Jos Verstappen,footwork,Footwork,,ONE_SESSION,17,15,15,87270,87270,,,,17,15,15,8,8,,,1,52,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,14,12,12,86345,86345,,,,14,12,12,9,9,,,,51,false,Engine
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,ONE_SESSION,18,16,16,88234,88234,,,,18,16,16,10,10,,,2,51,false,
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,ricardo-rosset,Ricardo Rosset,footwork,Footwork,,ONE_SESSION,16,19,19,89181,89181,,,,16,19,19,,DNF,,,,36,false,Spun off
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,2,7,7,85226,85226,,,,2,7,7,,DNF,,,,23,false,Spun off
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-lamy,Pedro Lamy,minardi,Minardi,,ONE_SESSION,20,18,18,88933,88933,,,,20,18,18,,DNF,,,,12,false,Engine
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,17,17,88472,88472,,,,19,17,17,,DNF,,,,9,false,Engine
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_SESSION,15,13,13,86505,86505,,,,15,13,13,,DNF,,,,7,false,Spun off
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,damon-hill,Damon Hill,williams,Williams,,ONE_SESSION,5,1,1,84204,84204,,,,5,1,1,,DNF,,,,5,false,Spun off
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,giovanni-lavaggi,Giovanni Lavaggi,minardi,Minardi,,ONE_SESSION,21,20,20,89833,89833,,,,21,20,20,,DNF,,,,5,false,Engine
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,4,8,8,85470,85470,,,,4,8,8,,DNF,,,,4,false,Gearbox
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,olivier-panis,Olivier Panis,ligier,Ligier,,ONE_SESSION,9,11,11,86206,86206,,,,9,11,11,,DNF,,,,2,false,Spun off
+595,1996,14,1996-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,8,5,5,84976,84976,,,,8,5,5,,DNF,,,,1,false,Spun off

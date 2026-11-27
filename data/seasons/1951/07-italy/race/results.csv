@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,2,3,3,115100,115100,,,,2,3,3,1,1,9759300,0,,80,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,6,4,4,115900,115900,,,,6,4,4,2,2,9803900,44600,,80,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,felice-bonetto,Felice Bonetto,alfa-romeo,Alfa Romeo,,TWO_SESSION,40,7,7,118300,118300,,,,40,7,7,3,3,,,1,79,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,,,,,,,,,40,,,3,3,,,,,true,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,4,5,5,117900,117900,,,,4,5,5,4,4,,,1,79,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,piero-taruffi,Piero Taruffi,ferrari,Ferrari,,TWO_SESSION,8,6,6,118200,118200,,,,8,6,6,5,5,,,2,78,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,andre-simon,André Simon,simca-gordini,Simca-Gordini,,TWO_SESSION,48,11,11,128000,128000,,,,48,11,11,6,6,,,6,74,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,18,15,15,130800,130800,,,,18,15,15,7,7,,,7,73,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,24,14,14,129300,129300,,,,24,14,14,8,8,,,8,72,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,franco-rol,Franco Rol,osca,O.S.C.A.,,TWO_SESSION,44,18,18,133400,133400,,,,44,18,18,9,9,,,13,67,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,38,1,1,113200,113200,,,,38,1,1,,DNF,,,,39,false,Engine
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,simca-gordini,Simca-Gordini,,TWO_SESSION,50,12,12,128900,128900,,,,50,12,12,,DNF,,,,29,false,Engine
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,46,13,13,129000,129000,,,,46,13,13,,DNF,,,,29,false,Engine
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-chiron,Louis Chiron,talbot-lago,Talbot-Lago,,TWO_SESSION,20,17,17,132100,132100,,,,20,17,17,,DNF,,,,23,false,Ignition
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierre-levegh,Pierre Levegh,talbot-lago,Talbot-Lago,,TWO_SESSION,22,20,20,136500,136500,,,,22,20,20,,DNF,,,,9,false,Engine
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-swaters,Jacques Swaters,talbot-lago,Talbot-Lago,,TWO_SESSION,28,22,22,138800,138800,,,,28,22,22,,DNF,,,,7,false,Overheating
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,34,2,2,113900,113900,,,,34,2,2,,DNF,,,,6,false,Engine
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,26,21,21,138600,138600,,,,26,21,21,,DNF,,,,4,false,Oil pump
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,emmanuel-de-graffenried,Emmanuel de Graffenried,alfa-romeo,Alfa Romeo,,TWO_SESSION,36,9,9,125200,125200,,,,36,9,9,,DNF,,,,1,false,Compressor
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,16,19,19,136200,136200,,,,16,19,19,,DNF,,,,1,false,Magneto
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,chico-landi,Chico Landi,ferrari,Ferrari,,TWO_SESSION,12,16,16,131200,131200,,,,12,16,16,,DNF,,,,1,false,Transmission
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,reg-parnell,Reg Parnell,brm,BRM,,TWO_SESSION,30,8,8,122200,122200,,,,30,8,8,,DNS,,,,,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,ken-richardson,Ken Richardson,brm,BRM,,TWO_SESSION,32,10,10,125600,125600,,,,32,10,10,,DNS,,,,,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,rudi-fischer,Rudi Fischer,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,14,,,,DNS,,,,,false,
+14,1951,7,1951-09-16,Italian Grand Prix,Autodromo Nazionale Monza,monza,hans-stuck,Hans Stuck,brm,BRM,,TWO_SESSION,,,,,,,,,32,,,,DNS,,,,,false,Reserve driver

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,2,2,96133,96133,,,,5,2,2,1,1,5388446,0,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,6,6,96628,96628,,,,4,6,6,2,2,5389824,1378,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,3,3,96466,96466,,,,6,3,3,3,3,5414830,26384,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,4,4,96469,96469,,,,9,4,4,4,4,5415575,27129,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,7,7,96682,96682,,,,7,7,7,5,5,5428849,40403,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,8,8,96906,96906,,,,16,8,8,6,6,5430076,41630,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,9,9,96917,96917,,,,12,9,9,7,7,5445271,56825,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,8,5,5,96561,96561,,,,8,5,5,8,8,5448875,60429,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,13,13,97443,97443,,,,11,13,13,9,9,5470482,82036,,53,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,11,11,97095,97095,,,,10,11,11,10,10,,,,52,false,Engine
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,17,17,98022,98022,,,,1,17,17,12,12,,,1,52,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,16,16,97853,97853,,,,2,16,16,13,13,,,1,52,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,21,21,100259,100259,,,,18,21,21,14,14,,,1,52,false,
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,21,20,20,99678,99678,,,,21,20,20,,DNF,,,,46,false,Gearbox
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,22,22,100529,100529,,,,19,22,22,,DNF,,,,46,false,Engine
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,14,10,10,97073,97073,,,,14,10,10,,DNF,,,,36,false,Engine
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,15,15,97588,97588,,,,15,15,15,,DNF,,,,22,false,Wheel bearing
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,19,19,98983,98983,,,,20,19,19,,DNF,,,,8,false,Engine
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,12,12,97343,97343,,,,22,12,12,,DNF,,,,6,false,Spun off
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,14,14,97480,97480,,,,23,14,14,,DNF,,,,3,false,Spun off
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,1,1,96071,96071,,,,3,1,1,,DSQ,,,,53,false,Ignored yellow flags in practice
+613,1997,16,1997-10-12,Japanese Grand Prix,Suzuka Circuit,suzuka,gianni-morbidelli,Gianni Morbidelli,sauber,Sauber,,ONE_SESSION,17,18,18,98556,98556,,,,17,18,18,,DNS,,,,,false,Injury

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,2,2,,81181,84142,81540,81181,1,2,2,1,1,5943301,0,,66,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,3,3,3,,81961,84370,82148,81961,3,3,3,2,2,5943931,630,,66,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,4,5,5,,81996,84428,82050,81996,4,5,5,3,3,5978998,35697,,66,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,1,1,,80981,83619,81773,80981,2,1,1,4,4,5991267,47966,,66,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,4,4,,81964,83485,82813,81964,5,4,4,5,5,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,10,10,,82671,82960,82671,,7,10,10,6,6,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,7,7,,82569,83507,82569,82599,8,7,7,7,7,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nick-heidfeld,Nick Heidfeld,renault,Renault,,KNOCKOUT,,,,,,,,,9,24,24,8,8,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,17,12,12,,83367,84209,83367,,17,12,12,9,9,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,16,14,14,,83656,83656,83702,,16,14,14,10,10,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,10,6,6,,82471,83069,82948,82471,10,6,6,11,11,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,15,16,16,,84332,84332,86126,,15,16,16,12,12,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,17,17,,84648,84648,86571,,14,17,17,13,13,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,18,11,11,,83231,83962,83231,,18,11,11,14,14,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,12,9,9,,82854,83406,82854,82952,12,9,9,15,15,,,1,65,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,19,13,13,,83694,84049,83694,,19,13,13,16,16,,,2,64,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,11,19,19,,86910,86910,,,11,19,19,17,17,,,2,64,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,21,18,18,,86521,86521,,,21,18,18,18,18,,,2,64,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,20,20,,87315,87315,,,24,20,20,19,19,,,3,63,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jerome-dambrosio,Jérôme d'Ambrosio,virgin,Virgin,,KNOCKOUT,25,23,23,,88556,88556,,,25,23,23,20,20,,,4,62,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,22,22,22,,87908,87908,,,22,22,22,21,21,,,5,61,false,
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,8,8,,82888,83506,83026,82888,6,8,8,,DNF,,,,58,false,Gearbox
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,20,15,15,,85403,85874,85403,,20,15,15,,DNF,,,,48,false,Accident
+844,2011,5,2011-05-22,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,vitantonio-liuzzi,Vitantonio Liuzzi,hrt,HRT,,KNOCKOUT,23,21,21,,87809,87809,,,23,21,21,,DNF,,,,28,false,Gearbox

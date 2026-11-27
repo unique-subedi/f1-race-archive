@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,4,4,86088,86088,,,,2,4,4,1,1,5330108,0,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,3,3,85741,85741,,,,1,3,3,2,2,5331585,1477,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,5,5,86161,86161,,,,3,5,5,3,3,5350025,19917,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,7,7,86786,86786,,,,9,7,7,4,4,5371420,41312,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,6,6,86733,86733,,,,10,6,6,5,5,5387867,57759,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,11,11,87164,87164,,,,6,11,11,6,6,5409381,79273,,60,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,12,12,87253,87253,,,,11,12,12,7,7,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,18,18,88110,88110,,,,17,18,18,8,8,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,20,20,88205,88205,,,,12,20,20,9,9,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,15,15,87559,87559,,,,14,15,15,10,10,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,13,13,87301,87301,,,,16,13,13,11,11,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,14,14,87461,87461,,,,8,14,14,12,12,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,9,9,86818,86818,,,,7,9,9,13,13,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,21,21,88253,88253,,,,20,21,21,14,14,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,89174,89174,,,,21,22,22,15,15,,,1,59,false,
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,10,10,87025,87025,,,,22,10,10,16,16,,,,56,false,Gearbox
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,2,2,85706,85706,,,,5,2,2,17,17,,,,54,false,Gearbox
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,17,17,87806,87806,,,,15,17,17,,DNF,,,,51,false,Engine
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,16,16,87772,87772,,,,23,16,16,,DNF,,,,36,false,Spun off
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,1,1,85703,85703,,,,4,1,1,,DNF,,,,35,false,Hydraulics
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,19,19,88135,88135,,,,18,19,19,,DNF,,,,26,false,Electrical
+650,2000,4,2000-04-23,British Grand Prix,Silverstone Circuit,silverstone,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,8,8,86793,86793,,,,19,8,8,,DNF,,,,20,false,Electrical

@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,1,1,100042,100042,,,,28,1,1,1,1,5578072,0,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,8,8,102723,102723,,,,12,7,7,2,2,5595456,17384,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,stefan-johansson,Stefan Johansson,mclaren,McLaren,,TWO_SESSION,2,10,10,103371,103371,,,,2,9,9,3,3,5595766,17694,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,4,4,100984,100984,,,,27,4,4,4,4,5658513,80441,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,3,3,100850,100850,,,,20,3,3,5,5,5663648,85576,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,11,12,12,103685,103685,,,,11,11,11,6,6,5674551,96479,,51,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,2,2,100652,100652,,,,1,2,2,7,7,,,1,50,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,20,20,107775,107775,,,,3,19,19,8,8,,,1,50,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,13,13,104277,104277,,,,18,12,12,9,9,,,1,50,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,14,14,104626,104626,,,,17,13,13,10,10,,,1,50,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,9,9,103304,103304,,,,7,8,8,11,11,,,2,49,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,26,26,109741,109741,,,,4,25,25,12,12,,,2,49,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,Ligier,,TWO_SESSION,26,25,25,109641,109641,,,,26,24,24,13,13,,,3,48,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,yannick-dalmas,Yannick Dalmas,lola,Lola,,TWO_SESSION,29,23,23,108887,108887,,,,29,22,22,14,14,,,4,47,false,
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,5,5,101144,101144,,,,6,5,5,15,15,,,,46,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,18,18,106200,106200,,,,25,17,17,,DNF,,,,44,false,Out of fuel
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,alex-caffi,Alex Caffi,osella,Osella,,TWO_SESSION,21,24,24,109017,109017,,,,21,23,23,,DNF,,,,43,false,Out of fuel
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,roberto-moreno,Roberto Moreno,ags,AGS,,TWO_SESSION,14,27,27,110212,110212,,,,14,26,26,,DNF,,,,38,false,Electrical
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,15,15,105612,105612,,,,24,14,14,,DNF,,,,35,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,martin-brundle,Martin Brundle,zakspeed,Zakspeed,,TWO_SESSION,9,16,16,106023,106023,,,,9,15,15,,DNF,,,,32,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,andrea-de-cesaris,Andrea de Cesaris,brabham,Brabham,,TWO_SESSION,8,11,11,103618,103618,,,,8,10,10,,DNF,,,,26,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,6,6,101679,101679,,,,19,6,6,,DNF,,,,16,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,10,17,17,106116,106116,,,,10,16,16,,DNF,,,,13,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,21,21,108212,108212,,,,16,20,20,,DNF,,,,13,false,Accident
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,adrian-campos,Adrián Campos,minardi,Minardi,,TWO_SESSION,23,22,22,108337,108337,,,,23,21,21,,DNF,,,,2,false,Engine
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,19,19,107395,107395,,,,30,18,18,,DNF,,,,0,false,Accident
+451,1987,15,1987-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,7,7,102616,102616,,,,5,,,,DNS,,,,,false,Accident in practice

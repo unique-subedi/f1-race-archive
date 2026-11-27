@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,9,9,64419,64419,,,,8,9,9,1,1,5471951,0,,79,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,1,1,62200,62200,,,,15,1,1,2,2,5479105,7154,,79,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,6,6,63200,63200,,,,12,6,6,3,3,5495920,23969,,79,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,11,11,64917,64917,,,,28,11,11,4,4,5515657,43706,,79,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,2,2,62336,62336,,,,11,2,2,5,5,5538076,66125,,79,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,4,4,62908,62908,,,,6,4,4,6,6,,,1,78,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,5,5,62982,62982,,,,7,5,5,7,7,,,1,78,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,12,12,65410,65410,,,,5,12,12,8,8,,,1,78,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,18,18,66370,66370,,,,2,17,17,9,9,,,1,78,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,25,25,82388,82388,,,,26,24,24,10,10,,,2,77,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,15,15,65972,65972,,,,18,14,14,11,11,,,2,77,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,24,24,71625,71625,,,,24,23,23,12,12,,,5,74,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,21,21,69047,69047,,,,10,20,20,13,13,,,7,72,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,mauro-baldi,Mauro Baldi,spirit,Spirit,,TWO_SESSION,21,23,23,69629,69629,,,,21,22,22,,DNF,,,,61,false,Engine
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,7,7,63540,63540,,,,16,7,7,,DNF,,,,53,false,Accident
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,20,20,68457,68457,,,,17,19,19,,DNF,,,,51,false,Accident
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,17,17,66281,66281,,,,23,16,16,,DNF,,,,51,false,Engine
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,13,13,65744,65744,,,,19,13,13,,DNF,,,,35,false,Turbo
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,10,10,64459,64459,,,,27,10,10,,DNF,,,,33,false,Engine
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,20,19,19,68189,68189,,,,20,18,18,,DNF,,,,22,false,Turbo
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,16,16,66172,66172,,,,22,15,15,,DNF,,,,15,false,Engine
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,3,3,62806,62806,,,,1,3,3,,DNF,,,,11,false,Turbo
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,8,8,63865,63865,,,,14,8,8,,DNF,,,,5,false,Clutch
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,22,22,69447,69447,,,,9,21,21,,DNF,,,,4,false,Electrical
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,14,14,65850,65850,,,,25,,,,DNS,,,,,false,
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements
+393,1984,5,1984-05-20,French Grand Prix,Dijon-Prenois,dijon,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements

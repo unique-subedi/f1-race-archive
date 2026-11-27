@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,46,2,2,160700,160700,,,,46,2,2,1,1,10894400,0,,65,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,nino-farina,Nino Farina,ferrari,Ferrari,,TWO_SESSION,24,3,3,162600,162600,,,,24,3,3,2,2,10967330,72930,,65,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,26,7,7,168100,168100,,,,26,7,7,3,3,10990360,95960,,65,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,juan-manuel-fangio,Juan Manuel Fangio,maserati,Maserati,,TWO_SESSION,32,1,1,160100,160100,,,,32,1,1,4,4,,,1,64,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,,,,,,,,,32,,,4,4,,,,,true,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,hermann-lang,Hermann Lang,maserati,Maserati,,TWO_SESSION,34,11,11,174800,174800,,,,34,11,11,5,5,,,3,62,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,28,6,6,164600,164600,,,,28,6,6,6,6,,,3,62,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,ken-wharton,Ken Wharton,cooper,Cooper,,TWO_SESSION,20,9,9,171500,171500,,,,20,9,9,7,7,,,3,62,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,max-de-terra,Max de Terra,ferrari,Ferrari,,TWO_SESSION,40,19,19,201100,201100,,,,40,19,19,8,8,,,14,51,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,albert-scherrer,Albert Scherrer,hwm,HWM,,TWO_SESSION,18,18,18,187400,187400,,,,18,18,18,9,9,,,16,49,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,chico-landi,Chico Landi,maserati,Maserati,,TWO_SESSION,4,20,20,209700,209700,,,,4,20,20,,DNF,,,,54,false,Gearbox
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,42,8,8,169900,169900,,,,42,8,8,,DNF,,,,48,false,Transmission
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,onofre-marimon,Onofre Marimón,maserati,Maserati,,TWO_SESSION,36,5,5,164500,164500,,,,36,5,5,,DNF,,,,46,false,Engine
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,maurice-trintignant,Maurice Trintignant,gordini,Gordini,,TWO_SESSION,8,4,4,163800,163800,,,,8,4,4,,DNF,,,,43,false,Axle
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,6,12,12,175000,175000,,,,6,12,12,,DNF,,,,37,false,Oil pressure
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,30,10,10,172000,172000,,,,30,10,10,,DNF,,,,29,false,Engine
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,juan-manuel-fangio,Juan Manuel Fangio,maserati,Maserati,,TWO_SESSION,,,,,,,,,30,,,,DNF,,,,,true,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,lance-macklin,Lance Macklin,hwm,HWM,,TWO_SESSION,16,15,15,177100,177100,,,,16,15,15,,DNF,,,,29,false,Engine
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,peter-hirt,Peter Hirt,ferrari,Ferrari,,TWO_SESSION,38,17,17,181500,181500,,,,38,17,17,,DNF,,,,17,false,Engine
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,paul-frere,Paul Frère,hwm,HWM,,TWO_SESSION,14,16,16,177900,177900,,,,14,16,16,,DNF,,,,1,false,Engine
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,louis-rosier,Louis Rosier,ferrari,Ferrari,,TWO_SESSION,10,14,14,175400,175400,,,,10,14,14,,DNF,,,,0,false,Spun off
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,jacques-swaters,Jacques Swaters,ferrari,Ferrari,,TWO_SESSION,2,13,13,175100,175100,,,,2,13,13,,DNF,,,,0,false,Spun off
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,louis-chiron,Louis Chiron,osca,O.S.C.A.,,TWO_SESSION,,,,,,,,,12,,,,DNS,,,,,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,elie-bayol,Élie Bayol,osca,O.S.C.A.,,TWO_SESSION,,,,,,,,,22,,,,DNS,,,,,false,
+31,1953,8,1953-08-23,Swiss Grand Prix,Circuit Bremgarten,bremgarten,fred-wacker,Fred Wacker,gordini,Gordini,,TWO_SESSION,,,,,,,,,44,,,,DNS,,,,,false,

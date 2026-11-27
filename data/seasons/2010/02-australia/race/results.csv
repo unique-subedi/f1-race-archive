@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,4,4,,84531,84897,84531,84675,1,4,4,1,1,5616531,0,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,9,9,,85122,85588,85122,85372,11,9,9,2,2,5628565,12034,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,5,5,,84837,85548,85010,84837,7,5,5,3,3,5631019,14488,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,3,3,,84111,85082,84335,84111,8,3,3,4,4,5632835,16304,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,6,6,,84788,84788,84788,84884,4,6,6,5,5,5633214,16683,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,11,11,,85046,85046,85184,,2,11,11,6,6,5646429,29898,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,13,13,,85743,86170,85743,,15,13,13,7,7,5676378,59847,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,8,8,,85085,85702,85085,85217,9,8,8,8,8,5677067,60536,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,2,2,,84035,85286,84276,84035,6,2,2,9,9,5683850,67319,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,7,7,,84871,85351,84871,84927,3,7,7,10,10,5685922,69391,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,86089,86095,86089,,17,17,17,11,11,5687832,71301,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-de-la-rosa,Pedro de la Rosa,sauber,Sauber,,KNOCKOUT,22,14,14,,85747,86089,85747,,22,14,14,12,12,5690615,74084,,58,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,19,19,,88797,88797,,,19,19,19,13,13,,,2,56,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,karun-chandhok,Karun Chandhok,hrt,HRT,,KNOCKOUT,20,24,24,,90613,90613,,,20,22,22,14,14,,,5,53,false,
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,89592,89592,,,24,,PL,,DNF,,,,41,false,Suspension
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,22,22,,90185,90185,,,25,,PL,,DNF,,,,26,false,Hydraulics
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,1,1,,83919,84774,84096,83919,5,1,1,,DNF,,,,25,false,Brakes
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,10,10,,85046,85504,85046,86036,14,10,10,,DNF,,,,9,false,Engine
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,18,18,,86471,86471,,,12,18,18,,DNF,,,,9,false,Spun off
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,23,23,,90526,90526,,,21,21,21,,DNF,,,,4,false,Hydraulics
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,12,12,,85638,86061,85638,,16,12,12,,DNF,,,,0,false,Collision
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,15,15,,85748,85866,85748,,10,15,15,,DNF,,,,0,false,Collision
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,16,16,,85777,86251,85777,,23,16,16,,DNF,,,,0,false,Collision
+822,2010,2,2010-03-28,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,20,20,,89111,89111,,,18,20,20,,DNS,,,,,false,Hydraulics

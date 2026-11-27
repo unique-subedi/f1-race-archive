@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,1,4,4,,80465,80842,80465,81839,1,4,4,1,1,5903876,0,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,4,7,7,,80647,81500,80647,82468,4,7,7,2,2,5915405,11529,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,14,3,3,,80358,80964,80358,81741,14,3,3,3,3,5920762,16886,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,5,5,,80793,80793,80862,81890,16,5,5,4,4,5930843,26967,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,heikki-kovalainen,Heikki Kovalainen,mclaren,McLaren,,KNOCKOUT,2,6,6,,80807,81659,80807,82095,2,6,6,5,5,5938268,34392,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,timo-glock,Timo Glock,toyota,Toyota,,KNOCKOUT,10,14,14,,81242,81584,81242,,10,13,13,6,6,5939113,35237,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,jenson-button,Jenson Button,brawn,Brawn,,KNOCKOUT,22,8,8,,80707,81471,80707,82511,22,8,8,7,7,5958964,55088,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,9,12,12,,81082,81416,81082,,9,11,11,8,8,5972048,68172,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,kazuki-nakajima,Kazuki Nakajima,williams,Williams,,KNOCKOUT,17,9,9,,80570,81407,80570,82835,17,9,9,9,9,5972650,68774,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,brawn,Brawn,,KNOCKOUT,23,13,13,,81222,81558,81222,,23,12,12,10,10,5973132,69256,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,6,16,16,,81738,81738,,,6,15,15,11,11,5974488,70612,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,nelson-piquet-jr,Nelson Piquet Jr.,renault,Renault,,KNOCKOUT,8,15,15,,81278,81278,81389,,8,14,14,12,12,5975388,71512,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,5,19,19,,81901,81901,,,5,18,18,13,13,5977922,74046,,70,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,force-india,Force India,,KNOCKOUT,21,17,17,,81807,81807,,,21,16,16,14,14,,,1,69,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,11,20,20,,82359,82359,,,11,19,19,15,15,,,1,69,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,12,11,11,,81002,81571,81002,,12,10,10,16,16,,,1,69,false,
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,15,2,2,,80604,81178,80604,81607,15,2,2,,DNF,,,,29,false,Suspension
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,7,1,1,,80826,81313,80826,81569,7,1,1,,DNF,,,,15,false,Wheel
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,20,18,18,,81868,81868,,,20,17,17,,DNF,,,,1,false,Water pressure
+813,2009,10,2009-07-26,Hungarian Grand Prix,Hungaroring,hungaroring,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,3,10,10,,80823,81420,80823,,3,,,,DNS,,,,,false,Accident in qualifying

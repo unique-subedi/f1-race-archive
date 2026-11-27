@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,1,1,100980,100980,,,,1,1,1,1,1,6941842,0,,63,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,5,5,102434,102434,,,,11,5,5,2,2,6974480,32638,,63,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,21,21,107335,107335,,,,2,21,21,3,3,7028370,86528,,63,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,2,2,101640,101640,,,,7,2,2,4,4,7057100,115258,,63,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,17,17,106225,106225,,,,5,17,17,5,5,,,1,62,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,4,4,102246,102246,,,,27,4,4,,DNF,,,,49,false,Engine
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,19,19,106495,106495,,,,6,19,19,,DNF,,,,47,false,Turbo
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,102637,102637,,,,16,6,6,,DNF,,,,40,false,Gearbox
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,9,9,103289,103289,,,,15,9,9,,DNF,,,,33,false,Transmission
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,18,18,106333,106333,,,,9,18,18,,DNF,,,,33,false,Brakes
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,10,10,103484,103484,,,,8,10,10,,DNF,,,,33,false,Electrical
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,3,3,102172,102172,,,,12,3,3,,DNF,,,,27,false,Gearbox
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,12,12,104063,104063,,,,18,12,12,,DNF,,,,27,false,Engine
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,11,11,103998,103998,,,,26,11,11,,DNF,,,,24,false,Overheating
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,20,15,15,105231,105231,,,,20,15,15,,DNF,,,,23,false,Clutch
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,8,8,103065,103065,,,,23,8,8,,DNF,,,,21,false,Engine
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,7,7,102651,102651,,,,19,7,7,,DNF,,,,21,false,Accident
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,23,23,107974,107974,,,,22,23,23,,DNF,,,,20,false,Spun off
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,16,16,105419,105419,,,,25,16,16,,DNF,,,,3,false,Accident
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,24,24,108865,108865,,,,24,24,24,,DNF,,,,3,false,Accident
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,14,14,104748,104748,,,,28,14,14,,DNF,,,,2,false,Accident
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,22,22,107743,107743,,,,10,22,22,,DNF,,,,2,false,Tyre
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,13,13,104228,104228,,,,14,13,13,,DNF,,,,0,false,Engine
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,20,20,106626,106626,,,,17,20,20,,DNF,,,,0,false,Accident
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,25,25,109955,109955,,,,21,,,,DNQ,,,,,false,
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements
+396,1984,8,1984-06-24,Detroit Grand Prix,Detroit Street Circuit,detroit,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements

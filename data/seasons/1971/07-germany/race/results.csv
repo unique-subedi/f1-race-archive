@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,2,1,1,439000,439000,,,,2,1,1,1,1,5355700,0,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,3,5,5,443400,443400,,,,3,5,5,2,2,5385800,30100,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,6,4,4,442700,442700,,,,6,4,4,3,3,5392800,37100,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,mario-andretti,Mario Andretti,ferrari,Ferrari,,TWO_SESSION,5,11,11,451700,451700,,,,5,11,11,4,4,5480700,125000,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,15,7,7,446500,446500,,,,15,7,7,5,5,5504800,149100,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,tim-schenken,Tim Schenken,brabham,Brabham,,TWO_SESSION,25,9,9,449800,449800,,,,25,9,9,6,6,5534300,178600,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,7,15,15,456700,456700,,,,7,15,15,7,7,5554700,199000,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,reine-wisell,Reine Wisell,lotus,Lotus,,TWO_SESSION,9,17,17,459960,459960,,,,9,17,17,8,8,5747400,391700,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,24,13,13,456100,456100,,,,24,13,13,9,9,5752700,397000,,12,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,rolf-stommelen,Rolf Stommelen,surtees,Surtees,,TWO_SESSION,12,12,12,454700,454700,,,,12,12,12,10,10,,,1,11,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,vic-elford,Vic Elford,brm,BRM,,TWO_SESSION,22,18,18,459980,459980,,,,22,18,18,11,11,,,1,11,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,nanni-galli,Nanni Galli,march,March,,TWO_SESSION,17,21,21,467600,467600,,,,17,21,21,12,12,,,2,10,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,8,8,8,447500,447500,,,,8,8,8,,DNF,,,,8,false,Oil leak
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,10,16,16,457300,457300,,,,10,16,16,,DNF,,,,6,false,Accident
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,20,19,19,461400,461400,,,,20,19,19,,DNF,,,,5,false,Accident
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,14,10,10,450300,450300,,,,14,10,10,,DNF,,,,5,false,Suspension
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,18,6,6,446000,446000,,,,18,6,6,,DNF,,,,3,false,Fuel leak
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,andrea-de-adamich,Andrea de Adamich,march,March,,TWO_SESSION,16,20,20,461700,461700,,,,16,20,20,,DNF,,,,2,false,Injection
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,23,14,14,456600,456600,,,,23,14,14,,DNF,,,,2,false,Engine
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,4,2,2,439200,439200,,,,4,2,2,,DNF,,,,1,false,Accident
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,jo-siffert,Jo Siffert,brm,BRM,,TWO_SESSION,21,3,3,442400,442400,,,,21,3,3,,DSQ,,,,6,false,Illegal pit stop
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,28,22,22,472600,472600,,,,28,22,22,,DSQ,,,,3,false,Illegal pit stop
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,27,23,23,497000,497000,,,,27,,,,DNQ,,,,,false,
+204,1971,7,1971-08-01,German Grand Prix,Nürburgring,nurburgring,helmut-marko,Helmut Marko,mclaren,McLaren,,TWO_SESSION,27,24,24,,,,,,27,,,,DNQ,,,,,false,

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,2,2,,74381,76013,75035,74381,2,1,1,1,1,6366557,0,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,3,3,,74448,75900,75022,74448,8,2,2,2,2,6367200,643,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,6,6,,74948,76153,75128,74948,5,5,5,3,3,6367504,947,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,10,10,,75234,75757,75234,,1,9,9,4,4,6367900,1343,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,4,4,4,,74583,76063,75166,74583,4,3,3,5,5,6370658,4101,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,7,7,,74911,75983,74911,75049,6,7,7,6,6,6372752,6195,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,11,15,15,,75718,76062,75718,,11,14,14,7,7,6408094,41537,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,12,11,11,,75418,75418,75421,,12,10,10,8,8,6409119,42562,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,9,8,8,,75199,75889,75322,75199,9,8,8,9,9,6410593,44036,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,bruno-senna,Bruno Senna,williams,Williams,,KNOCKOUT,19,14,14,,75709,75923,75709,,19,13,13,10,10,6411073,44516,,78,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,15,,NC,,,,,,15,23,23,11,11,,,1,77,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,76491,76491,76885,,17,16,16,12,12,,,1,77,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,heikki-kovalainen,Heikki Kovalainen,caterham,Caterham,,KNOCKOUT,20,18,18,,76538,76538,,,20,17,17,13,13,,,1,77,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,timo-glock,Timo Glock,marussia,Marussia,,KNOCKOUT,24,20,20,,77947,77947,,,24,19,19,14,14,,,1,77,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,23,23,23,,79310,79310,,,23,22,22,15,15,,,2,76,false,
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,3,13,13,,75536,76399,75536,,3,12,12,16,16,,,,70,false,Collision
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,16,16,16,,75878,76360,75878,,16,15,15,,DNF,,,,65,false,Steering
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,charles-pic,Charles Pic,marussia,Marussia,,KNOCKOUT,25,22,22,,78476,78476,,,25,21,21,,DNF,,,,64,false,Electrical
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,1,1,,74301,75873,75062,74301,7,6,6,,DNF,,,,63,false,Fuel pressure
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,vitaly-petrov,Vitaly Petrov,caterham,Caterham,,KNOCKOUT,21,19,19,,77404,77404,,,21,18,18,,DNF,,,,15,false,Electrical
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,14,12,12,,75508,75648,75508,,14,11,11,,DNF,,,,5,false,Collision damage
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,10,5,5,,74639,75718,75219,74639,10,4,4,,DNF,,,,0,false,Collision
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-de-la-rosa,Pedro de la Rosa,hrt,HRT,,KNOCKOUT,22,21,21,,78096,78096,,,22,20,20,,DNF,,,,0,false,Collision
+864,2012,6,2012-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,18,9,9,,75026,76017,75026,75245,18,24,24,,DNF,,,,0,false,Collision

@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,8,8,63589,63589,,,,6,8,8,1,1,5561087,0,,80,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,1,1,61380,61380,,,,15,1,1,2,2,5565527,4440,,80,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,4,4,62984,62984,,,,8,4,4,3,3,5621427,60340,,80,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,6,6,63183,63183,,,,1,6,6,4,4,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,2,3,3,62710,62710,,,,2,3,3,5,5,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,15,15,64967,64967,,,,11,15,15,6,6,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,12,12,64069,64069,,,,3,12,12,7,7,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,26,26,66211,66211,,,,12,26,26,8,8,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,derek-daly,Derek Daly,williams,Williams,,TWO_SESSION,5,7,7,63291,63291,,,,5,7,7,9,9,,,1,79,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,5,5,63023,63023,,,,22,5,5,10,10,,,2,78,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,brian-henton,Brian Henton,tyrrell,Tyrrell,,TWO_SESSION,4,18,18,65391,65391,,,,4,18,18,11,11,,,2,78,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,9,9,63776,63776,,,,23,9,9,12,12,,,2,78,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,11,11,63995,63995,,,,7,11,11,13,13,,,3,77,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,eliseo-salazar,Eliseo Salazar,ats-wheels,ATS,,TWO_SESSION,10,25,25,66168,66168,,,,10,25,25,14,14,,,3,77,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,14,14,64928,64928,,,,29,14,14,15,15,,,4,76,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,61740,61740,,,,16,2,2,16,16,,,,75,false,Injection
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,eddie-cheever,Eddie Cheever,ligier,Ligier,,TWO_SESSION,25,16,16,65001,65001,,,,25,16,16,,DNF,,,,70,false,Handling
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,20,20,65451,65451,,,,9,20,20,,DNF,,,,55,false,Chassis
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,31,17,17,65179,65179,,,,31,17,17,,DNF,,,,44,false,Engine
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,13,13,64087,64087,,,,26,13,13,,DNF,,,,33,false,Handling
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,36,23,23,66017,66017,,,,36,23,23,,DNF,,,,31,false,Engine
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,raul-boesel,Raul Boesel,march,March,,TWO_SESSION,18,24,24,66136,66136,,,,18,24,24,,DNF,,,,31,false,Water leak
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,rupert-keegan,Rupert Keegan,march,March,,TWO_SESSION,17,22,22,66011,66011,,,,17,22,22,,DNF,,,,25,false,Spun off
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,21,21,65877,65877,,,,35,21,21,,DNF,,,,24,false,Engine
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,roberto-guerrero,Roberto Guerrero,ensign,Ensign,,TWO_SESSION,14,19,19,65395,65395,,,,14,19,19,,DNF,,,,4,false,Engine
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,10,10,63896,63896,,,,27,10,10,,DNS,,,,,false,Unfit
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,20,27,27,66339,66339,,,,20,,,,DNQ,,,,,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,tommy-byrne,Tommy Byrne,theodore,Theodore,,TWO_SESSION,33,28,28,66990,66990,,,,33,,,,DNQ,,,,,false,
+371,1982,14,1982-08-29,Swiss Grand Prix,Dijon-Prenois,dijon,mauro-baldi,Mauro Baldi,arrows,Arrows,,TWO_SESSION,30,29,29,67836,67836,,,,30,,,,DNQ,,,,,false,

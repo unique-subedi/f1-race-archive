@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,1,1,75696,75696,,,,2,1,1,1,1,5925082,0,,72,false,
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,2,2,75784,75784,,,,8,2,2,2,2,6004906,79824,,72,false,
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,8,8,78687,78687,,,,26,8,8,3,3,,,1,71,false,
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,13,13,79285,79285,,,,23,13,13,4,4,,,1,71,false,
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,6,6,78664,78664,,,,30,6,6,5,5,,,2,70,false,
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,15,15,79386,79386,,,,28,15,15,6,6,,,,69,false,Engine
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,22,22,80402,80402,,,,9,22,22,7,7,,,,69,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,12,12,79138,79138,,,,25,12,12,,DNF,,,,57,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,25,25,81893,81893,,,,21,25,25,,DNF,,,,55,false,Overheating
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,19,19,80081,80081,,,,20,19,19,,DNF,,,,51,false,Engine
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,7,7,78676,78676,,,,6,7,7,,DNF,,,,46,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,3,3,77261,77261,,,,5,3,3,,DNF,,,,39,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,17,17,79498,79498,,,,12,17,17,,DNF,,,,38,false,Fuel system
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,10,10,78950,78950,,,,29,10,10,,DNF,,,,33,false,Engine
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,14,14,79305,79305,,,,14,14,14,,DNF,,,,31,false,Gearbox
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,5,5,78234,78234,,,,27,5,5,,DNF,,,,30,false,Suspension
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,11,11,79034,79034,,,,19,11,11,,DNF,,,,27,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,fabrizio-barbazza,Fabrizio Barbazza,minardi,Minardi,,TWO_SESSION,24,24,24,80994,80994,,,,24,24,24,,DNF,,,,21,false,Collision
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,20,20,80237,80237,,,,10,20,20,,DNF,,,,21,false,Collision
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,26,26,84737,84737,,,,22,26,26,,DNF,,,,20,false,Gearbox
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,4,4,77592,77592,,,,0,4,4,,DNF,,,,16,false,Collision
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,16,16,79396,79396,,,,11,16,16,,DNF,,,,16,false,Collision
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,michael-andretti,Michael Andretti,mclaren,McLaren,,TWO_SESSION,7,9,9,78786,78786,,,,7,9,9,,DNF,,,,4,false,Collision
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,ivan-capelli,Ivan Capelli,jordan,Jordan,,TWO_SESSION,15,18,18,79759,79759,,,,15,18,18,,DNF,,,,2,false,Spun off
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,21,21,80401,80401,,,,3,21,21,,DNF,,,,1,false,Transmission
+533,1993,1,1993-03-14,South African Grand Prix,Kyalami Racing Circuit,kyalami,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,80660,80660,,,,4,23,23,,DNF,,,,0,false,Transmission

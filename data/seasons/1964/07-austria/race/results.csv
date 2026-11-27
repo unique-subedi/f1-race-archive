@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,8,7,7,70630,70630,,,,8,7,7,1,1,7578230,0,,105,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,4,5,5,70400,70400,,,,4,5,5,2,2,7584410,6180,,105,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,22,14,14,72040,72040,,,,22,14,14,3,3,,,3,102,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,tony-maggs,Tony Maggs,brm,BRM,,TWO_SESSION,19,19,19,72400,72400,,,,19,19,19,4,4,,,3,102,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,innes-ireland,Innes Ireland,brp,BRP,,TWO_SESSION,14,11,11,71600,71600,,,,14,11,11,5,5,,,3,102,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,11,10,10,71590,71590,,,,11,10,10,6,6,,,4,101,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,giancarlo-baghetti,Giancarlo Baghetti,brm,BRM,,TWO_SESSION,18,15,15,72100,72100,,,,18,15,15,7,7,,,9,96,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,mike-hailwood,Mike Hailwood,lotus,Lotus,,TWO_SESSION,17,18,18,72400,72400,,,,17,18,18,8,8,,,10,95,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,6,6,6,70570,70570,,,,6,6,6,9,9,,,29,76,false,
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,12,13,13,72000,72000,,,,12,13,13,,DNF,,,,58,false,Steering
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,phil-hill,Phil Hill,cooper,Cooper,,TWO_SESSION,10,20,20,73150,73150,,,,10,20,20,,DNF,,,,58,false,Accident
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,5,4,4,70400,70400,,,,5,4,4,,DNF,,,,47,false,Suspension
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,9,9,9,71250,71250,,,,9,9,9,,DNF,,,,43,false,Engine valve
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,2,8,8,71000,71000,,,,2,8,8,,DNF,,,,41,false,Halfshaft
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,1,3,3,70210,70210,,,,1,3,3,,DNF,,,,40,false,Halfshaft
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,trevor-taylor,Trevor Taylor,brp,BRP,,TWO_SESSION,15,16,16,72230,72230,,,,15,16,16,,DNF,,,,21,false,Suspension
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,20,12,12,71820,71820,,,,20,12,12,,DNF,,,,18,false,Accident
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,7,2,2,70120,70120,,,,7,2,2,,DNF,,,,8,false,Suspension
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,chris-amon,Chris Amon,lotus,Lotus,,TWO_SESSION,16,17,17,72280,72280,,,,16,17,17,,DNF,,,,7,false,Engine
+128,1964,7,1964-08-23,Austrian Grand Prix,Zeltweg,zeltweg,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,3,1,1,69840,69840,,,,3,1,1,,DNF,,,,5,false,Distributor

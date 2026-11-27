@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,3,3,76267,76267,,,,1,3,3,1,1,6379216,0,,77,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,75643,75643,,,,5,2,2,2,2,6419355,40139,,77,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,2,5,5,77277,77277,,,,2,5,5,3,3,6429998,50782,,77,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,mika-hakkinen,Mika Häkkinen,lotus,Lotus,,TWO_SESSION,11,16,16,79587,79587,,,,11,16,16,4,4,6433529,54313,,77,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,martin-brundle,Martin Brundle,benetton,Benetton,,TWO_SESSION,20,6,6,78148,78148,,,,20,6,6,5,5,6436714,57498,,77,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,ivan-capelli,Ivan Capelli,ferrari,Ferrari,,TWO_SESSION,28,10,10,78765,78765,,,,28,10,10,6,6,,,1,76,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,michele-alboreto,Michele Alboreto,footwork,Footwork,,TWO_SESSION,9,7,7,78604,78604,,,,9,7,7,7,7,,,2,75,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,79867,79867,,,,4,19,19,8,8,,,2,75,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,paul-belmondo,Paul Belmondo,march,March,,TWO_SESSION,17,17,17,79626,79626,,,,17,17,17,9,9,,,3,74,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,mauricio-gugelmin,Maurício Gugelmin,jordan,Jordan,,TWO_SESSION,33,21,21,80023,80023,,,,33,21,21,10,10,,,4,73,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,damon-hill,Damon Hill,brabham,Brabham,,TWO_SESSION,8,25,25,80781,80781,,,,8,25,25,11,11,,,4,73,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,19,4,4,76524,76524,,,,19,4,4,,DNF,,,,63,false,Broken wing
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,1,1,75476,75476,,,,6,1,1,,DNF,,,,55,false,Engine
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,pierluigi-martini,Pierluigi Martini,dallara,Dallara,,TWO_SESSION,22,26,26,80988,80988,,,,22,26,26,,DNF,,,,40,false,Gearbox
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,ukyo-katayama,Ukyo Katayama,venturi,Venturi,,TWO_SESSION,30,20,20,79990,79990,,,,30,20,20,,DNF,,,,35,false,Engine
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,9,9,78665,78665,,,,27,9,9,,DNF,,,,14,false,Spun off
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,bertrand-gachot,Bertrand Gachot,venturi,Venturi,,TWO_SESSION,29,15,15,79365,79365,,,,29,15,15,,DNF,,,,13,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,14,14,79200,79200,,,,10,14,14,,DNF,,,,13,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,olivier-grouillard,Olivier Grouillard,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,80063,80063,,,,3,22,22,,DNF,,,,13,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,karl-wendlinger,Karl Wendlinger,march,March,,TWO_SESSION,16,23,23,80315,80315,,,,16,23,23,,DNF,,,,13,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,stefano-modena,Stefano Modena,jordan,Jordan,,TWO_SESSION,32,24,24,80707,80707,,,,32,24,24,,DNF,,,,13,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,eric-van-de-poele,Eric van de Poele,fondmetal,Fondmetal,,TWO_SESSION,14,18,18,79776,79776,,,,14,18,18,,DNF,,,,2,false,Spun off
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,thierry-boutsen,Thierry Boutsen,ligier,Ligier,,TWO_SESSION,25,8,8,78618,78618,,,,25,8,8,,DNF,,,,0,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,erik-comas,Érik Comas,ligier,Ligier,,TWO_SESSION,26,11,11,78902,78902,,,,26,11,11,,DNF,,,,0,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,gabriele-tarquini,Gabriele Tarquini,fondmetal,Fondmetal,,TWO_SESSION,15,12,12,79123,79123,,,,15,12,12,,DNF,,,,0,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,13,13,79143,79143,,,,12,13,13,,DNF,,,,0,false,Collision
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,27,27,81246,81246,,,,24,,,,DNQ,,,,,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,jj-lehto,JJ Lehto,dallara,Dallara,,TWO_SESSION,21,28,28,81288,81288,,,,21,,,,DNQ,,,,,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,alex-zanardi,Alex Zanardi,minardi,Minardi,,TWO_SESSION,23,29,29,81756,81756,,,,23,,,,DNQ,,,,,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,roberto-moreno,Roberto Moreno,andrea-moda,Andrea Moda,,TWO_SESSION,34,30,30,82286,82286,,,,34,,,,DNQ,,,,,false,
+527,1992,11,1992-08-16,Hungarian Grand Prix,Hungaroring,hungaroring,perry-mccarthy,Perry McCarthy,andrea-moda,Andrea Moda,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,

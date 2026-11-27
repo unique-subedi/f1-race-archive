@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,23,6,6,236200,236200,,,,23,6,6,1,1,7600500,0,,32,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,20,7,7,236200,236200,,,,20,7,7,2,2,7603900,3400,,32,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,14,3,3,232800,232800,,,,14,3,3,3,3,7648600,48100,,32,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,2,8,8,237200,237200,,,,2,8,8,4,4,7719100,118600,,32,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,1,2,2,232700,232700,,,,1,2,2,5,5,,,,31,false,Fuel pump
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,15,1,1,230900,230900,,,,15,1,1,6,6,,,,31,false,Out of fuel
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,trevor-taylor,Trevor Taylor,brp,BRP,,TWO_SESSION,4,12,12,240200,240200,,,,4,12,12,7,7,,,1,31,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,giancarlo-baghetti,Giancarlo Baghetti,brm,BRM,,TWO_SESSION,6,17,17,247600,247600,,,,6,17,17,8,8,,,1,31,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,24,4,4,232800,232800,,,,24,4,4,9,9,,,4,28,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,innes-ireland,Innes Ireland,brp,BRP,,TWO_SESSION,3,16,16,244000,244000,,,,3,16,16,10,10,,,4,28,false,
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,17,13,13,242700,242700,,,,17,13,13,,DNF,,,,13,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,phil-hill,Phil Hill,cooper,Cooper,,TWO_SESSION,21,15,15,242800,242800,,,,21,15,15,,DNF,,,,13,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,11,9,9,238800,238800,,,,11,9,9,,DNF,,,,11,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,andre-pilette,André Pilette,scirocco,Scirocco,,TWO_SESSION,28,20,20,262900,262900,,,,28,18,18,,DNF,,,,10,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,16,14,14,242700,242700,,,,16,14,14,,DNF,,,,7,false,Unwell
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,chris-amon,Chris Amon,lotus,Lotus,,TWO_SESSION,27,11,11,240100,240100,,,,27,11,11,,DNF,,,,3,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,10,5,5,235200,235200,,,,10,5,5,,DNF,,,,3,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,peter-revson,Peter Revson,lotus,Lotus,,TWO_SESSION,29,10,10,239900,239900,,,,29,10,10,,DSQ,,,,27,false,Push start
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,tony-maggs,Tony Maggs,brm,BRM,,TWO_SESSION,7,18,18,247800,247800,,,,7,,,,DNS,,,,,false,Engine
+124,1964,3,1964-06-14,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,18,19,19,248500,248500,,,,18,,,,DNS,,,,,false,Ignition

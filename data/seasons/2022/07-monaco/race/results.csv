@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,3,3,,71629,73004,71954,71629,11,3,3,1,1,6990265,0,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,2,2,,71601,72616,72074,71601,55,2,2,2,2,6991419,1154,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,4,4,,71666,72993,72117,71666,1,4,4,3,3,6991756,1491,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,71376,72569,71864,71376,16,1,1,4,4,6993187,2922,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,72112,72787,72617,72112,63,6,6,5,5,7002233,11968,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,5,5,,71849,72927,72266,71849,4,5,5,6,6,7002496,12231,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,7,7,,72247,73394,72688,72247,14,7,7,7,7,7036623,46358,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,8,8,,72560,73444,72595,72560,44,8,8,8,8,7040653,50388,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,12,12,,72909,73541,72909,,77,12,12,9,9,7042790,52525,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,9,9,,72613,73313,72613,72732,5,9,9,10,10,7043801,53536,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,17,17,,73660,73660,,,10,17,17,11,11,7044554,54289,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,10,10,,72528,72848,72528,73047,31,10,10,12,12,7045909,55644,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,14,14,,72964,73338,72964,,3,14,14,13,13,7047900,57635,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,18,18,,73678,73678,,,18,18,18,14,14,7051067,60802,,64,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,19,19,,74403,74403,,,6,19,19,15,15,,,1,63,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,20,20,,75606,75606,,,24,20,20,16,16,,,1,63,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,11,11,,72797,73110,72797,,22,11,11,17,17,,,1,63,false,
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,16,16,,73611,73611,,,23,16,16,,DNF,,,,48,false,Mechanical
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,15,15,,73081,73469,73081,,47,15,15,,DNF,,,,24,false,Accident
+1064,2022,7,2022-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,13,13,,72921,73069,72921,,20,13,13,,DNF,,,,19,false,Water pressure

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,3,3,,101706,102722,102227,101706,1,3,3,1,1,5645941,0,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,2,2,,101641,102733,101955,101641,11,2,2,2,2,5666764,20823,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,5,5,,102712,103754,103281,102712,63,5,5,3,3,5691936,45995,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,7,7,,102924,103939,103182,102924,44,7,7,4,4,5717620,71679,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,6,6,,102845,103268,103129,102845,10,6,6,5,5,5723240,77299,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,9,9,,103091,103279,103268,103091,5,9,9,6,6,5730040,84099,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,10,10,,103173,104083,103360,103173,14,10,10,7,7,5734537,88596,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,12,12,,103574,104437,103574,,3,12,12,8,8,5738148,92207,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,11,11,,103398,104237,103398,,4,11,11,9,9,5738497,92556,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,13,13,,103585,103903,103585,,31,13,13,10,10,5754125,108184,,51,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,15,15,,104444,104478,104444,,77,15,15,11,11,,,1,50,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,17,17,,104719,104719,,,23,17,17,12,12,,,1,50,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,8,8,,103056,103595,103376,103056,22,8,8,13,13,,,1,50,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,20,20,,105775,105775,,,47,20,20,14,14,,,1,50,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,18,18,,105367,105367,,,6,18,18,15,15,,,1,50,false,
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,19,19,,105371,105371,,,18,19,19,16,16,,,,46,false,Vibrations
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,104643,104643,,,20,16,16,,DNF,,,,31,false,Power unit
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,14,14,,103777,103777,103790,,24,14,14,,DNF,,,,23,false,Hydraulics
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,101359,102865,102046,101359,16,1,1,,DNF,,,,21,false,Power unit
+1065,2022,8,2022-06-12,Azerbaijan Grand Prix,Baku City Circuit,baku,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,4,4,,101814,102957,102088,101814,55,4,4,,DNF,,,,8,false,Hydraulics

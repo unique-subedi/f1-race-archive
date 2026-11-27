@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,77419,77419,91242,95658,44,1,1,1,1,5836427,0,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,4,4,,76666,76666,88636,96210,5,4,4,2,2,5853550,17123,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,3,3,,77526,77526,92762,96186,7,3,3,3,3,5856528,20101,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,12,12,,78540,78540,96442,,3,12,12,4,4,5882846,46419,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,77123,77123,92081,95918,77,2,2,5,5,5896427,60000,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,6,6,,78577,78577,91286,97591,10,6,6,6,6,5909700,73273,,70,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,9,9,,78314,78314,92968,99858,20,9,9,7,7,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,11,11,,78208,78208,95214,,14,11,11,8,8,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,5,5,,77829,77829,90771,96743,55,5,5,9,9,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,10,10,,77901,77901,93650,100593,8,10,10,10,10,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,8,8,,78429,78429,92590,98128,28,8,8,11,11,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,13,13,,77905,77905,96506,,27,13,13,12,12,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,18,18,,79142,79142,,,31,17,17,13,13,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,19,19,,79200,79200,,,11,18,18,14,14,,,1,69,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,14,14,,78641,78641,97075,,9,14,14,15,15,,,2,68,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,20,20,,79301,79301,,,35,19,19,16,16,,,2,68,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,15,15,,78560,78560,,,18,,PL,17,17,,,2,68,false,
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,16,16,,78782,78782,,,2,15,15,,DNF,,,,49,false,Gearbox
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,7,7,,76940,76940,91178,98032,33,7,7,,DNF,,,,5,false,Power loss
+988,2018,12,2018-07-29,Hungarian Grand Prix,Hungaroring,hungaroring,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,17,17,,78817,78817,,,16,16,16,,DNF,,,,0,false,Suspension

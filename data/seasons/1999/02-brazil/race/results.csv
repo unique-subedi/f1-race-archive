@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,76568,76568,,,,1,1,1,1,1,5763785,0,,72,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,4,4,77578,77578,,,,3,4,4,2,2,5768710,4925,,72,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,8,8,8,77902,77902,,,,8,8,8,3,3,,,,71,false,Out of fuel
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,6,11,11,78506,78506,,,,6,11,11,4,4,,,1,71,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,6,6,77843,77843,,,,4,6,6,5,5,,,1,71,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,18,12,12,78636,78636,,,,18,12,12,6,6,,,1,71,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,10,9,9,78334,78334,,,,10,9,9,7,7,,,2,70,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,toranosuke-takagi,Toranosuke Takagi,arrows,Arrows,,ONE_SESSION,15,20,20,80096,80096,,,,15,19,19,8,8,,,3,69,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,21,21,21,80710,80710,,,,21,20,20,9,9,,,3,69,false,
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,14,19,19,80075,80075,,,,14,18,18,,DNF,,,,52,false,Hydraulics
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,16,16,79377,79377,,,,22,21,21,,DNF,,,,49,false,Hydraulics
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alex-zanardi,Alex Zanardi,williams,Williams,,ONE_SESSION,5,17,17,79452,79452,,,,5,16,16,,DNF,,,,43,false,Gearbox
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,16,3,3,77305,77305,,,,16,3,3,,DNF,,,,42,false,Engine
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,12,15,15,79194,79194,,,,12,15,15,,DNF,,,,42,false,Collision
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,9,5,5,77810,77810,,,,9,5,5,,DNF,,,,38,false,Clutch
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,stephane-sarrazin,Stéphane Sarrazin,minardi,Minardi,,ONE_SESSION,20,18,18,80016,80016,,,,20,17,17,,DNF,,,,31,false,Throttle
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,11,14,14,78716,78716,,,,11,14,14,,DNF,,,,27,false,Gearbox
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,76715,76715,,,,2,2,2,,DNF,,,,22,false,Gearbox
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,19,13,13,78684,78684,,,,19,13,13,,DNF,,,,21,false,Gearbox
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,johnny-herbert,Johnny Herbert,stewart,Stewart,,ONE_SESSION,17,10,10,78374,78374,,,,17,10,10,,DNF,,,,15,false,Hydraulics
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,7,7,7,77884,77884,,,,7,7,7,,DNF,,,,10,false,Collision damage
+632,1999,2,1999-04-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,,,,,,,,,23,,,,DNQ,,,,,false,Injury in practice

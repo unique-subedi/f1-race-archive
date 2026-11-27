@@ -1,0 +1,56 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-vukovich,Bill Vukovich,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,14,19,19,259970,,,,,14,19,19,1,1,13757270,0,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-bryan,Jimmy Bryan,kuzma,Kuzma,,FOUR_LAPS,9,3,3,257760,,,,,9,3,3,2,2,13827221,69951,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jack-mcgrath,Jack McGrath,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,2,1,1,255260,,,,,2,1,1,3,3,13837000,79730,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,troy-ruttman,Troy Ruttman,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,34,11,11,261370,,,,,34,11,11,4,4,13929950,172680,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duane-carter,Duane Carter,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,34,,,4,4,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,mike-nazaruk,Mike Nazaruk,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,73,14,14,257900,,,,,73,14,14,5,5,13961820,204550,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,fred-agabashian,Fred Agabashian,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,77,24,24,261350,,,,,77,24,24,6,6,13984820,227550,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,don-freeland,Don Freeland,phillips,Phillips,,FOUR_LAPS,7,6,6,260230,,,,,7,6,6,7,7,14010620,253350,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,paul-russo,Paul Russo,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,5,32,32,261480,,,,,5,32,32,8,8,14058440,301170,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jerry-hoyt,Jerry Hoyt,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,5,,,8,8,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,larry-crockett,Larry Crockett,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,28,25,25,257960,,,,,28,25,25,9,9,14184510,427240,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,cal-niday,Cal Niday,stevens,Stevens,,FOUR_LAPS,24,13,13,257460,,,,,24,13,13,10,10,14184960,427690,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,art-cross,Art Cross,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,45,27,27,259600,,,,,45,27,27,11,11,14259460,502190,,200,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnnie-parsons,Johnnie Parsons,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,45,,,11,11,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,sam-hanks,Sam Hanks,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,45,,,11,11,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,andy-linden,Andy Linden,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,45,,,11,11,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-davies,Jimmy Davies,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,45,,,11,11,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,chuck-stevenson,Chuck Stevenson,kuzma,Kuzma,,FOUR_LAPS,98,5,5,259410,,,,,98,5,5,12,12,,,1,199,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,walt-faulkner,Walt Faulkner,kuzma,Kuzma,,FOUR_LAPS,,,,,,,,,98,,,12,12,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,manny-ayulo,Manny Ayulo,kuzma,Kuzma,,FOUR_LAPS,88,22,22,260560,,,,,88,22,22,13,13,,,3,197,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-sweikert,Bob Sweikert,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,17,9,9,260480,,,,,17,9,9,14,14,,,3,197,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duane-carter,Duane Carter,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,16,8,8,260420,,,,,16,8,8,15,15,,,4,196,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,marshall-teague,Marshall Teague,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,16,,,15,15,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-jackson,Jimmy Jackson,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,16,,,15,15,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,16,,,15,15,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,ernie-mccoy,Ernie McCoy,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,32,20,20,260080,,,,,32,20,20,16,16,,,6,194,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-reece,Jimmy Reece,pankratz,Pankratz,,FOUR_LAPS,25,7,7,260280,,,,,25,7,7,17,17,,,6,194,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,ed-elisian,Ed Elisian,stevens,Stevens,,FOUR_LAPS,27,31,31,261260,,,,,27,31,31,18,18,,,7,193,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-scott,Bob Scott,stevens,Stevens,,FOUR_LAPS,,,,,,,,,27,,,18,18,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,frank-armi,Frank Armi,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,71,33,33,261490,,,,,71,33,33,19,19,,,7,193,false,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,george-fonder,George Fonder,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,71,,,19,19,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,sam-hanks,Sam Hanks,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,1,10,10,260880,,,,,1,10,10,20,20,,,,191,false,Spun off
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-davies,Jimmy Davies,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,1,,,20,20,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rathmann,Jim Rathmann,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,1,,,20,20,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,pat-oconnor,Pat O'Connor,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,35,12,12,260710,,,,,35,12,12,21,21,,,,181,false,Spun off
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,rodger-ward,Rodger Ward,pawl,Pawl,,FOUR_LAPS,12,16,16,258440,,,,,12,16,16,22,22,,,,172,false,Retirement
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,eddie-johnson,Eddie Johnson,pawl,Pawl,,FOUR_LAPS,,,,,,,,,12,,,22,22,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,gene-hartley,Gene Hartley,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,31,17,17,258880,,,,,31,17,17,23,23,,,,168,false,Clutch
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,marshall-teague,Marshall Teague,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,31,,,23,23,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnny-thomson,Johnny Thomson,nichels,Nichels,,FOUR_LAPS,43,4,4,259390,,,,,43,4,4,24,24,,,,165,false,Retirement
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,andy-linden,Andy Linden,nichels,Nichels,,FOUR_LAPS,,,,,,,,,43,,,24,24,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-homeier,Bill Homeier,nichels,Nichels,,FOUR_LAPS,,,,,,,,,43,,,24,24,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,andy-linden,Andy Linden,schroeder,Schroeder,,FOUR_LAPS,74,23,23,261210,,,,,74,23,23,25,25,,,,165,false,Suspension
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-scott,Bob Scott,schroeder,Schroeder,,FOUR_LAPS,,,,,,,,,74,,,25,25,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jerry-hoyt,Jerry Hoyt,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,99,30,30,261200,,,,,99,30,30,26,26,,,,130,false,Engine
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-daywalt,Jimmy Daywalt,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,19,2,2,257530,,,,,19,2,2,27,27,,,,111,false,Accident
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rathmann,Jim Rathmann,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,38,28,28,260440,,,,,38,28,28,28,28,,,,110,false,Accident
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,pat-flaherty,Pat Flaherty,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,38,,,28,28,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,10,21,21,260350,,,,,10,21,21,29,29,,,,105,false,Wheel bearing
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,spider-webb,Spider Webb,bromme,Bromme,,FOUR_LAPS,65,29,29,260910,,,,,65,29,29,30,30,,,,104,false,Fuel pump
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,danny-kladis,Danny Kladis,bromme,Bromme,,FOUR_LAPS,,,,,,,,,65,,,30,30,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,len-duncan,Len Duncan,schroeder,Schroeder,,FOUR_LAPS,33,26,26,258590,,,,,33,26,26,31,31,,,,101,false,Brakes
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,george-fonder,George Fonder,schroeder,Schroeder,,FOUR_LAPS,,,,,,,,,33,,,31,31,,,,,true,
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnnie-parsons,Johnnie Parsons,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,15,15,15,257920,,,,,15,15,15,32,32,,,,79,false,Engine
+34,1954,2,1954-05-31,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-homeier,Bill Homeier,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,51,18,18,259090,,,,,51,18,18,33,33,,,,74,false,Accident

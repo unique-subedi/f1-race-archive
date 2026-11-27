@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,3,8,8,85900,85900,,,,3,8,8,1,1,6876600,0,,80,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,4,4,85400,85400,,,,5,4,4,2,2,6899700,23100,,80,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,9,7,7,85700,85700,,,,9,7,7,3,3,6928000,51400,,80,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,11,3,3,85100,85100,,,,11,3,3,4,4,6964900,88300,,80,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,12,12,86800,86800,,,,1,16,16,5,5,,,1,79,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,17,16,16,88800,88800,,,,17,15,15,6,6,,,2,78,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,23,13,13,86800,86800,,,,23,12,12,7,7,,,2,78,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,19,11,11,86200,86200,,,,19,11,11,8,8,,,,76,false,Out of fuel
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,march,March,,TWO_SESSION,28,2,2,84600,84600,,,,28,2,2,,DNF,,,,60,false,Suspension
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,piers-courage,Piers Courage,de-tomaso,De Tomaso,,TWO_SESSION,24,9,9,86100,86100,,,,24,9,9,,NC,,,22,58,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-stewart,Jackie Stewart,march,March,,TWO_SESSION,21,1,1,84000,84000,,,,21,1,1,,DNF,,,,57,false,Engine
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,16,15,15,87500,87500,,,,16,14,14,,DNF,,,,42,false,Engine
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,8,6,6,85600,85600,,,,8,6,6,,DNF,,,,21,false,Differential
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,12,10,10,86100,86100,,,,12,10,10,,DNF,,,,19,false,Suspension
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,mclaren,McLaren,,TWO_SESSION,14,14,14,87400,87400,,,,14,13,13,,DNF,,,,14,false,Oil pressure
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,26,5,5,85500,85500,,,,26,5,5,,DNF,,,,11,false,Halfshaft
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-adamich,Andrea de Adamich,mclaren,McLaren,,TWO_SESSION,10,17,17,86300,86300,,,,10,,,,DNQ,,,,,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,6,18,18,86300,86300,,,,6,,,,DNQ,,,,,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,george-eaton,George Eaton,brm,BRM,,TWO_SESSION,15,19,19,87000,87000,,,,15,,,,DNQ,,,,,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,2,20,20,87400,87400,,,,2,,,,DNQ,,,,,false,
+187,1970,3,1970-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-servoz-gavin,Johnny Servoz-Gavin,march,March,,TWO_SESSION,20,21,21,88100,88100,,,,20,,,,DNQ,,,,,false,

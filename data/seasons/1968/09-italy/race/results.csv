@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,7,7,86610,86610,,,,1,7,7,1,1,6014800,0,,68,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,5,14,14,87630,87630,,,,5,13,13,2,2,6103200,88400,,68,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,8,4,4,86410,86410,,,,8,4,4,3,3,6103400,88600,,68,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,27,18,18,89100,89100,,,,27,17,17,4,4,,,1,67,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,6,19,19,89300,89300,,,,6,18,18,5,5,,,2,66,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,3,20,20,90550,90550,,,,3,19,19,6,6,,,4,64,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,20,9,9,86960,86960,,,,20,9,9,,DNF,,,,58,false,Suspension
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,10,17,17,88800,88800,,,,10,16,16,,DNF,,,,56,false,Oil pressure
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-hobbs,David Hobbs,honda,Honda,,TWO_SESSION,15,15,15,87700,87700,,,,15,14,14,,DNF,,,,42,false,Engine
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,4,6,6,86600,86600,,,,4,6,6,,DNF,,,,42,false,Engine
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,19,12,12,87400,87400,,,,19,11,11,,DNF,,,,38,false,Transmission
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,2,2,86110,86110,,,,2,2,2,,DNF,,,,34,false,Oil leak
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,11,11,11,87300,87300,,,,11,10,10,,DNF,,,,33,false,Engine
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,26,16,16,88200,88200,,,,26,15,15,,DNF,,,,22,false,Engine
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,21,13,13,87610,87610,,,,21,12,12,,DNF,,,,19,false,Overheating
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,16,5,5,86570,86570,,,,16,5,5,,DNF,,,,10,false,Wheel
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,14,1,1,86070,86070,,,,14,1,1,,DNF,,,,8,false,Accident
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,9,3,3,86210,86210,,,,9,3,3,,DNF,,,,8,false,Accident
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-bell,Derek Bell,ferrari,Ferrari,,TWO_SESSION,7,8,8,86900,86900,,,,7,8,8,,DNF,,,,4,false,Fuel system
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,23,22,22,91300,91300,,,,23,20,20,,DNF,,,,2,false,Accident
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,18,10,10,87200,87200,,,,18,,,,DNS,,,,,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,bobby-unser,Bobby Unser,brm,BRM,,TWO_SESSION,25,21,21,90560,90560,,,,25,,,,DNS,,,,,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,frank-gardner,Frank Gardner,brm,BRM,,TWO_SESSION,28,23,23,91400,91400,,,,28,,,,DNQ,,,,,false,
+170,1968,9,1968-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,12,24,24,93700,93700,,,,12,,,,DNQ,,,,,false,

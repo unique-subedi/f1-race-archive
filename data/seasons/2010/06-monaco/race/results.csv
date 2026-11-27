@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,1,1,,73826,75035,74462,73826,6,1,1,1,1,6613355,0,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,3,3,,74227,75110,74568,74227,5,3,3,2,2,6613803,448,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,2,2,,74120,75045,74549,74120,11,2,2,3,3,6615030,1675,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,4,4,,74283,74757,74405,74283,7,4,4,4,4,6616021,2666,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,5,5,,74432,75676,74527,74432,2,5,5,5,5,6617718,4363,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,,,,,,,,,8,,PL,6,6,6619696,6341,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,6,6,,74375,75188,74375,74544,4,6,6,7,7,6620006,6651,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,12,12,,75318,75445,75318,,14,12,12,8,8,6620325,6970,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,10,10,,75061,75397,75061,75170,15,10,10,9,9,6620660,7305,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,13,13,,75413,75961,75413,,16,13,13,10,10,6621554,8199,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,76021,76021,76176,,17,17,17,11,11,6622490,9135,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,7,7,,74590,75649,74691,74590,3,7,7,12,12,6639067,25712,,78,false,
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,14,14,,75482,75482,75576,,12,14,14,13,13,,,,73,false,Brakes
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,karun-chandhok,Karun Chandhok,hrt,HRT,,KNOCKOUT,20,23,23,,79559,79559,,,20,23,23,14,14,,,,70,false,Collision
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,19,19,,77134,77134,,,18,19,19,15,15,,,,70,false,Collision
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,18,18,,77094,77094,,,19,18,18,,DNF,,,,58,false,Steering
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,22,22,,78509,78509,,,21,22,22,,DNF,,,,58,false,Hydraulics
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,9,9,,74901,75590,75083,74901,9,9,9,,DNF,,,,30,false,Accident
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,16,16,,75992,76175,75992,,23,16,16,,DNF,,,,26,false,Gearbox
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,21,21,,77864,77864,,,25,21,21,,DNF,,,,25,false,Loose wheel
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,20,20,,77377,77377,,,24,20,20,,DNF,,,,22,false,Track rod
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-de-la-rosa,Pedro de la Rosa,sauber,Sauber,,KNOCKOUT,22,15,15,,75692,75908,75692,,22,15,15,,DNF,,,,21,false,Hydraulics
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,8,8,,74637,75623,75150,74637,1,8,8,,DNF,,,,2,false,Overheating
+826,2010,6,2010-05-16,Monaco Grand Prix,Circuit de Monaco,monaco,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,11,11,,75317,76030,75317,,10,11,11,,DNF,,,,0,false,Accident

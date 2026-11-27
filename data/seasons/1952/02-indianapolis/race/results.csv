@@ -1,0 +1,34 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,troy-ruttman,Troy Ruttman,kuzma,Kuzma,,FOUR_LAPS,98,7,7,265950,,,,,98,7,7,1,1,13961880,0,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rathmann,Jim Rathmann,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,59,10,10,264040,,,,,59,10,10,2,2,14204209,242329,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,sam-hanks,Sam Hanks,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,18,5,5,265220,,,,,18,5,5,3,3,14333490,371610,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duane-carter,Duane Carter,lesovsky,Lesovsky,,FOUR_LAPS,1,6,6,265640,,,,,1,6,6,4,4,14370220,408340,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,art-cross,Art Cross,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,33,20,20,268080,,,,,33,20,20,5,5,14482030,520150,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-bryan,Jimmy Bryan,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,77,21,21,268370,,,,,77,21,21,6,6,14526200,564320,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-reece,Jimmy Reece,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,37,23,23,268670,,,,,37,23,23,7,7,14597120,635240,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,george-connor,George Connor,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,54,14,14,265470,,,,,54,14,14,8,8,14682490,720610,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,cliff-griffith,Cliff Griffith,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,22,9,9,263510,,,,,22,9,9,9,9,14705640,743760,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnnie-parsons,Johnnie Parsons,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,5,31,31,266020,,,,,5,31,31,10,10,14779660,817780,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jack-mcgrath,Jack McGrath,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,4,3,3,263420,,,,,4,3,3,11,11,14823600,861720,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rigsby,Jim Rigsby,watson,Watson,,FOUR_LAPS,29,26,26,268850,,,,,29,26,26,12,12,14926981,965101,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,joe-james,Joe James,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,14,16,16,266760,,,,,14,16,16,13,13,14977530,1015650,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-schindler,Bill Schindler,stevens,Stevens,,FOUR_LAPS,7,15,15,266690,,,,,7,15,15,14,14,15090540,1128660,,200,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,george-fonder,George Fonder,sherman,Sherman,,FOUR_LAPS,65,13,13,264810,,,,,65,13,13,15,15,,,3,197,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,eddie-johnson,Eddie Johnson,trevis,Trevis,,FOUR_LAPS,81,24,24,268710,,,,,81,24,24,16,16,,,7,193,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-vukovich,Bill Vukovich,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,26,8,8,260470,,,,,26,8,8,17,17,,,,191,false,Steering
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,chuck-stevenson,Chuck Stevenson,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,16,11,11,264430,,,,,16,11,11,18,18,,,13,187,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,henry-banks,Henry Banks,lesovsky,Lesovsky,,FOUR_LAPS,2,12,12,264780,,,,,2,12,12,19,19,,,16,184,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,manny-ayulo,Manny Ayulo,lesovsky,Lesovsky,,FOUR_LAPS,8,28,28,264740,,,,,8,28,28,20,20,,,16,184,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnny-mcdowell,Johnny McDowell,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,31,33,33,268780,,,,,31,33,33,21,21,,,18,182,false,
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,spider-webb,Spider Webb,bromme,Bromme,,FOUR_LAPS,48,29,29,264800,,,,,48,29,29,22,22,,,,162,false,Oil leak
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,rodger-ward,Rodger Ward,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,34,22,22,268380,,,,,34,22,22,23,23,,,,130,false,Oil pressure
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,deidt,Deidt,,FOUR_LAPS,27,30,30,265910,,,,,27,30,30,24,24,,,,93,false,Oil pressure
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duke-nalon,Duke Nalon,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,36,4,4,264340,,,,,36,4,4,25,25,,,,84,false,Supercharger
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-sweikert,Bob Sweikert,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,73,32,32,266700,,,,,73,32,32,26,26,,,,77,false,Differential
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,fred-agabashian,Fred Agabashian,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,28,1,1,260850,,,,,28,1,1,27,27,,,,71,false,Turbocharger
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,gene-hartley,Gene Hartley,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,67,18,18,267970,,,,,67,18,18,28,28,,,,65,false,Exhaust
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-scott,Bob Scott,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,93,25,25,268750,,,,,93,25,25,29,29,,,,49,false,Transmission
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,chet-miller,Chet Miller,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,21,27,27,258930,,,,,21,27,27,30,30,,,,41,false,Supercharger
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,FOUR_LAPS,12,19,19,268040,,,,,12,19,19,31,31,,,,40,false,Wheel
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bobby-ball,Bobby Ball,stevens,Stevens,,FOUR_LAPS,55,17,17,267210,,,,,55,17,17,32,32,,,,34,false,Gearbox
+17,1952,2,1952-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,andy-linden,Andy Linden,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,9,2,2,262770,,,,,9,2,2,33,33,,,,20,false,Oil pump

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,3,3,,81838,83348,81944,81838,5,3,3,1,1,5373283,0,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,81164,82824,82051,81164,44,1,1,2,2,5378319,5036,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,2,2,,81828,83096,82507,81828,7,2,2,3,3,5379592,6309,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,5,5,,82152,83494,82897,82152,3,8,8,4,4,5380352,7069,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,11,11,,83597,83597,83692,,14,10,10,5,5,5401169,27886,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,4,4,,81879,83483,82416,81879,33,4,4,6,6,5402228,28945,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,8,8,,83532,83782,83544,83532,27,7,7,7,7,5405954,32671,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,10,10,,82089,83686,82089,,77,15,15,8,8,5407622,34339,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,12,12,,83853,84073,83853,,2,11,11,9,9,5408204,34921,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,9,9,,83061,83529,83061,83577,55,9,9,10,10,5419005,45722,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,13,13,,84005,84344,84005,,11,12,12,11,11,5420100,46817,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,15,15,,84503,84503,84786,,31,14,14,12,12,5433561,60278,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,18,18,,84636,84636,,,16,18,18,13,13,5449042,75759,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,14,14,,84230,84464,84230,,18,13,13,14,14,5451571,78288,,58,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,16,16,,84532,84532,,,28,16,16,15,15,,,1,57,false,
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,7,7,,83339,83671,83468,83339,8,6,6,,DNF,,,,24,false,Wheel
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,6,6,,83187,83909,83300,83187,20,5,5,,DNF,,,,22,false,Wheel
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,20,20,,85295,85295,,,10,20,20,,DNF,,,,13,false,Engine
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,17,17,,84556,84556,,,9,17,17,,DNF,,,,5,false,Hydraulics
+977,2018,1,2018-03-25,Australian Grand Prix,Albert Park Circuit,melbourne,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,19,19,,84922,84922,,,35,19,19,,DNF,,,,4,false,Brakes

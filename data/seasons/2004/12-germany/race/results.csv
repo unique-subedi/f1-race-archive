@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,73306,73306,,,,1,1,1,1,1,5034848,0,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,3,3,73674,73674,,,,9,13,13,2,2,5043236,8388,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,6,6,73874,73874,,,,8,5,5,3,3,5051199,16351,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,5,5,73821,73821,,,,5,4,4,4,4,5054079,19231,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,2,2,73668,73668,,,,3,2,2,5,5,5057903,23055,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,74802,74802,,,,14,11,11,6,6,5075956,41108,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,antonio-pizzonia,Antônio Pizzonia,williams,Williams,,ONE_LAP,4,11,11,74556,74556,,,,4,10,10,7,7,5076804,41956,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,9,9,74287,74287,,,,10,8,8,8,8,5081690,46842,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,14,14,75395,75395,,,,11,14,14,9,9,5101950,67102,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,13,13,75011,75011,,,,15,12,12,10,10,5103426,68578,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,7,7,74134,74134,,,,7,6,6,11,11,5105106,70258,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,8,8,74278,74278,,,,2,7,7,12,12,5108100,73252,,66,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,16,16,75616,75616,,,,12,16,16,13,13,,,1,65,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,10,10,74368,74368,,,,17,,PL,14,14,,,1,65,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,17,17,76192,76192,,,,19,17,17,15,15,,,3,63,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,20,20,78400,78400,,,,21,20,20,16,16,,,4,62,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,19,19,78055,78055,,,,20,19,19,17,17,,,4,62,false,
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,18,18,76310,76310,,,,18,18,18,,DNF,,,,42,false,Handling
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,15,15,75454,75454,,,,16,15,15,,DNF,,,,38,false,Puncture
+725,2004,12,2004-07-25,German Grand Prix,Hockenheimring,hockenheimring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,4,4,73690,73690,,,,6,3,3,,DNF,,,,13,false,Rear wing

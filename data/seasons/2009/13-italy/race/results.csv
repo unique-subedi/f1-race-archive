@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,brawn,Brawn,,KNOCKOUT,23,5,5,,82976,83483,82976,85015,23,5,5,1,1,4581706,0,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,brawn,Brawn,,KNOCKOUT,22,6,6,,82955,83403,82955,85030,22,6,6,2,2,4584572,2866,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,4,3,3,,83349,83349,83426,84523,4,3,3,3,3,4612370,30664,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,20,2,2,,83070,83576,83070,84261,20,2,2,4,4,4612837,31131,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,7,8,8,,83497,83708,83497,85072,7,8,8,5,5,4640888,59182,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,heikki-kovalainen,Heikki Kovalainen,mclaren,McLaren,,KNOCKOUT,2,4,4,,83515,83515,83528,84845,2,4,4,6,6,4642399,60693,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,6,15,15,,83584,83584,84275,,6,15,15,7,7,4664118,82412,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,15,9,9,,83545,83558,83545,85180,15,9,9,8,8,4667113,85407,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-fisichella,Giancarlo Fisichella,ferrari,Ferrari,,KNOCKOUT,3,14,14,,83828,83828,83901,,3,14,14,9,9,4668562,86856,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,kazuki-nakajima,Kazuki Nakajima,williams,Williams,,KNOCKOUT,17,17,17,,84074,84074,,,17,17,17,10,10,4743869,162163,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,timo-glock,Timo Glock,toyota,Toyota,,KNOCKOUT,10,16,16,,84036,84036,,,10,16,16,11,11,4745631,163925,,53,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,1,1,1,,82973,83375,82973,84066,1,1,1,12,12,,,,52,false,Accident
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,12,19,19,,84220,84220,,,12,19,19,13,13,,,1,52,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,9,11,11,,83611,84014,83611,,9,11,11,14,14,,,1,52,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,romain-grosjean,Romain Grosjean,renault,Renault,,KNOCKOUT,8,12,12,,83728,83975,83728,,8,12,12,15,15,,,1,52,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,18,18,,84121,84121,,,16,18,18,16,16,,,2,51,false,
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,21,7,7,,83207,83578,83207,85043,21,7,7,,DNF,,,,22,false,Driveshaft
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,11,20,20,,84951,84951,,,11,,PL,,DNF,,,,19,false,Gearbox
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,5,13,13,,83866,84001,83866,,5,13,13,,DNF,,,,15,false,Oil leak
+816,2009,13,2009-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,14,10,10,,83273,83755,83273,85314,14,10,10,,DNF,,,,0,false,Collision

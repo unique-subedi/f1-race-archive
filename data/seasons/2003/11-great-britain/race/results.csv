@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,1,1,81209,81209,,,,2,1,1,1,1,5317554,0,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,7,7,82214,82214,,,,3,7,7,2,2,5323016,5462,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,3,3,81695,81695,,,,6,3,3,3,3,5328210,10656,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,5,5,81867,81867,,,,1,5,5,4,4,5343202,25648,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,12,12,82811,82811,,,,5,12,12,5,5,5354381,36827,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,2,2,81381,81381,,,,7,2,2,6,6,5360621,43067,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,6,6,82081,82081,,,,21,6,6,7,7,5362639,45085,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,20,20,,,,,,17,20,20,8,8,5363032,45478,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,4,4,81727,81727,,,,4,4,4,9,9,5375586,58032,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,9,9,82591,82591,,,,16,9,9,10,10,5381123,63569,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,13,13,83042,83042,,,,20,13,13,11,11,5382761,65207,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,14,14,83187,83187,,,,10,14,14,12,12,5383118,65564,,60,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,ralph-firman,Ralph Firman,jordan,Jordan,,ONE_LAP,12,17,17,84385,84385,,,,12,17,17,13,13,,,1,59,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,11,11,82647,82647,,,,14,11,11,14,14,,,1,59,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,19,19,85759,85759,,,,19,19,19,15,15,,,2,58,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,justin-wilson,Justin Wilson,minardi,Minardi,,ONE_LAP,18,18,18,85468,85468,,,,18,18,18,16,16,,,2,58,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,16,16,83844,83844,,,,9,16,16,17,17,,,2,58,false,
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,8,8,82404,82404,,,,8,8,8,,DNF,,,,52,false,Gearbox
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,15,15,83574,83574,,,,11,15,15,,DNF,,,,44,false,Suspension
+708,2003,11,2003-07-20,British Grand Prix,Silverstone Circuit,silverstone,antonio-pizzonia,Antônio Pizzonia,jaguar,Jaguar,,ONE_LAP,15,10,10,82634,82634,,,,15,10,10,,DNF,,,,32,false,Engine

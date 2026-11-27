@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,1,1,,82109,83322,82800,82109,33,1,1,1,1,5417345,0,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,82480,82845,83145,82480,44,2,2,2,2,5419601,2256,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,5,5,,82992,83624,83174,82992,55,5,5,3,3,5422518,5173,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,8,8,,83220,83428,83404,83220,22,8,8,4,4,5423037,5692,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,12,12,,83489,83489,84043,,10,12,12,5,5,5423876,6531,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,6,6,,83036,83117,83246,83036,77,6,6,6,6,5424808,7463,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,3,3,,82931,83553,83256,82931,4,3,3,7,7,5476545,59200,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,11,11,,83460,83846,83460,,14,11,11,8,8,5479053,61708,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,9,9,,83389,83764,83420,83389,31,9,9,9,9,5481371,64026,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,7,7,,83122,83467,83202,83122,16,7,7,10,10,5483402,66057,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,15,15,,84225,84225,84305,,5,15,15,11,11,5484872,67527,,58,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,10,10,,83409,83829,83448,83409,3,10,10,12,12,,,1,57,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,13,13,,84061,84061,84066,,18,13,13,13,13,,,1,57,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,19,19,,84906,84906,,,47,19,19,14,14,,,1,57,false,
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,4,4,,82947,83350,83135,82947,11,4,4,15,15,,,,55,false,Oil pressure
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,16,16,,84338,84338,,,6,16,16,,DNF,,,,50,false,Accident
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,14,14,,84118,84118,84251,,99,14,14,,DNF,,,,33,false,Hydraulics
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,17,17,,84423,84423,,,63,17,17,,DNF,,,,26,false,Gearbox
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,18,18,,84779,84779,,,7,18,18,,DNF,,,,25,false,Brakes
+1057,2021,22,2021-12-12,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nikita-mazepin,Nikita Mazepin,haas,Haas,,KNOCKOUT,9,20,20,,85685,85685,,,9,,,,DNS,,,,,false,Withdrew

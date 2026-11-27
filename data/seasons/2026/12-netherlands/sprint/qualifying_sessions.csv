@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2026-08-21,63,1,1,,71567,73278,72235,71567
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2026-08-21,1,2,2,,71608,73071,72189,71608
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2026-08-21,16,3,3,,71622,73011,72190,71622
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2026-08-21,81,4,4,,71666,73126,72026,71666
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2026-08-21,12,5,5,,71794,73668,72511,71794
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2026-08-21,3,6,6,,72094,73585,72771,72094
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2026-08-21,44,7,7,,72191,73151,72445,72191
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2026-08-21,10,8,8,,72578,73977,72720,72578
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,sprint_qualifying,2026-08-21,5,9,9,,72583,73730,72786,72583
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,sprint_qualifying,2026-08-21,41,10,10,,72737,74057,72785,72737
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,liam-lawson,Liam Lawson,red-bull,Red Bull,sprint_qualifying,2026-08-21,30,11,11,,73136,73420,73136,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,yuki-tsunoda,Yuki Tsunoda,racing-bulls,Racing Bulls,sprint_qualifying,2026-08-21,22,12,12,,73145,74490,73145,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,franco-colapinto,Franco Colapinto,alpine,Alpine,sprint_qualifying,2026-08-21,43,13,13,,73439,74618,73439,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nico-hulkenberg,Nico Hülkenberg,audi,Audi,sprint_qualifying,2026-08-21,27,14,14,,73616,74284,73616,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2026-08-21,31,15,15,,73893,74503,73893,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2026-08-21,23,16,16,,74294,74596,74294,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2026-08-21,87,17,17,,74728,74728,,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2026-08-21,55,18,18,,74738,74738,,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2026-08-21,18,19,19,,75391,75391,,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,sprint_qualifying,2026-08-21,77,20,20,,75472,75472,,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,sergio-perez,Sergio Pérez,cadillac,Cadillac,sprint_qualifying,2026-08-21,11,21,21,,75545,75545,,
+1161,2026,12,2026-08-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2026-08-21,14,22,22,,76014,76014,,

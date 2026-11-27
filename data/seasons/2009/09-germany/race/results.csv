@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,14,1,1,,91257,91257,98038,92230,14,1,1,1,1,5803310,0,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,15,4,4,,91430,91430,99504,92480,15,4,4,2,2,5812562,9252,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,3,8,8,,91600,91600,101708,94574,3,8,8,3,3,5819216,15906,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,15,15,,91598,91598,102859,,16,15,15,4,4,5824409,21099,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,jenson-button,Jenson Button,brawn,Brawn,,KNOCKOUT,22,3,3,,91568,91568,99032,92473,22,3,3,5,5,5826919,23609,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,rubens-barrichello,Rubens Barrichello,brawn,Brawn,,KNOCKOUT,23,2,2,,91482,91482,94455,92357,23,2,2,6,6,5827778,24468,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,7,12,12,,91302,91302,102318,,7,12,12,7,7,5828198,24888,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,heikki-kovalainen,Heikki Kovalainen,mclaren,McLaren,,KNOCKOUT,2,6,6,,91881,91881,100826,93859,2,6,6,8,8,5862002,58692,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,timo-glock,Timo Glock,toyota,Toyota,,KNOCKOUT,10,19,19,,92423,92423,,,10,20,20,9,9,5864767,61457,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,6,11,11,,91771,91771,102310,,6,11,11,10,10,5865235,61925,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,giancarlo-fisichella,Giancarlo Fisichella,force-india,Force India,,KNOCKOUT,21,18,18,,92402,92402,,,21,18,18,11,11,5865637,62327,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,kazuki-nakajima,Kazuki Nakajima,williams,Williams,,KNOCKOUT,17,13,13,,91884,91884,102500,,17,13,13,12,12,5866186,62876,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,nelson-piquet-jr,Nelson Piquet Jr.,renault,Renault,,KNOCKOUT,8,10,10,,92128,92128,95737,94803,8,10,10,13,13,5871638,68328,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,5,16,16,,92190,92190,,,5,16,16,14,14,5872865,69555,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,20,7,7,,92015,92015,96740,94316,20,7,7,15,15,5875251,71941,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,12,17,17,,92251,92251,,,12,17,17,16,16,5893535,90225,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,9,14,14,,91760,91760,102771,,9,14,14,17,17,5894280,90970,,60,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,1,5,5,,91473,91473,99149,92616,1,5,5,18,18,,,1,59,false,
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,4,9,9,,91869,91869,101730,94710,4,9,9,,DNF,,,,34,false,Radiator
+812,2009,9,2009-07-12,German Grand Prix,Nürburgring,nurburgring,sebastien-bourdais,Sébastien Bourdais,toro-rosso,Toro Rosso,,KNOCKOUT,11,20,20,,93559,93559,,,11,19,19,,DNF,,,,18,false,Hydraulics

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,4,7,7,70331,70331,,,,4,7,7,1,1,5265927,0,,71,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,69562,69562,,,,1,1,1,2,2,5268118,2191,,71,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,4,4,69786,69786,,,,2,4,4,3,3,5268455,2528,,71,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,sauber,Sauber,,ONE_SESSION,17,9,9,70396,70396,,,,17,9,9,4,4,5307521,41594,,71,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,9,10,10,70435,70435,,,,9,10,10,5,5,5319703,53776,,71,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,14,16,16,72187,72187,,,,14,16,16,6,6,,,1,70,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,18,13,13,71632,71632,,,,18,13,13,7,7,,,1,70,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,10,12,12,71058,71058,,,,10,12,12,8,8,,,1,70,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,16,6,6,70211,70211,,,,16,6,6,9,9,,,2,69,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,22,20,20,72910,72910,,,,22,20,20,10,10,,,2,69,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,luciano-burti,Luciano Burti,prost,Prost,,ONE_SESSION,23,17,17,72206,72206,,,,23,17,17,11,11,,,2,69,false,
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,jenson-button,Jenson Button,benetton,Benetton,,ONE_SESSION,8,21,21,73459,73459,,,,8,21,21,,DNF,,,,60,false,Engine
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,19,14,14,71752,71752,,,,19,14,14,,DNF,,,,48,false,Transmission
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,2,2,69686,69686,,,,6,2,2,,DNF,,,,41,false,Hydraulics
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,minardi,Minardi,,ONE_SESSION,21,18,18,72640,72640,,,,21,18,18,,DNF,,,,38,false,Gearbox
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,20,22,22,73585,73585,,,,20,22,22,,DNF,,,,25,false,Gearbox
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,15,15,15,71823,71823,,,,15,15,15,,DNF,,,,17,false,Hydraulics
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,3,3,69769,69769,,,,5,3,3,,DNF,,,,10,false,Brakes
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,7,19,19,72644,72644,,,,7,19,19,,DNF,,,,3,false,Engine
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,3,8,8,70342,70342,,,,3,8,8,,DNF,,,,1,false,Transmission
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,11,11,11,70923,70923,,,,11,11,11,,DNF,,,,0,false,Gearbox
+669,2001,6,2001-05-13,Austrian Grand Prix,Red Bull Ring,spielberg,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,12,5,5,70202,70202,,,,12,5,5,,DSQ,,,,14,false,Ignored red light

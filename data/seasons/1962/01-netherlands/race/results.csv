@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,17,2,2,92600,92600,,,,17,2,2,1,1,7862100,0,,80,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,5,10,10,95400,95400,,,,5,10,10,2,2,7889300,27200,,80,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,1,9,9,95000,95000,,,,1,9,9,3,3,7943200,81100,,80,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,giancarlo-baghetti,Giancarlo Baghetti,ferrari,Ferrari,,TWO_SESSION,2,12,12,96300,96300,,,,2,12,12,4,4,,,1,79,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,7,15,15,97500,97500,,,,7,15,15,5,5,,,2,78,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,14,14,14,97400,97400,,,,14,14,14,6,6,,,4,76,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-bonnier,Jo Bonnier,porsche,Porsche,,TWO_SESSION,11,13,13,97000,97000,,,,11,13,13,7,7,,,5,75,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-lewis,Jackie Lewis,cooper,Cooper,,TWO_SESSION,21,19,19,103200,103200,,,,21,19,19,8,8,,,10,70,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,4,3,3,93200,93200,,,,4,3,3,9,9,,,10,70,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ricardo-rodriguez,Ricardo Rodríguez,ferrari,Ferrari,,TWO_SESSION,3,11,11,96100,96100,,,,3,11,11,,DNF,,,,73,false,Spun off
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,18,7,7,94500,94500,,,,18,7,7,,DNF,,,,71,false,Accident
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,9,6,6,94100,94100,,,,9,6,6,,DNF,,,,61,false,Spun off
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,10,16,16,98000,98000,,,,10,16,16,,DNF,,,,54,false,Halfshaft
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,wolfgang-seidel,Wolfgang Seidel,emeryson,Emeryson,,TWO_SESSION,16,20,20,106000,106000,,,,16,20,20,,NC,,,28,52,false,
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,dan-gurney,Dan Gurney,porsche,Porsche,,TWO_SESSION,12,8,8,94700,94700,,,,12,8,8,,DNF,,,,47,false,Gearbox
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,6,5,5,93900,93900,,,,6,5,5,,DNF,,,,21,false,Gearbox
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roy-salvadori,Roy Salvadori,lola,Lola,,TWO_SESSION,20,17,17,98800,98800,,,,20,17,17,,DNF,,,,12,false,Withdrew
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-surtees,John Surtees,lola,Lola,,TWO_SESSION,19,1,1,92500,92500,,,,19,1,1,,DNF,,,,8,false,Accident
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jack-brabham,Jack Brabham,lotus,Lotus,,TWO_SESSION,8,4,4,93300,93300,,,,8,4,4,,DNF,,,,4,false,Accident
+103,1962,1,1962-05-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ben-pon,Ben Pon,porsche,Porsche,,TWO_SESSION,15,18,18,100900,100900,,,,15,18,18,,DNF,,,,2,false,Spun off

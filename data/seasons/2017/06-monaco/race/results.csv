@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,2,2,,72221,73090,72449,72221,5,2,2,1,1,6284340,0,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,1,1,,72178,73117,72231,72178,7,1,1,2,2,6287485,3145,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,5,5,,72998,73219,73011,72998,3,5,5,3,3,6288085,3745,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,72223,73325,72901,72223,77,3,3,4,4,6289857,5517,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,4,4,,72496,73078,72697,72496,33,4,4,5,5,6290539,6199,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,6,6,,73162,73526,73397,73162,55,6,6,6,6,6296378,12038,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,14,14,,73640,73640,74106,,44,13,13,7,7,6300141,15801,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,8,8,,73203,73786,73203,73349,8,8,8,8,8,6302490,18150,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,15,15,,73796,73796,80529,,19,14,14,9,9,6303785,19445,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,13,13,,73531,73531,73959,,20,11,11,10,10,6305783,21443,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,jolyon-palmer,Jolyon Palmer,renault,Renault,,KNOCKOUT,30,17,17,,74696,74696,,,30,16,16,11,11,6307077,22737,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,16,16,,74101,74101,,,31,15,15,12,12,6308065,23725,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,7,7,,73329,73530,73430,73329,11,7,7,13,13,6333429,49089,,78,false,
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,11,11,,73516,73899,73516,,26,9,9,14,14,,,,71,false,Collision damage
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,18,18,,74893,74893,,,18,17,17,15,15,,,,71,false,Oil pressure
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,10,10,,73249,73476,73249,,2,12,12,,DNF,,,,66,false,Accident
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,20,20,,75276,75276,,,9,19,19,,DNF,,,,63,false,Accident
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,22,9,9,,73453,73723,73453,73613,22,,PL,,DNF,,,,57,false,Collision damage
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,pascal-wehrlein,Pascal Wehrlein,sauber,Sauber,,KNOCKOUT,94,19,19,,75159,75159,,,94,18,18,,DNF,,,,57,false,Collision
+962,2017,6,2017-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,12,12,,73628,73787,73628,,27,10,10,,DNF,,,,15,false,Gearbox

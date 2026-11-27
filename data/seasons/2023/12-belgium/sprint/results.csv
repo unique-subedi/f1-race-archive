@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,sprint_date,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,max-verstappen,Max Verstappen,red-bull,Red Bull,,1,1,1,1,1,1498433,0,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,oscar-piastri,Oscar Piastri,mclaren,McLaren,,81,2,2,2,2,1505110,6677,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,pierre-gasly,Pierre Gasly,alpine,Alpine,,10,6,6,3,3,1509166,10733,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,55,3,3,4,4,1511081,12648,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,16,4,4,5,5,1513449,15016,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lando-norris,Lando Norris,mclaren,McLaren,,4,5,5,6,6,1514485,16052,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,44,7,7,7,7,1515190,16757,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,george-russell,George Russell,mercedes,Mercedes,,63,10,10,8,8,1515255,16822,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,esteban-ocon,Esteban Ocon,alpine,Alpine,,31,9,9,9,9,1520843,22410,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,daniel-ricciardo,Daniel Ricciardo,alphatauri,AlphaTauri,,3,11,11,10,10,1521239,22806,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,18,14,14,11,11,1523440,25007,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,alexander-albon,Alexander Albon,williams,Williams,,23,12,12,12,12,1524736,26303,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,77,17,17,13,13,1525439,27006,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,kevin-magnussen,Kevin Magnussen,haas,Haas,,20,18,18,14,14,1531419,32986,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,24,19,19,15,15,1534775,36342,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,logan-sargeant,Logan Sargeant,williams,Williams,,2,13,13,16,16,1536004,37571,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,nico-hulkenberg,Nico Hülkenberg,haas,Haas,,27,20,20,17,17,1536260,37827,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,22,16,16,18,18,1537700,39267,,11,false,
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,sergio-perez,Sergio Pérez,red-bull,Red Bull,,11,8,8,,DNF,,,,8,false,Collision damage
+1091,2023,12,2023-07-30,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,,14,15,15,,DNF,,,,2,false,Accident

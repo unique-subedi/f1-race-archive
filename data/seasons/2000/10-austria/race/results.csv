@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,70410,70410,,,,1,1,1,1,1,5295818,0,,71,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,70795,70795,,,,2,2,2,2,2,5308353,12535,,71,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,3,3,70844,70844,,,,4,3,3,3,3,5326613,30795,,71,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,7,7,71649,71649,,,,22,7,7,4,4,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,18,18,72337,72337,,,,10,18,18,5,5,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,9,9,71761,71761,,,,17,9,9,6,6,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,16,16,72238,72238,,,,8,16,16,7,7,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,20,20,72722,72722,,,,20,20,20,8,8,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,11,11,71931,71931,,,,16,11,11,9,9,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,14,14,72038,72038,,,,12,14,14,10,10,,,1,70,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,luciano-burti,Luciano Burti,jaguar,Jaguar,,ONE_SESSION,7,21,21,72822,72822,,,,7,,PL,11,11,,,2,69,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,73419,73419,,,,21,22,22,12,12,,,3,68,false,
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,6,6,71647,71647,,,,23,6,6,,DNF,,,,58,false,Engine
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,19,19,72347,72347,,,,9,19,19,,DNF,,,,52,false,Brakes
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,13,13,72037,72037,,,,15,13,13,,DNF,,,,41,false,Collision
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,17,17,72304,72304,,,,14,17,17,,DNF,,,,41,false,Collision
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,12,12,71978,71978,,,,18,12,12,,DNF,,,,32,false,Gearbox
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,10,10,71905,71905,,,,19,10,10,,DNF,,,,14,false,Engine
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,15,15,72043,72043,,,,5,15,15,,DNF,,,,4,false,Oil leak
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,4,4,71046,71046,,,,3,4,4,,DNF,,,,0,false,Collision
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,5,5,71640,71640,,,,6,5,5,,DNF,,,,0,false,Collision
+656,2000,10,2000-07-16,Austrian Grand Prix,Red Bull Ring,spielberg,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,8,8,71658,71658,,,,11,8,8,,DNF,,,,0,false,Collision

@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,juan-manuel-fangio,Juan Manuel Fangio,ferrari,Ferrari,,TWO_SESSION,1,2,2,102000,102000,,,,1,2,2,1,1,10787000,0,,101,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,alfonso-de-portago,Alfonso de Portago,ferrari,Ferrari,,TWO_SESSION,4,12,12,107000,107000,,,,4,12,12,2,2,,,1,100,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,4,,,2,2,,,,,true,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,jean-behra,Jean Behra,maserati,Maserati,,TWO_SESSION,8,13,13,107000,107000,,,,8,13,13,3,3,,,2,99,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,jack-fairman,Jack Fairman,connaught,Connaught,,TWO_SESSION,21,21,21,111000,111000,,,,21,21,21,4,4,,,3,98,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,31,14,14,108000,108000,,,,31,14,14,5,5,,,4,97,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,luigi-villoresi,Luigi Villoresi,maserati,Maserati,,TWO_SESSION,11,19,19,110000,110000,,,,11,19,19,6,6,,,5,96,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,cesare-perdisa,Cesare Perdisa,maserati,Maserati,,TWO_SESSION,9,15,15,109000,109000,,,,9,15,15,7,7,,,6,95,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,paco-godia,Paco Godia,maserati,Maserati,,TWO_SESSION,10,25,25,115000,115000,,,,10,25,25,8,8,,,7,94,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,robert-manzon,Robert Manzon,gordini,Gordini,,TWO_SESSION,15,18,18,109000,109000,,,,15,18,18,9,9,,,7,94,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,3,8,8,104000,104000,,,,3,8,8,10,10,,,9,92,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,alfonso-de-portago,Alfonso de Portago,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,3,,,10,10,,,,,true,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,bob-gerard,Bob Gerard,cooper,Cooper,,TWO_SESSION,26,22,22,113000,113000,,,,26,22,22,11,11,,,13,88,false,
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,stirling-moss,Stirling Moss,maserati,Maserati,,TWO_SESSION,7,1,1,101000,101000,,,,7,1,1,,DNF,,,,94,false,Axle
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,harry-schell,Harry Schell,vanwall,Vanwall,,TWO_SESSION,16,5,5,104000,104000,,,,16,5,5,,DNF,,,,86,false,Fuel system
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,desmond-titterington,Desmond Titterington,connaught,Connaught,,TWO_SESSION,20,11,11,106000,106000,,,,20,11,11,,DNF,,,,74,false,Engine
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,Gordini,,TWO_SESSION,14,26,26,116000,116000,,,,14,26,26,,DNF,,,,71,false,Axle
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,maurice-trintignant,Maurice Trintignant,vanwall,Vanwall,,TWO_SESSION,17,16,16,109000,109000,,,,17,16,16,,DNF,,,,70,false,Fuel system
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,2,4,4,103000,103000,,,,2,4,4,,DNF,,,,64,false,Oil pressure
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,roy-salvadori,Roy Salvadori,maserati,Maserati,,TWO_SESSION,28,7,7,104000,104000,,,,28,7,7,,DNF,,,,59,false,Fuel system
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,tony-brooks,Tony Brooks,brm,BRM,,TWO_SESSION,24,9,9,105000,105000,,,,24,9,9,,DNF,,,,39,false,Accident
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,mike-hawthorn,Mike Hawthorn,brm,BRM,,TWO_SESSION,23,3,3,103000,103000,,,,23,3,3,,DNF,,,,24,false,Transmission
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,louis-rosier,Louis Rosier,maserati,Maserati,,TWO_SESSION,27,27,27,119000,119000,,,,27,27,27,,DNF,,,,23,false,Electrical
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,bruce-halford,Bruce Halford,maserati,Maserati,,TWO_SESSION,29,20,20,111000,111000,,,,29,20,20,,DNF,,,,22,false,Engine
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,umberto-maglioli,Umberto Maglioli,maserati,Maserati,,TWO_SESSION,12,24,24,114000,114000,,,,12,24,24,,DNF,,,,21,false,Gearbox
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,archie-scott-brown,Archie Scott Brown,connaught,Connaught,,TWO_SESSION,19,10,10,105000,105000,,,,19,10,10,,DNF,,,,16,false,Transmission
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,paul-emery,Paul Emery,emeryson,Emeryson,,TWO_SESSION,32,23,23,114000,114000,,,,32,23,23,,DNF,,,,12,false,Ignition
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,jack-brabham,Jack Brabham,maserati,Maserati,,TWO_SESSION,30,28,28,121000,121000,,,,30,28,28,,DNF,,,,3,false,Engine
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,ron-flockhart,Ron Flockhart,brm,BRM,,TWO_SESSION,25,17,17,109000,109000,,,,25,17,17,,DNF,,,,2,false,Engine
+54,1956,6,1956-07-14,British Grand Prix,Silverstone Circuit,silverstone,jose-froilan-gonzalez,José Froilán González,vanwall,Vanwall,,TWO_SESSION,18,6,6,104000,104000,,,,18,6,6,,DNF,,,,0,false,Transmission

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-10-18,1,1,1,,92833,93908,93290,92833
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-10-18,63,2,2,,92845,94125,93544,92845
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-10-18,16,3,3,,93059,93647,93392,93059
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-10-18,4,4,4,,93083,93919,93566,93083
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-10-18,55,5,5,,93089,94109,93274,93089
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-10-18,27,6,6,,93183,94825,93994,93183
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-10-18,44,7,7,,93370,93840,93370,93378
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,2024-10-18,20,8,8,,93398,94403,93788,93398
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-10-18,22,9,9,,93802,94646,94052,93802
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,franco-colapinto,Franco Colapinto,williams,Williams,sprint_qualifying,2024-10-18,43,10,10,,93952,94606,93952,94406
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-10-18,11,11,11,,94244,94333,94244,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-10-18,10,12,12,,94363,94865,94363,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-10-18,18,13,13,,94324,94324,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-10-18,14,14,14,,94436,94436,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,liam-lawson,Liam Lawson,rb,RB,sprint_qualifying,2024-10-18,30,15,15,,94617,94617,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-10-18,81,16,16,,94881,94881,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-10-18,31,17,17,,94917,94917,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-10-18,23,18,18,,95054,95054,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-10-18,77,19,19,,95148,95148,,
+1120,2024,19,2024-10-20,United States Grand Prix,Circuit of the Americas,austin,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-10-18,24,20,20,,96472,96472,,

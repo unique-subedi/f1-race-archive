@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,3,3,84158,84158,,,,0,3,3,1,1,4682754,0,,53,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,2,2,83978,83978,,,,28,2,2,2,2,4687684,4930,,53,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,7,7,7,85528,85528,,,,7,7,7,3,3,4708394,25640,,53,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,16,16,85946,85946,,,,14,16,16,4,4,4733388,50634,,53,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,martin-brundle,Martin Brundle,mclaren,McLaren,,TWO_SESSION,8,15,15,85933,85933,,,,8,15,15,5,5,4768329,85575,,53,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-coulthard,David Coulthard,williams,Williams,,TWO_SESSION,2,5,5,84502,84502,,,,2,5,5,6,6,,,,52,false,Out of fuel
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,eric-bernard,Éric Bernard,ligier,Ligier,,TWO_SESSION,25,12,12,85718,85718,,,,25,12,12,7,7,,,1,52,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,24,24,87894,87894,,,,20,24,24,8,8,,,1,52,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jj-lehto,JJ Lehto,benetton,Benetton,,TWO_SESSION,5,20,20,86384,86384,,,,5,20,20,9,9,,,1,52,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,6,6,85455,85455,,,,26,6,6,10,10,,,2,51,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-brabham,David Brabham,simtek,Simtek,,TWO_SESSION,31,26,26,88619,88619,,,,31,26,26,,DNF,,,,46,false,Puncture
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,85889,85889,,,,3,14,14,,DNF,,,,45,false,Spun off
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,christian-fittipaldi,Christian Fittipaldi,footwork,Footwork,,TWO_SESSION,9,19,19,86337,86337,,,,9,19,19,,DNF,,,,43,false,Engine
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,9,9,85568,85568,,,,15,9,9,,DNF,,,,41,false,Engine
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-blundell,Mark Blundell,tyrrell,Tyrrell,,TWO_SESSION,4,21,21,86574,86574,,,,4,21,21,,DNF,,,,39,false,Spun off
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,18,18,86056,86056,,,,23,18,18,,DNF,,,,30,false,Spun off
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,michele-alboreto,Michele Alboreto,minardi,Minardi,,TWO_SESSION,24,22,22,86832,86832,,,,24,22,22,,DNF,,,,28,false,Gearbox
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,11,11,85628,85628,,,,30,11,11,,DNF,,,,22,false,Engine
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,andrea-de-cesaris,Andrea de Cesaris,sauber,Sauber,,TWO_SESSION,29,8,8,85540,85540,,,,29,8,8,,DNF,,,,20,false,Engine
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-marc-gounon,Jean-Marc Gounon,simtek,Simtek,,TWO_SESSION,32,25,25,88353,88353,,,,32,25,25,,DNF,,,,20,false,Gearbox
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,yannick-dalmas,Yannick Dalmas,larrousse,Larrousse,,TWO_SESSION,19,23,23,87846,87846,,,,19,23,23,,DNF,,,,18,false,Spun off
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,1,1,83844,83844,,,,27,1,1,,DNF,,,,14,false,Gearbox
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,4,4,84374,84374,,,,12,4,4,,DNF,,,,13,false,Alternator
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jos-verstappen,Jos Verstappen,benetton,Benetton,,TWO_SESSION,6,10,10,85618,85618,,,,6,10,10,,DNF,,,,0,false,Collision
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,gianni-morbidelli,Gianni Morbidelli,footwork,Footwork,,TWO_SESSION,10,17,17,86002,86002,,,,10,17,17,,DNF,,,,0,false,Collision
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,13,13,85733,85733,,,,11,13,13,,DNF,,,,0,false,Collision
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,bertrand-gachot,Bertrand Gachot,pacific,Pacific,,TWO_SESSION,34,27,27,91387,91387,,,,34,,,,DNQ,,,,,false,
+560,1994,12,1994-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,paul-belmondo,Paul Belmondo,pacific,Pacific,,TWO_SESSION,33,28,28,92035,92035,,,,33,,,,DNQ,,,,,false,

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,2,2,72008,72008,,,,1,2,2,1,1,5529837,0,,72,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,4,4,72244,72244,,,,4,4,4,2,2,5530942,1105,,72,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,6,6,72498,72498,,,,3,6,6,3,3,5561813,31976,,72,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,1,1,71985,71985,,,,6,1,1,4,4,5570513,40676,,72,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,5,5,72424,72424,,,,5,5,5,5,5,5571610,41773,,72,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,7,7,72761,72761,,,,15,7,7,6,6,,,1,71,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,10,10,73370,73370,,,,7,10,10,7,7,,,1,71,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,18,18,74800,74800,,,,23,18,18,8,8,,,1,71,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,15,15,73656,73656,,,,17,15,15,9,9,,,2,70,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,19,19,76798,76798,,,,22,19,19,10,10,,,4,68,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,17,17,73949,73949,,,,25,17,17,11,11,,,,65,false,Engine
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,9,9,73188,73188,,,,16,9,9,,DNF,,,,52,false,Rear wing
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,8,8,73030,73030,,,,14,8,8,,DNF,,,,49,false,Engine
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,12,12,73501,73501,,,,8,12,12,,DNF,,,,48,false,Transmission
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,16,16,73837,73837,,,,24,16,16,,DNF,,,,48,false,Engine
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,13,13,73506,73506,,,,11,13,13,,DNF,,,,35,false,Engine
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,11,11,73457,73457,,,,12,11,11,,DNF,,,,29,false,Collision damage
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,14,14,73542,73542,,,,10,14,14,,DNF,,,,23,false,Spin
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,3,3,72197,72197,,,,2,3,3,,DNS,,,,,false,Ignition
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,heinz-harald-frentzen,Heinz-Harald Frentzen,arrows,Arrows,,ONE_SESSION,20,20,20,78497,78497,,,,20,,,,DNQ,,,,,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,21,21,21,79843,79843,,,,21,,,,DNQ,,,,,false,
+691,2002,11,2002-07-21,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,,,,,,,,,9,,,,DNQ,,,,,false,Injury

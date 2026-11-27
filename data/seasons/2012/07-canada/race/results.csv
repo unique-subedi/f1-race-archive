@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,4,2,2,,74087,74891,74371,74087,4,2,2,1,1,5549586,0,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,10,7,7,,74627,75163,74627,74645,10,7,7,2,2,5552099,2513,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,15,15,15,,75156,75326,75156,,15,15,15,3,3,5554846,5260,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,1,1,,73784,74661,74187,73784,1,1,1,4,4,5556881,7295,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,3,3,,74151,74916,74314,74151,5,3,3,5,5,5562997,13411,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,5,5,,74411,75098,74568,74411,8,5,5,6,6,5563428,13842,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,4,4,,74346,74956,74479,74346,2,4,4,7,7,5564671,15085,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,9,12,12,,74734,74995,74734,,9,12,12,8,8,5565153,15567,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,14,11,11,,74688,75101,74688,,14,11,11,9,9,5574018,24432,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,6,6,,74465,75194,74641,74465,6,6,6,10,10,5574858,25272,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,11,8,8,,74639,75019,74639,74705,11,8,8,11,11,5587279,37693,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,12,13,13,,74748,75106,74748,,12,13,13,12,12,5595822,46236,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,18,17,17,,74979,74979,75231,,18,22,22,13,13,5596638,47052,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,16,14,14,,75078,75552,75078,,16,14,14,14,14,5614061,64475,,70,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,17,20,20,,76602,76602,,,17,19,19,15,15,,,1,69,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,3,10,10,,74680,74799,74680,75182,3,10,10,16,16,,,1,69,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,bruno-senna,Bruno Senna,williams,Williams,,KNOCKOUT,19,16,16,,74995,74995,75170,,19,16,16,17,17,,,1,69,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,heikki-kovalainen,Heikki Kovalainen,caterham,Caterham,,KNOCKOUT,20,18,18,,76263,76263,,,20,17,17,18,18,,,1,69,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,vitaly-petrov,Vitaly Petrov,caterham,Caterham,,KNOCKOUT,21,19,19,,76482,76482,,,21,18,18,19,19,,,1,69,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,charles-pic,Charles Pic,marussia,Marussia,,KNOCKOUT,25,23,23,,78255,78255,,,25,23,23,20,20,,,3,67,false,
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,timo-glock,Timo Glock,marussia,Marussia,,KNOCKOUT,24,22,22,,77901,77901,,,24,21,21,,DNF,,,,56,false,Brakes
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,9,9,,74480,74892,74480,74812,7,9,9,,DNF,,,,43,false,Hydraulics
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-de-la-rosa,Pedro de la Rosa,hrt,HRT,,KNOCKOUT,22,21,21,,77492,77492,,,22,20,20,,DNF,,,,24,false,Brakes
+865,2012,7,2012-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,23,24,24,,78330,78330,,,23,24,24,,DNF,,,,22,false,Brakes

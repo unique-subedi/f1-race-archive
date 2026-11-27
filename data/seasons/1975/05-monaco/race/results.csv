@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,1,1,86400,86400,,,,12,1,1,1,1,7281310,0,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,1,9,9,87770,87770,,,,1,9,9,2,2,7284090,2780,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,8,8,87670,87670,,,,8,8,8,3,3,7299120,17810,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,5,4,4,87400,87400,,,,5,4,4,4,4,7319760,38450,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,87950,87950,,,,4,12,12,5,5,7322170,40860,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,15,15,88490,88490,,,,2,15,15,6,6,7323380,42070,,75,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,7,7,87580,87580,,,,3,7,7,7,7,,,1,74,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,6,14,14,88280,88280,,,,6,14,14,8,8,,,1,74,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,10,10,87930,87930,,,,7,10,10,9,9,,,2,73,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,mark-donohue,Mark Donohue,penske,Penske,,TWO_SESSION,28,16,16,88810,88810,,,,28,16,16,,DNF,,,,66,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,11,11,87940,87940,,,,24,11,11,,DNF,,,,63,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,alan-jones,Alan Jones,hesketh,Hesketh,,TWO_SESSION,26,18,18,89120,89120,,,,26,18,18,,DNF,,,,61,false,Wheel
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,5,5,87500,87500,,,,9,5,5,,DNF,,,,48,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,2,2,87090,87090,,,,16,2,2,,DNF,,,,39,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,john-watson,John Watson,surtees,Surtees,,TWO_SESSION,18,17,17,88900,88900,,,,18,17,17,,DNF,,,,36,false,Spun off
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,6,6,87550,87550,,,,11,6,6,,DNF,,,,36,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,27,13,13,88110,88110,,,,27,13,13,,DNF,,,,9,false,Oil leak
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,3,3,87250,87250,,,,17,3,3,,DNF,,,,0,false,Accident
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-laffite,Jacques Laffite,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,21,19,19,89280,89280,,,,21,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,arturo-merzario,Arturo Merzario,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,20,20,20,89320,89320,,,,20,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,hill,Hill,,TWO_SESSION,23,21,21,89490,89490,,,,23,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,bob-evans,Bob Evans,brm,BRM,,TWO_SESSION,14,22,22,90330,90330,,,,14,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,roelof-wunderink,Roelof Wunderink,ensign,Ensign,,TWO_SESSION,31,23,23,91600,91600,,,,31,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,torsten-palm,Torsten Palm,hesketh,Hesketh,,TWO_SESSION,25,24,24,91950,91950,,,,25,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,lella-lombardi,Lella Lombardi,march,March,,TWO_SESSION,10,25,25,92200,92200,,,,10,,,,DNQ,,,,,false,
+255,1975,5,1975-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,wilson-fittipaldi,Wilson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,26,26,93020,93020,,,,30,,,,DNQ,,,,,false,

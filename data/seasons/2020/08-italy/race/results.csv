@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,10,10,,79909,80145,79909,80177,10,10,10,1,1,6426056,0,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,3,3,,79695,80099,79705,79695,55,3,3,2,2,6426471,415,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,8,8,,79924,80400,79924,80049,18,8,8,3,3,6429414,3358,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,6,6,,79820,80344,79962,79820,4,6,6,4,4,6432056,6000,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,78952,79786,78952,78956,77,2,2,5,5,6433164,7108,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,7,7,,79864,80548,80031,79864,3,7,7,6,6,6434447,8391,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,78887,79514,79092,78887,44,1,1,7,7,6443301,17245,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,12,12,,80234,80747,80234,,31,12,12,8,8,6444747,18691,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,11,11,,80169,80307,80169,,26,11,11,9,9,6448264,22208,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,4,4,,79718,80048,79718,79720,11,4,4,10,10,6449280,23224,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,81717,81717,,,6,20,20,11,11,6458932,32876,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,16,16,,81139,81139,,,8,16,16,12,12,6461220,35164,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,14,14,,80926,81010,80926,,7,14,14,13,13,6462368,36312,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,19,19,,81587,81587,,,63,19,19,14,14,6462649,36593,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,9,9,,80064,81104,80064,80090,23,9,9,15,15,6463589,37533,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,18,18,,81206,81206,,,99,18,18,16,16,6481255,55199,,53,false,
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,79780,80193,79780,79795,33,5,5,,DNF,,,,30,false,Power unit
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,13,13,,80273,80443,80273,,16,13,13,,DNF,,,,23,false,Accident
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,15,15,,80869,80869,81573,,20,15,15,,DNF,,,,17,false,Power unit
+1026,2020,8,2020-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,17,17,,81151,81151,,,5,17,17,,DNF,,,,6,false,Brakes

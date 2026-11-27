@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,97397,97397,,,,3,1,1,1,1,5754235,0,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,3,3,97889,97889,,,,2,3,3,2,2,5754967,732,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,4,4,97896,97896,,,,4,4,4,3,3,5772679,18444,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,2,2,97860,97860,,,,1,2,2,4,4,5789504,35269,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,6,6,98653,98653,,,,22,6,6,5,5,5824927,70692,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,7,7,98696,98696,,,,7,7,7,6,6,5826803,72568,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,5,5,98644,98644,,,,12,5,5,7,7,5843549,89314,,56,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,17,17,99591,99591,,,,17,17,17,8,8,,,1,55,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,13,13,99387,99387,,,,11,13,13,9,9,,,1,55,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,15,15,99489,99489,,,,19,15,15,10,10,,,1,55,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,18,18,100065,100065,,,,14,18,18,11,11,,,1,55,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,9,9,98909,98909,,,,6,9,9,12,12,,,1,55,false,
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,102078,102078,,,,21,22,22,13,13,,,,50,false,Engine
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,12,12,99331,99331,,,,8,12,12,,DNF,,,,48,false,Accident
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,11,11,99158,99158,,,,23,11,11,,DNF,,,,46,false,Engine
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,8,8,98739,98739,,,,9,8,8,,DNF,,,,43,false,Hydraulics
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,21,21,100662,100662,,,,20,21,21,,DNF,,,,36,false,Wheel
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,16,16,99563,99563,,,,10,16,16,,DNF,,,,18,false,Engine
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,10,10,98988,98988,,,,5,10,10,,DNF,,,,7,false,Electrical
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,14,14,99443,99443,,,,18,14,14,,DNF,,,,0,false,Collision
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,19,19,100148,100148,,,,15,19,19,,DNF,,,,0,false,Collision
+663,2000,17,2000-10-22,Malaysian Grand Prix,Sepang International Circuit,sepang,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,20,20,100521,100521,,,,16,20,20,,DNF,,,,0,false,Collision

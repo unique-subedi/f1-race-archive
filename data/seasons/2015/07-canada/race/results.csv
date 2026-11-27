@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,74393,75895,74661,74393,44,1,1,1,1,5513145,0,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,6,2,2,,74673,75893,74673,74702,6,2,2,2,2,5515430,2285,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,valtteri-bottas,Valtteri Bottas,williams,Williams,,KNOCKOUT,77,4,4,,75102,76552,75506,75102,77,4,4,3,3,5553811,40666,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,3,3,,75014,76259,75348,75014,7,3,3,4,4,5558770,45625,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,16,16,,77344,77344,,,5,18,18,5,5,5563048,49903,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,17,17,,77886,77886,,,19,15,15,6,6,5569526,56381,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pastor-maldonado,Pastor Maldonado,lotus-f1,Lotus,,KNOCKOUT,13,6,6,,75329,76098,75622,75329,13,6,6,7,7,5579809,66664,,70,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,27,7,7,,75614,76186,75706,75614,27,7,7,8,8,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniil-kvyat,Daniil Kvyat,red-bull,Red Bull,,KNOCKOUT,26,8,8,,75891,76415,75891,76079,26,8,8,9,9,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,8,5,5,,75187,75833,75187,75194,8,5,5,10,10,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,10,10,,75974,76827,75974,76338,11,10,10,11,11,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,11,11,,76042,76611,76042,,55,11,11,12,12,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,9,9,,76006,76410,76006,76114,3,9,9,13,13,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,13,13,,76262,76796,76262,,9,12,12,14,14,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,max-verstappen,Max Verstappen,toro-rosso,Toro Rosso,,KNOCKOUT,33,12,12,,76245,76361,76245,,33,19,19,15,15,,,1,69,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,felipe-nasr,Felipe Nasr,sauber,Sauber,,KNOCKOUT,12,15,15,,76620,76968,76620,,12,14,14,16,16,,,2,68,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,will-stevens,Will Stevens,marussia,Marussia,,KNOCKOUT,28,19,19,,79157,79157,,,28,17,17,17,17,,,4,66,false,
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,roberto-merhi,Roberto Merhi,marussia,Marussia,,KNOCKOUT,98,18,18,,79133,79133,,,98,16,16,,DNF,,,,57,false,Driveshaft
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,22,,NC,,,,,,22,20,20,,DNF,,,,54,false,Exhaust
+923,2015,7,2015-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,14,14,,76276,77012,76276,,14,13,13,,DNF,,,,44,false,Exhaust

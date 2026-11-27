@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,6,3,3,,92564,92564,102264,104595,6,3,3,1,1,5578710,0,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,kevin-magnussen,Kevin Magnussen,mclaren,McLaren,,KNOCKOUT,20,4,4,,90949,90949,103247,105745,20,4,4,2,2,5605487,26777,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,22,11,11,,91396,91396,104437,,22,10,10,3,3,5608737,30027,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,14,5,5,,91388,91388,102805,105819,14,5,5,4,4,5613994,35284,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,valtteri-bottas,Valtteri Bottas,williams,Williams,,KNOCKOUT,77,10,10,,91601,91601,103852,108147,77,15,15,5,5,5626349,47639,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,27,7,7,,93893,93893,103658,106030,27,7,7,6,6,5629428,50718,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,12,12,,92439,92439,104494,,7,11,11,7,7,5636385,57675,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,25,6,6,,93488,93488,103849,105864,25,6,6,8,8,5639151,60441,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,8,8,,93777,93777,104331,107368,26,8,8,9,9,5642295,63585,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,16,16,,94141,94141,107293,,11,16,16,10,10,5664626,85916,,57,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,adrian-sutil,Adrian Sutil,sauber,Sauber,,KNOCKOUT,99,14,14,,93673,93673,105655,,99,13,13,11,11,,,1,56,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,esteban-gutierrez,Esteban Gutiérrez,sauber,Sauber,,KNOCKOUT,21,19,19,,95117,95117,,,21,20,20,12,12,,,1,56,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,max-chilton,Max Chilton,marussia,Marussia,,KNOCKOUT,4,17,17,,94293,94293,,,4,,PL,13,13,,,2,55,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,jules-bianchi,Jules Bianchi,marussia,Marussia,,KNOCKOUT,17,18,18,,94794,94794,,,17,,PL,,NC,,,8,49,false,
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,8,21,21,,96993,96993,,,8,,PL,,DNF,,,,43,false,Power unit
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,pastor-maldonado,Pastor Maldonado,lotus-f1,Lotus,,KNOCKOUT,13,,NC,,,,,,13,21,21,,DNF,,,,29,false,Power unit
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,marcus-ericsson,Marcus Ericsson,caterham,Caterham,,KNOCKOUT,9,20,20,,95157,95157,,,9,19,19,,DNF,,,,27,false,Oil pressure
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,13,13,,91931,91931,104668,,1,12,12,,DNF,,,,3,false,Power unit
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,91699,91699,102890,104231,44,1,1,,DNF,,,,2,false,Power unit
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,9,9,,91228,91228,104242,108079,19,9,9,,DNF,,,,0,false,Collision
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,kamui-kobayashi,Kamui Kobayashi,caterham,Caterham,,KNOCKOUT,10,15,15,,94274,94274,105867,,10,14,14,,DNF,,,,0,false,Collision
+898,2014,1,2014-03-16,Australian Grand Prix,Albert Park Circuit,melbourne,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,2,2,,90775,90775,102295,104548,3,2,2,,DSQ,5603235,,,57,false,Fuel

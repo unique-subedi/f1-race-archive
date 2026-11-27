@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,6,6,109030,109030,,,,5,6,6,1,1,5155600,0,,45,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,1,1,107500,107500,,,,15,1,1,2,2,5167120,11520,,45,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,7,7,109280,109280,,,,26,7,7,3,3,5220200,64600,,45,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,16,16,111170,111170,,,,6,16,16,4,4,5255290,99690,,45,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,eddie-cheever,Eddie Cheever,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,112190,112190,,,,3,18,18,5,5,5266120,110520,,45,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,9,9,109520,109520,,,,7,9,9,6,6,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,14,14,110740,110740,,,,11,14,14,7,7,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,32,17,17,112190,112190,,,,32,17,17,8,8,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,mario-andretti,Mario Andretti,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,12,12,110640,110640,,,,22,12,12,9,9,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,8,8,109440,109440,,,,27,8,8,10,10,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,1,4,4,108490,108490,,,,1,4,4,11,11,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,siegfried-stohr,Siegfried Stohr,arrows,Arrows,,TWO_SESSION,30,24,24,113190,113190,,,,30,24,24,12,12,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,107960,107960,,,,16,2,2,13,13,,,1,44,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,marc-surer,Marc Surer,theodore,Theodore,,TWO_SESSION,33,22,22,112850,112850,,,,33,22,22,14,14,,,,43,false,Suspension
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,19,19,112210,112210,,,,23,19,19,15,15,,,2,43,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,eliseo-salazar,Eliseo Salazar,ensign,Ensign,,TWO_SESSION,14,23,23,113160,113160,,,,14,23,23,,NC,,,6,39,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,slim-borgudd,Slim Borgudd,ats-wheels,ATS,,TWO_SESSION,9,20,20,112540,112540,,,,9,20,20,,DNF,,,,35,false,Engine
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,2,3,3,108430,108430,,,,2,3,3,,DNF,,,,27,false,Engine
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,13,13,110650,110650,,,,29,13,13,,DNF,,,,27,false,Engine
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,patrick-tambay,Patrick Tambay,ligier,Ligier,,TWO_SESSION,25,11,11,110000,110000,,,,25,11,11,,DNF,,,,27,false,Transmission
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,derek-daly,Derek Daly,march,March,,TWO_SESSION,17,21,21,112650,112650,,,,17,21,21,,DNF,,,,15,false,Suspension
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,15,15,110860,110860,,,,12,15,15,,DNF,,,,12,false,Fuel leak
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,mclaren,McLaren,,TWO_SESSION,8,10,10,109580,109580,,,,8,10,10,,DNF,,,,4,false,Collision
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,5,5,109000,109000,,,,28,5,5,,DNF,,,,1,false,Electrical
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,20,25,25,113280,113280,,,,20,,,,DNQ,,,,,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,brian-henton,Brian Henton,toleman,Toleman,,TWO_SESSION,35,26,26,113310,113310,,,,35,,,,DNQ,,,,,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,beppe-gabbiani,Beppe Gabbiani,osella,Osella,,TWO_SESSION,31,27,27,113390,113390,,,,31,,,,DNQ,,,,,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,36,28,28,113580,113580,,,,36,,,,DNQ,,,,,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,29,29,113690,113690,,,,4,,,,DNQ,,,,,false,
+352,1981,10,1981-08-02,German Grand Prix,Hockenheimring,hockenheimring,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,21,30,30,114890,114890,,,,21,,,,DNQ,,,,,false,

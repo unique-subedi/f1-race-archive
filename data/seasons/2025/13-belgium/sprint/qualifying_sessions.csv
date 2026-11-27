@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2025-07-25,81,1,1,,100510,101769,102128,100510
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2025-07-25,1,2,2,,100987,102043,101583,100987
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2025-07-25,4,3,3,,101128,102068,101412,101128
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2025-07-25,16,4,4,,101278,102763,101786,101278
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2025-07-25,31,5,5,,101565,102822,101801,101565
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2025-07-25,55,6,6,,101761,102776,102051,101761
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2025-07-25,87,7,7,,101857,103024,102019,101857
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2025-07-25,10,8,8,,101949,103171,101949,101959
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,sprint_qualifying,2025-07-25,6,9,9,,101971,102711,102088,101971
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,sprint_qualifying,2025-07-25,5,10,10,,101901,102806,101901,102176
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,sprint_qualifying,2025-07-25,30,11,11,,102169,102897,102169,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,sprint_qualifying,2025-07-25,22,12,12,,102184,102912,102184,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2025-07-25,63,13,13,,102330,102650,102330,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2025-07-25,14,14,14,,102427,102427,102453,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2025-07-25,18,15,15,,102736,102736,102832,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2025-07-25,23,16,16,,103212,103212,,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,sprint_qualifying,2025-07-25,27,17,17,,103217,103217,,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2025-07-25,44,18,18,,103408,103408,,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,franco-colapinto,Franco Colapinto,alpine,Alpine,sprint_qualifying,2025-07-25,43,19,19,,103587,103587,,
+1138,2025,13,2025-07-27,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2025-07-25,12,20,20,,105394,105394,,

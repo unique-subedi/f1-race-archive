@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,ferrari,Ferrari,,TWO_SESSION,6,4,4,79000,79000,,,,6,4,4,1,1,6455500,0,,79,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,9,1,1,77800,77800,,,,9,1,1,2,2,6476400,20900,,79,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,5,3,3,78700,78700,,,,5,3,3,3,3,6486900,31400,,79,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,reine-wisell,Reine Wisell,lotus,Lotus,,TWO_SESSION,3,14,14,79900,79900,,,,3,14,14,4,4,6524900,69400,,79,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,19,2,2,78400,78400,,,,19,2,2,5,5,,,1,78,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,11,7,7,79100,79100,,,,11,7,7,6,6,,,1,78,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,brian-redman,Brian Redman,surtees,Surtees,,TWO_SESSION,28,17,17,80200,80200,,,,28,17,17,7,7,,,1,78,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,4,8,8,79200,79200,,,,4,8,8,8,8,,,1,78,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,14,19,19,80500,80500,,,,14,19,19,9,9,,,2,77,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,7,13,13,79900,79900,,,,7,13,13,10,10,,,2,77,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,22,18,18,80200,80200,,,,22,18,18,11,11,,,2,77,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,rolf-stommelen,Rolf Stommelen,surtees,Surtees,,TWO_SESSION,21,15,15,80100,80100,,,,21,15,15,12,12,,,2,77,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,andrea-de-adamich,Andrea de Adamich,march,March,,TWO_SESSION,8,22,22,82200,82200,,,,8,22,22,13,13,,,4,75,false,
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,2,5,5,79100,79100,,,,2,5,5,,DNF,,,,58,false,Engine
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,20,6,6,79100,79100,,,,20,6,6,,DNF,,,,56,false,Gearbox
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,10,9,9,79200,79200,,,,10,9,9,,DNF,,,,45,false,Accident
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,27,24,24,83700,83700,,,,27,24,24,,DNF,,,,42,false,Physical
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,16,10,10,79300,79300,,,,16,10,10,,DNF,,,,33,false,Overheating
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jo-siffert,Jo Siffert,brm,BRM,,TWO_SESSION,17,16,16,80200,80200,,,,17,16,16,,DNF,,,,31,false,Overheating
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,dave-charlton,Dave Charlton,brabham,Brabham,,TWO_SESSION,15,12,12,79800,79800,,,,15,12,12,,DNF,,,,31,false,Engine
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-love,John Love,march,March,,TWO_SESSION,24,21,21,81900,81900,,,,24,21,21,,DNF,,,,30,false,Differential
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jackie-pretorius,Jackie Pretorius,brabham,Brabham,,TWO_SESSION,25,20,20,81700,81700,,,,25,20,20,,DNF,,,,22,false,Engine
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,12,11,11,79600,79600,,,,12,11,11,,DNF,,,,7,false,Fuel leak
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,23,23,23,82300,82300,,,,23,23,23,,DNF,,,,5,false,Suspension
+198,1971,1,1971-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,alex-soler-roig,Alex Soler-Roig,march,March,,TWO_SESSION,26,25,25,85800,85800,,,,26,25,25,,DNF,,,,5,false,Engine

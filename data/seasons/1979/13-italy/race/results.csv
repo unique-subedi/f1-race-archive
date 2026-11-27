@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,3,3,94830,94830,,,,11,3,3,1,1,4920220,0,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,5,5,94989,94989,,,,12,5,5,2,2,4920680,460,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,6,6,95333,95333,,,,28,6,6,3,3,4925000,4780,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,9,9,96219,96219,,,,5,9,9,4,4,4974620,54400,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,10,10,96655,96655,,,,1,10,10,5,5,4979920,59700,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,16,16,97581,97581,,,,4,16,16,6,6,4981770,61550,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,13,13,97202,97202,,,,2,13,13,7,7,5004360,84140,,50,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,20,20,98136,98136,,,,14,20,20,8,8,,,1,49,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,4,4,94914,94914,,,,27,4,4,9,9,,,1,49,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,12,12,97181,97181,,,,3,12,12,10,10,,,1,49,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,15,15,97297,97297,,,,9,15,15,11,11,,,1,49,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,vittorio-brambilla,Vittorio Brambilla,alfa-romeo,Alfa Romeo,,TWO_SESSION,36,22,22,98601,98601,,,,36,22,22,12,12,,,1,49,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,17,17,97674,97674,,,,29,17,17,13,13,,,3,47,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,1,1,94580,94580,,,,15,1,1,14,14,,,,45,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,7,7,95443,95443,,,,26,7,7,,DNF,,,,41,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,keke-rosberg,Keke Rosberg,wolf,Wolf,,TWO_SESSION,20,23,23,98854,98854,,,,20,23,23,,DNF,,,,41,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacky-ickx,Jacky Ickx,ligier,Ligier,,TWO_SESSION,25,11,11,97114,97114,,,,25,11,11,,DNF,,,,40,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,24,24,99149,99149,,,,18,24,24,,DNF,,,,33,false,Clutch
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,35,18,18,98053,98053,,,,35,18,18,,DNF,,,,28,false,Spun off
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,19,19,98093,98093,,,,7,19,19,,DNF,,,,13,false,Accident
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,94704,94704,,,,16,2,2,,DNF,,,,13,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,14,14,97231,97231,,,,8,14,14,,DNF,,,,3,false,Engine
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,21,21,98163,98163,,,,30,21,21,,DNF,,,,3,false,Suspension
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,8,8,95587,95587,,,,6,8,8,,DNF,,,,1,false,Accident
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,25,25,99313,99313,,,,17,,,,DNQ,,,,,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,marc-surer,Marc Surer,ensign,Ensign,,TWO_SESSION,22,26,26,100821,100821,,,,22,,,,DNQ,,,,,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,27,27,102002,102002,,,,24,,,,DNQ,,,,,false,
+326,1979,13,1979-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,hector-rebaque,Héctor Rebaque,rebaque,Rebaque,,TWO_SESSION,31,28,28,102769,102769,,,,31,,,,DNQ,,,,,false,

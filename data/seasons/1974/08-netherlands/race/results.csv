@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,1,1,78310,78310,,,,12,1,1,1,1,6180350,0,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,2,2,78910,78910,,,,11,2,2,2,2,6188600,8250,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,5,3,3,79560,79560,,,,5,3,3,3,3,6210620,30270,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-hailwood,Mike Hailwood,mclaren,McLaren,,TWO_SESSION,33,4,4,79680,79680,,,,33,4,4,4,4,6211640,31290,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,5,5,79910,79910,,,,3,5,5,5,5,6214630,34280,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,8,8,80140,80140,,,,4,8,8,6,6,6231870,51520,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,28,13,13,80780,80780,,,,28,13,13,7,7,6254300,73950,,75,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,1,10,10,80220,80220,,,,1,10,10,8,8,,,2,73,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rikky-von-opel,Rikky von Opel,brabham,Brabham,,TWO_SESSION,8,23,23,81560,81560,,,,8,23,23,9,9,,,2,73,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,10,15,15,81010,81010,,,,10,15,15,10,10,,,3,72,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,2,18,18,81210,81210,,,,2,18,18,11,11,,,4,71,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,12,12,80450,80450,,,,7,12,12,12,12,,,4,71,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,6,9,9,80150,80150,,,,6,9,9,,DNF,,,,65,false,Ignition
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,francois-migault,François Migault,brm,BRM,,TWO_SESSION,37,25,25,82340,82340,,,,37,25,25,,DNF,,,,60,false,Gearbox
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,arturo-merzario,Arturo Merzario,iso-marlboro,Iso-Marlboro,,TWO_SESSION,20,21,21,81520,81520,,,,20,21,21,,DNF,,,,54,false,Gearbox
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,guy-edwards,Guy Edwards,lola,Lola,,TWO_SESSION,27,14,14,81000,81000,,,,27,14,14,,DNF,,,,36,false,Fuel system
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,7,7,80070,80070,,,,17,7,7,,DNF,,,,27,false,Clutch
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,14,16,16,81040,81040,,,,14,16,16,,DNF,,,,18,false,Gearbox
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,lola,Lola,,TWO_SESSION,26,19,19,81220,81220,,,,26,19,19,,DNF,,,,16,false,Gearbox
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,henri-pescarolo,Henri Pescarolo,brm,BRM,,TWO_SESSION,15,24,24,81840,81840,,,,15,24,24,,DNF,,,,15,false,Handling
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-mass,Jochen Mass,surtees,Surtees,,TWO_SESSION,19,20,20,81270,81270,,,,19,20,20,,DNF,,,,8,false,Transmission
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,6,6,79950,79950,,,,24,6,6,,DNF,,,,2,false,Collision
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,9,22,22,81530,81530,,,,9,22,22,,DNF,,,,0,false,Accident
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,11,11,80440,80440,,,,16,11,11,,DNF,,,,0,false,Collision
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,vern-schuppan,Vern Schuppan,ensign,Ensign,,TWO_SESSION,22,17,17,81140,81140,,,,22,17,17,,DSQ,,,,69,false,Illegal tyre change
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tim-schenken,Tim Schenken,trojan,Trojan,,TWO_SESSION,23,26,26,82650,82650,,,,23,,,,DNQ,,,,,false,
+243,1974,8,1974-06-23,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gijs-van-lennep,Gijs van Lennep,iso-marlboro,Iso-Marlboro,,TWO_SESSION,21,27,27,82680,82680,,,,21,,,,DNQ,,,,,false,

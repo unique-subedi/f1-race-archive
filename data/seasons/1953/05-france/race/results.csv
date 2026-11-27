@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,16,7,7,163500,163500,,,,16,7,7,1,1,9858600,0,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,juan-manuel-fangio,Juan Manuel Fangio,maserati,Maserati,,TWO_SESSION,18,4,4,162000,162000,,,,18,4,4,2,2,9859600,1000,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,jose-froilan-gonzalez,José Froilán González,maserati,Maserati,,TWO_SESSION,20,5,5,162400,162400,,,,20,5,5,3,3,9860000,1400,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,10,1,1,161200,161200,,,,10,1,1,4,4,9863200,4600,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,nino-farina,Nino Farina,ferrari,Ferrari,,TWO_SESSION,14,6,6,162500,162500,,,,14,6,6,5,5,9926200,67600,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,12,3,3,161900,161900,,,,12,3,3,6,6,9934500,75900,,60,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,46,9,9,166100,166100,,,,46,9,9,7,7,,,2,58,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,louis-rosier,Louis Rosier,ferrari,Ferrari,,TWO_SESSION,44,10,10,169600,169600,,,,44,10,10,8,8,,,4,56,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,onofre-marimon,Onofre Marimón,maserati,Maserati,,TWO_SESSION,22,8,8,164700,164700,,,,22,8,8,9,9,,,5,55,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,2,22,22,,,,,,2,22,22,10,10,,,5,55,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,bob-gerard,Bob Gerard,cooper,Cooper,,TWO_SESSION,38,12,12,174200,174200,,,,38,12,12,11,11,,,5,55,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,johnny-claes,Johnny Claes,connaught,Connaught,,TWO_SESSION,48,21,21,246500,246500,,,,48,21,21,12,12,,,7,53,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,peter-collins,Peter Collins,hwm,HWM,,TWO_SESSION,28,17,17,182000,182000,,,,28,17,17,13,13,,,8,52,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,yves-giraud-cabantous,Yves Giraud-Cabantous,hwm,HWM,,TWO_SESSION,30,18,18,186700,186700,,,,30,18,18,14,14,,,10,50,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,louis-chiron,Louis Chiron,osca,O.S.C.A.,,TWO_SESSION,32,25,25,,,,,,32,25,25,15,15,,,17,43,false,
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,24,2,2,161500,161500,,,,24,2,2,,DNF,,,,42,false,Engine
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,stirling-moss,Stirling Moss,cooper,Cooper,,TWO_SESSION,36,13,13,175700,175700,,,,36,13,13,,DNF,,,,38,false,Clutch
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,birabongse-bhanudej,Birabongse Bhanudej,connaught,Connaught,,TWO_SESSION,42,11,11,173200,173200,,,,42,11,11,,DNF,,,,29,false,Differential
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,elie-bayol,Élie Bayol,osca,O.S.C.A.,,TWO_SESSION,34,15,15,176900,176900,,,,34,15,15,,DNF,,,,18,false,Engine
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,ken-wharton,Ken Wharton,cooper,Cooper,,TWO_SESSION,40,14,14,175800,175800,,,,40,14,14,,DNF,,,,17,false,Wheel bearing
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,maurice-trintignant,Maurice Trintignant,gordini,Gordini,,TWO_SESSION,4,23,23,,,,,,4,23,23,,DNF,,,,14,false,Transmission
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,lance-macklin,Lance Macklin,hwm,HWM,,TWO_SESSION,26,16,16,177200,177200,,,,26,16,16,,DNF,,,,9,false,Clutch
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,roberto-mieres,Roberto Mieres,gordini,Gordini,,TWO_SESSION,8,24,24,,,,,,8,24,24,,DNF,,,,4,false,Axle
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,harry-schell,Harry Schell,gordini,Gordini,,TWO_SESSION,6,20,20,205800,205800,,,,6,20,20,,DNF,,,,4,false,Engine
+28,1953,5,1953-07-05,French Grand Prix,Reims-Gueux,reims,roy-salvadori,Roy Salvadori,connaught,Connaught,,TWO_SESSION,50,19,19,203000,203000,,,,50,19,19,,DNF,,,,2,false,Ignition

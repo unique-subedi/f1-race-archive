@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,11,3,3,113530,113530,,,,11,3,3,1,1,5508620,0,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,1,1,113070,113070,,,,20,1,1,2,2,5522950,14330,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,5,5,113910,113910,,,,8,5,5,3,3,5529520,20900,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,8,8,114270,114270,,,,12,8,8,4,4,5568890,60270,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,10,10,114530,114530,,,,19,10,10,5,5,5595990,87370,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,patrick-tambay,Patrick Tambay,ensign,Ensign,,TWO_SESSION,23,11,11,114770,114770,,,,23,11,11,6,6,5598430,89810,,47,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,vern-schuppan,Vern Schuppan,surtees,Surtees,,TWO_SESSION,18,19,19,116540,116540,,,,18,19,19,7,7,,,1,46,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,20,20,116630,116630,,,,9,20,20,8,8,,,1,46,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,115700,115700,,,,3,14,14,9,9,,,,42,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,shadow,Shadow,,TWO_SESSION,16,16,16,116090,116090,,,,16,16,16,10,10,,,,42,false,Wheel
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,rupert-keegan,Rupert Keegan,hesketh,Hesketh,,TWO_SESSION,24,23,23,116890,116890,,,,24,23,23,,DNF,,,,40,false,Accident
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,7,7,113990,113990,,,,5,7,7,,DNF,,,,34,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,4,4,113680,113680,,,,1,4,4,,DNF,,,,32,false,Fuel pump
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,9,9,114440,114440,,,,6,9,9,,DNF,,,,31,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,13,13,115250,115250,,,,2,13,13,,DNF,,,,26,false,Gearbox
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,15,15,115920,115920,,,,4,15,15,,DNF,,,,22,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,113970,113970,,,,26,6,6,,DNF,,,,21,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,hector-rebaque,Héctor Rebaque,hesketh,Hesketh,,TWO_SESSION,25,24,24,117180,117180,,,,25,24,24,,DNF,,,,20,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,21,21,116640,116640,,,,30,21,21,,DNF,,,,14,false,Accident
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,ian-scheckter,Ian Scheckter,march,March,,TWO_SESSION,10,18,18,116350,116350,,,,10,18,18,,DNF,,,,9,false,Clutch
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,2,2,113340,113340,,,,7,2,2,,DNF,,,,8,false,Engine
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,jean-pierre-jarier,Jean-Pierre Jarier,penske,Penske,,TWO_SESSION,34,12,12,115190,115190,,,,34,12,12,,DNF,,,,5,false,Transmission
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,17,17,116220,116220,,,,17,17,17,,DNF,,,,0,false,Accident
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,22,22,116680,116680,,,,22,22,22,,DNF,,,,0,false,Accident
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,hans-heyer,Hans Heyer,penske,Penske,,TWO_SESSION,35,27,27,117580,117580,,,,35,,PL,,DSQ,,,,9,false,Illegal race entry
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,patrick-neve,Patrick Nève,march,March,,TWO_SESSION,27,25,25,117260,117260,,,,27,,,,DNQ,,,,,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,emilio-de-villota,Emilio de Villota,mclaren,McLaren,,TWO_SESSION,36,26,26,117390,117390,,,,36,,,,DNQ,,,,,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,28,28,28,118530,118530,,,,28,,,,DNQ,,,,,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,arturo-merzario,Arturo Merzario,march,March,,TWO_SESSION,37,29,29,119130,119130,,,,37,,,,DNQ,,,,,false,
+291,1977,11,1977-07-31,German Grand Prix,Hockenheimring,hockenheimring,teddy-pilette,Teddy Pilette,brm,BRM,,TWO_SESSION,40,30,30,119550,119550,,,,40,,,,DNQ,,,,,false,

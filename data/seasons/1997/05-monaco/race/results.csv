@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,2,2,78235,78235,,,,5,2,2,1,1,7205654,0,,62,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,10,10,79295,79295,,,,22,10,10,2,2,7258960,53306,,62,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,15,15,79723,79723,,,,6,15,15,3,3,7287762,82108,,62,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,14,12,12,79626,79626,,,,14,12,12,4,4,7310056,104402,,62,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,14,14,79694,79694,,,,19,14,14,5,5,,,1,61,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,4,4,78665,78665,,,,12,4,4,6,6,,,1,61,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,19,19,80516,80516,,,,23,19,19,7,7,,,1,61,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,22,22,81290,81290,,,,18,22,22,8,8,,,2,60,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,8,17,17,80199,80199,,,,8,17,17,9,9,,,2,60,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,20,20,80606,80606,,,,20,20,20,10,10,,,2,60,false,
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,1,1,78216,78216,,,,4,1,1,,DNF,,,,39,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,21,21,80961,80961,,,,15,21,21,,DNF,,,,36,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,nicola-larini,Nicola Larini,sauber,Sauber,,ONE_SESSION,17,11,11,79468,79468,,,,17,11,11,,DNF,,,,24,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,9,9,79263,79263,,,,7,9,9,,DNF,,,,16,false,Spun off
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,3,3,78583,78583,,,,3,3,3,,DNF,,,,16,false,Accident damage
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,6,6,78943,78943,,,,11,6,6,,DNF,,,,10,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,7,7,79105,79105,,,,16,7,7,,DNF,,,,9,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,minardi,Minardi,,ONE_SESSION,21,18,18,80349,80349,,,,21,18,18,,DNF,,,,7,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,5,5,78779,78779,,,,10,5,5,,DNF,,,,1,false,Accident
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,8,8,79119,79119,,,,9,8,8,,DNF,,,,1,false,Collision
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,13,13,79674,79674,,,,1,13,13,,DNF,,,,1,false,Collision
+602,1997,5,1997-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,16,16,79860,79860,,,,2,16,16,,DNF,,,,0,false,Spun off

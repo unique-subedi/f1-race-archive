@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,92248,93796,93068,92248,44,1,1,1,1,5487729,0,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,6,2,2,,92361,93475,92737,92361,6,2,2,2,2,5498685,10956,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,6,6,,93547,93562,93641,93547,5,6,6,3,3,5513172,25443,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,3,3,,93085,94542,93707,93085,19,3,3,4,4,5524568,36839,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,valtteri-bottas,Valtteri Bottas,williams,Williams,,KNOCKOUT,77,4,4,,93020,94171,93020,93149,77,4,4,5,5,5550923,63194,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,daniil-kvyat,Daniil Kvyat,red-bull,Red Bull,,KNOCKOUT,26,7,7,,93520,94422,93520,93636,26,7,7,6,6,5551684,63955,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,27,9,9,,93673,94594,93693,93673,27,9,9,7,7,5566473,78744,,52,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,5,5,,93379,93426,93911,93379,7,5,5,8,8,,,1,51,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,11,11,,94250,94250,94268,,11,11,11,9,9,,,1,51,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,17,17,,94959,94959,,,14,17,17,10,10,,,1,51,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,15,15,,94643,94643,94868,,9,15,15,11,11,,,1,51,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,roberto-merhi,Roberto Merhi,marussia,Marussia,,KNOCKOUT,98,20,20,,99377,99377,,,98,20,20,12,12,,,3,49,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,will-stevens,Will Stevens,marussia,Marussia,,KNOCKOUT,28,19,19,,97364,97364,,,28,19,19,13,13,,,3,49,false,
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,8,8,,93649,94641,94071,93649,55,8,8,,DNF,,,,31,false,Electrical
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,10,10,,93749,94272,93749,93943,3,10,10,,DNF,,,,21,false,Electrical
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,max-verstappen,Max Verstappen,toro-rosso,Toro Rosso,,KNOCKOUT,33,13,13,,94502,94819,94502,,33,13,13,,DNF,,,,3,false,Spun off
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,8,12,12,,94430,94646,94430,,8,12,12,,DNF,,,,0,false,Collision
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,pastor-maldonado,Pastor Maldonado,lotus-f1,Lotus,,KNOCKOUT,13,14,14,,94511,94877,94511,,13,14,14,,DNF,,,,0,false,Collision damage
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,22,18,18,,95207,95207,,,22,18,18,,DNF,,,,0,false,Collision
+925,2015,9,2015-07-05,British Grand Prix,Silverstone Circuit,silverstone,felipe-nasr,Felipe Nasr,sauber,Sauber,,KNOCKOUT,12,16,16,,94888,94888,,,12,16,16,,DNS,,,,,false,Gearbox

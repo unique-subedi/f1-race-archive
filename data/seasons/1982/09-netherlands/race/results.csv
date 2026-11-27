@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,4,4,75825,75825,,,,28,4,4,1,1,5883254,0,,72,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,3,3,74723,74723,,,,1,3,3,2,2,5904904,21650,,72,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,7,7,76260,76260,,,,6,7,7,3,3,5905624,22370,,72,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,5,5,75832,75832,,,,8,5,5,4,4,5966974,83720,,72,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,derek-daly,Derek Daly,williams,Williams,,TWO_SESSION,5,12,12,76832,76832,,,,5,12,12,5,5,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mauro-baldi,Mauro Baldi,arrows,Arrows,,TWO_SESSION,30,16,16,78020,78020,,,,30,16,16,6,6,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,77237,77237,,,,3,14,14,7,7,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,6,6,76154,76154,,,,27,6,6,8,8,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,11,11,76700,76700,,,,7,11,11,9,9,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,17,17,78296,78296,,,,29,17,17,10,10,,,1,71,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,8,8,76513,76513,,,,23,8,8,11,11,,,2,70,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,18,18,78352,78352,,,,9,18,18,12,12,,,2,70,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,eliseo-salazar,Eliseo Salazar,ats-wheels,ATS,,TWO_SESSION,10,25,25,79120,79120,,,,10,25,25,13,13,,,2,70,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,31,23,23,78953,78953,,,,31,23,23,14,14,,,3,69,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,2,10,10,76630,76630,,,,2,10,10,15,15,,,3,69,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-mass,Jochen Mass,march,March,,TWO_SESSION,17,24,24,79083,79083,,,,17,24,24,,DNF,,,,60,false,Engine
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jan-lammers,Jan Lammers,theodore,Theodore,,TWO_SESSION,33,26,26,79274,79274,,,,33,26,26,,DNF,,,,41,false,Engine
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,15,15,77620,77620,,,,11,15,15,,DNF,,,,40,false,Handling
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,9,9,76576,76576,,,,22,9,9,,DNF,,,,35,false,Electrical
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,2,2,74660,74660,,,,15,2,2,,DNF,,,,33,false,Engine
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,1,1,74233,74233,,,,16,1,1,,DNF,,,,21,false,Accident
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,brian-henton,Brian Henton,tyrrell,Tyrrell,,TWO_SESSION,4,20,20,78476,78476,,,,4,20,20,,DNF,,,,21,false,Throttle
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,raul-boesel,Raul Boesel,march,March,,TWO_SESSION,18,22,22,78658,78658,,,,18,22,22,,DNF,,,,21,false,Engine
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,20,19,19,78438,78438,,,,20,19,19,,DNF,,,,18,false,Fuel system
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,13,13,77094,77094,,,,35,13,13,,DNF,,,,15,false,Oil leak
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,21,21,78478,78478,,,,26,21,21,,DNF,,,,4,false,Handling
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roberto-guerrero,Roberto Guerrero,ensign,Ensign,,TWO_SESSION,14,27,27,79316,79316,,,,14,,,,DNQ,,,,,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,36,28,28,79414,79414,,,,36,,,,DNQ,,,,,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,eddie-cheever,Eddie Cheever,ligier,Ligier,,TWO_SESSION,25,29,29,79646,79646,,,,25,,,,DNQ,,,,,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roberto-moreno,Roberto Moreno,lotus,Lotus,,TWO_SESSION,12,30,30,81149,81149,,,,12,,,,DNQ,,,,,false,
+366,1982,9,1982-07-03,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emilio-de-villota,Emilio de Villota,march,March,,TWO_SESSION,,,,,,,,,19,,,,DNPQ,,,,,false,

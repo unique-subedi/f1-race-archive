@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-manuel-fangio,Juan Manuel Fangio,mercedes,Mercedes,,TWO_SESSION,18,1,1,166500,166500,,,,18,1,1,1,1,8704400,0,,50,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,piero-taruffi,Piero Taruffi,mercedes,Mercedes,,TWO_SESSION,14,9,9,171800,171800,,,,14,9,9,2,2,8705100,700,,50,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,4,4,4,169600,169600,,,,4,4,4,3,3,8750600,46200,,50,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-behra,Jean Behra,maserati,Maserati,,TWO_SESSION,36,6,6,170100,170100,,,,36,6,6,4,4,8941900,237500,,50,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,carlos-menditeguy,Carlos Menditéguy,maserati,Maserati,,TWO_SESSION,34,16,16,178400,178400,,,,34,16,16,5,5,,,1,49,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,umberto-maglioli,Umberto Maglioli,ferrari,Ferrari,,TWO_SESSION,12,12,12,175400,175400,,,,12,12,12,6,6,,,1,49,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-mieres,Roberto Mieres,maserati,Maserati,,TWO_SESSION,28,7,7,171100,171100,,,,28,7,7,7,7,,,2,48,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,8,15,15,176600,176600,,,,8,15,15,8,8,,,3,47,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-fitch,John Fitch,maserati,Maserati,,TWO_SESSION,40,20,20,183100,183100,,,,40,20,20,9,9,,,4,46,false,
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,6,14,14,176200,176200,,,,6,14,14,10,10,,,,38,false,Gearbox
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,karl-kling,Karl Kling,mercedes,Mercedes,,TWO_SESSION,20,3,3,168300,168300,,,,20,3,3,,DNF,,,,32,false,Gearbox
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-musso,Luigi Musso,maserati,Maserati,,TWO_SESSION,30,10,10,172200,172200,,,,30,10,10,,DNF,,,,31,false,Gearbox
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,38,21,21,185200,185200,,,,38,21,21,,DNF,,,,31,false,Suspension
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,stirling-moss,Stirling Moss,mercedes,Mercedes,,TWO_SESSION,16,2,2,166800,166800,,,,16,2,2,,DNF,,,,27,false,Engine
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-pollet,Jacques Pollet,gordini,Gordini,,TWO_SESSION,26,19,19,179900,179900,,,,26,19,19,,DNF,,,,26,false,Engine
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,Gordini,,TWO_SESSION,22,18,18,179800,179800,,,,22,18,18,,DNF,,,,23,false,Fuel system
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-collins,Peter Collins,maserati,Maserati,,TWO_SESSION,32,11,11,175300,175300,,,,32,11,11,,DNF,,,,22,false,Suspension
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,harry-schell,Harry Schell,vanwall,Vanwall,,TWO_SESSION,42,13,13,175500,175500,,,,42,13,13,,DNF,,,,7,false,Suspension
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-lucas,Jean Lucas,gordini,Gordini,,TWO_SESSION,24,22,22,195900,195900,,,,24,22,22,,DNF,,,,7,false,Engine
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,ken-wharton,Ken Wharton,vanwall,Vanwall,,TWO_SESSION,44,17,17,179500,179500,,,,44,17,17,,DNF,,,,0,false,Injection
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-farina,Nino Farina,lancia,Lancia,,TWO_SESSION,2,5,5,169900,169900,,,,2,5,5,,DNS,,,,,false,Tyre
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-villoresi,Luigi Villoresi,lancia,Lancia,,TWO_SESSION,10,8,8,171600,171600,,,,10,8,8,,DNS,,,,,false,Tyre
+48,1955,7,1955-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-piotti,Luigi Piotti,arzani-volpini,Arzani-Volpini,,TWO_SESSION,,,,,,,,,46,,,,DNS,,,,,false,Engine

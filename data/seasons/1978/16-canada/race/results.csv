@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,3,3,98230,98230,,,,12,3,3,1,1,7069196,0,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,2,2,98026,98026,,,,20,2,2,2,2,7082566,13370,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,11,11,11,99455,99455,,,,11,11,11,3,3,7088606,19410,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,35,12,12,99491,99491,,,,35,12,12,4,4,7093866,24670,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,99619,99619,,,,4,13,13,5,5,7097756,28560,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,15,15,100042,100042,,,,22,15,15,6,6,7123676,54480,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,100959,100959,,,,3,18,18,7,7,7150446,81250,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,17,17,100669,100669,,,,8,17,17,8,8,7155756,86560,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,5,5,98861,98861,,,,27,5,5,9,9,7158136,88940,,70,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,9,9,99236,99236,,,,5,9,9,10,10,,,1,69,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,66,14,14,99624,99624,,,,66,14,14,11,11,,,1,69,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,22,22,101689,101689,,,,15,22,22,12,12,,,5,65,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,ats-wheels,ATS,,TWO_SESSION,10,21,21,101611,101611,,,,10,21,21,,NC,,,12,58,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,10,10,99381,99381,,,,26,10,10,,DNF,,,,52,false,Transmission
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,7,19,19,100970,100970,,,,7,19,19,,DNF,,,,51,false,Spun off
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-pierre-jarier,Jean-Pierre Jarier,lotus,Lotus,,TWO_SESSION,55,1,1,98015,98015,,,,55,1,1,,DNF,,,,49,false,Oil leak
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rene-arnoux,René Arnoux,surtees,Surtees,,TWO_SESSION,18,16,16,100515,100515,,,,18,16,16,,DNF,,,,37,false,Engine
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,bobby-rahal,Bobby Rahal,wolf,Wolf,,TWO_SESSION,21,20,20,100983,100983,,,,21,20,20,,DNF,,,,16,false,Fuel system
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,2,4,4,98417,98417,,,,2,4,4,,DNF,,,,8,false,Accident
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,1,7,7,99020,99020,,,,1,7,7,,DNF,,,,5,false,Brakes
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,hans-joachim-stuck,Hans-Joachim Stuck,shadow,Shadow,,TWO_SESSION,16,8,8,99081,99081,,,,16,8,8,,DNF,,,,1,false,Accident
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,6,6,98930,98930,,,,14,6,6,,DNF,,,,0,false,Accident
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,clay-regazzoni,Clay Regazzoni,shadow,Shadow,,TWO_SESSION,17,23,23,101739,101739,,,,17,,,,DNQ,,,,,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,beppe-gabbiani,Beppe Gabbiani,surtees,Surtees,,TWO_SESSION,19,24,24,101799,101799,,,,19,,,,DNQ,,,,,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,37,25,25,101962,101962,,,,37,,,,DNQ,,,,,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,25,26,26,102413,102413,,,,25,,,,DNQ,,,,,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rolf-stommelen,Rolf Stommelen,arrows,Arrows,,TWO_SESSION,36,27,27,103267,103267,,,,36,,,,DNQ,,,,,false,
+313,1978,16,1978-10-08,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-bleekemolen,Michael Bleekemolen,ats-wheels,ATS,,TWO_SESSION,9,28,28,105553,105553,,,,9,,,,DNQ,,,,,false,

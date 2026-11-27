@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,5,5,88474,88474,,,,27,5,5,1,1,6294171,0,,68,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,9,9,89171,89171,,,,14,9,9,2,2,6325648,31477,,68,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,8,8,89021,89021,,,,15,8,8,3,3,6330151,35980,,68,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,11,11,89809,89809,,,,26,11,11,4,4,6335485,41314,,68,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,1,1,1,87661,87661,,,,1,1,1,5,5,6338847,44676,,68,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gianni-morbidelli,Gianni Morbidelli,footwork,Footwork,,TWO_SESSION,9,13,13,90159,90159,,,,9,13,13,6,6,,,1,67,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-salo,Mika Salo,tyrrell,Tyrrell,,TWO_SESSION,4,15,15,90657,90657,,,,4,15,15,7,7,,,1,67,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,luca-badoer,Luca Badoer,minardi,Minardi,,TWO_SESSION,24,19,19,91853,91853,,,,24,19,19,8,8,,,1,67,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,taki-inoue,Taki Inoue,footwork,Footwork,,TWO_SESSION,10,22,22,92995,92995,,,,10,22,22,9,9,,,2,66,false,
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,14,14,90255,90255,,,,25,14,14,,DNF,,,,61,false,Collision
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,4,4,88189,88189,,,,28,4,4,,DNF,,,,61,false,Collision
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,17,17,91445,91445,,,,23,17,17,,DNF,,,,60,false,Throttle
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,roberto-moreno,Roberto Moreno,forti,Forti,,TWO_SESSION,22,23,23,94000,94000,,,,22,23,23,,DNF,,,,54,false,Fuel system
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,5,2,2,88039,88039,,,,5,2,2,,DNF,,,,50,false,Gearbox
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mark-blundell,Mark Blundell,mclaren,McLaren,,TWO_SESSION,7,10,10,89641,89641,,,,7,10,10,,DNF,,,,47,false,Engine
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,91382,91382,,,,3,16,16,,DNF,,,,42,false,Engine
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,bertrand-gachot,Bertrand Gachot,pacific,Pacific,,TWO_SESSION,16,20,20,92841,92841,,,,16,20,20,,DNF,,,,36,false,Battery
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,12,12,90017,90017,,,,30,12,12,,DNF,,,,26,false,Engine
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-diniz,Pedro Diniz,forti,Forti,,TWO_SESSION,21,24,24,94982,94982,,,,21,24,24,,DNF,,,,26,false,Gearbox
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-christophe-boullion,Jean-Christophe Boullion,sauber,Sauber,,TWO_SESSION,29,18,18,91838,91838,,,,29,18,18,,DNF,,,,19,false,Spun off
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-montermini,Andrea Montermini,pacific,Pacific,,TWO_SESSION,17,21,21,92894,92894,,,,17,21,21,,DNF,,,,5,false,Gearbox
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,williams,Williams,,TWO_SESSION,6,3,3,88091,88091,,,,6,3,3,,DNF,,,,1,false,Spun off
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,2,6,6,88498,88498,,,,2,6,6,,DNF,,,,0,false,Collision
+570,1995,6,1995-06-11,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,8,7,7,88910,88910,,,,8,7,7,,DNF,,,,0,false,Collision

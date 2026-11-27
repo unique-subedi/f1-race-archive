@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,2,2,2,493500,493500,,,,2,2,2,1,1,7555700,0,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,1,7,7,498900,498900,,,,1,7,7,2,2,7594200,38500,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,8,8,8,500400,500400,,,,8,8,8,3,3,7594700,39000,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,6,6,498200,498200,,,,7,6,6,4,4,7701400,145700,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,24,19,19,514900,514900,,,,24,19,19,5,5,7924900,369200,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,16,16,16,527800,527800,,,,16,16,16,6,6,8077800,522100,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,alan-rees,Alan Rees,brabham,Brabham,,TWO_SESSION,22,20,20,519800,519800,,,,22,20,20,7,7,8083600,527900,,15,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,guy-ligier,Guy Ligier,brabham,Brabham,,TWO_SESSION,15,17,17,554400,554400,,,,15,17,17,8,8,,,1,14,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,18,15,15,521600,521600,,,,18,15,15,9,9,,,2,13,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,david-hobbs,David Hobbs,lola,Lola,,TWO_SESSION,27,22,22,526200,526200,,,,27,22,22,10,10,,,2,13,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,6,10,10,502200,502200,,,,6,10,10,11,11,,,2,13,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,9,4,4,496900,496900,,,,9,4,4,,DNF,,,,12,false,Halfshaft
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jacky-ickx,Jacky Ickx,matra,Matra,,TWO_SESSION,29,18,18,494000,494000,,,,29,18,18,,DNF,,,,12,false,Suspension
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,brian-hart,Brian Hart,protos,Protos,,TWO_SESSION,25,25,25,539700,539700,,,,25,25,25,,NC,,,3,12,false,
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,14,12,12,511400,511400,,,,14,12,12,,DNF,,,,11,false,Fuel pump
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,4,13,13,511700,511700,,,,4,13,13,,DNF,,,,8,false,Suspension
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,hubert-hahne,Hubert Hahne,lola,Lola,,TWO_SESSION,17,14,14,512800,512800,,,,17,14,14,,DNF,,,,6,false,Suspension
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,11,3,3,495200,495200,,,,11,3,3,,DNF,,,,5,false,Differential
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,5,9,9,500900,500900,,,,5,9,9,,DNF,,,,4,false,Radiator
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,3,1,1,484100,484100,,,,3,1,1,,DNF,,,,4,false,Suspension
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,kurt-ahrens-jr,"Kurt Ahrens, Jr.",protos,Protos,,TWO_SESSION,26,23,23,527800,527800,,,,26,23,23,,DNF,,,,4,false,Radiator
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,bruce-mclaren,Bruce McLaren,eagle,Eagle,,TWO_SESSION,10,5,5,497700,497700,,,,10,5,5,,DNF,,,,3,false,Oil leak
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,12,11,11,506500,506500,,,,12,11,11,,DNF,,,,3,false,Differential
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,jo-schlesser,Jo Schlesser,matra,Matra,,TWO_SESSION,23,21,21,520600,520600,,,,23,21,21,,DNF,,,,2,false,Engine
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,gerhard-mitter,Gerhard Mitter,brabham,Brabham,,TWO_SESSION,20,24,24,532600,532600,,,,20,24,24,,DNF,,,,0,false,Engine
+157,1967,7,1967-08-06,German Grand Prix,Nürburgring,nurburgring,brian-redman,Brian Redman,lola,Lola,,TWO_SESSION,28,26,26,599700,599700,,,,28,,,,DNS,,,,,false,Car raced by Hobbs

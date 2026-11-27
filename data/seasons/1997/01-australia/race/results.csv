@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,4,4,91531,91531,,,,10,4,4,1,1,5428718,0,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,3,3,91472,91472,,,,5,3,3,2,2,5448764,20046,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,6,6,91971,91971,,,,9,6,6,3,3,5450895,22177,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,8,10,10,92870,92870,,,,8,10,10,4,4,5451559,22841,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,14,9,9,92842,92842,,,,14,9,9,5,5,5489026,60308,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,nicola-larini,Nicola Larini,sauber,Sauber,,ONE_SESSION,17,13,13,93327,93327,,,,17,13,13,6,6,5524758,96040,,58,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,16,16,93989,93989,,,,15,16,16,7,7,,,2,56,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,2,2,91123,91123,,,,4,2,2,8,8,,,,55,false,Brakes
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,minardi,Minardi,,ONE_SESSION,21,17,17,94120,94120,,,,21,17,17,9,9,,,3,55,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,22,22,95972,95972,,,,2,22,22,10,10,,,4,54,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,11,11,93075,93075,,,,22,11,11,,DNF,,,,49,false,Engine
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,18,18,94229,94229,,,,19,18,18,,DNF,,,,42,false,Engine
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,19,19,94623,94623,,,,23,19,19,,DNF,,,,36,false,Suspension
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,8,8,92593,92593,,,,7,8,8,,DNF,,,,34,false,Out of fuel
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,15,15,93798,93798,,,,20,15,15,,DNF,,,,32,false,Electrical
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,14,14,93552,93552,,,,12,14,14,,DNF,,,,14,false,Spun off
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,21,21,94943,94943,,,,18,21,21,,DNF,,,,2,false,Spun off
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,12,12,93130,93130,,,,11,12,12,,DNF,,,,1,false,Gearbox
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,5,5,91881,91881,,,,6,5,5,,DNF,,,,0,false,Collision
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,1,1,89369,89369,,,,3,1,1,,DNF,,,,0,false,Collision
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,7,7,92287,92287,,,,16,7,7,,DNF,,,,0,false,Collision
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,20,20,94806,94806,,,,1,20,20,,DNS,,,,,false,Throttle
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,vincenzo-sospiri,Vincenzo Sospiri,lola,Lola,,ONE_SESSION,24,23,23,100972,100972,,,,24,,,,DNQ,,,,,false,
+598,1997,1,1997-03-09,Australian Grand Prix,Albert Park Circuit,melbourne,ricardo-rosset,Ricardo Rosset,lola,Lola,,ONE_SESSION,25,24,24,102086,102086,,,,25,,,,DNQ,,,,,false,

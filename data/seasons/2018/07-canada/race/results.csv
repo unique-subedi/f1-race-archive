@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,1,1,,70764,71710,71524,70764,5,1,1,1,1,5311377,0,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,70857,71950,71514,70857,77,2,2,2,2,5318753,7376,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,3,3,,70937,72008,71472,70937,33,3,3,3,3,5319737,8360,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,6,6,,71116,72459,71434,71116,3,6,6,4,4,5332269,20892,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,70996,71835,71740,70996,44,4,4,5,5,5332936,21559,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,5,5,,71095,71725,71620,71095,7,5,5,6,6,5338561,27184,,68,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,7,7,,71916,72795,71916,71973,27,7,7,7,7,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,9,9,,72097,72689,72097,72168,55,9,9,8,8,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,8,8,,72084,72577,72141,72084,31,8,8,9,9,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,13,13,,72661,72945,72661,,16,13,13,10,10,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,16,16,,73047,73047,,,10,19,19,11,11,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,,,,,,,,,8,20,20,12,12,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,11,11,,72606,72680,72606,,20,11,11,13,13,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,10,10,,72395,72702,72395,72671,11,10,10,14,14,,,1,67,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,19,19,,74593,74593,,,9,18,18,15,15,,,2,66,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,15,15,,72865,72998,72865,,2,15,15,16,16,,,2,66,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,18,18,,73643,73643,,,35,17,17,17,17,,,2,66,false,
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,14,14,,72856,72979,72856,,14,14,14,,DNF,,,,40,false,Exhaust
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,12,12,,72587,72587,72635,,28,12,12,,DNF,,,,0,false,Collision
+983,2018,7,2018-06-10,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,17,17,,73590,73590,,,18,16,16,,DNF,,,,0,false,Collision

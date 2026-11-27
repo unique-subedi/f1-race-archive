@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,1,1,,86720,89428,87702,86720,1,1,1,1,1,5116938,0,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,2,2,,86961,88917,88042,86961,4,2,2,2,2,5120736,3798,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,7,7,,87211,89415,88545,87211,44,7,7,3,3,5123721,6783,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,oscar-piastri,Oscar Piastri,mclaren,McLaren,,KNOCKOUT,81,3,3,,87092,89874,87845,87092,81,3,3,4,4,5124714,7776,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,87155,89412,88782,87155,63,6,6,5,5,5128144,11206,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,15,15,,89968,89968,,,11,15,15,6,6,5129820,12882,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,,KNOCKOUT,14,9,9,,87659,89949,88368,87659,14,9,9,7,7,5134131,17193,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,8,8,,87530,89466,88067,87530,23,8,8,8,8,5134816,17878,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,4,4,,87136,89143,88361,87136,16,4,4,9,9,5135627,18689,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,5,5,,87148,89865,88265,87148,55,5,5,10,10,5136386,19448,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,logan-sargeant,Logan Sargeant,williams,Williams,,KNOCKOUT,2,14,14,,89031,89873,89031,,2,14,14,11,11,5140570,23632,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,,DSQ,,89798,89798,,,77,20,20,12,12,5142768,25830,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,nico-hulkenberg,Nico Hülkenberg,haas,Haas,,KNOCKOUT,27,11,11,,88896,89603,88896,,27,11,11,13,13,5143601,26663,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,12,12,,88935,89448,88935,,18,12,12,14,14,5144421,27483,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,17,17,,90123,90123,,,24,17,17,15,15,5146758,29820,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,16,16,,90025,90025,,,22,16,16,16,16,5148163,31225,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,nyck-de-vries,Nyck de Vries,alphatauri,AlphaTauri,,KNOCKOUT,21,18,18,,90513,90513,,,21,18,18,17,17,5150066,33128,,52,false,
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,pierre-gasly,Pierre Gasly,alpine,Alpine,,KNOCKOUT,10,10,10,,87689,89533,88751,87689,10,10,10,18,18,,,,46,false,Collision
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,19,19,,92378,92378,,,20,19,19,,DNF,,,,31,false,Engine
+1089,2023,10,2023-07-09,British Grand Prix,Silverstone Circuit,silverstone,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,13,13,,88956,89700,88956,,31,13,13,,DNF,,,,9,false,Oil leak

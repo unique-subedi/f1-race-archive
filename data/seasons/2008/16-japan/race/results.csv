@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,5,4,4,,77871,78290,77871,78852,5,4,4,1,1,5421892,0,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,4,6,6,,77931,78684,77931,78979,4,6,6,2,2,5427175,5283,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,1,2,2,,77733,78160,77733,78644,1,2,2,3,3,5428292,6400,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,nelson-piquet-jr,Nelson Piquet Jr.,renault,Renault,,KNOCKOUT,6,12,12,,78274,78300,78274,,6,12,12,4,4,5442462,20570,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,11,7,7,,77541,78501,77541,79026,11,7,7,5,5,5445659,23767,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,sebastian-vettel,Sebastian Vettel,toro-rosso,Toro Rosso,,KNOCKOUT,15,9,9,,77714,78559,77714,79638,15,9,9,6,6,5461099,39207,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,2,5,5,,77287,78110,77287,78874,2,5,5,7,7,5468050,46158,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,10,13,13,,78354,78372,78354,,10,13,13,8,8,5472703,50811,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,3,16,16,,78835,78835,,,3,16,16,9,9,5476012,54120,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,sebastien-bourdais,Sébastien Bourdais,toro-rosso,Toro Rosso,,KNOCKOUT,14,10,10,,78102,78593,78102,80167,14,10,10,10,10,5480977,59085,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,7,15,15,,78672,78740,78672,,7,15,15,11,11,5483988,62096,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,22,1,1,,77462,78071,77462,78404,22,1,1,12,12,5500792,78900,,67,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,17,17,17,,78882,78882,,,17,17,17,13,13,,,1,66,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,16,18,18,,79100,79100,,,16,18,18,14,14,,,1,66,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,kazuki-nakajima,Kazuki Nakajima,williams,Williams,,KNOCKOUT,8,14,14,,78594,78640,78594,,8,14,14,15,15,,,1,66,false,
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,giancarlo-fisichella,Giancarlo Fisichella,force-india,Force India,,KNOCKOUT,21,20,20,,79910,79910,,,21,20,20,,DNF,,,,21,false,Gearbox
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,heikki-kovalainen,Heikki Kovalainen,mclaren,McLaren,,KNOCKOUT,23,3,3,,77360,78220,77360,78821,23,3,3,,DNF,,,,16,false,Engine
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,20,19,19,,79163,79163,,,20,19,19,,DNF,,,,8,false,Puncture
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,timo-glock,Timo Glock,toyota,Toyota,,KNOCKOUT,12,8,8,,77670,77945,77670,79118,12,8,8,,DNF,,,,6,false,Collision damage
+801,2008,16,2008-10-12,Japanese Grand Prix,Fuji Speedway,fuji,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,9,11,11,,78187,78303,78187,,9,11,11,,DNF,,,,0,false,Accident

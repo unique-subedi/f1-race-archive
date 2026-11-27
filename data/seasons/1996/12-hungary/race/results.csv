@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,6,3,3,77259,77259,,,,6,3,3,1,1,6381134,0,,77,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,damon-hill,Damon Hill,williams,Williams,,ONE_SESSION,5,2,2,77182,77182,,,,5,2,2,2,2,6381905,771,,77,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,3,5,5,78754,78754,,,,3,5,5,3,3,6465346,84212,,77,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,7,7,7,79116,79116,,,,7,7,7,4,4,,,1,76,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,olivier-panis,Olivier Panis,ligier,Ligier,,ONE_SESSION,9,11,11,79538,79538,,,,9,11,11,5,5,,,1,76,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,ONE_SESSION,11,13,13,79966,79966,,,,11,13,13,6,6,,,2,75,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,ONE_SESSION,18,14,14,80499,80499,,,,18,14,14,7,7,,,3,74,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,ricardo-rosset,Ricardo Rosset,footwork,Footwork,,ONE_SESSION,16,18,18,81590,81590,,,,16,18,18,8,8,,,3,74,false,
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,77129,77129,,,,1,1,1,9,9,,,,70,false,Throttle
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,giovanni-lavaggi,Giovanni Lavaggi,minardi,Minardi,,ONE_SESSION,21,20,20,82468,82468,,,,21,20,20,10,10,,,,69,false,Spun off
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,4,6,6,78794,78794,,,,4,6,6,,DNF,,,,64,false,Engine
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_SESSION,15,10,10,79436,79436,,,,15,10,10,,DNF,,,,50,false,Electrical
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,14,8,8,79292,79292,,,,14,8,8,,DNF,,,,35,false,Engine
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,2,4,4,78617,78617,,,,2,4,4,,DNF,,,,31,false,Gearbox
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-lamy,Pedro Lamy,minardi,Minardi,,ONE_SESSION,20,19,19,81713,81713,,,,20,19,19,,DNF,,,,24,false,Suspension
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,8,9,9,79384,79384,,,,8,9,9,,DNF,,,,23,false,Engine
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,jos-verstappen,Jos Verstappen,footwork,Footwork,,ONE_SESSION,17,17,17,80781,80781,,,,17,17,17,,DNF,,,,10,false,Spun off
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,martin-brundle,Martin Brundle,jordan,Jordan,,ONE_SESSION,12,12,12,79828,79828,,,,12,12,12,,DNF,,,,5,false,Spun off
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-diniz,Pedro Diniz,ligier,Ligier,,ONE_SESSION,10,15,15,80665,80665,,,,10,15,15,,DNF,,,,1,false,Collision
+593,1996,12,1996-08-11,Hungarian Grand Prix,Hungaroring,hungaroring,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,16,16,80678,80678,,,,19,16,16,,DNF,,,,0,false,Collision

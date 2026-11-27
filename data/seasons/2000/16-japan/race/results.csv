@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,95825,95825,,,,3,1,1,1,1,5393435,0,,53,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,2,2,95834,95834,,,,1,2,2,2,2,5395272,1837,,53,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,3,3,96236,96236,,,,2,3,3,3,3,5463349,69914,,53,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,4,4,96330,96330,,,,4,4,4,4,4,5472625,79190,,53,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,5,5,96628,96628,,,,10,5,5,5,5,5479129,85694,,53,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,9,9,97267,97267,,,,22,9,9,6,6,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,10,10,97329,97329,,,,8,10,10,7,7,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,7,7,96899,96899,,,,7,7,7,8,8,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,18,18,98269,98269,,,,23,18,18,9,9,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,19,19,98490,98490,,,,17,19,19,10,10,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,20,20,98576,98576,,,,16,20,20,11,11,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,13,13,97652,97652,,,,18,13,13,12,12,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,15,15,97679,97679,,,,6,15,15,13,13,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,12,12,97479,97479,,,,11,12,12,14,14,,,1,52,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,100462,100462,,,,21,22,22,15,15,,,2,51,false,
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,21,21,99972,99972,,,,20,21,21,,DNF,,,,46,false,Engine
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,6,6,96788,96788,,,,9,6,6,,DNF,,,,41,false,Spun off
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,16,16,98141,98141,,,,15,16,16,,DNF,,,,41,false,Suspension
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,11,11,97348,97348,,,,12,11,11,,DNF,,,,37,false,Spun off
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,8,8,97243,97243,,,,5,8,8,,DNF,,,,29,false,Hydraulics
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,17,17,98209,98209,,,,14,17,17,,DNF,,,,19,false,Engine
+662,2000,16,2000-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,14,14,97674,97674,,,,19,14,14,,DNF,,,,9,false,Electrical

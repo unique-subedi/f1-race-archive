@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,george-russell,George Russell,mercedes,Mercedes,2026-06-27,KNOCKOUT,63,1,1,,66113,67398,66979,66113,63,1,1,1,1,5197979,0,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,2026-06-27,KNOCKOUT,3,5,5,,66475,67407,67183,66475,3,5,5,2,2,5199590,1611,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2026-06-27,KNOCKOUT,12,4,4,,66414,67083,66763,66414,12,4,4,3,3,5199965,1986,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,oscar-piastri,Oscar Piastri,mclaren,McLaren,2026-06-27,KNOCKOUT,81,7,7,,66511,67487,66890,66511,81,7,7,4,4,5219788,21809,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2026-06-27,KNOCKOUT,44,3,3,,66408,67290,66994,66408,44,3,3,5,5,5224372,26393,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,isack-hadjar,Isack Hadjar,red-bull,Red Bull,2026-06-27,KNOCKOUT,6,8,8,,66632,67408,67086,66632,6,8,8,6,6,5227378,29399,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,lando-norris,Lando Norris,mclaren,McLaren,2026-06-27,KNOCKOUT,1,6,6,,66502,67259,66897,66502,1,6,6,7,7,5229484,31505,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2026-06-27,KNOCKOUT,16,2,2,,66349,67543,67030,66349,16,2,2,8,8,5243638,45659,,71,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2026-06-27,KNOCKOUT,30,9,9,,66955,67385,67136,66955,30,9,9,9,9,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,2026-06-27,KNOCKOUT,41,10,10,,67007,67549,67155,67007,41,10,10,10,10,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,2026-06-27,KNOCKOUT,5,12,12,,67293,68035,67293,,5,12,12,11,11,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,nico-hulkenberg,Nico Hülkenberg,audi,Audi,2026-06-27,KNOCKOUT,27,14,14,,67611,68066,67611,,27,14,14,12,12,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,alpine,Alpine,2026-06-27,KNOCKOUT,10,11,11,,67223,68038,67223,,10,11,11,13,13,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,oliver-bearman,Oliver Bearman,haas,Haas,2026-06-27,KNOCKOUT,87,13,13,,67523,68061,67523,,87,13,13,14,14,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,franco-colapinto,Franco Colapinto,alpine,Alpine,2026-06-27,KNOCKOUT,43,16,16,,67894,67894,68171,,43,16,16,15,15,,,1,70,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,haas,Haas,2026-06-27,KNOCKOUT,31,15,15,,67817,68231,67817,,31,15,15,16,16,,,2,69,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,alexander-albon,Alexander Albon,williams,Williams,2026-06-27,KNOCKOUT,23,18,18,,68509,68509,,,23,18,18,17,17,,,2,69,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2026-06-27,KNOCKOUT,14,21,21,,69942,69942,,,14,21,21,18,18,,,3,68,false,
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2026-06-27,KNOCKOUT,18,22,22,,70363,70363,,,18,22,22,,DNF,,,,45,false,Electrical
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2026-06-27,KNOCKOUT,55,17,17,,68252,68252,,,55,17,17,,DNF,,,,23,false,Electrical
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,cadillac,Cadillac,2026-06-27,KNOCKOUT,11,19,19,,68945,68945,,,11,19,19,,DNF,,,,4,false,Brakes
+1157,2026,8,2026-06-28,Austrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,2026-06-27,KNOCKOUT,77,20,20,,69030,69030,,,77,20,20,,DNF,,,,2,false,Brakes

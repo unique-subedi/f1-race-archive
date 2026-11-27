@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,8,1,1,79798,79798,,,,8,1,1,1,1,6683595,0,,78,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,5,3,3,80368,80368,,,,5,3,3,2,2,6695070,11475,,78,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,7,7,81712,81712,,,,4,7,7,3,3,6724973,41378,,78,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,mika-salo,Mika Salo,arrows,Arrows,,ONE_SESSION,17,8,8,82144,82144,,,,17,8,8,4,4,6743958,60363,,78,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,1,13,13,82468,82468,,,,1,13,13,5,5,,,1,77,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,16,12,12,82355,82355,,,,16,12,12,6,6,,,1,77,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,15,9,9,82157,82157,,,,15,9,9,7,7,,,1,77,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,9,15,15,83151,83151,,,,9,15,15,8,8,,,2,76,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,shinji-nakano,Shinji Nakano,minardi,Minardi,,ONE_SESSION,22,19,19,83957,83957,,,,22,19,19,9,9,,,2,76,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,4,4,80702,80702,,,,3,4,4,10,10,,,2,76,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,toranosuke-takagi,Toranosuke Takagi,tyrrell,Tyrrell,,ONE_SESSION,21,20,20,84024,84024,,,,21,20,20,11,11,,,2,76,false,
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,14,11,11,82257,82257,,,,14,11,11,12,12,,,,72,false,Gearbox
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,12,10,10,82238,82238,,,,12,10,10,,DNF,,,,56,false,Gearbox
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,11,18,18,83536,83536,,,,11,18,18,,DNF,,,,49,false,Wheel
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,10,16,16,83263,83263,,,,10,16,16,,DNF,,,,44,false,Suspension
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,6,6,6,80955,80955,,,,6,6,6,,DNF,,,,42,false,Accident damage
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,19,17,17,83411,83411,,,,19,17,17,,DNF,,,,30,false,Suspension
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,7,2,2,80137,80137,,,,7,2,2,,DNF,,,,17,false,Engine
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,18,14,14,82540,82540,,,,18,14,14,,DNF,,,,11,false,Suspension
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,2,5,5,80729,80729,,,,2,5,5,,DNF,,,,9,false,Collision
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-tuero,Esteban Tuero,minardi,Minardi,,ONE_SESSION,23,21,21,84031,84031,,,,23,21,21,,DNF,,,,0,false,Spun off
+620,1998,6,1998-05-24,Monaco Grand Prix,Circuit de Monaco,monaco,ricardo-rosset,Ricardo Rosset,tyrrell,Tyrrell,,ONE_SESSION,20,22,22,85737,85737,,,,20,,,,DNQ,,,,,false,

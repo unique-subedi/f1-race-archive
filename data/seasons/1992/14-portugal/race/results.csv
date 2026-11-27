@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,73041,73041,,,,5,1,1,1,1,5686659,0,,71,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,2,4,4,75068,75068,,,,2,4,4,2,2,5724192,37533,,71,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,3,3,74258,74258,,,,1,3,3,3,3,,,1,70,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,benetton,Benetton,,TWO_SESSION,20,6,6,76084,76084,,,,20,6,6,4,4,,,1,70,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-hakkinen,Mika Häkkinen,lotus,Lotus,,TWO_SESSION,11,7,7,76173,76173,,,,11,7,7,5,5,,,1,70,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,michele-alboreto,Michele Alboreto,footwork,Footwork,,TWO_SESSION,9,8,8,76282,76282,,,,9,8,8,6,6,,,1,70,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,19,5,5,75356,75356,,,,19,5,5,7,7,,,2,69,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,thierry-boutsen,Thierry Boutsen,ligier,Ligier,,TWO_SESSION,25,11,11,76930,76930,,,,25,11,11,8,8,,,2,69,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,77240,77240,,,,4,12,12,9,9,,,2,69,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,17,17,77361,77361,,,,10,17,17,10,10,,,3,68,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,emanuele-naspetti,Emanuele Naspetti,march,March,,TWO_SESSION,17,23,23,78092,78092,,,,17,23,23,11,11,,,3,68,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,26,26,78615,78615,,,,23,26,26,12,12,,,3,68,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,stefano-modena,Stefano Modena,jordan,Jordan,,TWO_SESSION,32,24,24,78318,78318,,,,32,24,24,13,13,,,3,68,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,18,18,77387,77387,,,,24,18,18,14,14,,,3,68,false,
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,jj-lehto,JJ Lehto,dallara,Dallara,,TWO_SESSION,21,19,19,77474,77474,,,,21,19,19,,DNF,,,,51,false,Physical
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,karl-wendlinger,Karl Wendlinger,march,March,,TWO_SESSION,16,22,22,78060,78060,,,,16,22,22,,DNF,,,,48,false,Gearbox
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,erik-comas,Érik Comas,ligier,Ligier,,TWO_SESSION,26,14,14,77264,77264,,,,26,14,14,,DNF,,,,47,false,Engine
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,ukyo-katayama,Ukyo Katayama,venturi,Venturi,,TWO_SESSION,30,25,25,78592,78592,,,,30,25,25,,DNF,,,,46,false,Spun off
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,2,2,73672,73672,,,,6,2,2,,DNF,,,,43,false,Collision
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,pierluigi-martini,Pierluigi Martini,dallara,Dallara,,TWO_SESSION,22,21,21,77661,77661,,,,22,21,21,,DNF,,,,43,false,Puncture
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,ivan-capelli,Ivan Capelli,ferrari,Ferrari,,TWO_SESSION,28,16,16,77287,77287,,,,28,16,16,,DNF,,,,34,false,Engine
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,olivier-grouillard,Olivier Grouillard,tyrrell,Tyrrell,,TWO_SESSION,3,15,15,77277,77277,,,,3,15,15,,DNF,,,,27,false,Gearbox
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,bertrand-gachot,Bertrand Gachot,venturi,Venturi,,TWO_SESSION,29,13,13,77250,77250,,,,29,13,13,,DNF,,,,25,false,Engine
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,mauricio-gugelmin,Maurício Gugelmin,jordan,Jordan,,TWO_SESSION,33,20,20,77631,77631,,,,33,20,20,,DNF,,,,19,false,Electrical
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,10,10,76884,76884,,,,27,10,10,,DNF,,,,12,false,Spun off
+530,1992,14,1992-09-27,Portuguese Grand Prix,Autódromo do Estoril,estoril,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,9,9,76628,76628,,,,12,9,9,,DNF,,,,2,false,Accident

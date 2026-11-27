@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,8,2,2,96471,96471,,,,8,2,2,1,1,5242535,0,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,4,4,98197,98197,,,,4,4,4,2,2,5249026,6491,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,7,3,3,97496,97496,,,,7,3,3,3,3,5270197,27662,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,9,8,8,98603,98603,,,,9,8,8,4,4,5316026,73491,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,2,5,5,98272,98272,,,,2,5,5,5,5,5316392,73857,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,1,6,6,98448,98448,,,,1,6,6,6,6,5318402,75867,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,14,12,12,99448,99448,,,,14,12,12,7,7,5338588,96053,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,5,10,10,99080,99080,,,,5,10,10,8,8,5343836,101301,,51,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,6,9,9,98959,98959,,,,6,9,9,9,9,,,1,50,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,15,11,11,99234,99234,,,,15,11,11,10,10,,,1,50,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,11,13,13,100037,100037,,,,11,13,13,11,11,,,1,50,false,
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,12,14,14,100111,100111,,,,12,14,14,12,12,,,,48,false,Engine
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,shinji-nakano,Shinji Nakano,minardi,Minardi,,ONE_SESSION,22,20,20,101315,101315,,,,22,20,20,,DNF,,,,40,false,Throttle
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,96293,96293,,,,3,1,1,,DNF,,,,31,false,Tyre
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,toranosuke-takagi,Toranosuke Takagi,tyrrell,Tyrrell,,ONE_SESSION,21,17,17,100619,100619,,,,21,17,17,,DNF,,,,28,false,Collision damage
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,esteban-tuero,Esteban Tuero,minardi,Minardi,,ONE_SESSION,23,21,21,102358,102358,,,,23,21,21,,DNF,,,,28,false,Collision
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,18,16,16,100502,100502,,,,18,16,16,,DNF,,,,25,false,Hydraulics
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,jos-verstappen,Jos Verstappen,stewart,Stewart,,ONE_SESSION,19,19,19,100943,100943,,,,19,19,19,,DNF,,,,21,false,Gearbox
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-salo,Mika Salo,arrows,Arrows,,ONE_SESSION,17,15,15,100387,100387,,,,17,15,15,,DNF,,,,14,false,Hydraulics
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,10,7,7,98461,98461,,,,10,7,7,,DNF,,,,13,false,Engine
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,16,18,18,100687,100687,,,,16,18,18,,DNF,,,,2,false,Spun off
+630,1998,16,1998-11-01,Japanese Grand Prix,Suzuka Circuit,suzuka,ricardo-rosset,Ricardo Rosset,tyrrell,Tyrrell,,ONE_SESSION,20,22,22,103259,103259,,,,20,,,,DNQ,,,,,false,

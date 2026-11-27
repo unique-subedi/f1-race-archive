@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,4,1,1,94400,94400,,,,4,1,1,1,1,8049600,0,,82,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,10,5,5,95200,95200,,,,10,5,5,2,2,8075400,25800,,82,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,1,3,3,94800,94800,,,,1,3,3,3,3,8087200,37600,,82,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,2,9,9,96000,96000,,,,2,9,9,4,4,,,1,81,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,lorenzo-bandini,Lorenzo Bandini,brm,BRM,,TWO_SESSION,3,8,8,96000,96000,,,,3,8,8,5,5,,,1,81,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,jim-hall,Jim Hall,lotus,Lotus,,TWO_SESSION,12,13,13,97000,97000,,,,12,13,13,6,6,,,2,80,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,chris-amon,Chris Amon,lola,Lola,,TWO_SESSION,19,14,14,97200,97200,,,,19,14,14,7,7,,,2,80,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,mike-hailwood,Mike Hailwood,lotus,Lotus,,TWO_SESSION,20,17,17,99800,99800,,,,20,17,17,8,8,,,4,78,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,7,7,7,96000,96000,,,,7,7,7,9,9,,,4,78,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,23,21,21,103400,103400,,,,23,21,21,10,10,,,6,76,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,21,22,22,104200,104200,,,,21,22,22,11,11,,,7,75,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,bob-anderson,Bob Anderson,lola,Lola,,TWO_SESSION,22,16,16,99000,99000,,,,22,16,16,12,12,,,7,75,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,john-campbell-jones,John Campbell-Jones,lola,Lola,,TWO_SESSION,24,23,23,108800,108800,,,,24,23,23,13,13,,,8,74,false,
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,25,15,15,98400,98400,,,,25,15,15,,DNF,,,,66,false,Gearbox
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,14,12,12,96800,96800,,,,14,12,12,,DNF,,,,65,false,Oil pressure
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,9,2,2,94600,94600,,,,9,2,2,,DNF,,,,59,false,Engine
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,ian-raby,Ian Raby,gilby,Gilby,,TWO_SESSION,26,19,19,102400,102400,,,,26,19,19,,DNF,,,,59,false,Gearbox
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,ian-burgess,Ian Burgess,scirocco,Scirocco,,TWO_SESSION,16,20,20,102600,102600,,,,16,20,20,,DNF,,,,36,false,Ignition
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,8,4,4,95000,95000,,,,8,4,4,,DNF,,,,27,false,Engine
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,innes-ireland,Innes Ireland,brp,BRP,,TWO_SESSION,11,11,11,96800,96800,,,,11,11,11,,DNF,,,,26,false,Ignition
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,5,10,10,96800,96800,,,,5,10,10,,DNF,,,,23,false,Fuel pump
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,tony-settember,Tony Settember,scirocco,Scirocco,,TWO_SESSION,15,18,18,100800,100800,,,,15,18,18,,DNF,,,,20,false,Ignition
+116,1963,5,1963-07-20,British Grand Prix,Silverstone Circuit,silverstone,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,6,6,6,95400,95400,,,,6,6,6,,DNF,,,,6,false,Engine

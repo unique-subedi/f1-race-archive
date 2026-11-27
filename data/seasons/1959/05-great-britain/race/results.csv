@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,12,1,1,118000,118000,,,,12,1,1,1,1,9011600,0,,75,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,stirling-moss,Stirling Moss,brm,BRM,,TWO_SESSION,6,7,7,119600,119600,,,,6,7,7,2,2,9033800,22200,,75,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,16,8,8,119600,119600,,,,16,8,8,3,3,9034000,22400,,75,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,8,3,3,119200,119200,,,,8,3,3,4,4,,,1,74,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,18,4,4,119200,119200,,,,18,4,4,5,5,,,1,74,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,roy-salvadori,Roy Salvadori,aston-martin,Aston Martin,,TWO_SESSION,2,2,2,118000,118000,,,,2,2,2,6,6,,,1,74,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,masten-gregory,Masten Gregory,cooper,Cooper,,TWO_SESSION,14,5,5,119400,119400,,,,14,5,5,7,7,,,2,73,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,alan-stacey,Alan Stacey,lotus,Lotus,,TWO_SESSION,30,12,12,122800,122800,,,,30,12,12,8,8,,,4,71,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,28,9,9,120000,120000,,,,28,9,9,9,9,,,5,70,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,chris-bristow,Chris Bristow,cooper,Cooper,,TWO_SESSION,48,16,16,124400,124400,,,,48,16,16,10,10,,,5,70,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,henry-taylor,Henry Taylor,cooper,Cooper,,TWO_SESSION,58,21,21,125600,125600,,,,58,21,21,11,11,,,6,69,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,peter-ashdown,Peter Ashdown,cooper,Cooper,,TWO_SESSION,52,23,23,126200,126200,,,,52,23,23,12,12,,,6,69,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,ivor-bueb,Ivor Bueb,cooper,Cooper,,TWO_SESSION,46,18,18,124800,124800,,,,46,18,18,13,13,,,6,69,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,carroll-shelby,Carroll Shelby,aston-martin,Aston Martin,,TWO_SESSION,4,6,6,119600,119600,,,,4,6,6,,DNF,,,,69,false,Ignition
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,fritz-dorey,Fritz d'Orey,maserati,Maserati,,TWO_SESSION,40,20,20,125600,125600,,,,40,20,20,,DNF,,,,57,false,Accident
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,ron-flockhart,Ron Flockhart,brm,BRM,,TWO_SESSION,42,11,11,120200,120200,,,,42,11,11,,DNF,,,,53,false,Spun off
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-fairman,Jack Fairman,cooper,Cooper,,TWO_SESSION,38,15,15,124200,124200,,,,38,15,15,,DNF,,,,39,false,Gearbox
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,jo-bonnier,Jo Bonnier,brm,BRM,,TWO_SESSION,10,10,10,120000,120000,,,,10,10,10,,DNF,,,,37,false,Brakes
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,ian-burgess,Ian Burgess,cooper,Cooper,,TWO_SESSION,22,13,13,123000,123000,,,,22,13,13,,DNF,,,,31,false,Transmission
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,hans-herrmann,Hans Herrmann,cooper,Cooper,,TWO_SESSION,24,19,19,125600,125600,,,,24,19,19,,DNF,,,,21,false,Gearbox
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,david-piper,David Piper,lotus,Lotus,,TWO_SESSION,64,22,22,126000,126000,,,,64,22,22,,DNF,,,,19,false,Overheating
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,brian-naylor,Brian Naylor,jbw,JBW,,TWO_SESSION,36,14,14,123000,123000,,,,36,14,14,,DNF,,,,18,false,Transmission
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,mike-taylor,Mike Taylor,cooper,Cooper,,TWO_SESSION,50,24,24,127000,127000,,,,50,24,24,,DNF,,,,17,false,Transmission
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,20,17,17,124600,124600,,,,20,17,17,,DNF,,,,13,false,Ignition
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,bill-moss,Bill Moss,cooper,Cooper,,TWO_SESSION,56,25,25,127200,127200,,,,56,,,,DNQ,,,,,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,mike-parkes,Mike Parkes,fry,Fry,,TWO_SESSION,60,26,26,127600,127600,,,,60,,,,DNQ,,,,,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,trevor-taylor,Trevor Taylor,cooper,Cooper,,TWO_SESSION,44,27,27,128200,128200,,,,44,,,,DNQ,,,,,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,keith-greene,Keith Greene,cooper,Cooper,,TWO_SESSION,54,28,28,129800,129800,,,,54,,,,DNQ,,,,,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,tim-parnell,Tim Parnell,cooper,Cooper,,TWO_SESSION,66,29,29,,,,,,66,,,,DNQ,,,,,false,
+80,1959,5,1959-07-18,British Grand Prix,Aintree Motor Racing Circuit,aintree,dennis-taylor,Dennis Taylor,lotus,Lotus,,TWO_SESSION,62,30,30,,,,,,62,,,,DNQ,,,,,false,

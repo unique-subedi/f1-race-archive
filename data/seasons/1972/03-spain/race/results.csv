@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,5,3,3,79260,79260,,,,5,3,3,1,1,7421230,0,,90,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,4,1,1,78430,78430,,,,4,1,1,2,2,7440150,18920,,90,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,6,8,8,79710,79710,,,,6,8,8,3,3,,,1,89,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,andrea-de-adamich,Andrea de Adamich,surtees,Surtees,,TWO_SESSION,26,13,13,80790,80790,,,,26,13,13,4,4,,,1,89,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,20,11,11,80110,80110,,,,20,11,11,5,5,,,1,89,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,carlos-pace,Carlos Pace,march,March,,TWO_SESSION,29,16,16,81000,81000,,,,29,16,16,6,6,,,1,89,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,22,14,14,80830,80830,,,,22,14,14,7,7,,,2,88,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,tim-schenken,Tim Schenken,surtees,Surtees,,TWO_SESSION,12,18,18,81060,81060,,,,12,18,18,8,8,,,2,88,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,david-walker,David Walker,lotus,Lotus,,TWO_SESSION,21,24,24,82740,82740,,,,21,24,24,9,9,,,,87,false,Out of fuel
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,18,23,23,82590,82590,,,,18,23,23,10,10,,,4,86,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,14,19,19,81240,81240,,,,14,19,19,11,11,,,4,86,false,
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,1,4,4,79330,79330,,,,1,4,4,,DNF,,,,69,false,Accident
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,9,6,6,79520,79520,,,,9,6,6,,DNF,,,,66,false,Gearbox
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,3,12,12,80500,80500,,,,3,12,12,,DNF,,,,65,false,Ignition
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,peter-gethin,Peter Gethin,brm,BRM,,TWO_SESSION,8,21,21,82430,82430,,,,8,21,21,,DNF,,,,65,false,Engine
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,11,2,2,79180,79180,,,,11,2,2,,DNF,,,,48,false,Gearbox
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,25,20,20,81430,81430,,,,25,20,20,,DNF,,,,38,false,Engine
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,reine-wisell,Reine Wisell,brm,BRM,,TWO_SESSION,10,10,10,79890,79890,,,,10,10,10,,DNF,,,,24,false,Accident
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,mario-andretti,Mario Andretti,ferrari,Ferrari,,TWO_SESSION,7,5,5,79390,79390,,,,7,5,5,,DNF,,,,23,false,Oil pressure
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,15,15,15,80970,80970,,,,15,15,15,,DNF,,,,20,false,Electrical
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,2,9,9,79860,79860,,,,2,9,9,,DNF,,,,16,false,Fuel leak
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,rolf-stommelen,Rolf Stommelen,eifelland,Eifelland,,TWO_SESSION,16,17,17,81040,81040,,,,16,17,17,,DNF,,,,15,false,Accident
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,19,7,7,79570,79570,,,,19,7,7,,DNF,,,,9,false,Gearbox
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,niki-lauda,Niki Lauda,march,March,,TWO_SESSION,24,25,25,84960,84960,,,,24,25,25,,DNF,,,,7,false,Differential
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,alex-soler-roig,Alex Soler-Roig,brm,BRM,,TWO_SESSION,28,22,22,82570,82570,,,,28,22,22,,DNF,,,,6,false,Accident
+211,1972,3,1972-05-01,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,23,26,26,85480,85480,,,,23,,,,DNQ,,,,,false,

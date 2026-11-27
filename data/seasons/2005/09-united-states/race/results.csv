@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,5,5,71369,71369,,,,1,5,5,1,1,5383181,0,,73,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,7,7,71431,71431,,,,2,7,7,2,2,5384703,1522,,73,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,tiago-monteiro,Tiago Monteiro,jordan,Jordan,,ONE_LAP,18,17,17,73462,73462,,,,18,17,17,3,3,,,1,72,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,narain-karthikeyan,Narain Karthikeyan,jordan,Jordan,,ONE_LAP,19,19,19,73776,73776,,,,19,19,19,4,4,,,1,72,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,christijan-albers,Christijan Albers,minardi,Minardi,,ONE_LAP,21,18,18,73632,73632,,,,21,18,18,5,5,,,2,71,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,patrick-friesacher,Patrick Friesacher,minardi,Minardi,,ONE_LAP,20,20,20,74494,74494,,,,20,20,20,6,6,,,2,71,false,
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,jarno-trulli,Jarno Trulli,toyota,Toyota,,ONE_LAP,16,1,1,70625,70625,,,,16,1,1,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,9,2,2,70694,70694,,,,9,2,2,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,3,3,3,71277,71277,,,,3,3,3,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,ONE_LAP,6,4,4,71290,71290,,,,6,4,4,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,5,6,6,71380,71380,,,,5,6,6,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,4,8,8,71497,71497,,,,4,8,8,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,mark-webber,Mark Webber,williams,Williams,,ONE_LAP,7,9,9,71527,71527,,,,7,9,9,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,10,10,71555,71555,,,,12,10,10,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,ONE_LAP,10,11,11,71681,71681,,,,10,11,11,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,jacques-villeneuve,Jacques Villeneuve,sauber,Sauber,,ONE_LAP,11,12,12,71691,71691,,,,11,12,12,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,ricardo-zonta,Ricardo Zonta,toyota,Toyota,,ONE_LAP,17,13,13,71754,71754,,,,17,13,13,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,christian-klien,Christian Klien,red-bull,Red Bull,,ONE_LAP,15,14,14,72132,72132,,,,15,14,14,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,nick-heidfeld,Nick Heidfeld,williams,Williams,,ONE_LAP,8,15,15,72430,72430,,,,8,15,15,,DNS,,,,,false,Withdrew
+740,2005,9,2005-06-19,United States Grand Prix,Indianapolis Motor Speedway,indianapolis,david-coulthard,David Coulthard,red-bull,Red Bull,,ONE_LAP,14,16,16,72682,72682,,,,14,16,16,,DNS,,,,,false,Withdrew

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,2,2,,97316,98208,97767,97316,1,2,2,1,1,5788651,0,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,1,1,,97242,98397,98220,97242,2,1,1,2,2,5796882,8231,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,4,4,,97534,99144,97987,97534,5,4,4,3,3,5802595,13944,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,6,6,,97884,98937,98253,97884,6,6,6,4,4,5808819,20168,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,9,5,5,,97625,98887,98227,97625,9,5,5,5,5,5825390,36739,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,12,8,8,,98266,98981,98428,98266,12,8,8,6,6,5833952,45301,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,10,7,7,,97934,98863,98275,97934,10,7,7,7,7,5843463,54812,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,98744,98744,99340,,17,16,16,8,8,5858240,69589,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,16,16,16,,98784,98784,99084,,16,21,21,9,9,5860438,71787,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,4,3,3,,97469,99180,98000,97469,4,3,3,10,10,5868343,79692,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,15,12,12,,98460,98630,98460,,15,12,12,11,11,5868713,80062,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,11,14,14,,98643,98942,98643,,11,14,14,12,12,5873099,84448,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,10,10,,98436,98808,98436,98513,7,10,10,13,13,5877892,89241,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,18,15,15,,98725,99024,98725,,18,15,15,14,14,5883575,94924,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,bruno-senna,Bruno Senna,williams,Williams,,KNOCKOUT,19,18,18,,99443,99443,,,19,17,17,15,15,5885553,96902,,55,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,vitaly-petrov,Vitaly Petrov,caterham,Caterham,,KNOCKOUT,21,19,19,,100207,100207,,,21,18,18,16,16,,,1,54,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,heikki-kovalainen,Heikki Kovalainen,caterham,Caterham,,KNOCKOUT,20,20,20,,100333,100333,,,20,19,19,17,17,,,1,54,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,timo-glock,Timo Glock,marussia,Marussia,,KNOCKOUT,24,22,22,,101371,101371,,,24,20,20,18,18,,,1,54,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,charles-pic,Charles Pic,marussia,Marussia,,KNOCKOUT,25,21,21,,101317,101317,,,25,24,24,19,19,,,2,53,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,23,,NC,,,,,,23,23,23,20,20,,,2,53,false,
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,pedro-de-la-rosa,Pedro de la Rosa,hrt,HRT,,KNOCKOUT,22,23,23,,102881,102881,,,22,22,22,,DNF,,,,16,false,Throttle
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,14,13,13,,98594,98719,98594,,14,13,13,,DNF,,,,16,false,Collision damage
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,9,9,,98361,98999,98417,98361,8,9,9,,DNF,,,,1,false,Collision damage
+874,2012,16,2012-10-14,Korean Grand Prix,Korea International Circuit,yeongam,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,3,11,11,,98441,98615,98441,,3,11,11,,DNF,,,,0,false,Collision

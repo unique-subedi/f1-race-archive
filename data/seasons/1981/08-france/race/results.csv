@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,3,3,66360,66360,,,,15,3,3,1,1,5748130,0,,80,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,2,2,66360,66360,,,,7,2,2,2,2,5750420,2290,,80,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,4,4,66910,66910,,,,5,4,4,3,3,5772350,24220,,80,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,1,1,65950,65950,,,,16,1,1,4,4,5790430,42300,,80,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,14,14,68090,68090,,,,28,14,14,5,5,,,1,79,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,8,8,67520,67520,,,,11,8,8,6,6,,,1,79,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,13,13,67720,67720,,,,12,13,13,7,7,,,1,79,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,mario-andretti,Mario Andretti,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,10,10,67560,67560,,,,22,10,10,8,8,,,1,79,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,15,15,68210,68210,,,,6,15,15,9,9,,,2,78,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,2,7,7,67420,67420,,,,2,7,7,10,10,,,2,78,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,andrea-de-cesaris,Andrea de Cesaris,mclaren,McLaren,,TWO_SESSION,8,5,5,67030,67030,,,,8,5,5,11,11,,,2,78,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,marc-surer,Marc Surer,theodore,Theodore,,TWO_SESSION,33,21,21,70210,70210,,,,33,21,21,12,12,,,2,78,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,eddie-cheever,Eddie Cheever,tyrrell,Tyrrell,,TWO_SESSION,3,19,19,69880,69880,,,,3,19,19,13,13,,,3,77,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,18,18,69370,69370,,,,29,18,18,14,14,,,3,77,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,12,12,67630,67630,,,,23,12,12,15,15,,,3,77,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,70640,70640,,,,4,23,23,16,16,,,3,77,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,1,9,9,67530,67530,,,,1,9,9,17,17,,,4,76,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,67090,67090,,,,26,6,6,,DNF,,,,57,false,Suspension
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,derek-daly,Derek Daly,march,March,,TWO_SESSION,17,20,20,69940,69940,,,,17,20,20,,DNF,,,,55,false,Engine
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,11,11,67600,67600,,,,27,11,11,,DNF,,,,41,false,Electrical
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,patrick-tambay,Patrick Tambay,ligier,Ligier,,TWO_SESSION,25,16,16,68470,68470,,,,25,16,16,,DNF,,,,30,false,Wheel bearing
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,20,17,17,69350,69350,,,,20,17,17,,DNF,,,,11,false,Suspension
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,eliseo-salazar,Eliseo Salazar,ensign,Ensign,,TWO_SESSION,14,22,22,70500,70500,,,,14,22,22,,DNF,,,,6,false,Suspension
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,21,24,24,70860,70860,,,,21,,,,DNS,,,,,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,siegfried-stohr,Siegfried Stohr,arrows,Arrows,,TWO_SESSION,30,25,25,71240,71240,,,,30,,,,DNQ,,,,,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,brian-henton,Brian Henton,toleman,Toleman,,TWO_SESSION,35,26,26,71280,71280,,,,35,,,,DNQ,,,,,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,slim-borgudd,Slim Borgudd,ats-wheels,ATS,,TWO_SESSION,9,27,27,72200,72200,,,,9,,,,DNQ,,,,,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,beppe-gabbiani,Beppe Gabbiani,osella,Osella,,TWO_SESSION,31,28,28,72240,72240,,,,31,,,,DNQ,,,,,false,
+350,1981,8,1981-07-05,French Grand Prix,Dijon-Prenois,dijon,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,36,29,29,73650,73650,,,,36,,,,DNQ,,,,,false,

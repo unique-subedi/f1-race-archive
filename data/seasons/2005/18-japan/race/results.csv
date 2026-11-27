@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,9,17,17,122309,122309,,,,9,17,17,1,1,5342212,0,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,ONE_LAP,6,3,3,106276,106276,,,,6,3,3,2,2,5343845,1633,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,5,16,16,114667,114667,,,,5,16,16,3,3,5359668,17456,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,williams,Williams,,ONE_LAP,7,7,7,107233,107233,,,,7,7,7,4,4,5364486,22274,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,3,2,2,106141,106141,,,,3,2,2,5,5,5371719,29507,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,red-bull,Red Bull,,ONE_LAP,14,6,6,106892,106892,,,,14,6,6,6,6,5373813,31601,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,14,14,112676,112676,,,,1,14,14,7,7,5376091,33879,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,ONE_LAP,17,1,1,106106,106106,,,,17,1,1,8,8,5391760,49548,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,christian-klien,Christian Klien,red-bull,Red Bull,,ONE_LAP,15,4,4,106464,106464,,,,15,4,4,9,9,5394137,51925,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,10,10,108278,108278,,,,12,10,10,10,10,5399721,57509,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,9,9,108248,108248,,,,2,9,9,11,11,5402845,60633,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,jacques-villeneuve,Jacques Villeneuve,sauber,Sauber,,ONE_LAP,11,8,8,107440,107440,,,,11,8,8,12,12,5425433,83221,,53,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,tiago-monteiro,Tiago Monteiro,jordan,Jordan,,ONE_LAP,18,20,20,,,,,,18,20,20,13,13,,,1,52,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,robert-doornbos,Robert Doornbos,minardi,Minardi,,ONE_LAP,20,15,15,112894,112894,,,,20,15,15,14,14,,,2,51,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,narain-karthikeyan,Narain Karthikeyan,jordan,Jordan,,ONE_LAP,19,11,11,108718,108718,,,,19,11,11,15,15,,,2,51,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,christijan-albers,Christijan Albers,minardi,Minardi,,ONE_LAP,21,13,13,110843,110843,,,,21,13,13,16,16,,,4,49,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,antonio-pizzonia,Antônio Pizzonia,williams,Williams,,ONE_LAP,8,12,12,108898,108898,,,,8,12,12,,NC,,,1,9,false,
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,toyota,Toyota,,ONE_LAP,16,19,19,,,,,,16,,PL,,DNF,,,,9,false,Collision damage
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,ONE_LAP,10,18,18,,,,,,10,18,18,,DNF,,,,0,false,Accident
+749,2005,18,2005-10-09,Japanese Grand Prix,Suzuka Circuit,suzuka,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,4,5,5,106841,106841,,,,4,5,5,,DSQ,,,,52,false,Caused collision with Trulli

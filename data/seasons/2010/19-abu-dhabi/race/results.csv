@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,1,1,,99394,100318,99874,99394,5,1,1,1,1,5976837,0,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,2,2,,99425,100335,100119,99425,2,2,2,2,2,5986999,10162,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,4,4,,99823,100877,100014,99823,1,4,4,3,3,5987884,11047,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,9,9,,100060,100231,100060,100589,4,9,9,4,4,6007584,30747,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,11,11,,100780,101336,100780,,11,11,11,5,5,6015863,39026,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,10,10,,100658,101018,100658,100901,12,10,10,6,6,6020357,43520,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,3,3,,99792,100170,100311,99792,8,3,3,7,7,6020634,43797,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,5,5,,99925,100690,100074,99925,6,5,5,8,8,6021080,44243,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,101707,101707,101738,,17,17,17,9,9,6027038,50201,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,6,6,,100202,100942,100323,100202,7,6,6,10,10,6027705,50868,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,KNOCKOUT,22,14,14,,101113,101409,101113,,22,14,14,11,11,6028388,51551,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,7,7,,100203,100904,100476,100203,9,7,7,12,12,6034523,57686,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,13,13,,100914,101473,100914,,14,13,13,13,13,6035162,58325,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,12,12,,100783,101045,100783,,23,12,12,14,14,6036395,59558,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,18,18,,101824,101824,,,16,18,18,15,15,6040015,63178,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,15,15,,101015,101015,101418,,10,15,15,16,16,6041600,64763,,55,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,20,20,,103712,103712,,,19,20,20,17,17,,,1,54,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,22,22,,104510,104510,,,25,22,22,18,18,,,2,53,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,23,23,,105085,105085,,,21,23,23,19,19,,,2,53,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,christian-klien,Christian Klien,hrt,HRT,,KNOCKOUT,20,24,24,,105296,105296,,,20,24,24,20,20,,,2,53,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,19,19,,103516,103516,,,18,19,19,21,21,,,4,51,false,
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,104095,104095,,,24,21,21,,DNF,,,,43,false,Gearbox
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,8,8,,100452,101222,100452,100516,3,8,8,,DNF,,,,0,false,Collision
+839,2010,19,2010-11-14,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,16,16,,101642,101681,101642,,15,16,16,,DNF,,,,0,false,Collision

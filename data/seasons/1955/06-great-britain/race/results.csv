@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,stirling-moss,Stirling Moss,mercedes,Mercedes,,TWO_SESSION,12,1,1,120400,120400,,,,12,1,1,1,1,11241200,0,,90,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,juan-manuel-fangio,Juan Manuel Fangio,mercedes,Mercedes,,TWO_SESSION,10,2,2,120600,120600,,,,10,2,2,2,2,11241400,200,,90,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,karl-kling,Karl Kling,mercedes,Mercedes,,TWO_SESSION,14,4,4,122000,122000,,,,14,4,4,3,3,11313000,71800,,90,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,piero-taruffi,Piero Taruffi,mercedes,Mercedes,,TWO_SESSION,50,5,5,123000,123000,,,,50,5,5,4,4,,,1,89,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,luigi-musso,Luigi Musso,maserati,Maserati,,TWO_SESSION,4,9,9,124200,124200,,,,4,9,9,5,5,,,1,89,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,16,12,12,125400,125400,,,,16,12,12,6,6,,,3,87,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,16,,,6,6,,,,,true,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,mike-sparken,Mike Sparken,gordini,Gordini,,TWO_SESSION,26,23,23,132800,132800,,,,26,23,23,7,7,,,9,81,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,lance-macklin,Lance Macklin,maserati,Maserati,,TWO_SESSION,46,16,16,128400,128400,,,,46,16,16,8,8,,,11,79,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,ken-wharton,Ken Wharton,vanwall,Vanwall,,TWO_SESSION,28,15,15,128400,128400,,,,28,15,15,9,9,,,18,72,false,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,harry-schell,Harry Schell,vanwall,Vanwall,,TWO_SESSION,,,,,,,,,28,,,9,9,,,,,true,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,18,13,13,125400,125400,,,,18,13,13,,DNF,,,,59,false,Overheating
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,roberto-mieres,Roberto Mieres,maserati,Maserati,,TWO_SESSION,6,6,6,123200,123200,,,,6,6,6,,DNF,,,,47,false,Engine
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,40,25,25,147400,147400,,,,40,25,25,,DNF,,,,30,false,Engine
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,kenneth-mcalpine,Kenneth McAlpine,connaught,Connaught,,TWO_SESSION,32,17,17,129600,129600,,,,32,17,17,,DNF,,,,30,false,Oil pressure
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,peter-collins,Peter Collins,maserati,Maserati,,TWO_SESSION,42,24,24,133400,133400,,,,42,24,24,,DNF,,,,28,false,Clutch
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,Gordini,,TWO_SESSION,24,18,18,130600,130600,,,,24,18,18,,DNF,,,,26,false,Oil pressure
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,roy-salvadori,Roy Salvadori,maserati,Maserati,,TWO_SESSION,44,20,20,131600,131600,,,,44,20,20,,DNF,,,,23,false,Gearbox
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,48,22,22,131800,131800,,,,48,22,22,,DNF,,,,22,false,Brakes
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,harry-schell,Harry Schell,vanwall,Vanwall,,TWO_SESSION,30,7,7,123800,123800,,,,30,7,7,,DNF,,,,20,false,Throttle
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-rolt,Tony Rolt,connaught,Connaught,,TWO_SESSION,36,14,14,126600,126600,,,,36,14,14,,DNF,,,,19,false,Transmission
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,peter-walker,Peter Walker,connaught,Connaught,,TWO_SESSION,,,,,,,,,36,,,,DNF,,,,,true,
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,leslie-marr,Leslie Marr,connaught,Connaught,,TWO_SESSION,38,19,19,131600,131600,,,,38,19,19,,DNF,,,,18,false,Brakes
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,20,10,10,125000,125000,,,,20,10,10,,DNF,,,,16,false,Transmission
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,andre-simon,André Simon,maserati,Maserati,,TWO_SESSION,8,8,8,124000,124000,,,,8,8,8,,DNF,,,,9,false,Gearbox
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,jean-behra,Jean Behra,maserati,Maserati,,TWO_SESSION,2,3,3,121400,121400,,,,2,3,3,,DNF,,,,9,false,Oil leak
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,robert-manzon,Robert Manzon,gordini,Gordini,,TWO_SESSION,22,11,11,125000,125000,,,,22,11,11,,DNF,,,,4,false,Transmission
+47,1955,6,1955-07-16,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-fairman,Jack Fairman,connaught,Connaught,,TWO_SESSION,34,21,21,131600,131600,,,,34,21,21,,DNS,,,,,false,Engine

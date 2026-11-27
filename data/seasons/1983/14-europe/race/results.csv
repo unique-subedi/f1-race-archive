@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,4,4,72724,72724,,,,5,4,4,1,1,5805865,0,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,8,8,73342,73342,,,,15,8,8,2,2,5812436,6571,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,3,3,72623,72623,,,,12,3,3,3,3,5836180,30315,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,14,14,74403,74403,,,,22,14,14,4,4,5840261,34396,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,11,11,73855,73855,,,,35,11,11,5,5,5850780,44915,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,12,12,73949,73949,,,,36,12,12,6,6,5858055,52190,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,2,2,72458,72458,,,,6,2,2,7,7,5878549,72684,,76,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,9,9,73679,73679,,,,9,9,9,8,8,,,1,75,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,5,5,73113,73113,,,,28,5,5,9,9,,,1,75,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,7,7,73253,73253,,,,16,7,7,10,10,,,1,75,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,30,18,18,75428,75428,,,,30,18,18,11,11,,,1,75,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,33,21,21,76769,76769,,,,33,21,21,12,12,,,1,75,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,jonathan-palmer,Jonathan Palmer,williams,Williams,,TWO_SESSION,42,25,25,77432,77432,,,,42,25,25,13,13,,,2,74,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,stefan-johansson,Stefan Johansson,spirit,Spirit,,TWO_SESSION,40,19,19,75912,75912,,,,40,19,19,14,14,,,2,74,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,23,23,77177,77177,,,,26,23,23,15,15,,,3,73,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,6,6,73157,73157,,,,27,6,6,,DNF,,,,67,false,Spun off
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,26,26,77456,77456,,,,3,26,26,,DNF,,,,64,false,Engine
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,24,24,77408,77408,,,,32,24,24,,NC,,,13,63,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,17,17,75346,75346,,,,29,17,17,,DNF,,,,50,false,Engine
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,16,16,74917,74917,,,,1,16,16,,DNF,,,,43,false,Engine
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,15,15,74727,74727,,,,23,15,15,,DNF,,,,39,false,Clutch
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,10,10,73783,73783,,,,7,10,10,,DNF,,,,36,false,Spun off
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,20,20,76640,76640,,,,4,20,20,,DNF,,,,27,false,Oil leak
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,13,13,73972,73972,,,,8,13,13,,DNF,,,,25,false,Engine
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,1,1,72092,72092,,,,11,1,1,,DNF,,,,12,false,Oil pump
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,22,22,76880,76880,,,,25,22,22,,DNF,,,,0,false,Clutch
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,kenny-acheson,Kenny Acheson,ram,RAM,,TWO_SESSION,17,27,27,77577,77577,,,,17,,,,DNQ,,,,,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,28,28,77816,77816,,,,31,,,,DNQ,,,,,false,
+387,1983,14,1983-09-25,European Grand Prix,Brands Hatch,brands-hatch,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,29,29,78261,78261,,,,2,,,,DNQ,,,,,false,

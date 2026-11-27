@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,5,5,102545,102545,,,,6,5,5,1,1,4928263,0,,44,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,3,3,102329,102329,,,,12,3,3,2,2,4943700,15437,,44,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,6,6,102696,102696,,,,5,6,6,3,3,4972843,44580,,44,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,8,8,103693,103693,,,,25,8,8,4,4,5003439,75176,,44,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,keke-rosberg,Keke Rosberg,mclaren,McLaren,,TWO_SESSION,2,1,1,102013,102013,,,,2,1,1,5,5,,,,43,false,Out of fuel
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,2,2,102166,102166,,,,1,2,2,6,6,,,,43,false,Out of fuel
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,brabham,Brabham,,TWO_SESSION,8,20,20,108206,108206,,,,8,20,20,7,7,,,1,43,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,patrick-tambay,Patrick Tambay,lola,Lola,,TWO_SESSION,16,13,13,104979,104979,,,,16,13,13,8,8,,,1,43,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,15,19,19,107518,107518,,,,15,19,19,9,9,,,2,42,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,gerhard-berger,Gerhard Berger,benetton,Benetton,,TWO_SESSION,20,4,4,102541,102541,,,,20,4,4,10,10,,,2,42,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,11,11,104346,104346,,,,28,11,11,11,11,,,,41,false,Broken wing
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,allen-berg,Allen Berg,osella,Osella,,TWO_SESSION,22,26,26,116959,116959,,,,22,26,26,12,12,,,4,40,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,christian-danner,Christian Danner,arrows,Arrows,,TWO_SESSION,17,17,17,106355,106355,,,,17,17,17,,DNF,,,,38,false,Turbo
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,huub-rothengatter,Huub Rothengatter,zakspeed,Zakspeed,,TWO_SESSION,29,24,24,110918,110918,,,,29,24,24,,NC,,,6,38,false,
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,14,16,16,105887,105887,,,,14,16,16,,DNF,,,,37,false,Engine
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,15,15,105432,105432,,,,3,15,15,,DNF,,,,34,false,Electrical
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,7,7,103348,103348,,,,7,7,7,,DNF,,,,22,false,Turbo
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,minardi,Minardi,,TWO_SESSION,23,23,23,110066,110066,,,,23,23,23,,DNF,,,,20,false,Gearbox
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,22,22,109369,109369,,,,24,22,22,,DNF,,,,19,false,Overheating
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,johnny-dumfries,Johnny Dumfries,lotus,Lotus,,TWO_SESSION,11,12,12,104768,104768,,,,11,12,12,,DNF,,,,17,false,Water radiator
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,21,21,109240,109240,,,,18,21,21,,DNF,,,,13,false,Turbo
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,philippe-alliot,Philippe Alliot,ligier,Ligier,,TWO_SESSION,26,14,14,105047,105047,,,,26,14,14,,DNF,,,,11,false,Engine
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,21,25,25,116468,116468,,,,21,25,25,,DNF,,,,10,false,Clutch
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,18,18,107371,107371,,,,4,18,18,,DNF,,,,7,false,Engine
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,10,10,104308,104308,,,,27,10,10,,DNF,,,,6,false,Transmission
+430,1986,10,1986-07-27,German Grand Prix,Hockenheimring,hockenheimring,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,9,9,104001,104001,,,,19,9,9,,DNF,,,,0,false,Collision

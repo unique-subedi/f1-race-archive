@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,4,4,4,89100,89100,,,,4,4,4,1,1,7545900,0,,80,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-love,John Love,cooper,Cooper,,TWO_SESSION,17,5,5,89500,89500,,,,17,5,5,2,2,7572300,26400,,80,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,11,6,6,89600,89600,,,,11,6,6,3,3,,,1,79,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,2,2,2,88900,88900,,,,2,2,2,4,4,,,2,78,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,14,10,10,90600,90600,,,,14,10,10,5,5,,,2,78,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,1,1,1,88300,88300,,,,1,1,1,6,6,,,4,76,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,dave-charlton,Dave Charlton,brabham,Brabham,,TWO_SESSION,19,8,8,90200,90200,,,,19,8,8,,NC,,,17,63,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,luki-botha,Luki Botha,brabham,Brabham,,TWO_SESSION,20,17,17,93100,93100,,,,20,17,17,,NC,,,20,60,false,
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,sam-tingle,Sam Tingle,lds,LDS,,TWO_SESSION,18,14,14,92400,92400,,,,18,14,14,,DNF,,,,56,false,Accident
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,piers-courage,Piers Courage,lotus,Lotus,,TWO_SESSION,16,18,18,93800,93800,,,,16,18,18,,DNF,,,,51,false,Fuel system
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,9,11,11,90700,90700,,,,9,11,11,,DNF,,,,44,false,Suspension
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,12,16,16,92800,92800,,,,12,16,16,,DNF,,,,41,false,Engine
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,3,7,7,90200,90200,,,,3,7,7,,DNF,,,,38,false,Engine
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,6,13,13,92100,92100,,,,6,13,13,,DNF,,,,31,false,Oil leak
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,15,12,12,91800,91800,,,,15,12,12,,DNF,,,,30,false,Engine
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,7,3,3,89000,89000,,,,7,3,3,,DNF,,,,22,false,Engine
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,8,15,15,92600,92600,,,,8,15,15,,DNF,,,,6,false,Accident
+151,1967,1,1967-01-02,South African Grand Prix,Kyalami Racing Circuit,kyalami,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,5,9,9,90300,90300,,,,5,9,9,,DNF,,,,2,false,Engine

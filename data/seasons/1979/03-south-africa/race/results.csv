@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,3,3,72070,72070,,,,12,3,3,1,1,6109960,0,,78,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,2,2,72040,72040,,,,11,2,2,2,2,6113380,3420,,78,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,9,9,72550,72550,,,,4,9,9,3,3,6132070,22110,,78,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,8,8,72360,72360,,,,1,8,8,4,4,6137840,27880,,78,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,11,11,72750,72750,,,,2,11,11,5,5,6176930,66970,,78,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,4,4,72120,72120,,,,5,4,4,6,6,,,1,77,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,12,12,73070,73070,,,,6,12,12,7,7,,,1,77,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,james-hunt,James Hunt,wolf,Wolf,,TWO_SESSION,20,13,13,74210,74210,,,,20,13,13,8,8,,,1,77,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,22,22,75680,75680,,,,28,22,22,9,9,,,2,76,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,17,17,74580,74580,,,,8,17,17,10,10,,,3,75,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,16,16,74540,74540,,,,29,16,16,11,11,,,3,75,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,20,20,75000,75000,,,,30,20,20,12,12,,,4,74,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,18,18,74610,74610,,,,14,18,18,13,13,,,4,74,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,31,23,23,76150,76150,,,,31,23,23,14,14,,,,71,false,Engine
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,10,10,72690,72690,,,,16,10,10,,DNF,,,,67,false,Tyre
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,19,19,74640,74640,,,,27,19,19,,DNF,,,,63,false,Suspension
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,14,14,74440,74440,,,,7,14,14,,DNF,,,,61,false,Ignition
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,24,24,76310,76310,,,,9,24,24,,DNF,,,,57,false,Accident
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,1,1,71800,71800,,,,15,1,1,,DNF,,,,47,false,Engine
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,72260,72260,,,,26,6,6,,DNF,,,,45,false,Accident
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,7,7,72330,72330,,,,3,7,7,,DNF,,,,25,false,Throttle
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,15,15,74440,74440,,,,18,15,15,,DNF,,,,16,false,Accident
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-depailler,Patrick Depailler,ligier,Ligier,,TWO_SESSION,25,5,5,72150,72150,,,,25,5,5,,DNF,,,,4,false,Accident
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,21,21,75350,75350,,,,17,21,21,,DNF,,,,2,false,Accident
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,25,25,76640,76640,,,,22,,,,DNQ,,,,,false,
+316,1979,3,1979-03-03,South African Grand Prix,Kyalami Racing Circuit,kyalami,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,26,26,78140,78140,,,,24,,,,DNQ,,,,,false,

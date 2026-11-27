@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,1,1,,90839,92608,91501,90839,1,1,1,1,1,5336242,0,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,11,11,,92293,92946,92293,,6,10,10,2,2,5356881,20639,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,14,4,4,,91700,92042,91886,91700,14,3,3,3,3,5360780,24538,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,3,3,3,,91290,93077,91772,91290,3,8,8,4,4,5361340,25098,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,4,9,9,,92121,93061,92121,92327,4,9,9,5,5,5382732,46490,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,9,8,8,,91826,92221,91826,92208,9,7,7,6,6,5386666,50424,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,12,10,10,,92272,92828,92272,,12,15,15,7,7,5387401,51159,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,18,14,14,,92512,92834,92512,,18,12,12,8,8,5388606,52364,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,2,2,,91090,92951,91950,91090,2,2,2,9,9,5390917,54675,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,16,16,16,,92954,93059,92954,,16,14,14,10,10,5403161,66919,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,13,13,,92469,93349,92469,,7,23,23,11,11,5404011,67769,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,11,12,12,,92327,92898,92327,,11,11,11,12,12,5419702,83460,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,93368,93370,93368,,17,19,19,13,13,5424887,88645,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,bruno-senna,Bruno Senna,williams,Williams,,KNOCKOUT,19,18,18,,93405,93405,,,19,16,16,14,14,5424951,88709,,53,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,heikki-kovalainen,Heikki Kovalainen,caterham,Caterham,,KNOCKOUT,20,19,19,,94657,94657,,,20,17,17,15,15,,,1,52,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,timo-glock,Timo Glock,marussia,Marussia,,KNOCKOUT,24,20,20,,95213,95213,,,24,18,18,16,16,,,1,52,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,vitaly-petrov,Vitaly Petrov,caterham,Caterham,,KNOCKOUT,21,23,23,,95432,95432,,,21,22,22,17,17,,,1,52,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-de-la-rosa,Pedro de la Rosa,hrt,HRT,,KNOCKOUT,22,21,21,,95385,95385,,,22,20,20,18,18,,,1,52,false,
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,10,5,5,,91898,92029,91988,91898,10,4,4,19,19,,,,51,false,Gearbox
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,charles-pic,Charles Pic,marussia,Marussia,,KNOCKOUT,25,22,22,,95429,95429,,,25,21,21,,DNF,,,,37,false,Engine
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,23,24,24,,96734,96734,,,23,24,24,,DNF,,,,32,false,Vibrations
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,15,6,6,,92022,92147,92169,92022,15,5,5,,DNF,,,,18,false,Spun off
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,7,7,,91833,92459,91833,92114,5,6,6,,DNF,,,,0,false,Collision
+873,2012,15,2012-10-07,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,15,15,,92625,93015,92625,,8,13,13,,DNF,,,,0,false,Collision

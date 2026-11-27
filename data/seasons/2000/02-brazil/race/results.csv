@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,3,3,74508,74508,,,,3,3,3,1,1,5495271,0,,71,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,5,5,75375,75375,,,,11,5,5,2,2,5535169,39898,,71,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,7,7,75455,75455,,,,5,7,7,3,3,5537539,42268,,71,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,12,12,75627,75627,,,,6,12,12,4,4,5568051,72780,,71,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,11,11,75561,75561,,,,9,11,11,5,5,,,1,70,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,9,9,75490,75490,,,,10,9,9,6,6,,,1,70,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,14,14,75704,75704,,,,19,14,14,7,7,,,1,70,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,16,16,76002,76002,,,,18,16,16,8,8,,,1,70,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,8,8,75484,75484,,,,23,8,8,9,9,,,2,69,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,21,21,77512,77512,,,,21,20,20,10,10,,,2,69,false,
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,17,17,76250,76250,,,,8,17,17,,DNF,,,,51,false,Gearbox
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,18,18,76380,76380,,,,20,18,18,,DNF,,,,31,false,Engine
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,74111,74111,,,,1,1,1,,DNF,,,,30,false,Oil pressure
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,4,4,74636,74636,,,,4,4,4,,DNF,,,,27,false,Hydraulics
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,6,6,75425,75425,,,,7,6,6,,DNF,,,,20,false,Spun off
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,10,10,75515,75515,,,,22,10,10,,DNF,,,,16,false,Gearbox
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,15,15,75715,75715,,,,14,15,15,,DNF,,,,11,false,Electrical
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,19,19,77112,77112,,,,15,19,19,,DNF,,,,9,false,Engine
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,13,13,75664,75664,,,,12,13,13,,DNF,,,,6,false,Engine
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,74285,74285,,,,2,2,2,,DSQ,5499573,,,71,false,Illegal front wing endplates
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,20,20,77178,77178,,,,16,,,,DNS,,,,,false,Safety concerns
+648,2000,2,2000-03-26,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,22,22,78703,78703,,,,17,,,,DNS,,,,,false,Safety concerns

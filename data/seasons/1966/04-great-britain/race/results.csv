@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,1,1,94500,94500,,,,5,1,1,1,1,7993400,0,,80,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,6,2,2,94800,94800,,,,6,2,2,2,2,8003000,9600,,80,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,3,4,4,96000,96000,,,,3,4,4,3,3,,,1,79,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,1,5,5,96100,96100,,,,1,5,5,4,4,,,1,79,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,11,7,7,96600,96600,,,,11,7,7,5,5,,,1,79,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,14,13,13,98500,98500,,,,14,13,13,6,6,,,2,78,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,chris-irwin,Chris Irwin,brabham,Brabham,,TWO_SESSION,7,12,12,98100,98100,,,,7,12,12,7,7,,,2,78,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,john-taylor,John Taylor,brabham,Brabham,,TWO_SESSION,22,16,16,100000,100000,,,,22,16,16,8,8,,,4,76,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,bob-bondurant,Bob Bondurant,brm,BRM,,TWO_SESSION,25,14,14,98900,98900,,,,25,14,14,9,9,,,4,76,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,guy-ligier,Guy Ligier,cooper,Cooper,,TWO_SESSION,19,17,17,101400,101400,,,,19,17,17,10,10,,,5,75,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,chris-lawrence,Chris Lawrence,cooper,Cooper,,TWO_SESSION,24,19,19,103800,103800,,,,24,19,19,11,11,,,7,73,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,20,11,11,98000,98000,,,,20,11,11,,NC,,,10,70,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,21,10,10,97500,97500,,,,21,10,10,,NC,,,10,70,false,
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,12,6,6,96400,96400,,,,12,6,6,,DNF,,,,67,false,Transmission
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,18,15,15,99300,99300,,,,18,15,15,,DNF,,,,42,false,Clutch
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,2,20,20,114300,114300,,,,2,20,20,,DNF,,,,32,false,Gearbox
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,4,8,8,96900,96900,,,,4,8,8,,DNF,,,,17,false,Engine
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,17,9,9,97300,97300,,,,17,9,9,,DNF,,,,15,false,Oil leak
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,16,3,3,95800,95800,,,,16,3,3,,DNF,,,,9,false,Engine
+145,1966,4,1966-07-16,British Grand Prix,Brands Hatch,brands-hatch,trevor-taylor,Trevor Taylor,shannon,Shannon,,TWO_SESSION,23,18,18,101600,101600,,,,23,18,18,,DNF,,,,0,false,Engine

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,1,1,1,,81356,81718,81356,81997,1,1,1,1,1,4717806,0,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,2,2,,81746,81956,81746,82034,2,2,2,2,2,4723868,6062,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,6,5,5,,82369,82673,82369,83183,6,5,5,3,3,4745131,27325,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,9,4,4,,82466,83107,82466,83174,9,4,4,4,4,4774368,56562,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,10,6,6,,82400,83088,82400,83446,10,6,6,5,5,4778364,60558,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,8,8,,82748,83333,82748,84382,16,8,8,6,6,4783616,65810,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,heikki-kovalainen,Heikki Kovalainen,renault,Renault,,KNOCKOUT,4,7,7,,83134,83505,83134,84102,4,7,7,7,7,4784557,66751,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,7,10,10,,83021,83639,83021,85165,7,10,10,8,8,4789974,72168,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,15,11,11,,83166,83575,83166,,15,11,11,9,9,4793685,75879,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,8,12,12,,83176,83474,83176,,8,12,12,10,10,4794764,76958,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,12,9,9,,83107,83724,83107,84555,12,9,9,11,11,4795542,77736,,53,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,3,15,15,,83325,83559,83325,,3,15,15,12,12,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,alexander-wurz,Alexander Wurz,williams,Williams,,KNOCKOUT,17,13,13,,83209,83739,83209,,17,13,13,13,13,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,anthony-davidson,Anthony Davidson,super-aguri,Super Aguri,,KNOCKOUT,23,14,14,,83274,83646,83274,,23,14,14,14,14,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,11,18,18,,83787,83787,,,11,18,18,15,15,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,17,17,,83749,83749,,,22,17,17,16,16,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,18,19,19,,83886,83886,,,18,19,19,17,17,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,toro-rosso,Toro Rosso,,KNOCKOUT,19,16,16,,83351,83578,83351,,19,16,16,18,18,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,adrian-sutil,Adrian Sutil,spyker,Spyker,,KNOCKOUT,20,21,21,,84699,84699,,,20,21,21,19,19,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,sakon-yamamoto,Sakon Yamamoto,spyker,Spyker,,KNOCKOUT,21,22,22,,85084,85084,,,21,22,22,20,20,,,1,52,false,
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,5,3,3,,81993,82309,81993,82549,5,3,3,,DNF,,,,10,false,Suspension
+781,2007,13,2007-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,20,20,,84019,84019,,,14,20,20,,DNF,,,,1,false,Accident

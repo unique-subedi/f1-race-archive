@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2026-10-09,3,1,1,,91156,93477,92701,91156
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2026-10-09,63,2,2,,91276,93573,92614,91276
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2026-10-09,16,3,3,,91399,93495,92246,91399
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2026-10-09,81,4,4,,91454,94277,93106,91454
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2026-10-09,1,5,5,,91587,94257,92572,91587
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2026-10-09,44,6,6,,91702,93748,92562,91702
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2026-10-09,12,7,7,,91849,94392,92998,91849
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,sprint_qualifying,2026-10-09,30,8,8,,92341,94855,93133,92341
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,isack-hadjar,Isack Hadjar,red-bull,Red Bull,sprint_qualifying,2026-10-09,6,9,9,,92947,94182,92947,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2026-10-09,10,10,10,,93155,94673,93155,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,franco-colapinto,Franco Colapinto,alpine,Alpine,sprint_qualifying,2026-10-09,43,11,11,,93249,95048,93249,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,nico-hulkenberg,Nico Hülkenberg,audi,Audi,sprint_qualifying,2026-10-09,27,12,12,,93420,94128,93420,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2026-10-09,87,13,13,,93423,94950,93423,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,sprint_qualifying,2026-10-09,5,14,14,,93466,94690,93466,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2026-10-09,14,15,15,,93734,94960,93734,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2026-10-09,31,16,16,,94368,95004,94368,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,sprint_qualifying,2026-10-09,41,17,17,,95136,95136,,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2026-10-09,18,18,18,,95662,95662,,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2026-10-09,23,19,19,,96130,96130,,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,sergio-perez,Sergio Pérez,cadillac,Cadillac,sprint_qualifying,2026-10-09,11,20,20,,96760,96760,,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,sprint_qualifying,2026-10-09,77,21,21,,96868,96868,,
+1166,2026,17,2026-10-11,Singapore Grand Prix,Marina Bay Street Circuit,marina-bay,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2026-10-09,55,22,22,,97376,97376,,

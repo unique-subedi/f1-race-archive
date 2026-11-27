@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-11-29,4,1,1,,81012,81356,81231,81012
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-11-29,63,2,2,,81075,82021,81488,81075
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-11-29,81,3,3,,81171,82218,81548,81171
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-11-29,55,4,4,,81281,81838,81809,81281
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-11-29,16,5,5,,81308,82156,81818,81308
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-11-29,1,6,6,,81315,82033,81784,81315
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-11-29,44,7,7,,81474,82151,81734,81474
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-11-29,10,8,8,,81978,82586,82352,81978
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-11-29,27,9,9,,82088,82569,82318,82088
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,liam-lawson,Liam Lawson,rb,RB,sprint_qualifying,2024-11-29,30,10,10,,82393,82705,82393,82577
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-11-29,14,11,11,,82433,82499,82433,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-11-29,23,12,12,,82526,82705,82526,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-11-29,77,13,13,,82506,82506,82538,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-11-29,18,14,14,,82522,82522,82599,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,2024-11-29,20,15,15,,82560,82560,82738,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-11-29,11,16,16,,82718,82718,,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-11-29,22,17,17,,82722,82722,,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-11-29,31,18,18,,82906,82906,,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-11-29,24,19,19,,82948,82948,,
+1124,2024,23,2024-12-01,Qatar Grand Prix,Lusail International Circuit,lusail,franco-colapinto,Franco Colapinto,williams,Williams,sprint_qualifying,2024-11-29,43,20,20,,83423,83423,,

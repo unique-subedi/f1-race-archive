@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,6,6,83347,83347,,,,10,6,6,1,1,4624609,0,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,1,1,82990,82990,,,,7,1,1,2,2,4626546,1937,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,2,2,83042,83042,,,,4,2,2,3,3,4628952,4343,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,3,3,83066,83066,,,,12,3,3,4,4,4630480,5871,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,4,4,83231,83231,,,,3,4,4,5,5,4631025,6416,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,9,9,83624,83624,,,,5,9,9,6,6,4636090,11481,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,8,7,7,83443,83443,,,,8,7,7,7,7,4637080,12471,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,10,10,83891,83891,,,,6,10,10,8,8,4642248,17639,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,5,5,83340,83340,,,,9,5,5,9,9,4673982,49373,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,14,16,16,84567,84567,,,,14,16,16,10,10,4687315,62706,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,15,15,84553,84553,,,,15,15,15,11,11,4687936,63327,,53,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,gianni-morbidelli,Gianni Morbidelli,sauber,Sauber,,ONE_SESSION,17,18,18,84735,84735,,,,17,18,18,12,12,,,1,52,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,11,11,84177,84177,,,,22,11,11,13,13,,,1,52,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,21,22,22,87677,87677,,,,21,22,22,14,14,,,3,50,false,
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,14,14,84482,84482,,,,1,14,14,,DNF,,,,46,false,Engine
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,8,8,83603,83603,,,,11,8,8,,DNF,,,,39,false,Collision
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,12,12,84242,84242,,,,16,12,12,,DNF,,,,38,false,Collision
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,19,19,85693,85693,,,,19,19,19,,DNF,,,,33,false,Engine
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,13,13,84394,84394,,,,23,13,13,,DNF,,,,31,false,Transmission
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,20,20,85845,85845,,,,18,20,20,,DNF,,,,12,false,Gearbox
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,21,21,86655,86655,,,,20,21,21,,DNF,,,,8,false,Loose wheel
+610,1997,13,1997-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,17,17,84639,84639,,,,2,17,17,,DNF,,,,4,false,Suspension

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,2,5,5,89867,89867,,,,2,5,5,1,1,5675093,0,,61,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,6,6,89874,89874,,,,27,6,6,2,2,5691572,16479,,61,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,david-coulthard,David Coulthard,williams,Williams,,TWO_SESSION,6,3,3,88947,88947,,,,6,3,3,3,3,5698981,23888,,61,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,13,13,91842,91842,,,,26,13,13,4,4,5768261,93168,,61,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,mark-blundell,Mark Blundell,mclaren,McLaren,,TWO_SESSION,7,10,10,90453,90453,,,,7,10,10,5,5,5783265,108172,,61,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,12,12,91602,91602,,,,30,12,12,6,6,,,1,60,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,15,15,92259,92259,,,,23,15,15,7,7,,,1,60,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,mika-salo,Mika Salo,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,108639,108639,,,,4,23,23,8,8,,,1,60,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,jean-christophe-boullion,Jean-Christophe Boullion,sauber,Sauber,,TWO_SESSION,29,16,16,93166,93166,,,,29,16,16,9,9,,,1,60,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,luca-badoer,Luca Badoer,minardi,Minardi,,TWO_SESSION,24,18,18,94556,94556,,,,24,18,18,10,10,,,1,60,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,9,9,90354,90354,,,,14,9,9,11,11,,,,59,false,Collision
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,bertrand-gachot,Bertrand Gachot,pacific,Pacific,,TWO_SESSION,16,21,21,96076,96076,,,,16,21,21,12,12,,,3,58,false,
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,roberto-moreno,Roberto Moreno,forti,Forti,,TWO_SESSION,22,22,22,96651,96651,,,,22,22,22,,DNF,,,,48,false,Engine
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,1,2,2,88397,88397,,,,1,2,2,,DNF,,,,45,false,Collision
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,5,1,1,88124,88124,,,,5,1,1,,DNF,,,,45,false,Collision
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,max-papis,Max Papis,footwork,Footwork,,TWO_SESSION,9,17,17,94154,94154,,,,9,17,17,,DNF,,,,28,false,Spun off
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,92087,92087,,,,3,14,14,,DNF,,,,22,false,Out of fuel
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,andrea-montermini,Andrea Montermini,pacific,Pacific,,TWO_SESSION,17,24,24,112398,112398,,,,17,24,24,,DNF,,,,21,false,Spun off
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,8,8,8,90140,90140,,,,8,8,8,,DNF,,,,20,false,Electrical
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,4,4,89657,89657,,,,28,4,4,,DNF,,,,20,false,Wheel
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,11,11,90946,90946,,,,25,11,11,,DNF,,,,16,false,Spun off
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,taki-inoue,Taki Inoue,footwork,Footwork,,TWO_SESSION,10,19,19,95323,95323,,,,10,19,19,,DNF,,,,16,false,Spun off
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,pedro-diniz,Pedro Diniz,forti,Forti,,TWO_SESSION,21,20,20,96023,96023,,,,21,20,20,,DNF,,,,13,false,Gearbox
+572,1995,8,1995-07-16,British Grand Prix,Silverstone Circuit,silverstone,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,7,7,90083,90083,,,,15,7,7,,DNF,,,,2,false,Electrical

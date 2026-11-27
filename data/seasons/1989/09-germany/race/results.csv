@@ -1,0 +1,40 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,102300,102300,,,,1,1,1,1,1,4903302,0,,45,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,2,2,103295,103295,,,,2,2,2,2,2,4921453,18151,,45,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,27,3,3,104020,104020,,,,27,3,3,3,3,4986556,83254,,45,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,5,5,104511,104511,,,,6,5,5,4,4,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,11,8,8,105475,105475,,,,11,8,8,5,5,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,9,17,17,107533,107533,,,,9,17,17,6,6,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,21,21,107879,107879,,,,22,21,21,7,7,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,12,12,107216,107216,,,,7,12,12,8,8,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,13,13,107380,107380,,,,23,13,13,9,9,,,1,44,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,10,10,106888,106888,,,,4,10,10,10,10,,,2,43,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,23,23,108266,108266,,,,25,23,23,11,11,,,3,42,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,10,25,25,108396,108396,,,,10,25,25,12,12,,,,40,false,Fuel system
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,16,16,107511,107511,,,,8,16,16,,DNF,,,,37,false,Engine
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,12,18,18,107663,107663,,,,12,18,18,,DNF,,,,36,false,Spun off
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,22,22,108078,108078,,,,16,22,22,,DNF,,,,32,false,Electrical
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,14,14,107387,107387,,,,15,14,14,,DNF,,,,28,false,Gearbox
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,emanuele-pirro,Emanuele Pirro,benetton,Benetton,,TWO_SESSION,20,9,9,105845,105845,,,,20,9,9,,DNF,,,,26,false,Spun off
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,15,15,107486,107486,,,,30,15,15,,DNF,,,,20,false,Oil leak
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,19,19,107676,107676,,,,3,19,19,,DNF,,,,16,false,Engine
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,4,4,104467,104467,,,,28,4,4,,DNF,,,,13,false,Puncture
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,stefan-johansson,Stefan Johansson,onyx,Onyx,,TWO_SESSION,36,24,24,108348,108348,,,,36,24,24,,DNF,,,,8,false,Overheating
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,7,7,105033,105033,,,,19,7,7,,DNF,,,,6,false,Electrical
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,6,6,104702,104702,,,,5,6,6,,DNF,,,,4,false,Collision
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,21,20,20,107679,107679,,,,21,20,20,,DNF,,,,2,false,Engine
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,29,26,26,108670,108670,,,,29,26,26,,DNF,,,,1,false,Electrical
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,olivier-grouillard,Olivier Grouillard,ligier,Ligier,,TWO_SESSION,26,11,11,106893,106893,,,,26,11,11,,DNF,,,,0,false,Gearbox
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,27,27,108686,108686,,,,24,,,,DNQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,bertrand-gachot,Bertrand Gachot,onyx,Onyx,,TWO_SESSION,37,28,28,109004,109004,,,,37,,,,DNQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,christian-danner,Christian Danner,rial,Rial,,TWO_SESSION,38,29,29,109767,109767,,,,38,,,,DNQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,volker-weidler,Volker Weidler,rial,Rial,,TWO_SESSION,39,30,30,109770,109770,,,,39,,,,DNQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,,,,,,,,,41,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,,,,,,,,,40,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,roberto-moreno,Roberto Moreno,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,pierre-henri-raphanel,Pierre-Henri Raphanel,coloni,Coloni,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,gregor-foitek,Gregor Foitek,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,aguri-suzuki,Aguri Suzuki,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+477,1989,9,1989-07-30,German Grand Prix,Hockenheimring,hockenheimring,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,70576,71124,70650,70576,33,2,2,1,1,5936820,0,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,4,4,,70611,71324,70806,70611,55,4,4,2,2,5945788,8968,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,5,5,,70620,71321,71031,70620,4,5,5,3,3,5956247,19427,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,9,9,,71019,71644,71019,71573,11,9,9,4,4,5957310,20490,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,8,8,,71309,72078,71309,71419,5,8,8,5,5,5989411,52591,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,6,6,,70900,71560,71179,70900,10,6,6,6,6,5990716,53896,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,7,7,,71095,71622,71116,71095,44,7,7,7,7,6005051,68231,,78,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,13,13,,71600,71979,71600,,18,13,13,8,8,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,11,11,,71486,71740,71486,,31,11,11,9,9,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,10,10,,71409,71658,71409,71779,99,10,10,10,10,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,14,14,,71642,71899,71642,,7,14,14,11,11,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,12,12,,71598,71747,71598,,3,12,12,12,12,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,17,17,,72205,72205,,,14,17,17,13,13,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,15,15,,71830,72016,71830,,63,15,15,14,14,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,18,18,,72366,72366,,,6,18,18,15,15,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,16,16,,72096,72096,,,22,16,16,16,16,,,1,77,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,nikita-mazepin,Nikita Mazepin,haas,Haas,,KNOCKOUT,9,19,19,,72958,72958,,,9,19,19,17,17,,,3,75,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,,,,,,,,,47,20,20,18,18,,,3,75,false,
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,70601,70938,70695,70601,77,3,3,,DNF,,,,29,false,Wheel nut
+1040,2021,5,2021-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,70346,71113,70597,70346,16,,,,DNS,,,,,false,Driveshaft hub

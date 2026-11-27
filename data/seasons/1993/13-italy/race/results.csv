@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,2,2,81491,81491,,,,0,2,2,1,1,4627509,0,,53,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,3,3,81986,81986,,,,27,3,3,2,2,4667521,40012,,53,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-andretti,Michael Andretti,mclaren,McLaren,,TWO_SESSION,7,9,9,83899,83899,,,,7,9,9,3,3,,,1,52,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,15,15,84473,84473,,,,29,15,15,4,4,,,1,52,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,10,10,83918,83918,,,,6,10,10,5,5,,,1,52,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,20,20,85257,85257,,,,20,20,20,6,6,,,2,51,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,24,22,22,85478,85478,,,,24,22,22,7,7,,,2,51,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,24,24,85699,85699,,,,23,24,24,8,8,,,2,51,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,16,16,84807,84807,,,,19,16,16,9,9,,,2,51,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,25,25,85957,85957,,,,22,25,25,10,10,,,2,51,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-lamy,Pedro Lamy,lotus,Lotus,,TWO_SESSION,11,26,26,86324,86324,,,,11,26,26,11,11,,,,49,false,Electrical
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,1,1,81179,81179,,,,2,1,1,12,12,,,,48,false,Engine
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,18,18,84916,84916,,,,4,18,18,13,13,,,,47,false,Oil pressure
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,84886,84886,,,,3,17,17,14,14,,,6,47,false,
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,21,21,85368,85368,,,,21,21,21,,DNF,,,,23,false,Suspension
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,5,5,82910,82910,,,,5,5,5,,DNF,,,,21,false,Engine
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,14,14,84344,84344,,,,26,14,14,,DNF,,,,20,false,Accident damage
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,6,6,83150,83150,,,,28,6,6,,DNF,,,,15,false,Suspension
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,7,7,83769,83769,,,,12,7,7,,DNF,,,,14,false,Spun off
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,12,12,84137,84137,,,,25,12,12,,DNF,,,,8,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,4,4,82633,82633,,,,8,4,4,,DNF,,,,8,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,8,8,83856,83856,,,,10,8,8,,DNF,,,,0,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,11,11,84048,84048,,,,9,11,11,,DNF,,,,0,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,13,13,84298,84298,,,,30,13,13,,DNF,,,,0,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,19,19,85144,85144,,,,14,19,19,,DNF,,,,0,false,Collision
+545,1993,13,1993-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,marco-apicella,Marco Apicella,jordan,Jordan,,TWO_SESSION,15,23,23,85672,85672,,,,15,23,23,,DNF,,,,0,false,Collision

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,94794,96828,95693,94794,44,1,1,1,1,5980382,0,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,3,3,,95125,96775,96345,95125,5,3,3,2,2,5982963,2581,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,6,6,,95589,97195,96144,95589,33,6,6,3,3,5993088,12706,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,5,5,,95401,97117,96964,95401,3,5,5,4,4,5995761,15379,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,94956,96789,96392,94956,77,2,2,5,5,6028339,47957,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,11,11,,96982,97757,96982,,55,11,11,6,6,6052930,72548,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,8,8,,96237,97124,96580,96237,16,8,8,7,7,6071171,90789,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,14,14,,97255,97255,97541,,11,14,14,8,8,6071657,91275,,55,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,7,7,,96192,97575,96732,96192,8,7,7,9,9,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,13,13,,97309,97934,97309,,20,13,13,10,10,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,15,15,,97743,97890,97743,,14,15,15,11,11,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,16,16,,97994,97994,,,28,16,16,12,12,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,20,20,,98682,98682,,,18,20,20,13,13,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,18,18,,98577,98577,,,2,18,18,14,14,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,19,19,,98635,98635,,,35,19,19,15,15,,,1,54,false,
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,17,17,,98166,98166,,,10,17,17,,DNF,,,,46,false,Engine
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,9,9,,96540,96936,96814,96540,31,9,9,,DNF,,,,44,false,Engine
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,12,12,,97132,97619,97132,,9,12,12,,DNF,,,,24,false,Power loss
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,4,4,,95365,97010,96735,95365,7,4,4,,DNF,,,,6,false,Power loss
+997,2018,21,2018-11-25,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,10,10,,96542,97569,96630,96542,27,10,10,,DNF,,,,0,false,Collision

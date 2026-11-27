@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,2,2,,89758,90858,90114,89758,6,2,2,1,1,5078200,0,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,4,4,,90556,91297,91118,90556,2,4,4,2,2,5079560,1360,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,5,5,,90625,91626,91085,90625,4,5,5,3,3,5099507,21307,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,14,14,,91435,91435,91699,,1,14,14,4,4,5100186,21986,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,8,8,,91126,91424,91126,91175,9,8,8,5,5,5109656,31456,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,12,12,,91421,91851,91421,,23,12,12,6,6,5110371,32171,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,1,1,,89615,90841,90480,89615,5,1,1,7,7,5114934,36734,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,11,11,,91109,91109,91399,,14,11,11,8,8,5119132,40932,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,10,10,,91022,92058,91022,91430,3,10,10,9,9,5119799,41599,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,13,13,,91635,92144,91635,,10,13,13,10,10,5120212,42012,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,15,15,,91708,92226,91708,,15,20,20,11,11,5120659,42459,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,17,17,,91901,91901,92012,,16,16,16,12,12,5125827,47627,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,16,16,,91638,91638,91796,,12,15,15,13,13,5137574,59374,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,3,3,,90426,90997,90700,90426,8,3,3,14,14,5140585,62385,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,7,7,,91010,91313,91010,91172,7,7,7,15,15,5145689,67489,,52,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,21,21,,94864,94864,,,18,21,21,16,16,,,1,51,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,19,19,,94405,94405,,,19,18,18,17,17,,,1,51,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,20,20,,94775,94775,,,24,19,19,18,18,,,2,50,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,karun-chandhok,Karun Chandhok,hrt,HRT,,KNOCKOUT,20,23,23,,96576,96576,,,20,23,23,19,19,,,2,50,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,sakon-yamamoto,Sakon Yamamoto,hrt,HRT,,KNOCKOUT,21,24,24,,96968,96968,,,21,24,24,20,20,,,2,50,false,
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,18,18,,92430,92430,,,17,17,17,,DNF,,,,44,false,Brakes
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,pedro-de-la-rosa,Pedro de la Rosa,sauber,Sauber,,KNOCKOUT,22,9,9,,91274,91533,91327,91274,22,9,9,,DNF,,,,29,false,Rear wing
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,6,6,,91040,91680,91344,91040,11,6,6,,DNF,,,,19,false,Driveshaft
+830,2010,10,2010-07-11,British Grand Prix,Silverstone Circuit,silverstone,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,22,22,,95212,95212,,,25,22,22,,DNF,,,,9,false,Hydraulics

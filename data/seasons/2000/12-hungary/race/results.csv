@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,3,3,77922,77922,,,,1,3,3,1,1,6333869,0,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,77514,77514,,,,3,1,1,2,2,6341785,7916,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,77886,77886,,,,2,2,2,3,3,6342323,8454,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,5,5,78330,78330,,,,4,5,5,4,4,6378026,44157,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,4,4,78321,78321,,,,9,4,4,5,5,6384306,50437,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,6,6,78523,78523,,,,5,6,6,6,6,6401968,68099,,77,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,12,12,79266,79266,,,,6,12,12,7,7,,,1,76,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,10,10,79008,79008,,,,7,10,10,8,8,,,1,76,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,8,8,78699,78699,,,,10,8,8,9,9,,,1,76,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,9,9,78748,78748,,,,17,9,9,10,10,,,1,76,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,11,11,79259,79259,,,,12,11,11,11,11,,,1,76,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,16,16,79937,79937,,,,22,16,16,12,12,,,2,75,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,20,20,80609,80609,,,,19,20,20,13,13,,,2,75,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,18,18,80272,80272,,,,23,18,18,14,14,,,2,75,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,21,21,80654,80654,,,,20,21,21,15,15,,,3,74,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,15,15,79897,79897,,,,18,15,15,16,16,,,4,73,false,
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,80905,80905,,,,21,22,22,,DNF,,,,68,false,Engine
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,17,17,79956,79956,,,,8,17,17,,DNF,,,,67,false,Gearbox
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,13,13,79451,79451,,,,16,13,13,,DNF,,,,62,false,Transmission
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,7,7,78607,78607,,,,11,7,7,,DNF,,,,31,false,Brakes
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,19,19,80481,80481,,,,15,19,19,,DNF,,,,22,false,Electrical
+658,2000,12,2000-08-13,Hungarian Grand Prix,Hungaroring,hungaroring,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,14,14,79626,79626,,,,14,14,14,,DNF,,,,11,false,Suspension

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,2,2,,80306,80922,81265,80306,1,7,7,1,1,4827511,0,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,80161,81280,81208,80161,16,1,1,2,2,4829957,2446,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,81542,81785,81747,81542,63,2,2,3,3,4830916,3405,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,3,3,,80429,81348,80878,80429,55,18,18,4,4,4832572,5061,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,5,5,,81524,82048,81708,81524,44,19,19,5,5,4832891,5380,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,4,4,,81206,81495,81358,81206,11,13,13,6,6,4833602,6091,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,7,7,,81584,82130,81831,81584,4,3,3,7,7,4833718,6207,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,9,9,,82010,82010,82062,82648,10,5,5,8,8,4833907,6396,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nyck-de-vries,Nyck de Vries,williams,Williams,,KNOCKOUT,45,13,13,,82471,82567,82471,,45,8,8,9,9,4834633,7122,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,14,14,,82003,82003,82577,,24,9,9,10,10,4835421,7910,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,11,11,,82130,82166,82130,,31,14,14,11,11,4835834,8323,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,20,20,,83005,83005,,,47,17,17,12,12,4836060,8549,,53,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,12,12,,82235,82254,82235,,77,15,15,13,13,,,1,52,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,15,15,,82020,82020,,,22,20,20,14,14,,,1,52,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,16,16,,82587,82587,,,6,10,10,15,15,,,1,52,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,19,19,,82908,82908,,,20,16,16,16,16,,,1,52,false,
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,8,8,,81855,82139,81855,81925,3,4,4,,DNF,,,,45,false,Oil leak
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,18,18,,82748,82748,,,18,12,12,,DNF,,,,39,false,Engine
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,10,10,,81861,82089,81861,,14,6,6,,DNF,,,,31,false,Water pressure
+1073,2022,16,2022-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,17,17,,82636,82636,,,5,11,11,,DNF,,,,10,false,Engine

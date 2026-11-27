@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,1,1,,82275,84002,82914,82275,1,1,1,1,1,4846172,0,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,4,3,3,,82777,84013,83031,82777,4,3,3,2,2,4855762,9590,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,4,4,,82841,84134,83342,82841,5,4,4,3,3,4863081,16909,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,3,2,2,,82725,83976,83172,82725,3,2,2,4,4,4863589,17417,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,8,8,,83671,85108,83671,83777,7,8,8,5,5,4878849,32677,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,6,6,,83188,84523,83681,83188,6,6,6,6,6,4889165,42993,,53,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,19,18,18,,85334,85334,,,19,18,18,7,7,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,15,11,11,,84163,84574,84163,,15,11,11,8,8,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruno-senna,Bruno Senna,renault,Renault,,KNOCKOUT,9,10,10,,84157,84914,84157,,9,10,10,9,9,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,18,16,16,,84932,85164,84932,,18,16,16,10,10,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,12,14,14,,84726,84798,84726,,12,14,14,11,11,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,11,13,13,,84648,84975,84648,,11,13,13,12,12,,,1,52,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,20,20,20,,87184,87184,,,20,20,20,13,13,,,2,51,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,21,19,19,,86647,86647,,,21,19,19,14,14,,,2,51,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,87591,87591,,,24,21,21,15,15,,,2,51,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,daniel-ricciardo,Daniel Ricciardo,hrt,HRT,,KNOCKOUT,22,23,23,,88054,88054,,,22,23,23,,NC,,,14,39,false,
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,17,15,15,,84845,85113,84845,,17,15,15,,DNF,,,,32,false,Gearbox
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,16,17,17,,84879,84879,85065,,16,17,17,,DNF,,,,21,false,Gearbox
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,12,12,,84209,84595,84209,,14,12,12,,DNF,,,,9,false,Hydraulics
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,5,5,,82972,84148,83387,82972,2,5,5,,DNF,,,,4,false,Collision damage
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jerome-dambrosio,Jérôme d'Ambrosio,virgin,Virgin,,KNOCKOUT,25,22,22,,87609,87609,,,25,22,22,,DNF,,,,1,false,Gearbox
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,10,7,7,,83530,84486,83741,83530,10,7,7,,DNF,,,,0,false,Collision
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,9,9,,83335,84550,83335,84477,8,9,9,,DNF,,,,0,false,Collision
+852,2011,13,2011-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitantonio-liuzzi,Vitantonio Liuzzi,hrt,HRT,,KNOCKOUT,23,24,24,,88231,88231,,,23,24,24,,DNF,,,,0,false,Collision

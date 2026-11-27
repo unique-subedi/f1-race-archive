@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,73864,73864,,,,5,1,1,1,1,5888459,0,,69,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,2,2,74332,74332,,,,6,2,2,2,2,5934906,46447,,69,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,martin-brundle,Martin Brundle,benetton,Benetton,,TWO_SESSION,20,7,7,76151,76151,,,,20,7,7,3,3,5961038,72579,,69,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-hakkinen,Mika Häkkinen,lotus,Lotus,,TWO_SESSION,11,11,11,76999,76999,,,,11,11,11,4,4,,,1,68,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,erik-comas,Érik Comas,ligier,Ligier,,TWO_SESSION,26,10,10,76938,76938,,,,26,10,10,5,5,,,1,68,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,12,12,77257,77257,,,,12,12,12,6,6,,,1,68,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michele-alboreto,Michele Alboreto,footwork,Footwork,,TWO_SESSION,9,14,14,77508,77508,,,,9,14,14,7,7,,,1,68,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,16,16,77667,77667,,,,24,16,16,8,8,,,1,68,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jj-lehto,JJ Lehto,dallara,Dallara,,TWO_SESSION,21,17,17,77677,77677,,,,21,17,17,9,9,,,2,67,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pierluigi-martini,Pierluigi Martini,dallara,Dallara,,TWO_SESSION,22,25,25,78586,78586,,,,22,25,25,10,10,,,2,67,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,olivier-grouillard,Olivier Grouillard,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,77989,77989,,,,3,22,22,11,11,,,3,66,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,6,6,76118,76118,,,,27,6,6,,DNF,,,,61,false,Engine
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,77868,77868,,,,4,19,19,,DNF,,,,51,false,Spun off
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ukyo-katayama,Ukyo Katayama,venturi,Venturi,,TWO_SESSION,30,18,18,77709,77709,,,,30,18,18,,DNF,,,,49,false,Engine
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,thierry-boutsen,Thierry Boutsen,ligier,Ligier,,TWO_SESSION,25,9,9,76806,76806,,,,25,9,9,,DNF,,,,46,false,Spun off
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ivan-capelli,Ivan Capelli,ferrari,Ferrari,,TWO_SESSION,28,8,8,76443,76443,,,,28,8,8,,DNF,,,,38,false,Engine
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,karl-wendlinger,Karl Wendlinger,march,March,,TWO_SESSION,16,21,21,77937,77937,,,,16,21,21,,DNF,,,,33,false,Gearbox
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,stefano-modena,Stefano Modena,jordan,Jordan,,TWO_SESSION,32,20,20,77901,77901,,,,32,20,20,,DNF,,,,25,false,Engine
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,15,15,77548,77548,,,,10,15,15,,DNF,,,,20,false,Spun off
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,19,5,5,75569,75569,,,,19,5,5,,DNF,,,,17,false,Collision
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,2,4,4,75316,75316,,,,2,4,4,,DNF,,,,10,false,Engine
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gabriele-tarquini,Gabriele Tarquini,fondmetal,Fondmetal,,TWO_SESSION,15,23,23,77993,77993,,,,15,23,23,,DNF,,,,6,false,Throttle
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,3,3,75199,75199,,,,1,3,3,,DNF,,,,0,false,Collision
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,bertrand-gachot,Bertrand Gachot,venturi,Venturi,,TWO_SESSION,29,13,13,77442,77442,,,,29,13,13,,DNF,,,,0,false,Collision
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mauricio-gugelmin,Maurício Gugelmin,jordan,Jordan,,TWO_SESSION,33,24,24,78337,78337,,,,33,24,24,,DNF,,,,0,false,Collision
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,andrea-chiesa,Andrea Chiesa,fondmetal,Fondmetal,,TWO_SESSION,14,26,26,78701,78701,,,,14,26,26,,DNF,,,,0,false,Collision
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,paul-belmondo,Paul Belmondo,march,March,,TWO_SESSION,17,27,27,79354,79354,,,,17,,,,DNQ,,,,,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,28,28,80062,80062,,,,23,,,,DNQ,,,,,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eric-van-de-poele,Eric van de Poele,brabham,Brabham,,TWO_SESSION,7,29,29,80139,80139,,,,7,,,,DNQ,,,,,false,
+524,1992,8,1992-07-05,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,damon-hill,Damon Hill,brabham,Brabham,,TWO_SESSION,8,30,30,81412,81412,,,,8,,,,DNQ,,,,,false,

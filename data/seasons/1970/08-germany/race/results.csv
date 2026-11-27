@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,2,2,2,119700,119700,,,,2,2,2,1,1,6120300,0,,50,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,10,1,1,119500,119500,,,,10,1,1,2,2,6121000,700,,50,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,4,16,16,122100,122100,,,,4,16,16,3,3,6202100,81800,,50,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,17,13,13,122000,122000,,,,17,13,13,4,4,6235400,115100,,50,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,21,11,11,121600,121600,,,,21,11,11,5,5,,,1,49,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,14,5,5,120500,120500,,,,14,5,5,6,6,,,1,49,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,francois-cevert,François Cevert,march,March,,TWO_SESSION,23,14,14,122100,122100,,,,23,14,14,7,7,,,1,49,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,12,4,4,120000,120000,,,,12,4,4,8,8,,,,47,false,Ignition
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,7,15,15,122100,122100,,,,7,15,15,9,9,,,,46,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,9,20,20,123000,123000,,,,9,20,20,,DNF,,,,37,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,chris-amon,Chris Amon,march,March,,TWO_SESSION,5,6,6,120900,120900,,,,5,6,6,,DNF,,,,34,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,15,3,3,119800,119800,,,,15,3,3,,DNF,,,,30,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,16,10,10,121600,121600,,,,16,10,10,,DNF,,,,24,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jackie-stewart,Jackie Stewart,march,March,,TWO_SESSION,1,7,7,121000,121000,,,,1,7,7,,DNF,,,,20,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,mario-andretti,Mario Andretti,march,March,,TWO_SESSION,11,9,9,121500,121500,,,,11,9,9,,DNF,,,,15,false,Gearbox
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,22,19,19,122400,122400,,,,22,19,19,,DNF,,,,11,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,6,8,8,121100,121100,,,,6,8,8,,DNF,,,,7,false,Ignition
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,18,18,18,122300,122300,,,,18,18,18,,DNF,,,,5,false,Engine
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,3,12,12,122000,122000,,,,3,12,12,,DNF,,,,4,false,Oil leak
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,8,21,21,125200,125200,,,,8,21,21,,DNF,,,,4,false,Suspension
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,24,17,17,122200,122200,,,,24,17,17,,DNF,,,,3,false,Throttle
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,brian-redman,Brian Redman,de-tomaso,De Tomaso,,TWO_SESSION,25,22,22,122700,122700,,,,25,,,,DNQ,,,,,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-adamich,Andrea de Adamich,mclaren,McLaren,,TWO_SESSION,20,23,23,123000,123000,,,,20,,,,DNQ,,,,,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,silvio-moser,Silvio Moser,bellasi,Bellasi,,TWO_SESSION,27,24,24,126200,126200,,,,27,,,,DNQ,,,,,false,
+192,1970,8,1970-08-02,German Grand Prix,Hockenheimring,hockenheimring,hubert-hahne,Hubert Hahne,march,March,,TWO_SESSION,26,25,25,127100,127100,,,,26,,,,DNQ,,,,,false,

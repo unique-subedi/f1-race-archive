@@ -1,0 +1,4 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,pre_qualifying,,9,1,1,93190,93190,,,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-mass,Jochen Mass,arrows,Arrows,pre_qualifying,,30,2,2,94300,94300,,,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gianfranco-brancatelli,Gianfranco Brancatelli,merzario,Merzario,pre_qualifying,,24,3,3,98150,98150,,,

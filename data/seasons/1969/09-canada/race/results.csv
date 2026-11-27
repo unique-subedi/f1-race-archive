@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,11,1,1,77400,77400,,,,11,1,1,1,1,7165700,0,,90,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,12,6,6,78000,78000,,,,12,6,6,2,2,7211900,46200,,90,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,2,3,3,77900,77900,,,,2,3,3,3,3,7217700,52000,,90,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,18,2,2,77900,77900,,,,18,2,2,4,4,,,1,89,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,4,9,9,78500,78500,,,,4,9,9,5,5,,,3,87,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,19,15,15,81400,81400,,,,19,15,15,6,6,,,6,84,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,pete-lovely,Pete Lovely,lotus,Lotus,,TWO_SESSION,25,16,16,82900,82900,,,,25,16,16,7,7,,,9,81,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,bill-brack,Bill Brack,brm,BRM,,TWO_SESSION,16,18,18,88700,88700,,,,16,18,18,,NC,,,10,80,false,
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,7,7,78300,78300,,,,1,7,7,,DNF,,,,42,false,Engine
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,9,8,8,78500,78500,,,,9,8,8,,DNF,,,,40,false,Halfshaft
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,3,11,11,80000,80000,,,,3,11,11,,DNF,,,,40,false,Gearbox
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,pedro-rodriguez,Pedro Rodríguez,ferrari,Ferrari,,TWO_SESSION,6,13,13,80500,80500,,,,6,13,13,,DNF,,,,37,false,Oil pressure
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,17,4,4,77900,77900,,,,17,4,4,,DNF,,,,32,false,Collision
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,14,14,14,80600,80600,,,,14,14,14,,DNF,,,,15,false,Engine
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,21,10,10,79500,79500,,,,21,10,10,,DNF,,,,13,false,Fuel leak
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-cordts,John Cordts,brabham,Brabham,,TWO_SESSION,26,19,19,89700,89700,,,,26,19,19,,DNF,,,,10,false,Oil leak
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,5,5,5,78000,78000,,,,5,5,5,,DNF,,,,9,false,Distributor
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,15,12,12,80200,80200,,,,15,12,12,,DNF,,,,2,false,Engine
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,20,20,20,101400,101400,,,,20,20,20,,DNF,,,,0,false,Accident
+182,1969,9,1969-09-20,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,al-pease,Al Pease,eagle,Eagle,,TWO_SESSION,69,17,17,88500,88500,,,,69,17,17,,DSQ,,,,22,false,Driving too slowly

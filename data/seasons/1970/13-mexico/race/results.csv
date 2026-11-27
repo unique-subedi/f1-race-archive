@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,3,3,3,102410,102410,,,,3,3,3,1,1,6808360,0,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,4,1,1,101860,101860,,,,4,1,1,2,2,6853820,45460,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,8,14,14,104950,104950,,,,8,14,14,3,3,6854330,45970,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,chris-amon,Chris Amon,march,March,,TWO_SESSION,12,5,5,103710,103710,,,,12,5,5,4,4,6855410,47050,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,6,6,6,103820,103820,,,,6,6,6,5,5,6858470,50110,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,19,7,7,104010,104010,,,,19,7,7,6,6,6893120,84760,,65,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,20,13,13,104700,104700,,,,20,13,13,7,7,,,1,64,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,17,15,15,105030,105030,,,,17,15,15,8,8,,,1,64,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,7,11,11,104550,104550,,,,7,11,11,9,9,,,4,61,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,reine-wisell,Reine Wisell,lotus,Lotus,,TWO_SESSION,23,12,12,104590,104590,,,,23,12,12,,NC,,,9,56,false,
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,15,4,4,103570,103570,,,,15,4,4,,DNF,,,,52,false,Engine
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,1,2,2,101880,101880,,,,1,2,2,,DNF,,,,33,false,Suspension
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,9,10,10,104460,104460,,,,9,10,10,,DNF,,,,27,false,Engine
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,16,17,17,106300,106300,,,,16,17,17,,DNF,,,,15,false,Fuel system
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,francois-cevert,François Cevert,march,March,,TWO_SESSION,2,9,9,104210,104210,,,,2,9,9,,DNF,,,,8,false,Engine
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,14,8,8,104130,104130,,,,14,8,8,,DNF,,,,4,false,Overheating
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,11,16,16,106150,106150,,,,11,16,16,,DNF,,,,3,false,Engine
+197,1970,13,1970-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,24,18,18,108130,108130,,,,24,18,18,,DNF,,,,1,false,Engine

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,104050,105992,105129,104050,44,4,4,1,1,5441001,0,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,20,20,,,,,,33,20,20,2,2,5494272,53271,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,2,2,,102510,107924,106521,102510,55,2,2,3,3,5503476,62475,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,5,5,,104156,108345,106361,104156,3,5,5,4,4,5506608,65607,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,7,7,,104710,106396,105306,104710,77,16,16,5,5,5508534,67533,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,6,6,,104204,107877,105514,104204,14,6,6,6,6,5522322,81321,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,1,1,,101993,107238,105827,101993,4,1,1,7,7,5528225,87224,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,16,16,,109586,109586,,,7,13,13,8,8,5529956,88955,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,9,9,,105337,106455,105834,105337,11,8,8,9,9,5531077,90076,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,3,3,,102983,108303,106435,102983,63,3,3,10,10,5541552,100551,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,8,8,,104956,108322,106360,104956,18,7,7,11,11,5557199,116198,,53,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,11,11,,106573,107205,106573,,5,10,10,12,12,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,12,12,,106641,107828,106641,,10,11,11,13,13,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,10,10,,105865,108099,106070,105865,31,9,9,14,14,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,15,15,,108470,108470,,,16,19,19,15,15,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,18,18,,111023,111023,,,99,17,17,16,16,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,13,13,,106751,108854,106751,,22,12,12,17,17,,,1,52,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,nikita-mazepin,Nikita Mazepin,haas,Haas,,KNOCKOUT,9,19,19,,113764,113764,,,9,15,15,18,18,,,2,51,false,
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,14,14,,108252,108252,,,6,18,18,19,19,,,,47,false,Accident damage
+1050,2021,15,2021-09-26,Russian Grand Prix,Sirius Autodrom,sirius,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,17,17,,109830,109830,,,47,14,14,,DNF,,,,32,false,Oil leak

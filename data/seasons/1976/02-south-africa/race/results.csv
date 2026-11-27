@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,2,2,76200,76200,,,,1,2,2,1,1,6138400,0,,78,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,1,1,76100,76100,,,,11,1,1,2,2,6139700,1300,,78,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,4,4,76450,76450,,,,12,4,4,3,3,6184300,45900,,78,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,12,12,77180,77180,,,,3,12,12,4,4,6206800,68400,,78,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,3,3,76430,76430,,,,28,3,3,5,5,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,27,13,13,77250,77250,,,,27,13,13,6,6,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,7,7,76840,76840,,,,16,7,7,7,7,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,5,5,76640,76640,,,,9,5,5,8,8,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,6,6,76770,76770,,,,4,6,6,9,9,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,bob-evans,Bob Evans,lotus,Lotus,,TWO_SESSION,5,23,23,79350,79350,,,,5,23,23,10,10,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,brett-lunger,Brett Lunger,surtees,Surtees,,TWO_SESSION,18,20,20,78360,78360,,,,18,20,20,11,11,,,1,77,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,17,17,77440,77440,,,,34,17,17,12,12,,,2,76,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,michel-leclere,Michel Leclère,wolf-williams,Wolf-Williams,,TWO_SESSION,21,22,22,78820,78820,,,,21,22,22,13,13,,,2,76,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,chris-amon,Chris Amon,ensign,Ensign,,TWO_SESSION,22,18,18,77730,77730,,,,22,18,18,14,14,,,2,76,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,24,24,82110,82110,,,,24,24,24,15,15,,,4,74,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacky-ickx,Jacky Ickx,wolf-williams,Wolf-Williams,,TWO_SESSION,20,19,19,78130,78130,,,,20,19,19,16,16,,,5,73,false,
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,21,21,78400,78400,,,,30,21,21,17,17,,,,70,false,Engine
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,9,9,76940,76940,,,,2,9,9,,DNF,,,,52,false,Engine
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,8,8,76880,76880,,,,26,8,8,,DNF,,,,49,false,Engine
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,15,15,77350,77350,,,,17,15,15,,DNF,,,,28,false,Radiator
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,14,14,77260,77260,,,,8,14,14,,DNF,,,,22,false,Oil pressure
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,25,25,82700,82700,,,,6,25,25,,DNF,,,,18,false,Clutch
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,11,11,77090,77090,,,,7,11,11,,DNF,,,,16,false,Oil pressure
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,10,10,77030,77030,,,,10,10,10,,DNF,,,,15,false,Accident
+266,1976,2,1976-03-06,South African Grand Prix,Kyalami Racing Circuit,kyalami,ian-scheckter,Ian Scheckter,tyrrell,Tyrrell,,TWO_SESSION,15,16,16,77400,77400,,,,15,16,16,,DNF,,,,0,false,Accident

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,1,1,,83529,85296,84090,83529,1,1,1,1,1,5370259,0,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,3,2,2,,84307,85384,84595,84307,3,2,2,2,2,5392556,22297,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,10,6,6,,85247,85543,85582,85247,10,6,6,3,3,5400819,30560,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,5,5,,84974,85707,85242,84974,5,5,5,4,4,5402031,31772,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,3,3,,84395,85900,84658,84395,2,3,3,5,5,5408430,38171,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,4,4,4,,84779,85886,84957,84779,4,4,4,6,6,5424563,54304,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,8,8,,85599,86031,85611,85599,6,8,8,7,7,5455445,85186,,58,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,18,10,10,,85882,86232,85882,87066,18,10,10,8,8,,,1,57,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,16,16,,86245,86245,91407,,14,16,16,9,9,,,1,57,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,15,14,14,,86739,87222,86739,,15,14,14,10,10,,,1,57,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,19,12,12,,86103,86620,86103,,19,12,12,11,11,,,1,57,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,renault,Renault,,KNOCKOUT,9,18,18,,87239,87239,,,9,18,18,12,12,,,1,57,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,21,20,20,,89342,89342,,,21,20,20,13,13,,,2,56,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,jerome-dambrosio,Jérôme d'Ambrosio,virgin,Virgin,,KNOCKOUT,25,22,22,,90822,90822,,,25,22,22,14,14,,,4,54,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,89858,89858,,,24,21,21,,NC,,,9,49,false,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,11,17,17,,86270,86270,,,11,17,17,,DNF,,,,48,false,Transmission
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,7,7,,85421,85856,85606,85421,8,7,7,,DNF,,,,22,false,Collision damage
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,20,19,19,,89254,89254,,,20,19,19,,DNF,,,,19,false,Water leak
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,11,11,,85962,85962,85971,,7,11,11,,DNF,,,,19,false,Collision damage
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,12,15,15,,86298,86298,86768,,12,15,15,,DNF,,,,9,false,Transmission
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,17,13,13,,85812,85812,86108,,17,13,13,,DSQ,5436104,,,58,false,Illegal rear wing
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,16,9,9,,85405,85717,85405,85626,16,9,9,,DSQ,5447131,,,58,false,Illegal rear wing
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,vitantonio-liuzzi,Vitantonio Liuzzi,hrt,HRT,,KNOCKOUT,23,,NC,,92978,92978,,,,,,,,,,,,,
+840,2011,1,2011-03-27,Australian Grand Prix,Albert Park Circuit,melbourne,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,22,,NC,,94293,94293,,,,,,,,,,,,,

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,22,4,4,89700,89700,,,,22,4,4,1,1,7280300,0,,80,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,5,3,3,89500,89500,,,,5,3,3,2,2,7284700,4400,,80,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,6,12,12,91000,91000,,,,6,12,12,3,3,,,1,79,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,11,11,90400,90400,,,,1,11,11,4,4,,,1,79,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,9,9,90300,90300,,,,7,9,9,5,5,,,2,78,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,14,7,7,90000,90000,,,,14,7,7,6,6,,,2,78,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,10,10,90400,90400,,,,2,10,10,7,7,,,3,77,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,20,16,16,92300,92300,,,,20,16,16,8,8,,,8,72,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,4,5,5,89900,89900,,,,4,5,5,,DNF,,,,55,false,Fuel leak
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,10,13,13,91600,91600,,,,10,13,13,,DNF,,,,52,false,Engine
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,19,19,19,95400,95400,,,,19,19,19,,NC,,,28,52,false,
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,9,2,2,89400,89400,,,,9,2,2,,DNF,,,,43,false,Transmission
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,robin-widdows,Robin Widdows,cooper,Cooper,,TWO_SESSION,16,18,18,94000,94000,,,,16,18,18,,DNF,,,,34,false,Ignition
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,15,17,17,93000,93000,,,,15,17,17,,DNF,,,,26,false,Engine
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,8,1,1,88900,88900,,,,8,1,1,,DNF,,,,26,false,Halfshaft
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,18,14,14,91600,91600,,,,18,14,14,,DNF,,,,11,false,Engine
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,richard-attwood,Richard Attwood,brm,BRM,,TWO_SESSION,11,15,15,91700,91700,,,,11,15,15,,DNF,,,,10,false,Radiator
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,24,6,6,90000,90000,,,,24,6,6,,DNF,,,,8,false,Fuel pump
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,23,20,20,96800,96800,,,,23,20,20,,DNF,,,,6,false,Engine
+168,1968,7,1968-07-20,British Grand Prix,Brands Hatch,brands-hatch,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,3,8,8,90200,90200,,,,3,8,8,,DNF,,,,0,false,Engine

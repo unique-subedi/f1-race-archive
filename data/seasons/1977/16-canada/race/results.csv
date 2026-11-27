@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,9,9,73497,73497,,,,20,9,9,1,1,6000000,0,,80,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,6,6,73207,73207,,,,4,6,6,2,2,6006770,6770,,80,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,5,5,73116,73116,,,,2,5,5,3,3,6015760,15760,,80,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,7,7,73347,73347,,,,17,7,7,4,4,6046690,46690,,80,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,patrick-tambay,Patrick Tambay,ensign,Ensign,,TWO_SESSION,23,16,16,74464,74464,,,,23,16,16,5,5,6063260,63260,,80,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,15,15,74229,74229,,,,19,15,15,6,6,,,,78,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,danny-ongais,Danny Ongais,penske,Penske,,TWO_SESSION,14,22,22,75599,75599,,,,14,22,22,7,7,,,2,78,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,23,23,75770,75770,,,,9,23,23,8,8,,,2,78,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,71385,71385,,,,5,1,1,9,9,,,,77,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,riccardo-patrese,Riccardo Patrese,shadow,Shadow,,TWO_SESSION,16,8,8,73435,73435,,,,16,8,8,10,10,,,,76,false,Spun off
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,20,20,74930,74930,,,,30,20,20,11,11,,,,76,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,21,17,17,74465,74465,,,,21,17,17,12,12,,,,76,false,Transmission
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,2,2,71942,71942,,,,1,2,2,,DNF,,,,61,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,patrick-neve,Patrick Nève,march,March,,TWO_SESSION,27,21,21,75510,75510,,,,27,21,21,,DNF,,,,56,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,3,3,72752,72752,,,,3,3,3,,DNF,,,,34,false,Fuel leak
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,rupert-keegan,Rupert Keegan,hesketh,Hesketh,,TWO_SESSION,24,26,26,77000,77000,,,,24,25,25,,DNF,,,,32,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,hans-binder,Hans Binder,surtees,Surtees,,TWO_SESSION,18,24,24,76568,76568,,,,18,24,24,,DNF,,,,31,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,28,19,19,74857,74857,,,,28,19,19,,DNF,,,,29,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ian-scheckter,Ian Scheckter,march,March,,TWO_SESSION,10,18,18,74855,74855,,,,10,18,18,,DNF,,,,29,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,12,12,73890,73890,,,,12,12,12,,DNF,,,,20,false,Fuel system
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,13,13,73953,73953,,,,8,13,13,,DNF,,,,19,false,Engine
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,4,4,72975,72975,,,,6,4,4,,DNF,,,,17,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,11,11,73739,73739,,,,26,11,11,,DNF,,,,12,false,Transmission
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,10,10,73500,73500,,,,7,10,10,,DNF,,,,1,false,Suspension
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,14,14,73999,73999,,,,22,14,14,,DNF,,,,0,false,Accident
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ian-ashley,Ian Ashley,hesketh,Hesketh,,TWO_SESSION,25,25,25,76640,76640,,,,25,,,,DNS,,,,,false,
+296,1977,16,1977-10-09,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,27,27,78999,78999,,,,15,,,,DNQ,,,,,false,

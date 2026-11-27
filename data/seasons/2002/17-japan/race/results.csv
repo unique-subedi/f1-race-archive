@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,91317,91317,,,,1,1,1,1,1,5219698,0,,53,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,2,2,91749,91749,,,,2,2,2,2,2,5220204,506,,53,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,4,4,92197,92197,,,,4,4,4,3,3,5242990,23292,,53,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,6,6,92507,92507,,,,6,6,6,4,4,5255973,36275,,53,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,7,7,93090,93090,,,,10,7,7,5,5,5302392,82694,,53,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,10,10,93429,93429,,,,15,10,10,6,6,,,1,52,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,12,12,93553,93553,,,,7,12,12,7,7,,,1,52,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,13,13,93742,93742,,,,24,13,13,8,8,,,1,52,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,14,14,93915,93915,,,,16,14,14,9,9,,,1,52,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,19,19,95958,95958,,,,23,18,18,10,10,,,2,51,false,
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,5,5,92444,92444,,,,5,5,5,11,11,,,,48,false,Engine
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,17,17,94227,94227,,,,17,17,17,,DNF,,,,39,false,Transmission
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,8,8,93276,93276,,,,9,8,8,,DNF,,,,37,false,Engine
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,11,11,93547,93547,,,,14,11,11,,DNF,,,,32,false,Mechanical
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,9,9,93349,93349,,,,11,9,9,,DNF,,,,27,false,Engine
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,20,20,96267,96267,,,,22,19,19,,DNF,,,,14,false,Spun off
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,16,16,94192,94192,,,,12,16,16,,DNF,,,,8,false,Mechanical
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,3,3,92088,92088,,,,3,3,3,,DNF,,,,7,false,Throttle
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,15,15,93979,93979,,,,8,15,15,,DNF,,,,3,false,Accident
+697,2002,17,2002-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,18,18,95191,95191,,,,25,,,,DNS,,,,,false,Injury

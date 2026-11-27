@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,63840,64273,64001,63840,33,4,4,1,1,4916024,0,,71,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,4,4,,63660,64234,63975,63660,7,3,3,2,2,4917528,1504,,71,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,3,3,,63464,64347,63544,63464,5,6,6,3,3,4919205,3181,,71,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,6,6,,63892,64242,64059,63892,8,5,5,4,4,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,8,8,,64051,64460,64291,64051,20,8,8,5,5,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,11,11,,64845,65148,64845,,31,11,11,6,6,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,17,17,,65279,65279,,,11,15,15,7,7,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,14,14,,64965,64965,65058,,14,,PL,8,8,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,13,13,,64967,64967,64979,,16,17,17,9,9,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,20,20,,65479,65479,,,9,18,18,10,10,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,12,12,,64874,65011,64874,,10,12,12,11,11,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,9,9,,64561,64948,64561,64725,55,9,9,12,12,,,1,70,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,18,18,,65322,65322,,,35,16,16,13,13,,,2,69,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,15,15,,65264,65264,65286,,18,13,13,14,14,,,2,69,false,
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,16,16,,65271,65271,,,2,14,14,15,15,,,,65,false,Collision damage
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,63149,64080,63577,63149,44,2,2,,DNF,,,,62,false,Fuel pressure
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,19,19,,65366,65366,,,28,19,19,,DNF,,,,54,false,Hydraulics
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,7,7,,63996,64723,64403,63996,3,7,7,,DNF,,,,53,false,Exhaust
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,1,1,,63130,64175,63756,63130,77,1,1,,DNF,,,,13,false,Hydraulics
+985,2018,9,2018-07-01,Austrian Grand Prix,Red Bull Ring,spielberg,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,10,10,,64676,64864,64676,65019,27,10,10,,DNF,,,,11,false,Engine

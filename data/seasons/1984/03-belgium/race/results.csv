@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,1,1,74846,74846,,,,27,1,1,1,1,5792048,0,,70,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,4,4,75611,75611,,,,16,4,4,2,2,5834434,42386,,70,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,2,2,75398,75398,,,,28,2,2,3,3,5861851,69803,,70,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,3,3,75414,75414,,,,6,3,3,4,4,,,,69,false,Out of fuel
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,5,5,75979,75979,,,,11,5,5,5,5,,,1,69,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,19,19,78876,78876,,,,19,19,19,6,6,,,2,68,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,12,12,77171,77171,,,,15,12,12,7,7,,,2,68,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,22,22,80615,80615,,,,17,22,22,8,8,,,2,68,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,9,9,76604,76604,,,,1,9,9,9,9,,,,66,false,Engine
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,24,24,80793,80793,,,,10,24,24,10,10,,,6,64,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,mauro-baldi,Mauro Baldi,spirit,Spirit,,TWO_SESSION,21,23,23,80644,80644,,,,21,23,23,,DNF,,,,53,false,Suspension
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,18,18,78848,78848,,,,2,18,18,,DNF,,,,42,false,Spun off
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,13,13,77471,77471,,,,26,13,13,,DNF,,,,42,false,Accident
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,6,6,76130,76130,,,,14,6,6,,DNF,,,,39,false,Exhaust
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,14,14,78071,78071,,,,8,14,14,,DNF,,,,35,false,Water pump
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,11,11,76746,76746,,,,23,11,11,,DNF,,,,28,false,Engine
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,15,15,78125,78125,,,,5,15,15,,DNF,,,,15,false,Electrical
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,21,21,80439,80439,,,,25,21,21,,DNF,,,,15,false,Radiator
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,17,17,78351,78351,,,,18,17,17,,DNF,,,,15,false,Engine
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,20,20,79734,79734,,,,24,20,20,,DNF,,,,14,false,Transmission
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,10,10,76720,76720,,,,12,10,10,,DNF,,,,14,false,Clutch
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,8,8,76587,76587,,,,7,8,8,,DNF,,,,5,false,Distributor
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,7,7,76431,76431,,,,22,7,7,,DNF,,,,2,false,Ignition
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,20,16,16,78321,78321,,,,20,16,16,,DNF,,,,1,false,Clutch
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,25,25,81253,81253,,,,9,,,,DNQ,,,,,false,
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements
+391,1984,3,1984-04-29,Belgian Grand Prix,Circuit Zolder,zolder,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements

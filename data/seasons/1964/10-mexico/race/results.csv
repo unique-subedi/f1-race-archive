@@ -1,0 +1,20 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,6,2,2,118100,118100,,,,6,2,2,1,1,7790320,0,,65,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,7,4,4,118700,118700,,,,7,4,4,2,2,7859260,68940,,65,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,8,3,3,118600,118600,,,,8,3,3,3,3,7859950,69630,,65,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,2,5,5,119210,119210,,,,2,5,5,4,4,7872180,81860,,65,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,1,1,1,117240,117240,,,,1,1,1,5,5,,,,64,false,Engine
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pedro-rodriguez,Pedro Rodríguez,ferrari,Ferrari,,TWO_SESSION,18,9,9,120900,120900,,,,18,9,9,6,6,,,1,64,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,9,10,10,121120,121120,,,,9,10,10,7,7,,,1,64,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,4,11,11,121150,121150,,,,4,11,11,8,8,,,1,64,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,phil-hill,Phil Hill,cooper,Cooper,,TWO_SESSION,10,15,15,122000,122000,,,,10,15,15,9,9,,,,63,false,Engine
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,moises-solana,Moisés Solana,lotus,Lotus,,TWO_SESSION,17,14,14,121430,121430,,,,17,14,14,10,10,,,2,63,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,3,6,6,119800,119800,,,,3,6,6,11,11,,,2,63,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,innes-ireland,Innes Ireland,brp,BRP,,TWO_SESSION,11,16,16,122350,122350,,,,11,16,16,12,12,,,4,61,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,hap-sharp,Hap Sharp,brabham,Brabham,,TWO_SESSION,23,19,19,126900,126900,,,,23,19,19,13,13,,,5,60,false,
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,chris-amon,Chris Amon,lotus,Lotus,,TWO_SESSION,15,12,12,121170,121170,,,,15,12,12,,DNF,,,,45,false,Gearbox
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,7,7,119990,119990,,,,5,7,7,,DNF,,,,44,false,Electrical
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,mike-hailwood,Mike Hailwood,lotus,Lotus,,TWO_SESSION,14,17,17,124110,124110,,,,14,17,17,,DNF,,,,11,false,Overheating
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,22,13,13,121370,121370,,,,22,13,13,,DNF,,,,10,false,Fuel pump
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,16,8,8,120170,120170,,,,16,8,8,,DNF,,,,9,false,Suspension
+131,1964,10,1964-10-25,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,trevor-taylor,Trevor Taylor,brp,BRP,,TWO_SESSION,12,18,18,124900,124900,,,,12,18,18,,DNF,,,,5,false,Overheating

@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,3,3,86654,86654,,,,28,3,3,1,1,4659744,0,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,4,4,86988,86988,,,,27,4,4,2,2,4660246,502,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,5,5,87660,87660,,,,18,5,5,3,3,4695276,35532,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,6,6,87815,87815,,,,17,6,6,4,4,4695858,36114,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,11,11,89513,89513,,,,16,11,11,5,5,4712266,52522,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,8,8,88870,88870,,,,20,8,8,6,6,4719622,59878,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,10,10,89435,89435,,,,6,10,10,7,7,4734487,74743,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,13,13,90035,90035,,,,15,13,13,8,8,4752310,92566,,51,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,9,9,88958,88958,,,,19,9,9,9,9,,,1,50,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,12,1,1,85974,85974,,,,12,1,1,10,10,,,,49,false,Collision
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-louis-schlesser,Jean-Louis Schlesser,williams,Williams,,TWO_SESSION,5,22,22,91548,91548,,,,5,22,22,11,11,,,2,49,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,julian-bailey,Julian Bailey,tyrrell,Tyrrell,,TWO_SESSION,4,26,26,92290,92290,,,,4,26,26,12,12,,,2,49,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,24,24,92049,92049,,,,25,24,24,13,13,,,2,49,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,11,2,2,86277,86277,,,,11,2,2,,DNF,,,,34,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,20,20,90962,90962,,,,30,20,20,,DNF,,,,33,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-streiff,Philippe Streiff,ags,AGS,,TWO_SESSION,14,23,23,91676,91676,,,,14,23,23,,DNF,,,,31,false,Clutch
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,10,15,15,90161,90161,,,,10,15,15,,DNF,,,,28,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,andrea-de-cesaris,Andrea de Cesaris,rial,Rial,,TWO_SESSION,22,18,18,90560,90560,,,,22,18,18,,DNF,,,,27,false,Chassis
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,piercarlo-ghinzani,Piercarlo Ghinzani,zakspeed,Zakspeed,,TWO_SESSION,9,16,16,90476,90476,,,,9,16,16,,DNF,,,,25,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,36,21,21,90989,90989,,,,36,21,21,,DNF,,,,24,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,yannick-dalmas,Yannick Dalmas,lola,Lola,,TWO_SESSION,29,25,25,92164,92164,,,,29,25,25,,DNF,,,,17,false,Radiator
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,14,14,90125,90125,,,,23,14,14,,DNF,,,,15,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,2,12,12,89541,89541,,,,2,12,12,,DNF,,,,14,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,19,19,90698,90698,,,,24,19,19,,DNF,,,,12,false,Gearbox
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,1,7,7,88044,88044,,,,1,7,7,,DNF,,,,11,false,Clutch
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,21,17,17,90481,90481,,,,21,17,17,,DNF,,,,2,false,Engine
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,27,27,92405,92405,,,,3,,,,DNQ,,,,,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,stefan-johansson,Stefan Johansson,ligier,Ligier,,TWO_SESSION,26,28,28,92438,92438,,,,26,,,,DNQ,,,,,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,gabriele-tarquini,Gabriele Tarquini,coloni,Coloni,,TWO_SESSION,31,29,29,92829,92829,,,,31,,,,DNQ,,,,,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,stefano-modena,Stefano Modena,eurobrun,EuroBrun,,TWO_SESSION,33,30,30,93226,93226,,,,33,,,,DNQ,,,,,false,
+464,1988,12,1988-09-11,Italian Grand Prix,Autodromo Nazionale Monza,monza,oscar-larrauri,Oscar Larrauri,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,

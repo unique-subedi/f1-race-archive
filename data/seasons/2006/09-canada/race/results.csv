@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,1,1,,74726,75350,74726,74942,1,1,1,1,1,5677308,0,,70,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,5,5,,75139,75716,75139,75986,5,5,5,2,2,5679419,2111,,70,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,3,3,,75273,75376,75273,75386,3,3,3,3,3,5686121,8813,,70,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,2,2,,75178,75917,75295,75178,2,2,2,4,4,5692987,15679,,70,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,10,10,,75555,76259,75555,77209,6,10,10,5,5,5702480,25172,,70,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,4,4,,75506,76455,75506,75968,8,4,4,6,6,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,13,13,,75885,75906,75885,,16,13,13,7,7,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,16,16,,76301,76514,76301,,14,22,22,8,8,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,8,8,,75814,76594,75814,76608,12,8,8,9,9,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,18,18,,77016,77016,,,21,17,17,10,10,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,christian-klien,Christian Klien,red-bull,Red Bull,,KNOCKOUT,15,12,12,,75833,76585,75833,,15,12,12,11,11,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,17,17,,76985,76985,,,9,16,16,12,12,,,1,69,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,15,15,,76116,76581,76116,,20,15,15,13,13,,,2,68,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,19,19,,77121,77121,,,18,18,18,14,14,,,4,66,false,
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,21,21,,79088,79088,,,22,20,20,15,15,,,,64,false,Accident
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve,Jacques Villeneuve,bmw-sauber,BMW Sauber,,KNOCKOUT,17,11,11,,75832,76493,75832,,17,11,11,,DNF,,,,58,false,Accident
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,14,14,,75888,76702,75888,,7,14,14,,DNF,,,,58,false,Withdrew
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,KNOCKOUT,4,7,7,,75253,76251,75253,76228,4,7,7,,DNF,,,,13,false,Accident
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,9,9,,75601,76735,75601,76912,11,9,9,,DNF,,,,11,false,Engine
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,franck-montagny,Franck Montagny,super-aguri,Super Aguri,,KNOCKOUT,23,22,22,,79152,79152,,,23,21,21,,DNF,,,,2,false,Engine
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,6,6,,75269,76404,75269,76012,10,6,6,,DNF,,,,1,false,Collision
+759,2006,9,2006-06-25,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,20,20,,77140,77140,,,19,19,19,,DNF,,,,0,false,Collision

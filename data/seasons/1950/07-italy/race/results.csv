@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,10,3,3,120200,120200,,,,10,3,3,1,1,10277400,0,,80,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,dorino-serafini,Dorino Serafini,ferrari,Ferrari,,TWO_SESSION,48,6,6,125200,125200,,,,48,6,6,2,2,10356000,78600,,80,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,48,,,2,2,,,,,true,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,36,5,5,124000,124000,,,,36,5,5,3,3,10373000,95600,,80,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,58,13,13,133400,133400,,,,58,13,13,4,4,,,5,75,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,24,16,16,134400,134400,,,,24,16,16,5,5,,,5,75,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,38,17,17,134400,134400,,,,38,17,17,6,6,,,8,72,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,8,18,18,136200,136200,,,,8,18,18,7,7,,,8,72,false,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-murray,David Murray,maserati,Maserati,,TWO_SESSION,50,24,24,142000,142000,,,,50,24,24,,DNF,,,,56,false,Gearbox
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,cuth-harrison,Cuth Harrison,era,ERA,,TWO_SESSION,32,21,21,138400,138400,,,,32,21,21,,DNF,,,,51,false,Radiator
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,raymond-sommer,Raymond Sommer,talbot-lago,Talbot-Lago,,TWO_SESSION,12,8,8,128600,128600,,,,12,8,8,,DNF,,,,48,false,Gearbox
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,guy-mairesse,Guy Mairesse,talbot-lago,Talbot-Lago,,TWO_SESSION,40,11,11,133200,133200,,,,40,11,11,,DNF,,,,42,false,Oil pipe
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,franco-rol,Franco Rol,maserati,Maserati,,TWO_SESSION,4,9,9,130000,130000,,,,4,9,9,,DNF,,,,39,false,Retirement
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,piero-taruffi,Piero Taruffi,alfa-romeo,Alfa Romeo,,TWO_SESSION,60,7,7,125800,125800,,,,60,7,7,,DNF,,,,34,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,,,,,,,,,60,,,,DNF,,,,,true,
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,pierre-levegh,Pierre Levegh,talbot-lago,Talbot-Lago,,TWO_SESSION,56,20,20,137200,137200,,,,56,20,20,,DNF,,,,29,false,Gearbox
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,18,1,1,118600,118600,,,,18,1,1,,DNF,,,,23,false,Gearbox
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,2,22,22,138600,138600,,,,2,22,22,,DNF,,,,22,false,Overheating
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,16,2,2,118800,118800,,,,16,2,2,,DNF,,,,21,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,clemente-biondetti,Clemente Biondetti,ferrari,Ferrari,,TWO_SESSION,22,25,25,150600,150600,,,,22,25,25,,DNF,,,,17,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,henri-louveau,Henri Louveau,talbot-lago,Talbot-Lago,,TWO_SESSION,64,14,14,133800,133800,,,,64,14,14,,DNF,,,,16,false,Brakes
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,franco-comotti,Franco Comotti,maserati,Maserati,,TWO_SESSION,62,26,26,153600,153600,,,,62,26,26,,DNF,,,,15,false,Retirement
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,6,19,19,137200,137200,,,,6,19,19,,DNF,,,,13,false,Oil pressure
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,simca-gordini,Simca-Gordini,,TWO_SESSION,42,12,12,133400,133400,,,,42,12,12,,DNF,,,,13,false,Water pipe
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,consalvo-sanesi,Consalvo Sanesi,alfa-romeo,Alfa Romeo,,TWO_SESSION,46,4,4,120400,120400,,,,46,4,4,,DNF,,,,11,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,44,10,10,132400,132400,,,,44,10,10,,DNF,,,,7,false,Transmission
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,birabongse-bhanudej,Birabongse Bhanudej,maserati,Maserati,,TWO_SESSION,30,15,15,134000,134000,,,,30,15,15,,DNF,,,,1,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,paul-pietsch,Paul Pietsch,maserati,Maserati,,TWO_SESSION,28,27,27,180400,180400,,,,28,27,27,,DNF,,,,0,false,Engine
+7,1950,7,1950-09-03,Italian Grand Prix,Autodromo Nazionale Monza,monza,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,52,23,23,139800,139800,,,,52,23,23,,DNS,,,,,false,

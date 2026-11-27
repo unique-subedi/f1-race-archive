@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,6,6,73355,73355,,,,1,6,6,1,1,5304803,0,,70,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,7,7,73562,73562,,,,2,7,7,2,2,5309911,5108,,70,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,2,2,72341,72341,,,,9,2,2,3,3,5325212,20409,,70,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,11,11,74674,74674,,,,11,11,11,4,4,,,1,69,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,8,8,73595,73595,,,,6,8,8,5,5,,,1,69,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,9,9,73681,73681,,,,5,9,9,6,6,,,1,69,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,timo-glock,Timo Glock,jordan,Jordan,,ONE_LAP,19,16,16,76323,76323,,,,19,16,16,7,7,,,2,68,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,15,15,75321,75321,,,,18,15,15,8,8,,,2,68,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,10,10,74532,74532,,,,15,10,10,9,9,,,3,67,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,18,18,77064,77064,,,,21,18,18,10,10,,,4,66,false,
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,19,19,,,,,,12,17,17,,DNF,,,,62,false,Accident
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,17,17,77004,77004,,,,10,,PL,,DNF,,,,48,false,Engine
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,5,5,73308,73308,,,,8,5,5,,DNF,,,,44,false,Driveshaft
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,20,20,,,,,,20,,PL,,DNF,,,,30,false,Gearbox
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,14,14,75148,75148,,,,14,14,14,,DNF,,,,6,false,Suspension
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,3,3,73023,73023,,,,7,3,3,,DNF,,,,0,false,Transmission
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,1,1,72275,72275,,,,4,1,1,,DSQ,5305865,,,70,false,Illegal brake ducts
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,4,4,73072,73072,,,,3,4,4,,DSQ,5326003,,,70,false,Illegal brake ducts
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,12,12,74851,74851,,,,16,12,12,,DSQ,,,,69,false,Illegal brake ducts
+721,2004,8,2004-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,13,13,74891,74891,,,,17,13,13,,DSQ,,,,69,false,Illegal brake ducts

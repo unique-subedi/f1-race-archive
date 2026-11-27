@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2025-05-02,12,1,1,,86482,87858,87384,86482
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2025-05-02,81,2,2,,86527,87951,87354,86527
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2025-05-02,4,3,3,,86582,87890,87109,86582
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2025-05-02,1,4,4,,86737,87953,87245,86737
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2025-05-02,63,5,5,,86791,87688,87666,86791
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2025-05-02,16,6,6,,86808,88325,87467,86808
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2025-05-02,44,7,7,,87030,88231,87546,87030
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2025-05-02,23,8,8,,87193,87859,87697,87193
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,sprint_qualifying,2025-05-02,6,9,9,,87543,88394,87773,87543
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2025-05-02,14,10,10,,87766,88455,87766,87790
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,sprint_qualifying,2025-05-02,27,11,11,,87850,88542,87850,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2025-05-02,31,12,12,,88070,88303,88070,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2025-05-02,10,13,13,,88167,88345,88167,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,sprint_qualifying,2025-05-02,30,14,14,,88375,88914,88375,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2025-05-02,55,15,15,,87899,87899,,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2025-05-02,18,16,16,,89028,89028,,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,jack-doohan,Jack Doohan,alpine,Alpine,sprint_qualifying,2025-05-02,7,17,17,,89171,89171,,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,sprint_qualifying,2025-05-02,22,18,18,,89246,89246,,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,sprint_qualifying,2025-05-02,5,19,19,,89312,89312,,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2025-05-02,87,20,20,,89825,89825,,

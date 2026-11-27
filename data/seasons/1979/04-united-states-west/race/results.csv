@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,1,1,78825,78825,,,,12,1,1,1,1,6625400,0,,80,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,3,3,78911,78911,,,,11,3,3,2,2,6654780,29380,,80,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,10,10,79910,79910,,,,27,10,10,3,3,6685090,59690,,80,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,6,6,79454,79454,,,,1,6,6,4,4,6689730,64330,,80,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,patrick-depailler,Patrick Depailler,ligier,Ligier,,TWO_SESSION,25,4,4,79025,79025,,,,25,4,4,5,5,6708920,83520,,80,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,7,7,79580,79580,,,,4,7,7,6,6,,,1,79,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,21,21,81961,81961,,,,18,20,20,7,7,,,2,78,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,12,12,80456,80456,,,,6,12,12,8,8,,,2,78,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,13,13,80608,80608,,,,30,13,13,9,9,,,2,78,false,
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,31,25,25,82990,82990,,,,31,23,23,,DNF,,,,71,false,Accident
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,26,26,83888,83888,,,,22,24,24,,DNF,,,,69,false,Accident
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,18,18,81304,81304,,,,7,18,18,,DNF,,,,62,false,Injection
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,15,15,80768,80768,,,,28,15,15,,DNF,,,,48,false,Engine
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,14,14,80740,80740,,,,17,14,14,,DNF,,,,47,false,Suspension
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,9,9,79727,79727,,,,29,9,9,,DNF,,,,40,false,Brakes
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,2,2,78886,78886,,,,2,2,2,,DNF,,,,21,false,Transmission
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,16,16,81033,81033,,,,14,16,16,,DNF,,,,19,false,Transmission
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,24,24,82938,82938,,,,24,22,22,,DNF,,,,13,false,Engine
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,5,5,79032,79032,,,,26,5,5,,DNF,,,,8,false,Brakes
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,james-hunt,James Hunt,wolf,Wolf,,TWO_SESSION,20,8,8,79643,79643,,,,20,8,8,,DNF,,,,0,false,Transmission
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,11,11,80041,80041,,,,5,11,11,,DNF,,,,0,false,Accident
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,19,19,81411,81411,,,,8,19,19,,DNF,,,,0,false,Collision
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,81192,81192,,,,3,17,17,,DSQ,,,,72,false,Push start
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,23,23,82828,82828,,,,9,21,21,,DSQ,,,,49,false,Push start
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,20,20,81635,81635,,,,15,,,,DNS,,,,,false,Injury in practice
+317,1979,4,1979-04-08,United States Grand Prix West,Long Beach,long-beach,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,22,22,82088,82088,,,,16,,,,DNS,,,,,false,Withdrew

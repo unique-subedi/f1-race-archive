@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,david-coulthard,David Coulthard,williams,Williams,,TWO_SESSION,6,1,1,80537,80537,,,,6,1,1,1,1,6112145,0,,71,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,1,3,3,81301,81301,,,,1,3,3,2,2,6119393,7248,,71,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,5,2,2,80905,80905,,,,5,2,2,3,3,6134266,22121,,71,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,4,4,81970,81970,,,,28,4,4,4,4,6197024,84879,,71,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,7,7,82391,82391,,,,27,7,7,5,5,6197574,85429,,71,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,5,5,82226,82226,,,,30,5,5,6,6,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,2,6,6,82322,82322,,,,2,6,6,7,7,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,9,9,82588,82588,,,,25,9,9,8,8,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,mark-blundell,Mark Blundell,mclaren,McLaren,,TWO_SESSION,7,12,12,82914,82914,,,,7,12,12,9,9,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,10,10,82831,82831,,,,15,10,10,10,10,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,8,8,82538,82538,,,,14,8,8,11,11,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-christophe-boullion,Jean-Christophe Boullion,sauber,Sauber,,TWO_SESSION,29,14,14,83934,83934,,,,29,14,14,12,12,,,1,70,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-salo,Mika Salo,tyrrell,Tyrrell,,TWO_SESSION,4,15,15,83936,83936,,,,4,15,15,13,13,,,2,69,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,luca-badoer,Luca Badoer,minardi,Minardi,,TWO_SESSION,24,18,18,84778,84778,,,,24,18,18,14,14,,,3,68,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,taki-inoue,Taki Inoue,footwork,Footwork,,TWO_SESSION,10,19,19,84883,84883,,,,10,19,19,15,15,,,3,68,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,pedro-diniz,Pedro Diniz,forti,Forti,,TWO_SESSION,21,22,22,87292,87292,,,,21,22,22,16,16,,,5,66,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,roberto-moreno,Roberto Moreno,forti,Forti,,TWO_SESSION,22,23,23,87523,87523,,,,22,23,23,17,17,,,7,64,false,
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,andrea-montermini,Andrea Montermini,pacific,Pacific,,TWO_SESSION,17,21,21,86172,86172,,,,17,21,21,,DNF,,,,53,false,Gearbox
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,8,13,13,83064,83064,,,,8,13,13,,DNF,,,,44,false,Engine
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-denis-deletraz,Jean-Denis Délétraz,pacific,Pacific,,TWO_SESSION,16,24,24,92769,92769,,,,16,24,24,,DNF,,,,14,false,Physical
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,11,11,82904,82904,,,,26,11,11,,DNF,,,,10,false,Spun off
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,pedro-lamy,Pedro Lamy,minardi,Minardi,,TWO_SESSION,23,17,17,84657,84657,,,,23,17,17,,DNF,,,,7,false,Gearbox
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,84287,84287,,,,3,16,16,,DNF,,,,0,false,Collision
+577,1995,13,1995-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,max-papis,Max Papis,footwork,Footwork,,TWO_SESSION,9,20,20,85179,85179,,,,9,20,20,,DNF,,,,0,false,Gearbox

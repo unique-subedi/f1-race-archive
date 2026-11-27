@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,1,1,73985,73985,,,,7,1,1,1,1,6346601,0,,77,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,3,3,74396,74396,,,,9,2,2,2,2,6347098,497,,77,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,7,7,74716,74716,,,,2,6,6,3,3,6422367,75766,,77,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,10,10,75039,75039,,,,3,9,9,4,4,,,1,76,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,16,16,76248,76248,,,,12,16,16,5,5,,,1,76,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,15,15,76169,76169,,,,16,15,15,6,6,,,1,76,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,17,17,76488,76488,,,,18,17,17,7,7,,,2,75,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,13,13,75859,75859,,,,17,,PL,8,8,,,3,74,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,19,19,80060,80060,,,,21,19,19,9,9,,,6,71,false,
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,2,2,74345,74345,,,,4,12,12,10,10,,,,69,false,Gearbox
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,5,5,74516,74516,,,,1,4,4,,DNF,,,,45,false,Collision damage
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,4,4,74408,74408,,,,8,3,3,,DNF,,,,41,false,Accident
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,6,6,74592,74592,,,,6,5,5,,DNF,,,,27,false,Hydraulics
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,20,20,80115,80115,,,,20,20,20,,DNF,,,,15,false,Gearbox
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,18,18,77443,77443,,,,19,18,18,,DNF,,,,12,false,Transmission
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,75725,75725,,,,14,11,11,,DNF,,,,11,false,Gearbox
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,8,8,74827,74827,,,,10,7,7,,DNF,,,,2,false,Engine
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,9,9,74951,74951,,,,5,8,8,,DNF,,,,2,false,Collision damage
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,11,11,75352,75352,,,,11,10,10,,DNF,,,,2,false,Collision
+719,2004,6,2004-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,14,14,75919,75919,,,,15,14,14,,DNF,,,,0,false,Accident

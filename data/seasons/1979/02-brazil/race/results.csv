@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,1,1,143070,143070,,,,26,1,1,1,1,6009640,0,,40,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,patrick-depailler,Patrick Depailler,ligier,Ligier,,TWO_SESSION,25,2,2,143990,143990,,,,25,2,2,2,2,6014920,5280,,40,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,3,3,144150,144150,,,,2,3,3,3,3,6053780,44140,,40,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,8,8,145160,145160,,,,3,8,8,4,4,6095520,85880,,40,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,5,5,144340,144340,,,,12,5,5,5,5,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,6,6,144480,144480,,,,11,6,6,6,6,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,19,19,149420,149420,,,,30,19,19,7,7,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,14,14,147820,147820,,,,7,14,14,8,8,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,16,16,148080,148080,,,,29,16,16,9,9,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,7,7,144850,144850,,,,15,7,7,10,10,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,9,9,146250,146250,,,,14,9,9,11,11,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,20,20,150290,150290,,,,18,20,20,12,12,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,23,23,151780,151780,,,,22,23,23,13,13,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,21,21,151600,151600,,,,17,21,21,14,14,,,1,39,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,17,17,148880,148880,,,,28,17,17,15,15,,,2,38,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,13,13,147670,147670,,,,27,13,13,,DNF,,,,33,false,Fuel system
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,24,24,152270,152270,,,,9,24,24,,DNF,,,,31,false,Steering
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,11,11,146430,146430,,,,16,11,11,,DNF,,,,28,false,Spun off
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,18,18,149390,149390,,,,8,18,18,,DNF,,,,7,false,Collision
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,james-hunt,James Hunt,wolf,Wolf,,TWO_SESSION,20,10,10,146370,146370,,,,20,10,10,,DNF,,,,7,false,Steering
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,22,22,151640,151640,,,,6,22,22,,DNF,,,,5,false,Accident
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,12,12,147570,147570,,,,5,12,12,,DNF,,,,5,false,Gearbox
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,4,4,144280,144280,,,,1,4,4,,DNF,,,,2,false,Fuel leak
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,15,15,147890,147890,,,,4,15,15,,DNF,,,,0,false,Electrical
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,31,25,25,152660,152660,,,,31,,,,DNQ,,,,,false,
+315,1979,2,1979-02-04,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,26,26,154080,154080,,,,24,,,,DNQ,,,,,false,

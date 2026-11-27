@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,sprint_date,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,max-verstappen,Max Verstappen,red-bull,Red Bull,2025-10-18,1,1,1,1,1,2278229,0,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,george-russell,George Russell,mercedes,Mercedes,2025-10-18,63,5,5,2,2,2278624,395,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2025-10-18,55,7,7,3,3,2279020,791,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2025-10-18,44,8,8,4,4,2279453,1224,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2025-10-18,16,10,10,5,5,2280054,1825,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,alexander-albon,Alexander Albon,williams,Williams,2025-10-18,23,9,9,6,6,2280805,2576,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,2025-10-18,22,18,18,7,7,2281205,2976,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2025-10-18,12,11,11,8,8,2282376,4147,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2025-10-18,30,15,15,9,9,2283033,4804,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,pierre-gasly,Pierre Gasly,alpine,Alpine,2025-10-18,10,13,13,10,10,2283355,5126,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,2025-10-18,5,20,20,11,11,2283878,5649,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,2025-10-18,6,12,12,12,12,2284457,6228,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,2025-10-18,27,4,4,13,13,2284853,6624,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,franco-colapinto,Franco Colapinto,alpine,Alpine,2025-10-18,43,17,17,14,14,2286235,8006,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,oliver-bearman,Oliver Bearman,haas,Haas,2025-10-18,87,16,16,15,15,2291805,13576,,19,false,
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,esteban-ocon,Esteban Ocon,haas,Haas,2025-10-18,31,19,19,,DNF,,,,15,false,Collision
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2025-10-18,18,14,14,,DNF,,,,15,false,Collision
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,lando-norris,Lando Norris,mclaren,McLaren,2025-10-18,4,2,2,,DNF,,,,0,false,Collision
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,oscar-piastri,Oscar Piastri,mclaren,McLaren,2025-10-18,81,3,3,,DNF,,,,0,false,Collision
+1144,2025,19,2025-10-19,United States Grand Prix,Circuit of the Americas,austin,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2025-10-18,14,6,6,,DNF,,,,0,false,Collision

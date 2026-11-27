@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,3,3,78497,78497,,,,3,3,3,1,1,6057355,0,,69,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,5,4,4,78826,78826,,,,5,4,4,2,2,6074017,16662,,69,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,8,8,79616,79616,,,,4,8,8,3,3,6117413,60058,,69,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,6,11,11,79765,79765,,,,6,11,11,4,4,6120587,63232,,69,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,18,13,13,79953,79953,,,,18,13,13,5,5,6138867,81512,,69,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,19,20,20,81629,81629,,,,19,20,20,6,6,,,1,68,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,shinji-nakano,Shinji Nakano,minardi,Minardi,,ONE_SESSION,22,18,18,81230,81230,,,,22,18,18,7,7,,,1,68,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ricardo-rosset,Ricardo Rosset,tyrrell,Tyrrell,,ONE_SESSION,20,22,22,81824,81824,,,,20,22,22,8,8,,,1,68,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,16,19,19,81301,81301,,,,16,19,19,9,9,,,1,68,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,1,6,6,79588,79588,,,,1,6,6,10,10,,,6,63,false,
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,esteban-tuero,Esteban Tuero,minardi,Minardi,,ONE_SESSION,23,21,21,81822,81822,,,,23,21,21,,DNF,,,,53,false,Electrical
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,9,10,10,79717,79717,,,,9,10,10,,DNF,,,,42,false,Electrical
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,11,15,15,80303,80303,,,,11,15,15,,DNF,,,,39,false,Engine
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,2,7,7,79614,79614,,,,2,7,7,,DNF,,,,20,false,Spun off
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,7,1,1,78213,78213,,,,7,1,1,,DNF,,,,18,false,Throttle
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,15,12,12,79845,79845,,,,15,12,12,,DNF,,,,18,false,Spun off
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-salo,Mika Salo,arrows,Arrows,,ONE_SESSION,17,17,17,80536,80536,,,,17,17,17,,DNF,,,,18,false,Accident
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,8,2,2,78282,78282,,,,8,2,2,,DNF,,,,0,false,Gearbox
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,10,5,5,79242,79242,,,,10,5,5,,DNF,,,,0,false,Gearbox
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,14,9,9,79693,79693,,,,14,9,9,,DNF,,,,0,false,Collision
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,12,14,14,80188,80188,,,,12,14,14,,DNF,,,,0,false,Collision
+621,1998,7,1998-06-07,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,toranosuke-takagi,Toranosuke Takagi,tyrrell,Tyrrell,,ONE_SESSION,21,16,16,80328,80328,,,,21,16,16,,DNF,,,,0,false,Transmission

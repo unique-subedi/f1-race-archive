@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,2,2,81868,81868,,,,5,2,2,1,1,6695470,0,,80,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,11,1,1,81630,81630,,,,11,1,1,2,2,6696243,773,,80,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,3,3,81887,81887,,,,20,3,3,3,3,6700327,4857,,80,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,82675,82675,,,,4,12,12,4,4,6769957,74487,,80,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,28,7,7,82382,82382,,,,28,7,7,5,5,6776378,80908,,80,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,jean-pierre-jarier,Jean-Pierre Jarier,penske,Penske,,TWO_SESSION,34,9,9,82611,82611,,,,34,9,9,6,6,,,1,79,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,8,8,82529,82529,,,,1,8,8,7,7,,,1,79,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,16,16,83384,83384,,,,6,16,16,8,8,,,1,79,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,5,5,82296,82296,,,,26,5,5,9,9,,,,78,false,Electrical
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,brian-henton,Brian Henton,march,March,,TWO_SESSION,10,18,18,84036,84036,,,,10,18,18,10,10,,,3,77,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,hans-binder,Hans Binder,surtees,Surtees,,TWO_SESSION,18,19,19,84163,84163,,,,18,19,19,11,11,,,3,77,false,
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,10,10,82655,82655,,,,3,10,10,,DNF,,,,62,false,Fuel system
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,13,13,82762,82762,,,,22,13,13,,DNF,,,,57,false,Gearbox
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,17,17,83811,83811,,,,8,17,17,,DNF,,,,53,false,Brakes
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,14,14,83056,83056,,,,17,14,14,,DNF,,,,40,false,Gearbox
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,15,15,83231,83231,,,,2,15,15,,DNF,,,,39,false,Handling
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,renzo-zorzi,Renzo Zorzi,shadow,Shadow,,TWO_SESSION,16,20,20,84357,84357,,,,16,20,20,,DNF,,,,27,false,Gearbox
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,22,22,85080,85080,,,,9,22,22,,DNF,,,,15,false,Gearbox
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,4,4,82260,82260,,,,12,4,4,,DNF,,,,5,false,Accident
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,brett-lunger,Brett Lunger,march,March,,TWO_SESSION,30,21,21,84979,84979,,,,30,21,21,,DNF,,,,4,false,Accident
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,11,11,82659,82659,,,,19,11,11,,DNF,,,,0,false,Accident
+284,1977,4,1977-04-03,United States Grand Prix West,Long Beach,long-beach,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,6,6,82372,82372,,,,7,6,6,,DSQ,,,,33,false,Push start

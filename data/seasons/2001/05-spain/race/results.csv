@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,78201,78201,,,,1,1,1,1,1,5463305,0,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,12,12,79660,79660,,,,6,12,12,2,2,5504043,40738,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,10,7,7,79122,79122,,,,10,7,7,3,3,5512931,49626,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,12,6,6,79093,79093,,,,12,6,6,4,4,5514558,51253,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,4,3,3,78635,78635,,,,4,3,3,5,5,5514921,51616,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,16,10,10,79232,79232,,,,16,10,10,6,6,5525198,61893,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,9,11,11,79479,79479,,,,9,11,11,7,7,5528282,64977,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,kimi-raikkonen,Kimi Räikkönen,sauber,Sauber,,ONE_SESSION,17,9,9,79229,79229,,,,17,9,9,8,8,5543113,79808,,65,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,3,2,2,78286,78286,,,,3,2,2,9,9,,,,64,false,Clutch
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,22,15,15,80601,80601,,,,22,15,15,10,10,,,1,64,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,luciano-burti,Luciano Burti,prost,Prost,,ONE_SESSION,23,14,14,80585,80585,,,,23,14,14,11,11,,,1,64,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,14,17,17,80737,80737,,,,14,17,17,12,12,,,2,63,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,fernando-alonso,Fernando Alonso,minardi,Minardi,,ONE_SESSION,21,18,18,81037,81037,,,,21,18,18,13,13,,,2,63,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,7,19,19,81065,81065,,,,7,19,19,14,14,,,2,63,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jenson-button,Jenson Button,benetton,Benetton,,ONE_SESSION,8,21,21,81916,81916,,,,8,21,21,15,15,,,3,62,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,20,22,22,82522,82522,,,,20,22,22,16,16,,,3,62,false,
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,4,4,78674,78674,,,,2,4,4,,DNF,,,,49,false,Suspension
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,18,13,13,80326,80326,,,,18,13,13,,DNF,,,,48,false,Engine
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,5,5,79016,79016,,,,5,5,5,,DNF,,,,20,false,Brakes
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,15,16,16,80696,80696,,,,15,16,16,,DNF,,,,8,false,Fuel pressure
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,19,20,20,81338,81338,,,,19,20,20,,DNF,,,,5,false,Collision
+668,2001,5,2001-04-29,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,11,8,8,79150,79150,,,,11,8,8,,DNF,,,,5,false,Collision

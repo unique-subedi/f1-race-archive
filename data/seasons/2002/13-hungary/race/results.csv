@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,1,1,73333,73333,,,,2,1,1,1,1,6109001,0,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,2,2,73392,73392,,,,1,2,2,2,2,6109435,434,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,3,3,73746,73746,,,,5,3,3,3,3,6122356,13355,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,11,11,75243,75243,,,,4,11,11,4,4,6138480,29479,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,10,10,75223,75223,,,,3,10,10,5,5,6146801,37800,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,5,5,74880,74880,,,,9,5,5,6,6,6177805,68804,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,7,7,75047,75047,,,,8,7,7,7,7,6182613,73612,,77,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,6,6,74980,74980,,,,14,6,6,8,8,,,1,76,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,8,8,75129,75129,,,,7,8,8,9,9,,,1,76,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,14,14,75804,75804,,,,10,14,14,10,10,,,1,76,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,4,4,74706,74706,,,,6,4,4,11,11,,,1,76,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,12,12,75556,75556,,,,12,12,12,12,12,,,1,76,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,15,15,75867,75867,,,,17,15,15,13,13,,,2,75,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,18,18,76626,76626,,,,25,18,18,14,14,,,2,75,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,17,17,76473,76473,,,,24,17,17,15,15,,,2,75,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,19,19,77428,77428,,,,23,19,19,16,16,,,2,75,false,
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,anthony-davidson,Anthony Davidson,minardi,Minardi,,ONE_SESSION,22,20,20,77959,77959,,,,22,20,20,,DNF,,,,58,false,Spun off
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,9,9,75214,75214,,,,15,9,9,,DNF,,,,30,false,Spun off
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,16,16,76419,76419,,,,16,16,16,,DNF,,,,23,false,Engine
+693,2002,13,2002-08-18,Hungarian Grand Prix,Hungaroring,hungaroring,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,13,13,75583,75583,,,,11,13,13,,DNF,,,,20,false,Transmission

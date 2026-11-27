@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,1,1,,62939,64111,63015,62939,77,1,1,1,1,5455739,0,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,7,7,,63923,64500,64041,63923,16,7,7,2,2,5458439,2700,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,4,4,,63626,64606,63819,63626,4,3,3,3,3,5461230,5491,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,62951,64198,63096,62951,44,5,5,4,4,5461428,5689,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,8,8,,63971,64537,63971,63971,55,8,8,5,5,5464642,8903,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,6,6,,63860,64543,63860,63868,11,6,6,6,6,5470831,15092,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,12,12,,64305,64603,64305,,10,12,12,7,7,5472421,16682,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,14,14,,64643,64933,64643,,31,14,14,8,8,5473195,17456,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,18,18,,65175,65175,,,99,18,18,9,9,5476885,21146,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,11,11,,64206,64554,64206,,5,11,11,10,10,5480284,24545,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,65757,65757,,,6,20,20,11,11,5487389,31650,,71,false,
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,13,13,,64431,65031,64431,,26,13,13,12,12,,,,69,false,Suspension
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,5,5,,63746,64661,63746,63868,23,4,4,13,13,,,,67,false,Electronics
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,19,19,,65224,65224,,,7,19,19,,DNF,,,,53,false,Wheel
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,17,17,,65167,65167,,,63,17,17,,DNF,,,,49,false,Fuel pressure
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,15,15,,64691,65094,64691,,8,15,15,,DNF,,,,49,false,Brakes
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,65164,65164,,,20,16,16,,DNF,,,,24,false,Brakes
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,9,9,,63955,64309,63955,64029,18,9,9,,DNF,,,,20,false,Engine
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,10,10,,64023,64556,64023,64239,3,10,10,,DNF,,,,17,false,Overheating
+1019,2020,1,2020-07-05,Austrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,3,3,,63477,64024,64000,63477,33,2,2,,DNF,,,,11,false,Electronics

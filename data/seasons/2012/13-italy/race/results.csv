@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,4,1,1,,84010,84211,84394,84010,4,1,1,1,1,4781221,0,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,15,13,13,,84901,85300,84901,,15,12,12,2,2,4785577,4356,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,10,10,,84175,84175,84242,85678,5,10,10,3,3,4801815,20594,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,3,3,,84247,84882,84505,84247,6,3,3,4,4,4810888,29667,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,9,8,8,,84742,85151,84742,84855,9,7,7,5,5,4812102,30881,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,5,5,,84540,85302,84675,84540,7,4,4,6,6,4812480,31259,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,7,7,,84515,84689,84515,84833,8,6,6,7,7,4814771,33550,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,11,4,4,,84304,84875,84345,84304,11,9,9,8,8,4822278,41057,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,14,9,9,,84683,85317,84683,85109,14,8,8,9,9,4825119,43898,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruno-senna,Bruno Senna,williams,Williams,,KNOCKOUT,19,14,14,,85042,85135,85042,,19,13,13,10,10,4829365,48144,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,18,12,12,,84820,85103,84820,,18,22,22,11,11,4829903,48682,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,16,15,15,,85312,85728,85312,,16,14,14,12,12,4831537,50316,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jerome-dambrosio,Jérôme d'Ambrosio,lotus-f1,Lotus,,KNOCKOUT,10,16,16,,85408,85834,85408,,10,15,15,13,13,4857082,75861,,53,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,heikki-kovalainen,Heikki Kovalainen,caterham,Caterham,,KNOCKOUT,20,18,18,,86382,86382,,,20,17,17,14,14,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitaly-petrov,Vitaly Petrov,caterham,Caterham,,KNOCKOUT,21,19,19,,86887,86887,,,21,18,18,15,15,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,charles-pic,Charles Pic,marussia,Marussia,,KNOCKOUT,25,21,21,,87073,87073,,,25,20,20,16,16,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,timo-glock,Timo Glock,marussia,Marussia,,KNOCKOUT,24,20,20,,87039,87039,,,24,19,19,17,17,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-de-la-rosa,Pedro de la Rosa,hrt,HRT,,KNOCKOUT,22,23,23,,87629,87629,,,22,23,23,18,18,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,23,22,22,,87441,87441,,,23,21,21,19,19,,,1,52,false,
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,11,11,,84809,85556,84809,,2,11,11,20,20,,,,51,false,Spun off
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,12,,NC,,,,,,12,24,24,21,21,,,,50,false,Brakes
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,6,6,,84687,85011,84687,84802,1,5,5,22,22,,,,47,false,Alternator
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,3,2,2,,84133,84672,84255,84133,3,2,2,,DNF,,,,32,false,Fuel pressure
+871,2012,13,2012-09-09,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,85441,85649,85441,,17,16,16,,DNF,,,,8,false,Suspension

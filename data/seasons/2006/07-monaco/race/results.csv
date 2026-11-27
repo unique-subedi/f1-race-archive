@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,1,1,,73622,74232,73622,73962,1,1,1,1,1,6223116,0,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,KNOCKOUT,4,4,4,,74295,74483,74295,74664,4,4,4,2,2,6237683,14567,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,7,7,,73687,75090,73687,76426,14,7,7,3,3,6275414,52298,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,5,5,,74312,74766,74312,75804,11,5,5,4,4,6276453,53337,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,,EX,,,,,,5,,PL,5,5,6276946,53830,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,9,9,,73647,74614,73647,77260,2,9,9,6,6,6285188,62072,,78,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,15,15,,75137,75324,75137,,16,15,15,7,7,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,10,10,,74398,74412,74398,,7,10,10,8,8,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,21,21,,,,,,6,21,21,9,9,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,12,12,,74969,75314,74969,,20,12,12,10,10,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,13,13,,74982,75085,74982,,12,13,13,11,11,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,16,16,,75598,75598,,,19,16,16,12,12,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,18,18,,76236,76236,,,21,18,18,13,13,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-villeneuve,Jacques Villeneuve,bmw-sauber,BMW Sauber,,KNOCKOUT,17,14,14,,75052,75316,75052,,17,14,14,14,14,,,1,77,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,17,17,,75993,75993,,,18,17,17,15,15,,,2,76,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,franck-montagny,Franck Montagny,super-aguri,Super Aguri,,KNOCKOUT,23,20,20,,77502,77502,,,23,20,20,16,16,,,3,75,false,
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,6,6,,74211,74883,74211,75857,8,6,6,17,17,,,,72,false,Hydraulics
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,christian-klien,Christian Klien,red-bull,Red Bull,,KNOCKOUT,15,11,11,,74489,74489,74747,,15,11,11,,DNF,,,,56,false,Transmission
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,8,8,,73909,74888,73909,76636,10,8,8,,DNF,,,,51,false,Throttle
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,3,3,,73532,73887,73532,74140,3,3,3,,DNF,,,,50,false,Fire
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,2,2,,73728,74305,73728,74082,9,2,2,,DNF,,,,48,false,Exhaust
+757,2006,7,2006-05-28,Monaco Grand Prix,Circuit de Monaco,monaco,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,19,19,,77276,77276,,,22,19,19,,DNF,,,,46,false,Electrical

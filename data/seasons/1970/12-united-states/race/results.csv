@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,24,3,3,63670,63670,,,,24,3,3,1,1,7052790,0,,108,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,19,4,4,64180,64180,,,,19,4,4,2,2,7089180,36390,,108,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,reine-wisell,Reine Wisell,lotus,Lotus,,TWO_SESSION,23,9,9,64790,64790,,,,23,9,9,3,3,7097960,45170,,108,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,3,1,1,63070,63070,,,,3,1,1,4,4,,,1,107,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,chris-amon,Chris Amon,march,March,,TWO_SESSION,12,5,5,64230,64230,,,,12,5,5,5,5,,,1,107,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,derek-bell,Derek Bell,surtees,Surtees,,TWO_SESSION,18,13,13,65000,65000,,,,18,13,13,6,6,,,1,107,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,8,11,11,64840,64840,,,,8,11,11,7,7,,,2,106,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,7,12,12,65000,65000,,,,7,12,12,8,8,,,3,105,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,11,23,23,66230,66230,,,,11,23,23,9,9,,,3,105,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,15,16,16,65290,65290,,,,15,16,16,10,10,,,3,105,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,29,15,15,65180,65180,,,,29,15,15,11,11,,,4,104,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,16,19,19,65770,65770,,,,16,19,19,12,12,,,4,104,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,4,6,6,64300,64300,,,,4,6,6,13,13,,,7,101,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,9,21,21,66120,66120,,,,9,21,21,14,14,,,8,100,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,1,2,2,63620,63620,,,,1,2,2,,DNF,,,,82,false,Oil leak
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,14,10,10,64810,64810,,,,14,10,10,,DNF,,,,72,false,Clutch
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,francois-cevert,François Cevert,march,March,,TWO_SESSION,2,17,17,65300,65300,,,,2,17,17,,DNF,,,,62,false,Wheel
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,tim-schenken,Tim Schenken,de-tomaso,De Tomaso,,TWO_SESSION,30,20,20,66080,66080,,,,30,20,20,,DNF,,,,61,false,Suspension
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,27,24,24,66460,66460,,,,27,24,24,,DNF,,,,50,false,Water pipe
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,6,18,18,65440,65440,,,,6,18,18,,DNF,,,,27,false,Handling
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,gus-hutchison,Gus Hutchison,brabham,Brabham,,TWO_SESSION,31,22,22,66220,66220,,,,31,22,22,,DNF,,,,21,false,Fuel leak
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,20,7,7,64370,64370,,,,20,7,7,,DNF,,,,14,false,Engine
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,george-eaton,George Eaton,brm,BRM,,TWO_SESSION,21,14,14,65140,65140,,,,21,14,14,,DNF,,,,10,false,Engine
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,17,8,8,64520,64520,,,,17,8,8,,DNF,,,,6,false,Engine
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,peter-westbury,Peter Westbury,brm,BRM,,TWO_SESSION,32,25,25,67200,67200,,,,32,,,,DNQ,,,,,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,pete-lovely,Pete Lovely,lotus,Lotus,,TWO_SESSION,28,26,26,67450,67450,,,,28,,,,DNQ,,,,,false,
+196,1970,12,1970-10-04,United States Grand Prix,Watkins Glen International,watkins-glen,andrea-de-adamich,Andrea de Adamich,mclaren,McLaren,,TWO_SESSION,10,27,27,72240,72240,,,,10,,,,DNQ,,,,,false,

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,ludovico-scarfiotti,Ludovico Scarfiotti,ferrari,Ferrari,,TWO_SESSION,6,2,2,91600,91600,,,,6,2,2,1,1,6434800,0,,68,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-parkes,Mike Parkes,ferrari,Ferrari,,TWO_SESSION,4,1,1,91300,91300,,,,4,1,1,2,2,6440600,5800,,68,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,12,10,10,92800,92800,,,,12,10,10,3,3,6440900,6100,,68,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,16,8,8,92700,92700,,,,16,8,8,4,4,,,1,67,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,42,14,14,95000,95000,,,,42,14,14,5,5,,,1,67,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,40,15,15,95300,95300,,,,40,15,15,6,6,,,2,66,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,bob-bondurant,Bob Bondurant,brm,BRM,,TWO_SESSION,48,18,18,96900,96900,,,,48,18,18,7,7,,,3,65,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,24,13,13,94100,94100,,,,24,13,13,8,8,,,,63,false,Engine
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,giacomo-russo,Giacomo Russo,lotus,Lotus,,TWO_SESSION,20,20,20,99300,99300,,,,20,20,20,9,9,,,5,63,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-baghetti,Giancarlo Baghetti,ferrari,Ferrari,,TWO_SESSION,44,16,16,95500,95500,,,,44,16,16,,NC,,,9,59,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,22,3,3,91800,91800,,,,22,3,3,,DNF,,,,58,false,Gearbox
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,36,17,17,96300,96300,,,,36,17,17,,DNF,,,,46,false,Engine
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,2,5,5,92000,92000,,,,2,5,5,,DNF,,,,33,false,Ignition
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,14,4,4,91900,91900,,,,14,4,4,,DNF,,,,31,false,Fuel leak
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,richie-ginther,Richie Ginther,honda,Honda,,TWO_SESSION,18,7,7,92400,92400,,,,18,7,7,,DNF,,,,16,false,Accident
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,30,19,19,97600,97600,,,,30,19,19,,DNF,,,,7,false,Engine
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,10,6,6,92200,92200,,,,10,6,6,,DNF,,,,7,false,Oil leak
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,28,9,9,92800,92800,,,,28,9,9,,DNF,,,,5,false,Fuel leak
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,38,12,12,93700,93700,,,,38,12,12,,DNF,,,,3,false,Throttle
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,26,11,11,93400,93400,,,,26,11,11,,DNF,,,,0,false,Engine
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,phil-hill,Phil Hill,eagle,Eagle,,TWO_SESSION,34,21,21,100000,100000,,,,34,,,,DNQ,,,,,false,
+148,1966,7,1966-09-04,Italian Grand Prix,Autodromo Nazionale Monza,monza,chris-amon,Chris Amon,brabham,Brabham,,TWO_SESSION,32,22,22,100300,100300,,,,32,,,,DNQ,,,,,false,

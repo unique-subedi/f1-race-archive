@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,88351,88351,,,,1,1,1,1,1,5555101,0,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,7,7,89353,89353,,,,2,7,7,2,2,5573090,17989,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,5,5,89245,89245,,,,9,5,5,3,3,5577634,22533,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,3,3,89135,89135,,,,7,3,3,4,4,5608774,53673,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,6,6,89313,89313,,,,8,6,6,5,5,5616088,60987,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,19,19,,,,,,11,18,18,6,6,5628549,73448,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,14,14,91797,91797,,,,14,14,14,7,7,5631307,76206,,60,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,8,8,89354,89354,,,,3,8,8,8,8,,,1,59,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,16,16,91982,91982,,,,12,16,16,9,9,,,1,59,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,13,13,91604,91604,,,,18,13,13,10,10,,,1,59,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,10,10,89697,89697,,,,17,10,10,11,11,,,1,59,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,12,12,91431,91431,,,,15,12,12,12,12,,,1,59,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,15,15,91979,91979,,,,19,15,15,13,13,,,2,58,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,20,20,,,,,,20,19,19,14,14,,,3,57,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,17,17,94398,94398,,,,21,17,17,15,15,,,3,57,false,
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,2,2,88986,88986,,,,10,2,2,,DNF,,,,47,false,Engine
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,18,18,,,,,,5,20,20,,DNF,,,,25,false,Engine
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,4,4,89137,89137,,,,6,4,4,,DNF,,,,9,false,Engine
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,9,9,89459,89459,,,,4,9,9,,DNF,,,,0,false,Collision
+720,2004,7,2004-05-30,European Grand Prix,Nürburgring,nurburgring,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,11,11,89706,89706,,,,16,11,11,,DNF,,,,0,false,Collision

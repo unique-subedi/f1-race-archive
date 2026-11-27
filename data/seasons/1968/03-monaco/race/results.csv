@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,9,1,1,88200,88200,,,,9,1,1,1,1,7232300,0,,80,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,richard-attwood,Richard Attwood,brm,BRM,,TWO_SESSION,15,6,6,89600,89600,,,,15,6,6,2,2,7234500,2200,,80,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,lucien-bianchi,Lucien Bianchi,cooper,Cooper,,TWO_SESSION,7,14,14,91900,91900,,,,7,14,14,3,3,,,4,76,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,ludovico-scarfiotti,Ludovico Scarfiotti,cooper,Cooper,,TWO_SESSION,6,15,15,92900,92900,,,,6,15,15,4,4,,,4,76,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,12,10,10,90400,90400,,,,12,10,10,5,5,,,7,73,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,8,4,4,89100,89100,,,,8,4,4,,DNF,,,,16,false,Gearbox
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,4,9,9,90400,90400,,,,4,9,9,,DNF,,,,16,false,Accident
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,16,11,11,90600,90600,,,,16,11,11,,DNF,,,,12,false,Chassis
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,1,8,8,89700,89700,,,,1,8,8,,DNF,,,,11,false,Accident
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,17,3,3,88800,88800,,,,17,3,3,,DNF,,,,11,false,Differential
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,19,16,16,92900,92900,,,,19,16,16,,DNF,,,,9,false,Engine
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,3,5,5,89200,89200,,,,3,5,5,,DNF,,,,8,false,Accident
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,2,12,12,91200,91200,,,,2,12,12,,DNF,,,,7,false,Suspension
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,11,2,2,88800,88800,,,,11,2,2,,DNF,,,,3,false,Halfshaft
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,10,13,13,91700,91700,,,,10,13,13,,DNF,,,,0,false,Accident
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,14,7,7,89600,89600,,,,14,7,7,,DNF,,,,0,false,Accident
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,18,17,17,92100,92100,,,,18,,,,DNQ,,,,,false,
+164,1968,3,1968-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,21,18,18,92400,92400,,,,21,,,,DNQ,,,,,false,

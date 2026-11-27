@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,14,9,9,90300,90300,,,,14,9,9,1,1,6225000,0,,68,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,16,2,2,88800,88800,,,,16,2,2,2,2,6225200,200,,68,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,20,1,1,88500,88500,,,,20,1,1,3,3,6248100,23100,,68,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,30,11,11,91300,91300,,,,30,11,11,4,4,6281600,56600,,68,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,36,12,12,92100,92100,,,,36,12,12,5,5,,,1,67,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacky-ickx,Jacky Ickx,cooper,Cooper,,TWO_SESSION,32,15,15,93000,93000,,,,32,15,15,6,6,,,2,66,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,2,4,4,89350,89350,,,,2,4,4,7,7,,,4,64,false,
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,22,8,8,89700,89700,,,,22,8,8,,DNF,,,,58,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-baghetti,Giancarlo Baghetti,lotus,Lotus,,TWO_SESSION,24,17,17,95200,95200,,,,24,17,17,,DNF,,,,50,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,6,13,13,92300,92300,,,,6,13,13,,DNF,,,,50,false,Accident
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,4,3,3,89310,89310,,,,4,3,3,,DNF,,,,46,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,26,14,14,92500,92500,,,,26,14,14,,DNF,,,,46,false,Overheating
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,34,7,7,89600,89600,,,,34,7,7,,DNF,,,,45,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,18,6,6,89460,89460,,,,18,6,6,,DNF,,,,30,false,Overheating
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,guy-ligier,Guy Ligier,brabham,Brabham,,TWO_SESSION,12,18,18,97300,97300,,,,12,18,18,,DNF,,,,26,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,38,16,16,93200,93200,,,,38,16,16,,DNF,,,,16,false,Injection
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,ludovico-scarfiotti,Ludovico Scarfiotti,eagle,Eagle,,TWO_SESSION,10,10,10,90800,90800,,,,10,10,10,,DNF,,,,5,false,Engine
+159,1967,9,1967-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,8,5,5,89380,89380,,,,8,5,5,,DNF,,,,4,false,Engine

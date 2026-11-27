@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,1,1,426500,426500,,,,11,1,1,1,1,6102700,0,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,8,8,432200,432200,,,,3,8,8,2,2,6130400,27700,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,9,9,433000,433000,,,,12,9,9,3,3,6155100,52400,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,7,7,432000,432000,,,,8,7,7,4,4,6156900,54200,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,16,16,443000,443000,,,,6,16,16,5,5,6220000,117300,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,77,15,15,441600,441600,,,,77,15,15,6,6,6253000,150300,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,19,19,443500,443500,,,,28,19,19,7,7,6256600,153900,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,18,18,443300,443300,,,,16,18,18,8,8,6270900,168200,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,5,5,429300,429300,,,,2,5,5,9,9,6328700,226000,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,alan-jones,Alan Jones,surtees,Surtees,,TWO_SESSION,19,14,14,439900,439900,,,,19,14,14,10,10,6330000,227300,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,23,23,450900,450900,,,,17,23,23,11,11,6394400,291700,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,12,12,436100,436100,,,,5,12,12,12,12,6400800,298100,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,20,20,448000,448000,,,,30,20,20,13,13,6427900,325200,,14,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,alessandro-pesenti-rossi,Alessandro Pesenti-Rossi,tyrrell,Tyrrell,,TWO_SESSION,40,26,26,468500,468500,,,,40,26,26,14,14,,,1,13,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,guy-edwards,Guy Edwards,hesketh,Hesketh,,TWO_SESSION,25,25,25,458600,458600,,,,25,25,25,15,15,,,1,13,false,
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,arturo-merzario,Arturo Merzario,wolf-williams,Wolf-Williams,,TWO_SESSION,20,21,21,448800,448800,,,,20,21,21,,DNF,,,,3,false,Brakes
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,13,13,437700,437700,,,,9,13,13,,DNF,,,,1,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,3,3,428800,428800,,,,4,3,3,,DNF,,,,0,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,10,10,434900,434900,,,,7,10,10,,DNF,,,,0,false,Fuel system
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,11,11,434900,434900,,,,10,11,11,,DNF,,,,0,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,4,4,429100,429100,,,,34,4,4,,DNF,,,,0,false,Clutch
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,431300,431300,,,,26,6,6,,DNF,,,,0,false,Gearbox
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,ensign,Ensign,,TWO_SESSION,22,17,17,443100,443100,,,,22,17,17,,DNF,,,,0,false,Withdrew
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,2,2,427400,427400,,,,1,2,2,,DNF,,,,0,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,brett-lunger,Brett Lunger,surtees,Surtees,,TWO_SESSION,18,24,24,452700,452700,,,,18,24,24,,DNF,,,,0,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,22,22,450000,450000,,,,24,22,22,,DNF,,,,0,false,Accident
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,,,,,,,,,36,,,,DNS,,,,,false,Car seized by police
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,lella-lombardi,Lella Lombardi,brabham,Brabham,,TWO_SESSION,37,27,27,471100,471100,,,,37,,,,DNQ,,,,,false,Car seized by police
+274,1976,10,1976-08-01,German Grand Prix,Nürburgring,nurburgring,henri-pescarolo,Henri Pescarolo,surtees,Surtees,,TWO_SESSION,38,28,28,484200,484200,,,,38,,,,DNQ,,,,,false,

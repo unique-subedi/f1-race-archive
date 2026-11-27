@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,75022,75022,,,,1,1,1,1,1,5252841,0,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,5,5,76272,76272,,,,2,5,5,2,2,5266131,13290,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,4,4,76144,76144,,,,7,4,4,3,3,5285135,32294,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,8,8,76422,76422,,,,8,8,8,4,4,5285793,32952,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,3,3,75809,75809,,,,10,3,3,5,5,5295168,42327,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,6,6,76293,76293,,,,4,6,6,6,6,5326645,73804,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,12,12,77444,77444,,,,11,12,12,7,7,5329949,77108,,66,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,14,14,77575,77575,,,,9,14,14,8,8,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,17,17,77866,77866,,,,12,17,17,9,9,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,10,10,76636,76636,,,,5,10,10,10,10,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,13,13,77445,77445,,,,6,13,13,11,11,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,9,9,76514,76514,,,,14,9,9,12,12,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,11,11,77038,77038,,,,16,11,11,13,13,,,1,65,false,
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,19,19,80607,80607,,,,19,19,19,,DNF,,,,51,false,Power steering
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,2,2,75639,75639,,,,3,2,2,,DNF,,,,46,false,Brakes
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,16,16,77812,77812,,,,15,16,16,,DNF,,,,43,false,Throttle
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,7,7,76313,76313,,,,17,7,7,,DNF,,,,33,false,Hydraulics
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,15,15,77802,77802,,,,18,15,15,,DNF,,,,33,false,Hydraulics
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,18,18,79817,79817,,,,20,18,18,,DNF,,,,31,false,Spin
+718,2004,5,2004-05-09,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,20,20,81470,81470,,,,21,20,20,,DNF,,,,17,false,Spin

@@ -1,0 +1,9 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,rolf-stommelen,Rolf Stommelen,arrows,Arrows,pre_qualifying,,36,1,1,83540,83540,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,riccardo-patrese,Riccardo Patrese,arrows,Arrows,pre_qualifying,,35,2,2,83840,83840,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,arturo-merzario,Arturo Merzario,merzario,Merzario,pre_qualifying,,37,3,3,84729,84729,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,brett-lunger,Brett Lunger,mclaren,McLaren,pre_qualifying,,30,4,4,85076,85076,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,keke-rosberg,Keke Rosberg,theodore,Theodore,pre_qualifying,,32,5,5,85785,85785,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,hector-rebaque,Héctor Rebaque,lotus,Lotus,pre_qualifying,,25,6,6,86128,86128,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,danny-ongais,Danny Ongais,shadow,Shadow,pre_qualifying,,39,7,7,86150,86150,,,
+301,1978,4,1978-04-02,United States Grand Prix West,Long Beach,long-beach,derek-daly,Derek Daly,hesketh,Hesketh,pre_qualifying,,24,8,8,86615,86615,,,

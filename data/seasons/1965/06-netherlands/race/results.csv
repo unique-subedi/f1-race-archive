@@ -1,0 +1,18 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,6,2,2,91000,91000,,,,6,2,2,1,1,7439100,0,,80,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,12,6,6,91400,91400,,,,12,6,6,2,2,7447100,8000,,80,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,16,5,5,91200,91200,,,,16,5,5,3,3,7452100,13000,,80,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,10,1,1,90700,90700,,,,10,1,1,4,4,7484200,45100,,80,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,14,7,7,92000,92000,,,,14,7,7,5,5,,,1,79,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,richie-ginther,Richie Ginther,honda,Honda,,TWO_SESSION,22,3,3,91000,91000,,,,22,3,3,6,6,,,1,79,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,2,4,4,91000,91000,,,,2,4,4,7,7,,,1,79,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,8,8,8,92200,92200,,,,8,8,8,8,8,,,1,79,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,4,12,12,93100,93100,,,,4,12,12,9,9,,,1,79,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,38,13,13,93400,93400,,,,38,13,13,10,10,,,2,78,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,frank-gardner,Frank Gardner,brabham,Brabham,,TWO_SESSION,30,11,11,92900,92900,,,,30,11,11,11,11,,,3,77,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,richard-attwood,Richard Attwood,lotus,Lotus,,TWO_SESSION,34,17,17,94600,94600,,,,34,17,17,12,12,,,3,77,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,28,10,10,92900,92900,,,,28,10,10,13,13,,,25,55,false,
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,20,14,14,93700,93700,,,,20,14,14,,DNF,,,,48,false,Oil pressure
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,18,9,9,92600,92600,,,,18,9,9,,DNF,,,,36,false,Differential
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,26,15,15,93800,93800,,,,26,15,15,,DNF,,,,16,false,Oil leak
+137,1965,6,1965-07-18,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,36,16,16,94100,94100,,,,36,16,16,,DNF,,,,11,false,Engine

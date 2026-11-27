@@ -1,0 +1,34 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,76360,76360,,,,5,1,1,1,1,6064230,0,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,6,2,2,76970,76970,,,,6,2,2,2,2,6064550,320,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,1,3,3,77330,77330,,,,1,3,3,3,3,6076440,12210,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,2,8,8,77730,77730,,,,2,8,8,4,4,6085150,20920,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,10,10,78300,78300,,,,14,10,10,5,5,6085730,21500,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,5,5,77540,77540,,,,12,5,5,6,6,6110180,45950,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,11,4,4,77340,77340,,,,11,4,4,7,7,6124730,60500,,75,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,77550,77550,,,,26,6,6,8,8,,,1,74,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,14,14,78500,78500,,,,8,14,14,9,9,,,1,74,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,7,7,7,77670,77670,,,,7,7,7,10,10,,,1,74,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,25,20,20,80020,80020,,,,25,20,20,11,11,,,1,74,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,15,15,78570,78570,,,,20,15,15,12,12,,,2,73,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruno-giacomelli,Bruno Giacomelli,mclaren,McLaren,,TWO_SESSION,33,19,19,79830,79830,,,,33,19,19,,DNF,,,,60,false,Spun off
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hans-joachim-stuck,Hans-Joachim Stuck,shadow,Shadow,,TWO_SESSION,16,18,18,79620,79620,,,,16,18,18,,DNF,,,,56,false,Transmission
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rene-arnoux,René Arnoux,martini,Martini,,TWO_SESSION,31,23,23,80310,80310,,,,31,23,23,,DNF,,,,40,false,Chassis
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,37,27,27,80640,80640,,,,37,26,26,,DNF,,,,40,false,Engine
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,9,9,78280,78280,,,,15,9,9,,DNF,,,,35,false,Engine
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,21,21,80030,80030,,,,30,21,21,,DNF,,,,35,false,Engine
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,keke-rosberg,Keke Rosberg,wolf,Wolf,,TWO_SESSION,32,24,24,80470,80470,,,,32,24,24,,DNF,,,,21,false,Accident
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,11,11,78420,78420,,,,27,11,11,,DNF,,,,17,false,Throttle
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nelson-piquet,Nelson Piquet,mclaren,McLaren,,TWO_SESSION,29,26,26,80640,80640,,,,29,25,25,,DNF,,,,16,false,Transmission
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,78430,78430,,,,4,12,12,,DNF,,,,13,false,Engine
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,16,16,79390,79390,,,,22,16,16,,DNF,,,,10,false,Transmission
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,35,13,13,78500,78500,,,,35,13,13,,DNF,,,,0,false,Accident
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,79590,79590,,,,3,17,17,,DNF,,,,0,false,Accident
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,22,22,80260,80260,,,,19,22,22,,DSQ,,,,37,false,Push start
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rupert-keegan,Rupert Keegan,surtees,Surtees,,TWO_SESSION,18,25,25,80520,80520,,,,18,,,,DNS,,,,,false,Injury
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,clay-regazzoni,Clay Regazzoni,shadow,Shadow,,TWO_SESSION,17,28,28,80690,80690,,,,17,,,,DNQ,,,,,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,michael-bleekemolen,Michael Bleekemolen,ats-wheels,ATS,,TWO_SESSION,10,29,29,81330,81330,,,,10,,,,DNQ,,,,,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-mass,Jochen Mass,ats-wheels,ATS,,TWO_SESSION,9,30,30,81820,81820,,,,9,,,,DNQ,,,,,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,harald-ertl,Harald Ertl,ensign,Ensign,,TWO_SESSION,,,,,,,,,23,,,,DNPQ,,,,,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,danny-ongais,Danny Ongais,shadow,Shadow,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,
+310,1978,13,1978-08-27,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rolf-stommelen,Rolf Stommelen,arrows,Arrows,,TWO_SESSION,,,,,,,,,36,,,,DNPQ,,,,,false,

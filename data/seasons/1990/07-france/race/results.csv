@@ -1,0 +1,36 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,1,4,4,64781,64781,,,,1,4,4,1,1,5609606,0,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,7,7,65369,65369,,,,16,7,7,2,2,5618232,8626,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,27,3,3,64549,64549,,,,27,3,3,3,3,5621212,11606,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,9,9,65640,65640,,,,20,9,9,4,4,5650813,41207,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,28,2,2,64512,64512,,,,28,2,2,5,5,5651825,42219,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,6,6,65059,65059,,,,6,6,6,6,6,5678957,69351,,80,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,14,14,66100,66100,,,,30,14,14,7,7,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,11,11,65852,65852,,,,29,11,11,8,8,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,philippe-alliot,Philippe Alliot,ligier,Ligier,,TWO_SESSION,26,12,12,65986,65986,,,,26,12,12,9,9,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,michele-alboreto,Michele Alboreto,arrows,Arrows,,TWO_SESSION,9,18,18,66847,66847,,,,9,18,18,10,10,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,derek-warwick,Derek Warwick,lotus,Lotus,,TWO_SESSION,11,16,16,66624,66624,,,,11,16,16,11,11,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,martin-donnelly,Martin Donnelly,lotus,Lotus,,TWO_SESSION,12,17,17,66647,66647,,,,12,17,17,12,12,,,1,79,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,20,20,66937,66937,,,,8,20,20,13,13,,,2,78,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,nicola-larini,Nicola Larini,ligier,Ligier,,TWO_SESSION,25,19,19,66856,66856,,,,25,19,19,14,14,,,2,78,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,david-brabham,David Brabham,brabham,Brabham,,TWO_SESSION,7,25,25,67733,67733,,,,7,25,25,15,15,,,3,77,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,5,5,65009,65009,,,,19,5,5,16,16,,,,75,false,Electrical
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,18,26,26,67926,67926,,,,18,26,26,17,17,,,5,75,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,2,1,1,64402,64402,,,,2,1,1,18,18,,,,72,false,Engine
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,15,15,66563,66563,,,,3,15,15,,DNF,,,,63,false,Gearbox
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,10,10,65818,65818,,,,15,10,10,,DNF,,,,58,false,Engine
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,23,23,67315,67315,,,,23,23,23,,DNF,,,,40,false,Electrical
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,66084,66084,,,,4,13,13,,DNF,,,,23,false,Differential
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,alex-caffi,Alex Caffi,arrows,Arrows,,TWO_SESSION,10,22,22,67207,67207,,,,10,22,22,,DNF,,,,22,false,Suspension
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,8,8,65446,65446,,,,5,8,8,,DNF,,,,8,false,Engine
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,21,24,24,67687,67687,,,,21,24,24,,DNF,,,,7,false,Brakes
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,21,21,67137,67137,,,,22,21,21,,DSQ,,,,78,false,Car underweight
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,paolo-barilla,Paolo Barilla,minardi,Minardi,,TWO_SESSION,24,27,27,68008,68008,,,,24,,,,DNQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,17,28,28,68147,68147,,,,17,,,,DNQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,gregor-foitek,Gregor Foitek,onyx,Onyx,,TWO_SESSION,35,29,29,68232,68232,,,,35,,,,DNQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,jj-lehto,JJ Lehto,onyx,Onyx,,TWO_SESSION,36,30,30,68487,68487,,,,36,,,,DNQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,olivier-grouillard,Olivier Grouillard,osella,Osella,,TWO_SESSION,,,,,,,,,14,,,,DNPQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,roberto-moreno,Roberto Moreno,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,claudio-langes,Claudio Langes,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,bertrand-gachot,Bertrand Gachot,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,
+491,1990,7,1990-07-08,French Grand Prix,Circuit Paul Ricard,paul-ricard,bruno-giacomelli,Bruno Giacomelli,life,Life,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,1,1,,90785,92035,91184,90785,5,1,1,1,1,5427323,0,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,2,2,,90853,92476,91241,90853,6,2,2,2,2,5428228,905,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,5,5,,91352,92555,91819,91352,8,4,4,3,3,5430044,2721,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,6,6,,91378,92636,91763,91378,1,5,5,4,4,5440845,13522,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,3,3,,91169,92809,91523,91169,2,8,8,5,5,5466918,39595,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,10,10,,91846,92513,92073,91846,3,10,10,6,6,5487256,59933,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,14,14,,92427,92783,92427,,23,14,14,7,7,5491361,64038,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,KNOCKOUT,22,11,11,,92187,93011,92187,,22,11,11,8,8,5496971,69648,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,8,8,,91535,92361,91874,91535,9,7,7,9,9,5498169,70846,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,18,18,,93568,93568,,,16,18,18,10,10,5500129,72806,,53,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,16,16,,93071,93471,93071,,17,16,16,11,11,,,1,52,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,20,20,,95464,95464,,,19,20,20,12,12,,,1,52,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,19,19,,95346,95346,,,18,19,19,13,13,,,2,51,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,22,22,,96332,96332,,,24,22,22,14,14,,,2,51,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,23,23,,97270,97270,,,21,23,23,15,15,,,2,51,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,sakon-yamamoto,Sakon Yamamoto,hrt,HRT,,KNOCKOUT,20,24,24,,97365,97365,,,20,24,24,16,16,,,3,50,false,
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,7,7,,91494,92238,91886,91494,4,6,6,17,17,,,,47,false,Wheel
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,15,15,,92659,93186,92659,,14,15,15,,DNF,,,,44,false,Engine
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,4,4,,91231,92808,92042,91231,11,3,3,,DNF,,,,2,false,Wheel
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,9,9,,91559,92211,91926,91559,10,9,9,,DNF,,,,0,false,Collision
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,12,12,,92321,92721,92321,,7,12,12,,DNF,,,,0,false,Collision
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,13,13,,92422,92849,92422,,12,13,13,,DNF,,,,0,false,Collision
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,17,17,,93154,93216,93154,,15,17,17,,DNF,,,,0,false,Collision
+836,2010,16,2010-10-10,Japanese Grand Prix,Suzuka Circuit,suzuka,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,21,21,,96265,96265,,,25,21,21,,DNS,,,,,false,Accident

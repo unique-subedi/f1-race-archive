@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,1,1,94012,94012,,,,2,1,1,1,1,5352420,0,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,3,3,94295,94295,,,,9,3,3,2,2,5353455,1035,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,2,2,94178,94178,,,,6,2,2,3,3,5353889,1469,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,6,6,94917,94917,,,,8,6,6,4,4,5384930,32510,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,11,11,95245,95245,,,,3,10,10,5,5,5397613,45193,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,9,9,94993,94993,,,,10,18,18,6,6,5407211,54791,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,7,7,94951,94951,,,,11,7,7,7,7,5417884,65464,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,4,4,94759,94759,,,,12,4,4,8,8,5432500,80080,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,10,10,95029,95029,,,,5,9,9,9,9,5433039,80619,,56,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,95286,95286,,,,14,11,11,10,10,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,jacques-villeneuve,Jacques Villeneuve,renault,Renault,,ONE_LAP,7,13,13,95384,95384,,,,7,12,12,11,11,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,20,20,,,,,,1,,PL,12,12,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,15,15,96507,96507,,,,18,14,14,13,13,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,8,8,94975,94975,,,,17,8,8,14,14,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,timo-glock,Timo Glock,jordan,Jordan,,ONE_LAP,19,17,17,97140,97140,,,,19,16,16,15,15,,,1,55,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,18,18,100240,100240,,,,21,19,19,16,16,,,3,53,false,
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,19,19,,,,,,20,17,17,,DNF,,,,38,false,Mechanical
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,5,5,94891,94891,,,,4,5,5,,DNF,,,,37,false,Collision damage
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,ricardo-zonta,Ricardo Zonta,toyota,Toyota,,ONE_LAP,16,14,14,95410,95410,,,,16,13,13,,DNF,,,,35,false,Transmission
+729,2004,16,2004-09-26,Chinese Grand Prix,Shanghai International Circuit,shanghai,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,16,16,96535,96535,,,,15,15,15,,DNF,,,,11,false,Suspension

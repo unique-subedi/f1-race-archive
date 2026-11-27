@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-11-01,81,1,1,,68899,70265,69239,68899
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-11-01,4,2,2,,68928,69477,69063,68928
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-11-01,16,3,3,,69153,70388,69248,69153
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-11-01,1,4,4,,69219,70409,69489,69219
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-11-01,55,5,5,,69257,70503,69500,69257
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-11-01,63,6,6,,69443,70479,69683,69443
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-11-01,10,7,7,,69610,70630,69610,69622
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,liam-lawson,Liam Lawson,rb,RB,sprint_qualifying,2024-11-01,30,8,8,,69827,70576,69827,69941
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-11-01,23,9,9,,69844,70366,69844,70078
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2024-11-01,50,10,10,,69629,70442,69629,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-11-01,44,11,11,,69941,70625,69941,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-11-01,27,12,12,,69964,70466,69964,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-11-01,11,13,13,,70024,70392,70024,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,franco-colapinto,Franco Colapinto,williams,Williams,sprint_qualifying,2024-11-01,43,14,14,,70275,70470,70275,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-11-01,77,15,15,,70595,70861,70595,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-11-01,14,16,16,,70978,70978,,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-11-01,31,17,17,,71052,71052,,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-11-01,22,18,18,,71121,71121,,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-11-01,18,19,19,,71280,71280,,
+1122,2024,21,2024-11-03,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-11-01,24,20,20,,72978,72978,,

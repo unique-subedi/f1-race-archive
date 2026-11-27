@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,17,4,4,82500,82500,,,,17,4,4,1,1,8814700,0,,80,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,6,2,2,81600,81600,,,,6,2,2,2,2,8852900,38200,,80,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,8,1,1,81400,81400,,,,8,1,1,3,3,,,1,79,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,1,8,8,82900,82900,,,,1,8,8,4,4,,,2,78,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,brian-redman,Brian Redman,mclaren,McLaren,,TWO_SESSION,15,10,10,83100,83100,,,,15,10,10,5,5,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,16,6,6,82600,82600,,,,16,6,6,6,6,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-adamich,Andrea de Adamich,surtees,Surtees,,TWO_SESSION,12,18,18,84700,84700,,,,12,18,18,7,7,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,helmut-marko,Helmut Marko,brm,BRM,,TWO_SESSION,26,17,17,84600,84600,,,,26,17,17,8,8,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,21,21,21,85200,85200,,,,21,21,21,9,9,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,rolf-stommelen,Rolf Stommelen,eifelland,Eifelland,,TWO_SESSION,27,25,25,89500,89500,,,,27,25,25,10,10,,,3,77,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,3,15,15,84100,84100,,,,3,15,15,11,11,,,4,76,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,20,19,19,84700,84700,,,,20,19,19,12,12,,,4,76,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,5,23,23,86500,86500,,,,5,23,23,13,13,,,4,76,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,david-walker,David Walker,lotus,Lotus,,TWO_SESSION,9,14,14,84000,84000,,,,9,14,14,14,14,,,5,75,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,14,7,7,82700,82700,,,,14,7,7,15,15,,,6,74,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,niki-lauda,Niki Lauda,march,March,,TWO_SESSION,4,22,22,85600,85600,,,,4,22,22,16,16,,,6,74,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-pace,Carlos Pace,march,March,,TWO_SESSION,23,24,24,86600,86600,,,,23,24,24,17,17,,,8,72,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,2,12,12,83800,83800,,,,2,12,12,,NC,,,10,70,false,
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,22,9,9,82900,82900,,,,22,9,9,,DNF,,,,58,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,7,3,3,81900,81900,,,,7,3,3,,DNF,,,,51,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,11,11,11,83700,83700,,,,11,11,11,,DNF,,,,48,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,19,20,20,84700,84700,,,,19,20,20,,DNF,,,,47,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,tim-schenken,Tim Schenken,surtees,Surtees,,TWO_SESSION,10,13,13,83900,83900,,,,10,13,13,,DNF,,,,31,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,peter-gethin,Peter Gethin,brm,BRM,,TWO_SESSION,18,5,5,82600,82600,,,,18,5,5,,DNF,,,,27,false,Accident
+212,1972,4,1972-05-14,Monaco Grand Prix,Circuit de Monaco,monaco,reine-wisell,Reine Wisell,brm,BRM,,TWO_SESSION,28,16,16,84400,84400,,,,28,16,16,,DNF,,,,16,false,Engine

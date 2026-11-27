@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,sprint_date,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lando-norris,Lando Norris,mclaren,McLaren,2025-05-03,4,3,3,1,1,2197647,0,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,oscar-piastri,Oscar Piastri,mclaren,McLaren,2025-05-03,81,2,2,2,2,2198319,672,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2025-05-03,44,7,7,3,3,2198720,1073,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,george-russell,George Russell,mercedes,Mercedes,2025-05-03,63,5,5,4,4,2200774,3127,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2025-05-03,18,16,16,5,5,2201059,3412,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,2025-05-03,22,,PL,6,6,2202800,5153,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2025-05-03,12,1,1,7,7,2203282,5635,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,pierre-gasly,Pierre Gasly,alpine,Alpine,2025-05-03,10,13,13,8,8,2203620,5973,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,2025-05-03,27,11,11,9,9,2203800,6153,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,2025-05-03,6,9,9,10,10,2205149,7502,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,alexander-albon,Alexander Albon,williams,Williams,2025-05-03,23,8,8,11,11,2205169,7522,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,esteban-ocon,Esteban Ocon,haas,Haas,2025-05-03,31,12,12,12,12,2206645,8998,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2025-05-03,30,14,14,13,13,2206671,9024,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,oliver-bearman,Oliver Bearman,haas,Haas,2025-05-03,87,19,19,14,14,2206865,9218,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,2025-05-03,5,18,18,15,15,2207322,9675,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,jack-doohan,Jack Doohan,alpine,Alpine,2025-05-03,7,17,17,16,16,2207556,9909,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,max-verstappen,Max Verstappen,red-bull,Red Bull,2025-05-03,1,4,4,17,17,2209706,12059,,18,false,
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2025-05-03,14,10,10,,DNF,,,,13,false,Collision
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2025-05-03,55,15,15,,DNF,,,,12,false,Puncture
+1131,2025,6,2025-05-04,Miami Grand Prix,Miami International Autodrome,miami,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2025-05-03,16,6,6,,DNS,,,,,false,Accident

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,3,3,,85729,88569,85729,85778,1,3,3,1,1,5667870,0,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,4,4,,85822,87193,86161,85822,3,4,4,2,2,5669699,1829,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,6,6,,86596,88007,86596,86612,7,6,6,3,3,5692694,24824,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,8,8,,86014,87796,86014,87579,16,8,8,4,4,5698902,31032,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,2,2,,85635,87765,86196,85635,2,,PL,5,5,5706291,38421,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,jacques-villeneuve,Jacques Villeneuve,bmw-sauber,BMW Sauber,,KNOCKOUT,17,9,9,,86714,88460,86714,89239,17,19,19,6,6,5717424,49554,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,17,17,,89943,89943,,,11,16,16,7,7,5719774,51904,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,12,12,,87023,88408,87023,,14,11,11,8,8,5721853,53983,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,19,19,,90426,90426,,,21,18,18,9,9,5746687,78817,,57,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,1,1,,85229,88081,86337,85229,12,1,1,10,10,,,,56,false,Engine
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,18,18,,90226,90226,,,19,17,17,11,11,,,1,56,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,21,21,,92279,92279,,,22,21,21,12,12,,,2,55,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,yuji-ide,Yuji Ide,super-aguri,Super Aguri,,KNOCKOUT,23,22,22,,96164,96164,,,23,22,22,13,13,,,3,54,false,
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,KNOCKOUT,4,5,5,,85902,87079,85902,85976,4,5,5,,DNF,,,,46,false,Electrical
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,20,20,,90709,90709,,,18,20,20,,DNF,,,,39,false,Hydraulics
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,13,13,,87219,88999,87219,,20,12,12,,DNF,,,,37,false,Accident
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,11,11,,86718,88228,86718,,5,10,10,,DNF,,,,32,false,Accident
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,7,7,,86075,87669,86075,86937,9,7,7,,DNF,,,,22,false,Transmission
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,christian-klien,Christian Klien,red-bull,Red Bull,,KNOCKOUT,15,14,14,,87591,88757,87591,,15,13,13,,DNF,,,,4,false,Accident
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,10,10,,86327,87748,86327,,8,9,9,,DNF,,,,0,false,Collision
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,15,15,,88351,88351,89422,,10,14,14,,DNF,,,,0,false,Collision damage
+753,2006,3,2006-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,16,16,,88868,88868,,,6,15,15,,DNF,,,,0,false,Collision

@@ -1,0 +1,34 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rathmann,Jim Rathmann,watson,Watson,,FOUR_LAPS,4,2,2,245950,,,,,4,2,2,1,1,12971360,0,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,rodger-ward,Rodger Ward,watson,Watson,,FOUR_LAPS,1,3,3,247320,,,,,1,3,3,2,2,12984109,12749,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,paul-goldsmith,Paul Goldsmith,epperly,Epperly,,FOUR_LAPS,99,26,26,252130,,,,,99,26,26,3,3,13158660,187300,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,don-branson,Don Branson,phillips,Phillips,,FOUR_LAPS,7,8,8,248700,,,,,7,8,8,4,4,13159339,187979,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnny-thomson,Johnny Thomson,lesovsky,Lesovsky,,FOUR_LAPS,3,17,17,245830,,,,,3,17,17,5,5,13162710,191350,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,eddie-johnson,Eddie Johnson,trevis,Trevis,,FOUR_LAPS,22,7,7,248270,,,,,22,7,7,6,6,13221969,250609,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,lloyd-ruby,Lloyd Ruby,watson,Watson,,FOUR_LAPS,98,12,12,249640,,,,,98,12,12,7,7,13236950,265590,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-veith,Bob Veith,meskowski,Meskowski,,FOUR_LAPS,44,25,25,251110,,,,,44,25,25,8,8,13288839,317479,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bud-tingelstad,Bud Tingelstad,trevis,Trevis,,FOUR_LAPS,18,28,28,252890,,,,,18,28,28,9,9,13471269,499909,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bob-christie,Bob Christie,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,38,14,14,250630,,,,,38,14,14,10,10,13491639,520279,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,red-amick,Red Amick,epperly,Epperly,,FOUR_LAPS,27,22,22,251600,,,,,27,22,22,11,11,13641940,670580,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duane-carter,Duane Carter,kuzma,Kuzma,,FOUR_LAPS,17,27,27,252400,,,,,17,27,27,12,12,13648559,677199,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-homeier,Bill Homeier,kuzma,Kuzma,,FOUR_LAPS,39,31,31,254870,,,,,39,31,31,13,13,13702070,730710,,200,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,gene-hartley,Gene Hartley,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,48,24,24,250180,,,,,48,24,24,14,14,,,4,196,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,chuck-stevenson,Chuck Stevenson,watson,Watson,,FOUR_LAPS,65,9,9,248850,,,,,65,9,9,15,15,,,4,196,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bobby-grim,Bobby Grim,meskowski,Meskowski,,FOUR_LAPS,14,21,21,251470,,,,,14,21,21,16,16,,,6,194,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,shorty-templeman,Shorty Templeman,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,26,19,19,250250,,,,,26,19,19,17,17,,,9,191,false,
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-hurtubise,Jim Hurtubise,christensen,Christensen,,FOUR_LAPS,56,23,23,241520,,,,,56,23,23,18,18,,,,185,false,Engine
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-bryan,Jimmy Bryan,epperly,Epperly,,FOUR_LAPS,10,10,10,249080,,,,,10,10,10,19,19,,,,152,false,Fuel system
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,troy-ruttman,Troy Ruttman,watson,Watson,,FOUR_LAPS,28,6,6,247650,,,,,28,6,6,20,20,,,,134,false,Axle
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,eddie-sachs,Eddie Sachs,ewing,Ewing,,FOUR_LAPS,6,1,1,245580,,,,,6,1,1,21,21,,,,132,false,Magneto
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,don-freeland,Don Freeland,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,73,11,11,249390,,,,,73,11,11,22,22,,,,129,false,Magneto
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,watson,Watson,,FOUR_LAPS,2,18,18,247910,,,,,2,18,18,23,23,,,,125,false,Engine
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,wayne-weiler,Wayne Weiler,epperly,Epperly,,FOUR_LAPS,32,15,15,250850,,,,,32,15,15,24,24,,,,103,false,Accident
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,anthony-joseph-foyt,Anthony Joseph Foyt,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,5,16,16,250930,,,,,5,16,16,25,25,,,,90,false,Clutch
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,eddie-russo,Eddie Russo,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,46,29,29,253160,,,,,46,29,29,26,26,,,,84,false,Accident
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnny-boyd,Johnny Boyd,epperly,Epperly,,FOUR_LAPS,8,13,13,250400,,,,,8,13,13,27,27,,,,77,false,Engine
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,gene-force,Gene Force,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,37,20,20,250920,,,,,37,20,20,28,28,,,,74,false,Brakes
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-mcwithey,Jim McWithey,epperly,Epperly,,FOUR_LAPS,16,32,32,256450,,,,,16,32,32,29,29,,,,60,false,Brakes
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,len-sutton,Len Sutton,watson,Watson,,FOUR_LAPS,9,5,5,247520,,,,,9,5,5,30,30,,,,47,false,Engine
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,dick-rathmann,Dick Rathmann,watson,Watson,,FOUR_LAPS,97,4,4,247350,,,,,97,4,4,31,31,,,,42,false,Brakes
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,al-herman,Al Herman,ewing,Ewing,,FOUR_LAPS,76,30,30,253810,,,,,76,30,30,32,32,,,,34,false,Clutch
+87,1960,3,1960-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,dempsey-wilson,Dempsey Wilson,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,23,33,33,251370,,,,,23,33,33,33,33,,,,11,false,Magneto

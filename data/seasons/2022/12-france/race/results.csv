@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,2,2,,91176,91891,91990,91176,1,2,2,1,1,5402112,0,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,91765,93041,92274,91765,44,4,4,2,2,5412699,10587,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,92131,93109,92633,92131,63,6,6,3,3,5418607,16495,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,3,3,,91335,92354,92120,91335,11,3,3,4,4,5419422,17310,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,9,9,,91081,92297,91081,,55,19,19,5,5,5430984,28872,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,7,7,,92552,92819,92631,92552,14,7,7,6,6,5444991,42879,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,5,5,,92032,92672,92777,92032,4,5,5,7,7,5454138,52026,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,12,12,,93048,93346,93048,,31,10,10,8,8,5459071,56959,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,11,11,,92922,93404,92922,,3,9,9,9,9,5462484,60372,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,17,17,,93439,93439,,,18,15,15,10,10,5464661,62549,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,14,14,,93276,93285,93276,,5,12,12,11,11,5466606,64494,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,16,16,,93439,93439,,,10,14,14,12,12,5467560,65448,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,15,15,,93307,93423,93307,,23,13,13,13,13,5470677,68565,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,13,13,,93034,93034,93052,,77,11,11,14,14,5478778,76666,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,19,19,,93701,93701,,,47,17,17,15,15,5482506,80394,,53,false,
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,18,18,,93674,93674,,,24,16,16,16,16,,,6,47,false,Power unit
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,93794,93794,,,6,18,18,,DNF,,,,40,false,Collision damage
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,10,10,,92649,92756,92649,,20,20,20,,DNF,,,,37,false,Collision damage
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,90872,91727,91216,90872,16,1,1,,DNF,,,,17,false,Accident
+1069,2022,12,2022-07-24,French Grand Prix,Circuit Paul Ricard,paul-ricard,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,8,8,,92780,93394,92836,92780,22,8,8,,DNF,,,,17,false,Undertray

@@ -1,0 +1,20 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,9,4,4,88800,88800,,,,9,4,4,1,1,9274300,0,,100,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,14,8,8,89900,89900,,,,14,8,8,2,2,,,1,99,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,20,14,14,90700,90700,,,,20,14,14,3,3,,,2,98,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,16,10,10,90000,90000,,,,16,10,10,4,4,,,3,97,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,11,16,16,92400,92400,,,,11,16,16,5,5,,,4,96,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,5,12,12,90600,90600,,,,5,12,12,6,6,,,4,96,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,18,2,2,88300,88300,,,,18,2,2,,DNF,,,,81,false,Fatal accident
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,6,13,13,90600,90600,,,,6,13,13,,DNF,,,,64,false,Spun off
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,12,5,5,88800,88800,,,,12,5,5,,DNF,,,,42,false,Suspension
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,3,3,88400,88400,,,,7,3,3,,DNF,,,,32,false,Engine
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,17,9,9,90000,90000,,,,17,9,9,,DNF,,,,31,false,Oil pressure
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,10,15,15,90800,90800,,,,10,15,15,,DNF,,,,14,false,Gearbox
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,4,6,6,89000,89000,,,,4,6,6,,DNF,,,,14,false,Differential
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,23,7,7,89300,89300,,,,23,7,7,,DNF,,,,4,false,Fuel pump
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,2,11,11,90400,90400,,,,2,11,11,,DNF,,,,4,false,Injection
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,8,1,1,87600,87600,,,,8,1,1,,DNF,,,,0,false,Engine
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,15,17,17,90600,90600,,,,15,,,,DNQ,,,,,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,1,18,18,91000,91000,,,,1,,,,DNQ,,,,,false,
+152,1967,2,1967-05-07,Monaco Grand Prix,Circuit de Monaco,monaco,richie-ginther,Richie Ginther,eagle,Eagle,,TWO_SESSION,22,19,19,91100,91100,,,,22,,,,DNQ,,,,,false,

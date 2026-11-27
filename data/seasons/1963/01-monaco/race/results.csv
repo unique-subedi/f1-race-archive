@@ -1,0 +1,18 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,6,2,2,95000,95000,,,,6,2,2,1,1,9709700,0,,100,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,5,4,4,95200,95200,,,,5,4,4,2,2,9714300,4600,,100,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,7,8,8,96000,96000,,,,7,8,8,3,3,9722500,12800,,100,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,21,3,3,95200,95200,,,,21,3,3,4,4,9723800,14100,,100,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,8,10,10,97900,97900,,,,8,10,10,5,5,,,2,98,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,10,9,9,97200,97200,,,,10,9,9,6,6,,,2,98,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,11,11,11,98600,98600,,,,11,11,11,7,7,,,6,94,false,
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,9,1,1,94300,94300,,,,9,1,1,8,8,,,,78,false,Gearbox
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,lotus,Lotus,,TWO_SESSION,3,17,17,104700,104700,,,,3,15,15,9,9,,,,77,false,Gearbox
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,14,5,5,95500,95500,,,,14,5,5,,DNF,,,,40,false,Accident
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,willy-mairesse,Willy Mairesse,ferrari,Ferrari,,TWO_SESSION,20,7,7,95900,95900,,,,20,7,7,,DNF,,,,37,false,Gearbox
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,lola,Lola,,TWO_SESSION,17,14,14,101300,101300,,,,17,14,14,,DNF,,,,34,false,Clutch
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,4,6,6,95800,95800,,,,4,6,6,,DNF,,,,25,false,Differential
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jim-hall,Jim Hall,lotus,Lotus,,TWO_SESSION,12,13,13,101000,101000,,,,12,13,13,,DNF,,,,20,false,Gearbox
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,25,12,12,99400,99400,,,,25,12,12,,DNF,,,,3,false,Engine
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,lola,Lola,,TWO_SESSION,15,15,15,101400,101400,,,,15,,,,DNS,,,,,false,Car raced by Trintignant
+112,1963,1,1963-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,bernard-collomb,Bernard Collomb,lotus,Lotus,,TWO_SESSION,24,16,16,103300,103300,,,,24,,,,DNQ,,,,,false,

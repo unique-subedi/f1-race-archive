@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,6,6,6,594200,594200,,,,6,6,6,1,1,8343200,0,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,3,4,4,586000,586000,,,,3,4,4,2,2,8586400,243200,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,5,3,3,571900,571900,,,,5,3,3,3,3,8592600,249400,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,9,1,1,544000,544000,,,,9,1,1,4,4,8698400,355200,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,4,15,15,623100,623100,,,,4,15,15,5,5,8724300,381100,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,10,14,14,619700,619700,,,,10,14,14,6,6,8728200,385000,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,11,11,616000,616000,,,,1,11,11,7,7,8734200,391000,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,22,8,8,600100,600100,,,,22,8,8,8,8,8819600,476400,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,14,10,10,613900,613900,,,,14,10,10,9,9,8836900,493700,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,hubert-hahne,Hubert Hahne,lola,Lola,,TWO_SESSION,18,18,18,642900,642900,,,,18,18,18,10,10,8954600,611400,,14,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,21,13,13,618700,618700,,,,21,13,13,11,11,,,1,13,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,kurt-ahrens-jr,"Kurt Ahrens, Jr.",brabham,Brabham,,TWO_SESSION,17,17,17,637300,637300,,,,17,17,17,12,12,,,1,13,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,16,16,633000,633000,,,,2,16,16,13,13,,,1,13,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,richard-attwood,Richard Attwood,brm,BRM,,TWO_SESSION,11,20,20,648200,648200,,,,11,20,20,14,14,,,1,13,false,
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,8,2,2,554900,554900,,,,8,2,2,,DNF,,,,11,false,Accident
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,12,12,12,617300,617300,,,,12,12,12,,DNF,,,,8,false,Accident
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,lucien-bianchi,Lucien Bianchi,cooper,Cooper,,TWO_SESSION,19,19,19,646600,646600,,,,19,19,19,,DNF,,,,6,false,Fuel leak
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,16,9,9,603400,603400,,,,16,9,9,,DNF,,,,6,false,Ignition
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,7,7,597800,597800,,,,7,7,7,,DNF,,,,3,false,Ignition
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,20,5,5,593000,593000,,,,20,5,5,,DNF,,,,0,false,Accident
+169,1968,8,1968-08-04,German Grand Prix,Nürburgring,nurburgring,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,23,21,21,,,,,,23,,,,DNS,,,,,false,Oil pump

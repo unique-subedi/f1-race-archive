@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,5,1,1,85300,85300,,,,5,1,1,1,1,7165600,0,,80,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,2,4,4,86300,86300,,,,2,4,4,2,2,7178400,12800,,80,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,8,6,6,86900,86900,,,,8,6,6,3,3,7182200,16600,,80,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,1,3,3,86200,86200,,,,1,3,3,4,4,7187400,21800,,80,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,12,9,9,87900,87900,,,,12,9,9,5,5,,,1,79,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,7,7,87200,87200,,,,7,7,7,6,6,,,2,78,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,15,13,13,89600,89600,,,,15,13,13,7,7,,,3,77,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,david-hobbs,David Hobbs,brm,BRM,,TWO_SESSION,20,14,14,90100,90100,,,,20,14,14,8,8,,,3,77,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,alan-rees,Alan Rees,cooper,Cooper,,TWO_SESSION,14,15,15,90300,90300,,,,14,15,15,9,9,,,4,76,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,guy-ligier,Guy Ligier,brabham,Brabham,,TWO_SESSION,18,21,21,94800,94800,,,,18,21,21,10,10,,,4,76,false,
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,19,17,17,90700,90700,,,,19,17,17,,DNF,,,,67,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,6,2,2,86000,86000,,,,6,2,2,,DNF,,,,64,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,4,11,11,88300,88300,,,,4,11,11,,DNF,,,,44,false,Ignition
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,9,5,5,86400,86400,,,,9,5,5,,DNF,,,,34,false,Clutch
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,silvio-moser,Silvio Moser,cooper,Cooper,,TWO_SESSION,22,20,20,92900,92900,,,,22,20,20,,DNF,,,,29,false,Oil pressure
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,11,8,8,87400,87400,,,,11,8,8,,DNF,,,,26,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,3,12,12,88700,88700,,,,3,12,12,,DNF,,,,20,false,Transmission
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,bruce-mclaren,Bruce McLaren,eagle,Eagle,,TWO_SESSION,10,10,10,88100,88100,,,,10,10,10,,DNF,,,,14,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,17,18,18,91000,91000,,,,17,18,18,,DNF,,,,10,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,23,19,19,92000,92000,,,,23,19,19,,DNF,,,,0,false,Engine
+156,1967,6,1967-07-15,British Grand Prix,Silverstone Circuit,silverstone,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,16,16,16,90400,90400,,,,16,16,16,,DNS,,,,,false,Car raced by Irwin

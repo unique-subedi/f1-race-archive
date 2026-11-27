@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,5,5,70638,70638,,,,8,5,5,1,1,5733812,0,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,4,4,70066,70066,,,,28,4,4,2,2,5759542,25730,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,13,13,71430,71430,,,,27,13,13,3,3,5772252,38440,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,7,7,70650,70650,,,,11,7,7,4,4,5775052,41240,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,derek-daly,Derek Daly,williams,Williams,,TWO_SESSION,5,10,10,70980,70980,,,,5,10,10,5,5,5775242,41430,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,8,8,70728,70728,,,,15,8,8,6,6,5775452,41640,,76,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,14,14,71502,71502,,,,23,14,14,7,7,,,1,75,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,brian-henton,Brian Henton,tyrrell,Tyrrell,,TWO_SESSION,4,17,17,72080,72080,,,,4,17,17,8,8,,,1,75,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,mauro-baldi,Mauro Baldi,arrows,Arrows,,TWO_SESSION,30,26,26,73721,73721,,,,30,26,26,9,9,,,2,74,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,jochen-mass,Jochen Mass,march,March,,TWO_SESSION,17,25,25,73622,73622,,,,17,25,25,10,10,,,3,73,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,11,11,71347,71347,,,,22,11,11,,DNF,,,,66,false,Electrical
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,eddie-cheever,Eddie Cheever,ligier,Ligier,,TWO_SESSION,25,24,24,73301,73301,,,,25,24,24,,DNF,,,,60,false,Engine
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,22,22,73181,73181,,,,29,22,22,,DNF,,,,59,false,Engine
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,1,1,69540,69540,,,,6,1,1,,DNF,,,,50,false,Fuel system
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,9,9,70892,70892,,,,3,9,9,,DNF,,,,44,false,Engine
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,20,20,72695,72695,,,,26,20,20,,DNF,,,,41,false,Gearbox
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,16,16,71761,71761,,,,35,16,16,,DNF,,,,40,false,Halfshaft
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,23,23,73212,73212,,,,12,23,23,,DNF,,,,29,false,Injury
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,3,3,70060,70060,,,,1,3,3,,DNF,,,,9,false,Fuel system
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,roberto-guerrero,Roberto Guerrero,ensign,Ensign,,TWO_SESSION,14,19,19,72668,72668,,,,14,19,19,,DNF,,,,3,false,Engine
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,31,18,18,72436,72436,,,,31,18,18,,DNF,,,,2,false,Collision
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,20,21,21,73096,73096,,,,20,21,21,,DNF,,,,2,false,Collision
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,12,12,71418,71418,,,,7,12,12,,DNF,,,,2,false,Spun off
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,36,15,15,71728,71728,,,,36,15,15,,DNF,,,,0,false,Collision
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,6,6,70641,70641,,,,16,6,6,,DNF,,,,0,false,Collision
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,2,2,2,69627,69627,,,,2,2,2,,DNF,,,,0,false,Collision
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,27,27,73741,73741,,,,9,,,,DNQ,,,,,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,jan-lammers,Jan Lammers,theodore,Theodore,,TWO_SESSION,33,28,28,73815,73815,,,,33,,,,DNQ,,,,,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,eliseo-salazar,Eliseo Salazar,ats-wheels,ATS,,TWO_SESSION,10,29,29,73866,73866,,,,10,,,,DNQ,,,,,false,
+367,1982,10,1982-07-18,British Grand Prix,Brands Hatch,brands-hatch,raul-boesel,Raul Boesel,march,March,,TWO_SESSION,18,30,30,73968,73968,,,,18,,,,DNQ,,,,,false,

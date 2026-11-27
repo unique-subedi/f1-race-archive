@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,1,1,83099,83099,,,,2,1,1,1,1,6798471,0,,80,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,4,4,83647,83647,,,,1,4,4,2,2,6840885,42414,,80,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,2,2,83292,83292,,,,4,2,2,3,3,6848443,49972,,80,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,12,12,84442,84442,,,,26,12,12,4,4,6871299,72828,,80,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,14,14,84541,84541,,,,12,14,14,5,5,6880763,82292,,80,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,16,16,84779,84779,,,,30,16,16,6,6,,,1,79,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,7,7,84163,84163,,,,17,7,7,7,7,,,1,79,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,chris-amon,Chris Amon,ensign,Ensign,,TWO_SESSION,22,17,17,84803,84803,,,,22,17,17,8,8,,,2,78,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,13,13,84472,84472,,,,8,13,13,9,9,,,3,77,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,6,6,84157,84157,,,,10,6,6,10,10,,,3,77,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,alan-jones,Alan Jones,surtees,Surtees,,TWO_SESSION,19,19,19,85214,85214,,,,19,19,19,,NC,,,10,70,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,9,9,84170,84170,,,,28,9,9,,NC,,,11,69,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,11,11,84344,84344,,,,3,11,11,,DNF,,,,34,false,Suspension
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,5,5,83677,83677,,,,16,5,5,,DNF,,,,32,false,Halfshaft
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,27,15,15,84566,84566,,,,27,15,15,,DNF,,,,15,false,Water leak
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,3,3,83420,83420,,,,11,3,3,,DNF,,,,3,false,Accident
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,18,18,85122,85122,,,,34,18,18,,DNF,,,,2,false,Accident
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,20,20,85277,85277,,,,6,20,20,,DNF,,,,0,false,Suspension
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,10,10,84265,84265,,,,7,10,10,,DNF,,,,0,false,Collision
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,8,8,84168,84168,,,,9,8,8,,DNF,,,,0,false,Collision
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,michel-leclere,Michel Leclère,wolf-williams,Wolf-Williams,,TWO_SESSION,21,21,21,85436,85436,,,,21,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,ingo-hoffmann,Ingo Hoffmann,fittipaldi,Fittipaldi,,TWO_SESSION,31,22,22,85557,85557,,,,31,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,arturo-merzario,Arturo Merzario,march,March,,TWO_SESSION,35,23,23,85737,85737,,,,35,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,bob-evans,Bob Evans,lotus,Lotus,,TWO_SESSION,5,24,24,85890,85890,,,,5,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,jacky-ickx,Jacky Ickx,wolf-williams,Wolf-Williams,,TWO_SESSION,20,25,25,86528,86528,,,,20,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,26,26,86824,86824,,,,24,,,,DNQ,,,,,false,
+267,1976,3,1976-03-28,United States Grand Prix West,Long Beach,long-beach,brett-lunger,Brett Lunger,surtees,Surtees,,TWO_SESSION,18,27,27,86828,86828,,,,18,,,,DNQ,,,,,false,

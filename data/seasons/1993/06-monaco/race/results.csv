@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,3,3,81552,81552,,,,8,3,3,1,1,6730947,0,,78,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,4,4,81825,81825,,,,0,4,4,2,2,6783065,52118,,78,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,5,5,81948,81948,,,,27,5,5,3,3,6794309,63362,,78,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,1,1,80557,80557,,,,2,1,1,4,4,,,1,77,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,17,17,84298,84298,,,,23,17,17,5,5,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,13,13,83786,83786,,,,25,13,13,6,6,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,20,20,84888,84888,,,,11,20,20,7,7,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,michael-andretti,Michael Andretti,mclaren,McLaren,,TWO_SESSION,7,9,9,82994,82994,,,,7,9,9,8,8,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,16,16,84086,84086,,,,14,16,16,9,9,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,84544,84544,,,,4,19,19,10,10,,,2,76,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,fabrizio-barbazza,Fabrizio Barbazza,minardi,Minardi,,TWO_SESSION,24,25,25,86582,86582,,,,24,25,25,11,11,,,3,75,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,15,15,83907,83907,,,,19,15,15,12,12,,,3,75,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,8,8,82477,82477,,,,29,8,8,13,13,,,4,74,false,
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,7,7,82394,82394,,,,28,7,7,14,14,,,,70,false,Collision
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,14,14,83812,83812,,,,12,14,14,,DNF,,,,61,false,Gearbox
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,6,6,82117,82117,,,,6,6,6,,DNF,,,,53,false,Engine
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,10,10,83246,83246,,,,20,10,10,,DNF,,,,51,false,Engine
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,18,18,84524,84524,,,,10,18,18,,DNF,,,,46,false,Spun off
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,12,12,83749,83749,,,,9,12,12,,DNF,,,,43,false,Throttle
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,2,2,81190,81190,,,,5,2,2,,DNF,,,,32,false,Hydraulics
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,85236,85236,,,,3,22,22,,DNF,,,,31,false,Engine
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,24,24,86444,86444,,,,21,24,24,,DNF,,,,28,false,Gearbox
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,11,11,83715,83715,,,,30,11,11,,DNF,,,,23,false,Collision damage
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,thierry-boutsen,Thierry Boutsen,jordan,Jordan,,TWO_SESSION,15,23,23,85267,85267,,,,15,23,23,,DNF,,,,12,false,Suspension
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,21,21,84972,84972,,,,26,21,21,,DNF,,,,3,false,Spun off
+538,1993,6,1993-05-23,Monaco Grand Prix,Circuit de Monaco,monaco,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,26,26,89613,89613,,,,22,,,,DNQ,,,,,false,

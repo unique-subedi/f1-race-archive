@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,15,8,8,78800,78800,,,,15,8,8,1,1,8025800,0,,100,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,dan-gurney,Dan Gurney,porsche,Porsche,,TWO_SESSION,12,7,7,78600,78600,,,,12,7,7,2,2,8030100,4300,,100,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,tony-brooks,Tony Brooks,brm,BRM,,TWO_SESSION,5,6,6,78300,78300,,,,5,6,6,3,3,8074800,49000,,100,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,2,4,4,78200,78200,,,,2,4,4,4,4,8083800,58000,,100,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,4,2,2,78100,78100,,,,4,2,2,5,5,,,1,99,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,jo-bonnier,Jo Bonnier,porsche,Porsche,,TWO_SESSION,11,10,10,78900,78900,,,,11,10,10,6,6,,,2,98,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,14,5,5,78300,78300,,,,14,5,5,7,7,,,4,96,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,roger-penske,Roger Penske,cooper,Cooper,,TWO_SESSION,6,16,16,80600,80600,,,,6,16,16,8,8,,,4,96,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,peter-ryan,Peter Ryan,lotus,Lotus,,TWO_SESSION,16,13,13,80000,80000,,,,16,13,13,9,9,,,4,96,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,hap-sharp,Hap Sharp,cooper,Cooper,,TWO_SESSION,3,17,17,81000,81000,,,,3,17,17,10,10,,,7,93,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,olivier-gendebien,Olivier Gendebien,lotus,Lotus,,TWO_SESSION,21,15,15,80500,80500,,,,21,15,15,11,11,,,8,92,false,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,,,,,,,,,21,,,11,11,,,,,true,
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,19,12,12,79200,79200,,,,19,12,12,,DNF,,,,96,false,Engine
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,lloyd-ruby,Lloyd Ruby,lotus,Lotus,,TWO_SESSION,26,19,19,81800,81800,,,,26,19,19,,DNF,,,,76,false,Magneto
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,jim-hall,Jim Hall,lotus,Lotus,,TWO_SESSION,17,18,18,81800,81800,,,,17,18,18,,DNF,,,,76,false,Fuel leak
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,stirling-moss,Stirling Moss,lotus,Lotus,,TWO_SESSION,7,3,3,78200,78200,,,,7,3,3,,DNF,,,,58,false,Engine
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,1,1,1,77000,77000,,,,1,1,1,,DNF,,,,57,false,Overheating
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,22,11,11,79100,79100,,,,22,11,11,,DNF,,,,23,false,Gearbox
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,walt-hansgen,Walt Hansgen,cooper,Cooper,,TWO_SESSION,60,14,14,80400,80400,,,,60,14,14,,DNF,,,,14,false,Accident
+102,1961,8,1961-10-08,United States Grand Prix,Watkins Glen International,watkins-glen,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,18,9,9,78900,78900,,,,18,9,9,,DNF,,,,0,false,Engine

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2026-06-06,KNOCKOUT,12,1,1,,72051,73599,72704,72051,12,1,1,1,1,8611243,0,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2026-06-06,KNOCKOUT,44,3,3,,72279,73777,72934,72279,44,3,3,2,2,8617514,6271,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,isack-hadjar,Isack Hadjar,red-bull,Red Bull,2026-06-06,KNOCKOUT,6,5,5,,72434,74408,72722,72434,6,5,5,3,3,8634637,23394,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,oscar-piastri,Oscar Piastri,mclaren,McLaren,2026-06-06,KNOCKOUT,81,7,7,,72624,74159,72983,72624,81,7,7,4,4,8635504,24261,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2026-06-06,KNOCKOUT,30,10,10,,73412,74498,73471,73412,30,10,10,5,5,8637796,26553,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,2026-06-06,KNOCKOUT,41,15,15,,74248,74685,74248,,41,15,15,6,6,8640253,29010,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,pierre-gasly,Pierre Gasly,alpine,Alpine,2026-06-06,KNOCKOUT,10,9,9,,73226,74469,73762,73226,10,9,9,7,7,8641612,30369,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,alexander-albon,Alexander Albon,williams,Williams,2026-06-06,KNOCKOUT,23,11,11,,73787,74321,73787,,23,11,11,8,8,8644656,33413,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-ocon,Esteban Ocon,haas,Haas,2026-06-06,KNOCKOUT,31,17,17,,74722,74722,,,31,17,17,9,9,8648383,37140,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2026-06-06,KNOCKOUT,14,21,21,,75349,75349,,,14,21,21,10,10,8653142,41899,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,2026-06-06,KNOCKOUT,5,16,16,,74683,74683,,,5,,PL,11,11,8653991,42748,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,george-russell,George Russell,mercedes,Mercedes,2026-06-06,KNOCKOUT,63,6,6,,72445,74214,73238,72445,63,6,6,12,12,8654596,43353,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,nico-hulkenberg,Nico Hülkenberg,audi,Audi,2026-06-06,KNOCKOUT,27,13,13,,73902,73923,73902,,27,13,13,13,13,8655345,44102,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,franco-colapinto,Franco Colapinto,alpine,Alpine,2026-06-06,KNOCKOUT,43,14,14,,73995,74573,73995,,43,14,14,14,14,8660207,48964,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,cadillac,Cadillac,2026-06-06,KNOCKOUT,11,18,18,,74747,74747,,,11,18,18,15,15,8660396,49153,,78,false,
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2026-06-06,KNOCKOUT,55,12,12,,73815,74348,73815,,55,12,12,16,16,,,,70,false,Collision damage
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2026-06-06,KNOCKOUT,16,4,4,,72351,73293,72774,72351,16,4,4,,DNF,,,,64,false,Accident
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2026-06-06,KNOCKOUT,18,22,22,,76061,76061,,,18,22,22,,DNF,,,,56,false,Accident
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,lando-norris,Lando Norris,mclaren,McLaren,2026-06-06,KNOCKOUT,1,8,8,,72765,73630,72919,72765,1,8,8,,DNF,,,,43,false,Battery
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,oliver-bearman,Oliver Bearman,haas,Haas,2026-06-06,KNOCKOUT,87,19,19,,74814,74814,,,87,19,19,,DNF,,,,27,false,Brakes
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,2026-06-06,KNOCKOUT,77,20,20,,75283,75283,,,77,20,20,,DNF,,,,15,false,Brakes
+1155,2026,6,2026-06-07,Monaco Grand Prix,Circuit de Monaco,monaco,max-verstappen,Max Verstappen,red-bull,Red Bull,2026-06-06,KNOCKOUT,3,2,2,,72094,73490,72499,72094,3,2,2,,DNF,,,,0,false,Engine

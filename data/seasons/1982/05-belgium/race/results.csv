@@ -1,0 +1,33 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,12,12,77144,77144,,,,7,10,10,1,1,5741995,0,,70,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,3,3,75847,75847,,,,6,3,3,2,2,5749263,7268,,70,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,eddie-cheever,Eddie Cheever,ligier,Ligier,,TWO_SESSION,25,16,16,78301,78301,,,,25,14,14,3,3,,,1,69,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,13,13,77762,77762,,,,11,11,11,4,4,,,2,68,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,10,10,77124,77124,,,,1,8,8,5,5,,,3,67,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,20,25,25,79598,79598,,,,20,23,23,6,6,,,3,67,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,24,24,79584,79584,,,,29,22,22,7,7,,,4,66,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,raul-boesel,Raul Boesel,march,March,,TWO_SESSION,18,26,26,79621,79621,,,,18,24,24,8,8,,,4,66,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,19,19,78565,78565,,,,26,17,17,9,9,,,4,66,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,derek-daly,Derek Daly,williams,Williams,,TWO_SESSION,5,15,15,78194,78194,,,,5,13,13,,DNF,,,,60,false,Spun off
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,jochen-mass,Jochen Mass,march,March,,TWO_SESSION,17,27,27,79777,79777,,,,17,25,25,,DNF,,,,60,false,Engine
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,1,1,75701,75701,,,,15,1,1,,DNF,,,,59,false,Spun off
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,2,11,11,77126,77126,,,,2,9,9,,DNF,,,,52,false,Spun off
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,mauro-baldi,Mauro Baldi,arrows,Arrows,,TWO_SESSION,30,28,28,79815,79815,,,,30,26,26,,DNF,,,,51,false,Throttle
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,31,18,18,78403,78403,,,,31,16,16,,DNF,,,,37,false,Broken wing
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,7,7,76575,76575,,,,22,6,6,,DNF,,,,34,false,Gearbox
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,brian-henton,Brian Henton,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,79150,79150,,,,4,20,20,,DNF,,,,33,false,Engine
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,5,5,76308,76308,,,,3,5,5,,DNF,,,,29,false,Engine
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,21,21,78985,78985,,,,35,19,19,,DNF,,,,29,false,Transmission
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,36,23,23,79300,79300,,,,36,21,21,,DNF,,,,13,false,Brakes
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,9,9,76944,76944,,,,12,7,7,,DNF,,,,9,false,Clutch
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,75730,75730,,,,16,2,2,,DNF,,,,7,false,Turbo
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,14,14,77879,77879,,,,9,12,12,,DNF,,,,0,false,Clutch
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,eliseo-salazar,Eliseo Salazar,ats-wheels,ATS,,TWO_SESSION,10,20,20,78967,78967,,,,10,18,18,,DNF,,,,0,false,Collision
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,17,17,78371,78371,,,,23,15,15,,DNF,,,,0,false,Collision
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,4,4,76049,76049,,,,8,4,4,,DSQ,,,,70,false,Car underweight
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,6,6,76501,76501,,,,28,,,,DNS,,,,,false,Withdrew
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,8,8,76616,76616,,,,27,,,,DNS,,,,,false,Fatal accident in qualifying
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,roberto-guerrero,Roberto Guerrero,ensign,Ensign,,TWO_SESSION,14,29,29,80116,80116,,,,14,,,,DNQ,,,,,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,jan-lammers,Jan Lammers,theodore,Theodore,,TWO_SESSION,33,30,30,80584,80584,,,,33,,,,DNQ,,,,,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,riccardo-paletti,Riccardo Paletti,osella,Osella,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,
+362,1982,5,1982-05-09,Belgian Grand Prix,Circuit Zolder,zolder,emilio-de-villota,Emilio de Villota,march,March,,TWO_SESSION,,,,,,,,,19,,,,DNPQ,,,,,false,

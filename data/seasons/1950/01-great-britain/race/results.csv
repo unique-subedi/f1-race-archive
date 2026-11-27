@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,2,1,1,110800,110800,,,,2,1,1,1,1,8003600,0,,70,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,3,2,2,111000,111000,,,,3,2,2,2,2,8006200,2600,,70,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,reg-parnell,Reg Parnell,alfa-romeo,Alfa Romeo,,TWO_SESSION,4,4,4,112200,112200,,,,4,4,4,3,3,8055600,52000,,70,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,14,6,6,113400,113400,,,,14,6,6,4,4,,,2,68,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,15,9,9,116000,116000,,,,15,9,9,5,5,,,2,68,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,bob-gerard,Bob Gerard,era,ERA,,TWO_SESSION,12,13,13,117400,117400,,,,12,13,13,6,6,,,3,67,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,cuth-harrison,Cuth Harrison,era,ERA,,TWO_SESSION,11,15,15,118400,118400,,,,11,15,15,7,7,,,3,67,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,16,14,14,117800,117800,,,,16,14,14,8,8,,,5,65,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,david-hampshire,David Hampshire,maserati,Maserati,,TWO_SESSION,6,16,16,121000,121000,,,,6,16,16,9,9,,,6,64,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,joe-fry,Joe Fry,maserati,Maserati,,TWO_SESSION,10,20,20,127000,127000,,,,10,20,20,10,10,,,6,64,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,brian-shawe-taylor,Brian Shawe-Taylor,maserati,Maserati,,TWO_SESSION,,,,,,,,,10,,,10,10,,,,,true,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,18,21,21,128800,128800,,,,18,21,21,11,11,,,6,64,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,1,3,3,111000,111000,,,,1,3,3,,DNF,,,,62,false,Oil pipe
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,joe-kelly,Joe Kelly,alta,Alta,,TWO_SESSION,23,19,19,126200,126200,,,,23,19,19,,NC,,,13,57,false,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,birabongse-bhanudej,Birabongse Bhanudej,maserati,Maserati,,TWO_SESSION,21,5,5,112600,112600,,,,21,5,5,,DNF,,,,49,false,Out of fuel
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,david-murray,David Murray,maserati,Maserati,,TWO_SESSION,5,18,18,125600,125600,,,,5,18,18,,DNF,,,,44,false,Engine
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,geoffrey-crossley,Geoffrey Crossley,alta,Alta,,TWO_SESSION,24,17,17,122600,122600,,,,24,17,17,,DNF,,,,43,false,Transmission
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,20,8,8,115800,115800,,,,20,8,8,,DNF,,,,36,false,Engine
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,19,11,11,116600,116600,,,,19,11,11,,DNF,,,,24,false,Clutch
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,eugene-martin,Eugène Martin,talbot-lago,Talbot-Lago,,TWO_SESSION,17,7,7,115400,115400,,,,17,7,7,,DNF,,,,8,false,Oil pressure
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,peter-walker,Peter Walker,era,ERA,,TWO_SESSION,9,10,10,116600,116600,,,,9,10,10,,DNF,,,,5,false,Gearbox
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,tony-rolt,Tony Rolt,era,ERA,,TWO_SESSION,,,,,,,,,9,,,,DNF,,,,,true,
+1,1950,1,1950-05-13,British Grand Prix,Silverstone Circuit,silverstone,leslie-johnson,Leslie Johnson,era,ERA,,TWO_SESSION,8,12,12,117400,117400,,,,8,12,12,,DNF,,,,2,false,Compressor

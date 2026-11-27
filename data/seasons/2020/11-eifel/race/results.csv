@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,85390,86620,85390,85525,44,2,2,1,1,5749641,0,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,3,3,,85467,86319,85467,85562,33,3,3,2,2,5754111,4470,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,6,6,,86096,86836,86096,86223,3,6,6,3,3,5764254,14613,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,9,9,,86330,87120,86330,86704,11,9,9,4,4,5765711,16070,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,10,10,,86361,87378,86361,86709,55,10,10,5,5,5771546,21905,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,12,12,,86776,87072,86776,,10,12,12,6,6,5772407,22766,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,4,4,,86035,86857,86240,86035,16,4,4,7,7,5780455,30814,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,nico-hulkenberg,Nico Hülkenberg,racing-point,Racing Point,,KNOCKOUT,27,20,20,,88021,88021,,,27,20,20,8,8,5782237,32596,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,16,16,,87552,87552,,,8,16,16,9,9,5788722,39081,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,14,14,,86936,87532,86936,,99,14,14,10,10,5789676,40035,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,11,11,,86738,87107,86738,,5,11,11,11,11,5790451,40810,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,19,19,,87817,87817,,,7,19,19,12,12,5791117,41476,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,15,15,,87125,87231,87125,,20,15,15,13,13,5799226,49585,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,18,18,,87812,87812,,,6,18,18,14,14,5804090,54449,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,13,13,,86848,87285,86848,,26,13,13,15,15,5805229,55588,,60,false,
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,8,8,,86316,86829,86316,86458,4,8,8,,DNF,,,,42,false,Power unit
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,5,5,,86047,87126,86285,86047,23,5,5,,DNF,,,,23,false,Radiator
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,7,7,,86242,87086,86364,86242,31,7,7,,DNF,,,,22,false,Hydraulics
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,1,1,,85269,86573,85971,85269,77,1,1,,DNF,,,,18,false,Power unit
+1029,2020,11,2020-10-11,Eifel Grand Prix,Nürburgring,nurburgring,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,17,17,,87564,87564,,,63,17,17,,DNF,,,,12,false,Collision

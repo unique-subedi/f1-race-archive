@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,1,1,107820,107820,,,,12,1,1,1,1,6018840,0,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,3,3,108250,108250,,,,24,3,3,2,2,6020430,1590,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,7,7,108540,108540,,,,2,7,7,3,3,6021150,2310,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,1,10,10,108750,108750,,,,1,10,10,4,4,6058610,39770,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,27,15,15,109720,109720,,,,27,15,15,5,5,6080920,62080,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,109310,109310,,,,4,13,13,6,6,6086240,67400,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,tony-brise,Tony Brise,hill,Hill,,TWO_SESSION,23,12,12,109210,109210,,,,23,12,12,7,7,6088450,69610,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,4,4,108440,108440,,,,17,4,4,8,8,6098620,79780,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,2,2,108220,108220,,,,3,2,2,9,9,6110520,91680,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,5,17,17,110040,110040,,,,5,17,17,10,10,6114860,96020,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jacques-laffite,Jacques Laffite,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,21,16,16,109720,109720,,,,21,16,16,11,11,6115610,96770,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jean-pierre-jabouille,Jean-Pierre Jabouille,tyrrell,Tyrrell,,TWO_SESSION,15,21,21,111060,111060,,,,15,21,21,12,12,6115970,97130,,54,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,john-watson,John Watson,surtees,Surtees,,TWO_SESSION,18,14,14,109700,109700,,,,18,14,14,13,13,,,1,53,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,11,11,108850,108850,,,,7,11,11,14,14,,,1,53,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,gijs-van-lennep,Gijs van Lennep,ensign,Ensign,,TWO_SESSION,31,22,22,111210,111210,,,,31,22,22,15,15,,,1,53,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,alan-jones,Alan Jones,hill,Hill,,TWO_SESSION,22,20,20,111020,111020,,,,22,20,20,16,16,,,1,53,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,bob-evans,Bob Evans,brm,BRM,,TWO_SESSION,14,25,25,111850,111850,,,,14,25,25,17,17,,,2,52,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,lella-lombardi,Lella Lombardi,march,March,,TWO_SESSION,10,26,26,112970,112970,,,,10,26,26,18,18,,,4,50,false,
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,5,5,108480,108480,,,,8,5,5,,DNF,,,,26,false,Transmission
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,6,19,19,110940,110940,,,,6,19,19,,DNF,,,,17,false,Brakes
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,wilson-fittipaldi,Wilson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,23,23,111640,111640,,,,30,23,23,,DNF,,,,14,false,Engine
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,mark-donohue,Mark Donohue,penske,Penske,,TWO_SESSION,28,18,18,110150,110150,,,,28,18,18,,DNF,,,,6,false,Transmission
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,8,8,108560,108560,,,,9,8,8,,DNF,,,,6,false,Chassis
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,9,9,108680,108680,,,,11,9,9,,DNF,,,,6,false,Engine
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,6,6,108480,108480,,,,16,6,6,,DNF,,,,2,false,Transmission
+259,1975,9,1975-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,francois-migault,François Migault,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,20,24,24,111820,111820,,,,20,24,24,,DNS,,,,,false,

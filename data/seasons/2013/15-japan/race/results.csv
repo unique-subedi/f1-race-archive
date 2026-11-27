@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,2,2,,91089,92397,91290,91089,1,2,2,1,1,5209301,0,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,1,1,,90915,92271,91513,90915,2,1,1,2,2,5216430,7129,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,romain-grosjean,Romain Grosjean,lotus-f1,Lotus,,KNOCKOUT,8,4,4,,91365,91824,91565,91365,8,4,4,3,3,5219211,9910,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,3,8,8,,91665,92371,91828,91665,3,8,8,4,4,5254906,45605,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,lotus-f1,Lotus,,KNOCKOUT,7,9,9,,91662,92377,91662,91684,7,9,9,5,5,5256626,47325,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,sauber,Sauber,,KNOCKOUT,11,7,7,,91644,92465,91848,91644,11,7,7,6,6,5260916,51615,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,esteban-gutierrez,Esteban Gutiérrez,sauber,Sauber,,KNOCKOUT,12,14,14,,92063,92673,92063,,12,14,14,7,7,5280931,71630,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,9,6,6,,91397,92244,91764,91397,9,6,6,8,8,5281324,72023,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,5,10,10,,91827,92606,91838,91827,5,10,10,9,9,5290122,80821,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,4,5,5,,91378,91994,91668,91378,4,5,5,10,10,5298564,89263,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,14,12,12,,91992,92286,91992,,14,12,12,11,11,5307873,98572,,53,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,Toro Rosso,,KNOCKOUT,18,18,18,,93357,93357,,,18,17,17,12,12,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,daniel-ricciardo,Daniel Ricciardo,toro-rosso,Toro Rosso,,KNOCKOUT,19,16,16,,92485,92804,92485,,19,16,16,13,13,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,15,17,17,,92890,92890,,,15,22,22,14,14,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,mclaren,McLaren,,KNOCKOUT,6,11,11,,91989,92718,91989,,6,11,11,15,15,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,16,15,15,,92093,92875,92093,,16,15,15,16,16,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,valtteri-bottas,Valtteri Bottas,williams,Williams,,KNOCKOUT,17,13,13,,92013,92613,92013,,17,13,13,17,17,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,charles-pic,Charles Pic,caterham,Caterham,,KNOCKOUT,20,20,20,,94556,94556,,,20,20,20,18,18,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,max-chilton,Max Chilton,marussia,Marussia,,KNOCKOUT,23,19,19,,94320,94320,,,23,18,18,19,19,,,1,52,false,
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,10,3,3,,91253,92340,91636,91253,10,3,3,,DNF,,,,7,false,Collision damage
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,giedo-van-der-garde,Giedo van der Garde,caterham,Caterham,,KNOCKOUT,21,21,21,,94879,94879,,,21,19,19,,DNF,,,,0,false,Collision
+893,2013,15,2013-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,jules-bianchi,Jules Bianchi,marussia,Marussia,,KNOCKOUT,22,22,22,,94958,94958,,,22,21,21,,DNF,,,,0,false,Collision

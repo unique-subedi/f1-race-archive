@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,2,2,79327,79327,,,,1,2,2,1,1,6095727,0,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,9,7,7,80378,80378,,,,9,7,7,2,2,6096508,781,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,3,3,79440,79440,,,,4,3,3,3,3,6097523,1796,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,6,13,13,81081,81081,,,,6,13,13,4,4,6098118,2391,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-herbert,Johnny Herbert,stewart,Stewart,,ONE_SESSION,17,10,10,80829,80829,,,,17,10,10,5,5,6098531,2804,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,12,18,18,81571,81571,,,,12,18,18,6,6,6099437,3710,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,4,4,79729,79729,,,,2,4,4,7,7,6100730,5003,,69,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,21,22,22,83387,83387,,,,21,22,22,8,8,,,1,68,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,18,15,15,81252,81252,,,,18,15,15,9,9,,,1,68,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,luca-badoer,Luca Badoer,minardi,Minardi,,ONE_SESSION,20,21,21,82808,82808,,,,20,21,21,10,10,,,2,67,false,
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,8,6,6,80158,80158,,,,8,6,6,11,11,,,,65,false,Brakes
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alex-zanardi,Alex Zanardi,williams,Williams,,ONE_SESSION,5,12,12,81076,81076,,,,5,12,12,,DNF,,,,50,false,Brakes
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,toranosuke-takagi,Toranosuke Takagi,arrows,Arrows,,ONE_SESSION,15,19,19,81693,81693,,,,15,19,19,,DNF,,,,41,false,Transmission
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,16,16,81302,81302,,,,22,16,16,,DNF,,,,34,false,Accident
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,79298,79298,,,,3,1,1,,DNF,,,,29,false,Accident
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,14,20,20,82613,82613,,,,14,20,20,,DNF,,,,22,false,Transmission
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,7,14,14,81094,81094,,,,7,14,14,,DNF,,,,14,false,Accident
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,16,5,5,79930,79930,,,,16,5,5,,DNF,,,,14,false,Collision damage
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,17,17,81467,81467,,,,23,17,17,,DNF,,,,2,false,Spun off
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,11,8,8,80459,80459,,,,11,8,8,,DNF,,,,0,false,Collision
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,19,9,9,80557,80557,,,,19,9,9,,DNF,,,,0,false,Collision
+636,1999,6,1999-06-13,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,10,11,11,81000,81000,,,,10,11,11,,DNF,,,,0,false,Transmission

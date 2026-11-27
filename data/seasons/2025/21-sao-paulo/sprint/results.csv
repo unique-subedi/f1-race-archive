@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,sprint_date,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lando-norris,Lando Norris,mclaren,McLaren,2025-11-08,4,1,1,1,1,3205928,0,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2025-11-08,12,2,2,2,2,3206773,845,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,george-russell,George Russell,mercedes,Mercedes,2025-11-08,63,4,4,3,3,3208246,2318,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,max-verstappen,Max Verstappen,red-bull,Red Bull,2025-11-08,1,6,6,4,4,3210351,4423,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2025-11-08,16,8,8,5,5,3222411,16483,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2025-11-08,14,5,5,6,6,3224234,18306,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2025-11-08,44,11,11,7,7,3224531,18603,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,pierre-gasly,Pierre Gasly,alpine,Alpine,2025-11-08,10,13,13,8,8,3225294,19366,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2025-11-08,18,7,7,9,9,3229861,23933,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,2025-11-08,6,9,9,10,10,3235476,29548,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,esteban-ocon,Esteban Ocon,haas,Haas,2025-11-08,31,18,18,11,11,3236928,31000,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,oliver-bearman,Oliver Bearman,haas,Haas,2025-11-08,87,15,15,12,12,3242262,36334,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,2025-11-08,22,19,19,13,13,3244390,38462,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2025-11-08,55,20,20,14,14,3244879,38951,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,2025-11-08,27,10,10,15,15,3248277,42349,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2025-11-08,30,17,17,16,16,3249018,43090,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,alexander-albon,Alexander Albon,williams,Williams,2025-11-08,23,12,12,17,17,3261384,55456,,24,false,
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,2025-11-08,5,14,14,18,18,,,,23,false,Accident
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,oscar-piastri,Oscar Piastri,mclaren,McLaren,2025-11-08,81,3,3,,DNF,,,,5,false,Accident
+1146,2025,21,2025-11-09,São Paulo Grand Prix,Autódromo José Carlos Pace,interlagos,franco-colapinto,Franco Colapinto,alpine,Alpine,2025-11-08,43,16,16,,DNF,,,,5,false,Accident

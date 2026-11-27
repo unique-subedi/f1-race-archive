@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,1,1,1,,75431,76059,75431,75726,1,1,1,1,1,6029329,0,,78,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,2,2,,75479,75685,75479,75905,2,2,2,2,2,6033424,4095,,78,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,5,3,3,,75967,76786,76034,75967,5,3,3,3,3,6098443,69114,,78,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,3,4,4,,76054,77596,76054,76285,3,4,4,4,4,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,10,8,8,,75576,77584,75576,76955,10,8,8,5,5,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,9,7,7,,75733,77385,75733,76832,9,7,7,6,6,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,alexander-wurz,Alexander Wurz,williams,Williams,,KNOCKOUT,17,12,12,,76662,77874,76662,,17,11,11,7,7,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,6,16,16,,76251,76251,,,6,16,16,8,8,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,19,18,18,,78390,78390,,,19,18,18,9,9,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,8,9,9,,76454,77244,76454,77498,8,9,9,10,10,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,7,10,10,,76457,77297,76457,77939,7,10,10,11,11,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,5,5,,76100,76870,76100,76439,16,5,5,12,12,,,1,77,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,heikki-kovalainen,Heikki Kovalainen,renault,Renault,,KNOCKOUT,4,15,15,,77125,77836,77125,,4,15,15,13,13,,,,76,false,Engine
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,11,11,,76319,77204,76319,,14,13,13,14,14,,,2,76,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,12,14,14,,76988,77686,76988,,12,14,14,15,15,,,2,76,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,11,20,20,,78539,78539,,,11,20,20,16,16,,,2,76,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,21,21,,78554,78554,,,22,21,21,17,17,,,2,76,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,anthony-davidson,Anthony Davidson,super-aguri,Super Aguri,,KNOCKOUT,23,17,17,,78250,78250,,,23,17,17,18,18,,,2,76,false,
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,christijan-albers,Christijan Albers,spyker,Spyker,,KNOCKOUT,21,22,22,,,,,,21,22,22,19,19,,,,70,false,Driveshaft
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,adrian-sutil,Adrian Sutil,spyker,Spyker,,KNOCKOUT,20,19,19,,78418,78418,,,20,19,19,,DNF,,,,53,false,Accident
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,15,6,6,,76420,77816,76420,76784,15,6,6,,DNF,,,,17,false,Gearbox
+773,2007,5,2007-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,18,13,13,,76703,76720,76703,,18,12,12,,DNF,,,,1,false,Accident

@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,didier-pironi,Didier Pironi,ligier,Ligier,,TWO_SESSION,25,2,2,79350,79350,,,,25,2,2,1,1,5926510,0,,72,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,1,1,79120,79120,,,,27,1,1,2,2,5973880,47370,,72,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,28,4,4,79790,79790,,,,28,4,4,3,3,6010630,84120,,72,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,6,6,79890,79890,,,,16,6,6,4,4,,,1,71,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,3,9,9,81360,81360,,,,3,9,9,5,5,,,1,71,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,2,12,12,81540,81540,,,,2,12,12,6,6,,,1,71,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,21,21,21,82970,82970,,,,21,21,21,7,7,,,1,71,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,1,14,14,81580,81580,,,,1,14,14,8,8,,,2,70,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,derek-daly,Derek Daly,tyrrell,Tyrrell,,TWO_SESSION,4,11,11,81510,81510,,,,4,11,11,9,9,,,2,70,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,12,8,8,80960,80960,,,,12,8,8,10,10,,,,69,false,Spun off
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,3,3,79690,79690,,,,26,3,3,11,11,,,4,68,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jan-lammers,Jan Lammers,ats-wheels,ATS,,TWO_SESSION,9,15,15,81720,81720,,,,9,15,15,12,12,,,,64,false,Engine
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,20,20,82570,82570,,,,7,20,20,,NC,,,11,61,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,16,16,81750,81750,,,,29,16,16,,DNF,,,,58,false,Spun off
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,11,17,17,82070,82070,,,,11,17,17,,DNF,,,,41,false,Gearbox
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,patrick-depailler,Patrick Depailler,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,10,10,81450,81450,,,,22,10,10,,DNF,,,,38,false,Exhaust
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,7,7,80230,80230,,,,5,7,7,,DNF,,,,32,false,Spun off
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,8,19,19,82260,82260,,,,8,19,19,,DNF,,,,29,false,Transmission
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,20,24,24,84220,84220,,,,20,24,24,,DNF,,,,16,false,Electrical
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,tiff-needell,Tiff Needell,ensign,Ensign,,TWO_SESSION,14,23,23,83500,83500,,,,14,23,23,,DNF,,,,12,false,Engine
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,18,18,82200,82200,,,,23,18,18,,DNF,,,,11,false,Suspension
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,ricardo-zunino,Ricardo Zunino,brabham,Brabham,,TWO_SESSION,6,22,22,83180,83180,,,,6,22,22,,DNF,,,,5,false,Gearbox
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,5,5,79890,79890,,,,15,5,5,,DNF,,,,1,false,Clutch
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,13,13,81550,81550,,,,30,13,13,,DNF,,,,1,false,Spun off
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,geoff-lees,Geoff Lees,shadow,Shadow,,TWO_SESSION,17,25,25,84370,84370,,,,17,,,,DNQ,,,,,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,david-kennedy,David Kennedy,shadow,Shadow,,TWO_SESSION,18,26,26,84640,84640,,,,18,,,,DNQ,,,,,false,
+333,1980,5,1980-05-04,Belgian Grand Prix,Circuit Zolder,zolder,eddie-cheever,Eddie Cheever,osella,Osella,,TWO_SESSION,31,27,27,100060,100060,,,,31,,,,DNQ,,,,,false,

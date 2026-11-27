@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,,1,1,1,,94538,95997,95181,94538
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,,16,2,2,,94593,95999,95386,94593
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,,44,3,3,,94607,96393,95887,94607
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,,4,4,4,,94639,96499,95594,94639
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,,81,5,5,,94894,96703,95753,94894
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,,55,6,6,,94939,96268,95542,94939
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,,11,7,7,,95041,96347,95718,95041
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,,63,8,8,,95199,96281,95847,95199
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,,23,9,9,,95366,96230,95947,95366
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,,10,10,10,,95785,96595,95785,95897
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,daniel-ricciardo,Daniel Ricciardo,alphatauri,AlphaTauri,sprint_qualifying,,3,11,11,,95978,96737,95978,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,,14,12,12,,96087,96365,96087,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,,31,13,13,,96137,96372,96137,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,,18,14,14,,96181,96575,96181,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,sprint_qualifying,,24,15,15,,96182,96554,96182,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,,27,16,16,,96749,96749,,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,,20,17,17,,96922,96922,,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,sprint_qualifying,,77,18,18,,96922,96922,,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,sprint_qualifying,,22,19,19,,96945,96945,,
+1097,2023,18,2023-10-22,United States Grand Prix,Circuit of the Americas,austin,logan-sargeant,Logan Sargeant,williams,Williams,sprint_qualifying,,2,20,20,,97186,97186,,

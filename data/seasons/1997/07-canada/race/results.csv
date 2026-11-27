@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,1,1,78095,78095,,,,5,1,1,1,1,4660646,0,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,8,8,78899,78899,,,,7,8,8,2,2,4663211,2565,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,6,6,78750,78750,,,,12,6,6,3,3,4663865,3219,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,4,4,78464,78464,,,,4,4,4,4,4,4664414,3768,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,13,13,79622,79622,,,,16,13,13,5,5,4665362,4716,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,19,19,80370,80370,,,,15,19,19,6,6,4697347,36701,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,5,5,78466,78466,,,,10,5,5,7,7,4698399,37753,,54,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,16,16,80175,80175,,,,2,16,16,8,8,,,1,53,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,15,15,80129,80129,,,,1,15,15,9,9,,,1,53,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gianni-morbidelli,Gianni Morbidelli,sauber,Sauber,,ONE_SESSION,17,18,18,80357,80357,,,,17,18,18,10,10,,,1,53,false,
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,14,10,10,79034,79034,,,,14,10,10,11,11,,,,51,false,Accident
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,17,17,80336,80336,,,,19,17,17,,DNF,,,,46,false,Engine
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,14,14,80102,80102,,,,18,14,14,,DNF,,,,42,false,Gearbox
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,8,11,11,79286,79286,,,,8,11,11,,DNF,,,,35,false,Transmission
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,3,3,78388,78388,,,,22,3,3,,DNF,,,,33,false,Gearbox
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jarno-trulli,Jarno Trulli,minardi,Minardi,,ONE_SESSION,21,20,20,80370,80370,,,,21,20,20,,DNF,,,,32,false,Engine
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,7,7,78869,78869,,,,11,7,7,,DNF,,,,14,false,Accident
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,22,22,81034,81034,,,,20,22,22,,DNF,,,,5,false,Throttle
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,2,2,78108,78108,,,,3,2,2,,DNF,,,,1,false,Accident
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,12,12,79503,79503,,,,6,12,12,,DNF,,,,0,false,Collision
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,9,9,78916,78916,,,,9,9,9,,DNF,,,,0,false,Collision
+604,1997,7,1997-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,21,21,80491,80491,,,,23,21,21,,DNF,,,,0,false,Accident

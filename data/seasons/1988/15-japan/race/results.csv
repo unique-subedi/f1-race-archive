@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,12,1,1,101853,101853,,,,12,1,1,1,1,5606173,0,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,11,2,2,102177,102177,,,,11,2,2,2,2,5619536,13363,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,10,10,104499,104499,,,,20,10,10,3,3,5642282,36109,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,3,3,103353,103353,,,,28,3,3,4,4,5692887,86714,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,12,12,104611,104611,,,,19,12,12,5,5,5696776,90603,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,11,11,104555,104555,,,,6,11,11,6,6,5703788,97615,,51,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,2,6,6,103693,103693,,,,2,6,6,7,7,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,philippe-streiff,Philippe Streiff,ags,AGS,,TWO_SESSION,14,18,18,106486,106486,,,,14,18,18,8,8,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,19,19,106521,106521,,,,30,19,19,9,9,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,13,13,105138,105138,,,,15,13,13,10,10,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,9,9,103972,103972,,,,27,9,9,11,11,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,105916,105916,,,,3,16,16,12,12,,,1,50,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,17,17,106449,106449,,,,23,17,17,13,13,,,2,49,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,julian-bailey,Julian Bailey,tyrrell,Tyrrell,,TWO_SESSION,4,26,26,108589,108589,,,,4,26,26,14,14,,,2,49,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,22,22,107134,107134,,,,24,22,22,15,15,,,2,49,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,29,20,20,106920,106920,,,,29,20,20,16,16,,,3,48,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,23,23,107193,107193,,,,25,23,23,17,17,,,3,48,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,andrea-de-cesaris,Andrea de Cesaris,rial,Rial,,TWO_SESSION,22,14,14,105558,105558,,,,22,14,14,,DNF,,,,36,false,Overheating
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,15,15,105845,105845,,,,18,15,15,,DNF,,,,35,false,Ignition
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,21,24,24,107547,107547,,,,21,24,24,,DNF,,,,34,false,Brakes
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,1,5,5,103693,103693,,,,1,5,5,,DNF,,,,34,false,Unwell
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,8,8,103893,103893,,,,5,8,8,,DNF,,,,24,false,Collision
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,36,21,21,106982,106982,,,,36,21,21,,DNF,,,,22,false,Spun off
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,4,4,103605,103605,,,,16,4,4,,DNF,,,,19,false,Electrical
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,7,7,103816,103816,,,,17,7,7,,DNF,,,,16,false,Spun off
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,10,25,25,107599,107599,,,,10,25,25,,DNF,,,,14,false,Unfit
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,stefan-johansson,Stefan Johansson,ligier,Ligier,,TWO_SESSION,26,27,27,108716,108716,,,,26,,,,DNQ,,,,,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,oscar-larrauri,Oscar Larrauri,eurobrun,EuroBrun,,TWO_SESSION,32,28,28,109265,109265,,,,32,,,,DNQ,,,,,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,piercarlo-ghinzani,Piercarlo Ghinzani,zakspeed,Zakspeed,,TWO_SESSION,9,29,29,109706,109706,,,,9,,,,DNQ,,,,,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,stefano-modena,Stefano Modena,eurobrun,EuroBrun,,TWO_SESSION,33,30,30,109810,109810,,,,33,,,,DNQ,,,,,false,
+467,1988,15,1988-10-30,Japanese Grand Prix,Suzuka Circuit,suzuka,gabriele-tarquini,Gabriele Tarquini,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,

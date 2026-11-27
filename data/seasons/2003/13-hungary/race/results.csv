@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,1,1,81688,81688,,,,8,1,1,1,1,5941460,0,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,7,7,82742,82742,,,,6,7,7,2,2,5958228,16768,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,4,4,82180,82180,,,,3,4,4,3,3,5975997,34537,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,2,2,81944,81944,,,,4,2,2,4,4,5977080,35620,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,9,9,83060,83060,,,,5,9,9,5,5,5997995,56535,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,3,3,82027,82027,,,,14,3,3,6,6,6014103,72643,,70,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,6,6,82610,82610,,,,7,6,6,7,7,,,1,69,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,8,8,82755,82755,,,,1,8,8,8,8,,,1,69,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,11,11,83621,83621,,,,9,11,11,9,9,,,1,69,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,14,14,83847,83847,,,,17,14,14,10,10,,,1,69,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,15,15,83982,83982,,,,21,15,15,11,11,,,2,68,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,18,18,86423,86423,,,,19,18,18,12,12,,,3,67,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,nicolas-kiesa,Nicolas Kiesa,minardi,Minardi,,ONE_LAP,18,20,20,88907,88907,,,,18,20,20,13,13,,,4,66,false,
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,17,17,84569,84569,,,,10,17,17,,DNF,,,,47,false,Out of fuel
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,justin-wilson,Justin Wilson,jaguar,Jaguar,,ONE_LAP,15,12,12,83660,83660,,,,15,12,12,,DNF,,,,42,false,Engine
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,zsolt-baumgartner,Zsolt Baumgartner,jordan,Jordan,,ONE_LAP,12,19,19,86678,86678,,,,12,19,19,,DNF,,,,34,false,Engine
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,10,10,83369,83369,,,,20,10,10,,DNF,,,,33,false,Gearbox
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,13,13,83726,83726,,,,11,13,13,,DNF,,,,28,false,Engine
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,5,5,82180,82180,,,,2,5,5,,DNF,,,,19,false,Suspension
+710,2003,13,2003-08-24,Hungarian Grand Prix,Hungaroring,hungaroring,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,16,16,84100,84100,,,,16,16,16,,DNF,,,,14,false,Hydraulics

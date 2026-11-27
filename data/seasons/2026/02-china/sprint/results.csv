@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,sprint_date,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,george-russell,George Russell,mercedes,Mercedes,2026-03-14,63,1,1,1,1,2018998,0,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2026-03-14,16,6,6,2,2,2019672,674,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2026-03-14,44,4,4,3,3,2021552,2554,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,lando-norris,Lando Norris,mclaren,McLaren,2026-03-14,1,3,3,4,4,2023431,4433,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2026-03-14,12,2,2,5,5,2024686,5688,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,oscar-piastri,Oscar Piastri,mclaren,McLaren,2026-03-14,81,5,5,6,6,2025807,6809,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2026-03-14,30,13,13,7,7,2029898,10900,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,oliver-bearman,Oliver Bearman,haas,Haas,2026-03-14,87,9,9,8,8,2030269,11271,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,max-verstappen,Max Verstappen,red-bull,Red Bull,2026-03-14,3,8,8,9,9,2030617,11619,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,esteban-ocon,Esteban Ocon,haas,Haas,2026-03-14,31,12,12,10,10,2032885,13887,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,pierre-gasly,Pierre Gasly,alpine,Alpine,2026-03-14,10,7,7,11,11,2033778,14780,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2026-03-14,55,17,17,12,12,2034751,15753,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,2026-03-14,5,14,14,13,13,2034856,15858,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,franco-colapinto,Franco Colapinto,alpine,Alpine,2026-03-14,43,16,16,14,14,2035391,16393,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,isack-hadjar,Isack Hadjar,red-bull,Red Bull,2026-03-14,6,10,10,15,15,2035428,16430,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,alexander-albon,Alexander Albon,williams,Williams,2026-03-14,23,22,22,16,16,2039012,20014,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2026-03-14,14,18,18,17,17,2040597,21599,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2026-03-14,18,19,19,18,18,2040969,21971,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,sergio-perez,Sergio Pérez,cadillac,Cadillac,2026-03-14,11,21,21,19,19,2047239,28241,,19,false,
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,nico-hulkenberg,Nico Hülkenberg,audi,Audi,2026-03-14,27,11,11,,DNF,,,,12,false,Mechanical
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,2026-03-14,77,20,20,,DNF,,,,12,false,Withdrew
+1151,2026,2,2026-03-15,Chinese Grand Prix,Shanghai International Circuit,shanghai,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,2026-03-14,41,15,15,,DNF,,,,11,false,Collision damage

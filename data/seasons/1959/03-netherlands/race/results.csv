@@ -1,0 +1,16 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-bonnier,Jo Bonnier,brm,BRM,,TWO_SESSION,7,1,1,96000,96000,,,,7,1,1,1,1,7526800,0,,75,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,8,2,2,96000,96000,,,,8,2,2,2,2,7541000,14200,,75,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,masten-gregory,Masten Gregory,cooper,Cooper,,TWO_SESSION,9,7,7,97600,97600,,,,9,7,7,3,3,7609800,83000,,75,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,12,9,9,98300,98300,,,,12,9,9,4,4,,,1,74,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-behra,Jean Behra,ferrari,Ferrari,,TWO_SESSION,1,4,4,96600,96600,,,,1,4,4,5,5,,,1,74,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,3,12,12,99200,99200,,,,3,12,12,6,6,,,2,73,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,14,5,5,96700,96700,,,,14,5,5,7,7,,,2,73,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,10,11,11,98700,98700,,,,10,11,11,8,8,,,2,73,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,cliff-allison,Cliff Allison,ferrari,Ferrari,,TWO_SESSION,16,15,15,,,,,,16,15,15,9,9,,,4,71,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,15,14,14,104500,104500,,,,15,14,14,10,10,,,7,68,false,
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,stirling-moss,Stirling Moss,cooper,Cooper,,TWO_SESSION,11,3,3,96200,96200,,,,11,3,3,,DNF,,,,63,false,Gearbox
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,6,6,6,97300,97300,,,,6,6,6,,DNF,,,,46,false,Gearbox
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tony-brooks,Tony Brooks,ferrari,Ferrari,,TWO_SESSION,2,8,8,97900,97900,,,,2,8,8,,DNF,,,,42,false,Oil leak
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carroll-shelby,Carroll Shelby,aston-martin,Aston Martin,,TWO_SESSION,5,10,10,98500,98500,,,,5,10,10,,DNF,,,,25,false,Engine
+78,1959,3,1959-05-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roy-salvadori,Roy Salvadori,aston-martin,Aston Martin,,TWO_SESSION,4,13,13,99700,99700,,,,4,13,13,,DNF,,,,3,false,Engine

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,2,2,100635,100635,,,,4,2,2,1,1,5798494,0,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,99688,99688,,,,3,1,1,2,2,5799534,1040,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,4,4,100866,100866,,,,1,4,4,3,3,5808237,9743,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,johnny-herbert,Johnny Herbert,stewart,Stewart,,ONE_SESSION,17,5,5,100937,100937,,,,17,5,5,4,4,5816032,17538,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,16,6,6,101351,101351,,,,16,6,6,5,5,5830790,32296,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,8,14,14,102380,102380,,,,8,14,14,6,6,5833378,34884,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,11,15,15,102522,102522,,,,11,15,15,7,7,5852902,54408,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,10,7,7,101444,101444,,,,10,7,7,8,8,5859428,60934,,56,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,21,19,19,103563,103563,,,,21,19,19,9,9,,,1,55,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,alex-zanardi,Alex Zanardi,williams,Williams,,ONE_SESSION,5,16,16,102885,102885,,,,5,16,16,10,10,,,1,55,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,9,11,11,102110,102110,,,,9,11,11,11,11,,,4,52,false,
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,10,10,102087,102087,,,,22,10,10,,DNF,,,,48,false,Hydraulics
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,12,17,17,102933,102933,,,,12,17,17,,DNF,,,,44,false,Spun off
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,14,20,20,103579,103579,,,,14,20,20,,DNF,,,,30,false,Engine
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,luca-badoer,Luca Badoer,minardi,Minardi,,ONE_SESSION,20,21,21,104321,104321,,,,20,21,21,,DNF,,,,15,false,Spun off
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,3,3,100806,100806,,,,2,3,3,,DNF,,,,14,false,Fuel pressure
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,6,8,8,101558,101558,,,,6,8,8,,DNF,,,,7,false,Spun off
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,toranosuke-takagi,Toranosuke Takagi,arrows,Arrows,,ONE_SESSION,15,22,22,104637,104637,,,,15,22,22,,DNF,,,,7,false,Transmission
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,13,13,102310,102310,,,,23,13,13,,DNF,,,,6,false,Engine
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,18,12,12,102208,102208,,,,18,12,12,,DNF,,,,5,false,Engine
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,7,9,9,102050,102050,,,,7,9,9,,DNF,,,,0,false,Collision
+645,1999,15,1999-10-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,19,18,18,102948,102948,,,,19,18,18,,DNS,,,,,false,Engine

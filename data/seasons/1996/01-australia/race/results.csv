@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,damon-hill,Damon Hill,williams,Williams,,ONE_SESSION,5,2,2,92509,92509,,,,5,2,2,1,1,5570491,0,,58,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,6,1,1,92371,92371,,,,6,1,1,2,2,5608511,38020,,58,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,2,3,3,92889,92889,,,,2,3,3,3,3,5633062,62571,,58,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,4,7,7,94344,94344,,,,4,7,7,4,4,5647528,77037,,58,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,7,5,5,94054,94054,,,,7,5,5,5,5,5665562,95071,,58,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,10,10,94832,94832,,,,19,10,10,6,6,,,1,57,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,olivier-panis,Olivier Panis,ligier,Ligier,,ONE_SESSION,9,11,11,95330,95330,,,,9,11,11,7,7,,,1,57,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_SESSION,15,9,9,94494,94494,,,,15,9,9,8,8,,,1,57,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,ricardo-rosset,Ricardo Rosset,footwork,Footwork,,ONE_SESSION,16,18,18,96198,96198,,,,16,18,18,9,9,,,2,56,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-diniz,Pedro Diniz,ligier,Ligier,,ONE_SESSION,10,20,20,96298,96298,,,,10,20,20,10,10,,,2,56,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,ONE_SESSION,18,15,15,95715,95715,,,,18,15,15,11,11,,,3,55,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-lamy,Pedro Lamy,minardi,Minardi,,ONE_SESSION,20,17,17,96109,96109,,,,20,17,17,,DNF,,,,42,false,Safety belt
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,4,4,93125,93125,,,,1,4,4,,DNF,,,,32,false,Brakes
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,minardi,Minardi,,ONE_SESSION,21,16,16,95898,95898,,,,21,16,16,,DNF,,,,32,false,Clutch
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,ONE_SESSION,11,8,8,94474,94474,,,,11,8,8,,DNF,,,,29,false,Engine
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,8,13,13,95351,95351,,,,8,13,13,,DNF,,,,24,false,Throttle
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,jos-verstappen,Jos Verstappen,footwork,Footwork,,ONE_SESSION,17,12,12,95338,95338,,,,17,12,12,,DNF,,,,15,false,Engine
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,3,6,6,94257,94257,,,,3,6,6,,DNF,,,,9,false,Collision
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,martin-brundle,Martin Brundle,jordan,Jordan,,ONE_SESSION,12,19,19,96286,96286,,,,12,19,19,,DNF,,,,1,false,Collision
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,14,14,14,95453,95453,,,,14,14,14,,DNS,,,,,false,Collision
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,luca-badoer,Luca Badoer,forti,Forti,,ONE_SESSION,22,21,21,99202,99202,,,,22,,,,DNQ,,,,,false,
+582,1996,1,1996-03-10,Australian Grand Prix,Albert Park Circuit,melbourne,andrea-montermini,Andrea Montermini,forti,Forti,,ONE_SESSION,23,22,22,102087,102087,,,,23,,,,DNQ,,,,,false,

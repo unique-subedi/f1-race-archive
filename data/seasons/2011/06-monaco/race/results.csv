@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,1,1,1,,73556,75606,74277,73556,1,1,1,1,1,7778373,0,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,5,4,4,,74483,76051,74569,74483,5,4,4,2,2,7779511,1138,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,4,2,2,,73997,75397,74545,73997,4,2,2,3,3,7780751,2378,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,2,3,3,,74019,76087,74742,74019,2,3,3,4,4,7801474,23101,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,16,13,13,,75973,76513,75973,,16,12,12,5,5,7805289,26916,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,3,9,9,,74275,75207,74275,,3,9,9,6,6,7825583,47210,,78,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,15,15,,76121,76600,76121,,14,14,14,7,7,,,1,77,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,renault,Renault,,KNOCKOUT,9,16,16,,76214,76681,76214,,9,15,15,8,8,,,1,77,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,11,12,12,,75826,76616,75826,,11,11,11,9,9,,,1,77,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,18,17,17,,76300,76358,76300,,18,16,16,10,10,,,1,77,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,8,7,7,,74741,75858,74741,75766,8,7,7,11,11,,,2,76,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,paul-di-resta,Paul di Resta,force-india,Force India,,KNOCKOUT,15,14,14,,76118,76813,76118,,15,13,13,12,12,,,2,76,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,21,19,19,,77381,77381,,,21,18,18,13,13,,,2,76,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,20,18,18,,77343,77343,,,20,17,17,14,14,,,2,76,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,jerome-dambrosio,Jérôme d'Ambrosio,virgin,Virgin,,KNOCKOUT,25,22,22,,78736,78736,,,25,21,21,15,15,,,3,75,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,vitantonio-liuzzi,Vitantonio Liuzzi,hrt,HRT,,KNOCKOUT,,,,,,,,,23,23,23,16,16,,,3,75,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,narain-karthikeyan,Narain Karthikeyan,hrt,HRT,,KNOCKOUT,,,,,,,,,22,22,22,17,17,,,4,74,false,
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,pastor-maldonado,Pastor Maldonado,williams,Williams,,KNOCKOUT,12,8,8,,75545,75819,75545,76528,12,8,8,18,18,,,,73,false,Collision
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,10,11,11,,75815,76378,75815,,10,10,10,,DNF,,,,67,false,Collision
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,19,20,20,,77820,77820,,,19,19,19,,DNF,,,,66,false,Collision
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,6,6,,74648,76309,74648,74877,6,6,6,,DNF,,,,32,false,Collision
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,7,5,5,,74682,76092,74981,74682,7,5,5,,DNF,,,,32,false,Fire
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,77914,77914,,,24,20,20,,DNF,,,,30,false,Suspension
+845,2011,6,2011-05-29,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,sauber,Sauber,,KNOCKOUT,17,10,10,,75482,75918,75482,,17,,,,DNS,,,,,false,Injury

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,1,1,,80253,81018,80271,80253,1,1,1,1,1,5151927,0,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,3,3,,80574,82096,80659,80574,5,3,3,2,2,5165878,13951,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,2,2,,80397,81648,80497,80397,3,2,2,3,3,5170599,18672,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,5,5,,80594,82411,80594,80919,2,5,5,4,4,5171903,19976,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,4,4,,80764,81647,80846,80764,6,4,4,5,5,5183486,31559,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,KNOCKOUT,4,8,8,,80816,82169,80816,81107,4,8,8,6,6,5216696,64769,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,9,9,,80629,81670,80629,81329,16,9,9,7,7,5223521,71594,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,jacques-villeneuve,Jacques Villeneuve,bmw-sauber,BMW Sauber,,KNOCKOUT,17,10,10,,80672,81637,80672,81599,17,10,10,8,8,5230226,78299,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,12,12,,81567,83083,81567,,10,12,12,9,9,5230935,79008,,60,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,6,6,,80929,82965,80929,80943,11,6,6,10,10,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,22,22,,,,,,8,22,22,11,11,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,11,11,,81442,82424,81442,,14,11,11,12,12,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,13,13,,81699,82685,81699,,20,13,13,13,13,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,christian-klien,Christian Klien,red-bull,Red Bull,,KNOCKOUT,15,14,14,,81990,82773,81990,,15,14,14,14,14,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,18,18,,83210,83210,,,19,18,18,15,15,,,1,59,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,16,16,,82207,82860,82207,,18,16,16,16,16,,,2,58,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,20,20,,86158,86158,,,22,21,21,17,17,,,3,57,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,franck-montagny,Franck Montagny,super-aguri,Super Aguri,,KNOCKOUT,23,21,21,,86316,86316,,,23,20,20,18,18,,,3,57,false,
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,19,19,,83247,83247,,,12,19,19,,DNF,,,,8,false,Oil leak
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,15,15,,82076,82541,82076,,21,15,15,,DNF,,,,1,false,Collision damage
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,7,7,,81043,82886,81043,81073,7,7,7,,DNF,,,,0,false,Collision
+758,2006,8,2006-06-11,British Grand Prix,Silverstone Circuit,silverstone,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,17,17,,83129,83129,,,9,17,17,,DNF,,,,0,false,Collision

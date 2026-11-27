@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,84303,85900,85347,84303,44,1,1,1,1,5281283,0,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,3,3,,85325,86115,86144,85325,33,3,3,2,2,5287139,5856,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,4,4,,85427,86550,86203,85427,16,4,4,3,3,5299757,18474,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,8,8,,86009,86677,86339,86009,3,8,8,4,4,5300933,19650,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,5,5,,85782,86855,86420,85782,4,5,5,5,5,5303560,22277,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,9,9,,86209,86396,86252,86209,31,9,9,6,6,5308220,26937,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,11,11,,86343,86343,86501,,10,11,11,7,7,5312471,31188,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,12,12,,86545,86565,86545,,23,12,12,8,8,5313953,32670,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,6,6,,85839,86243,86501,85839,18,6,6,9,9,5318594,37311,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,10,10,,86339,86469,86455,86339,5,10,10,10,10,5323140,41857,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,84616,85801,85015,84616,77,2,2,11,11,5323450,42167,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,15,15,,86732,86732,87092,,63,20,20,12,12,5333287,52004,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,7,7,,85965,86715,86149,85965,55,7,7,13,13,5334653,53370,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,17,17,,87164,87164,,,99,15,15,14,14,5335488,54205,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,87705,87705,,,6,18,18,15,15,5335832,54549,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,19,19,,87643,87643,,,8,17,17,16,16,5336333,55050,,52,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,18,18,,87366,87366,,,7,16,16,17,17,,,1,51,false,
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,14,14,,86744,86774,86744,,26,19,19,,DNF,,,,11,false,Puncture
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,87158,87158,,,20,14,14,,DNF,,,,1,false,Collision
+1022,2020,4,2020-08-02,British Grand Prix,Silverstone Circuit,silverstone,nico-hulkenberg,Nico Hülkenberg,racing-point,Racing Point,,KNOCKOUT,27,13,13,,86327,86327,86566,,27,13,13,,DNS,,,,,false,Clutch

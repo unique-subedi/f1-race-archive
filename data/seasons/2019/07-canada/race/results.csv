@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,70446,71518,71010,70446,44,2,2,1,1,5347084,0,,70,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,1,1,,70240,71200,71142,70240,5,1,1,2,2,5350742,3658,,70,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,3,3,,70920,71214,71205,70920,16,3,3,3,3,5351780,4696,,70,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,6,6,,71095,71229,71095,71101,77,6,6,4,4,5398127,51043,,70,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,11,11,,71619,71619,71800,,33,9,9,5,5,5404739,57655,,70,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,4,4,,71071,71837,71532,71071,3,4,4,6,6,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,7,7,,71324,71720,71553,71324,27,7,7,7,7,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pierre-gasly,Pierre Gasly,red-bull,Red Bull,,KNOCKOUT,10,5,5,,71079,72023,71196,71079,10,5,5,8,8,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,18,18,,72266,72266,,,18,17,17,9,9,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,12,12,,71921,71965,71921,,26,10,10,10,10,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,9,9,,71572,71750,71572,73981,55,11,11,11,11,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,16,16,,72197,72197,,,11,15,15,12,12,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,13,13,,72122,72122,72136,,99,12,12,13,13,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,15,15,,72109,72109,,,8,14,14,14,14,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,17,17,,72230,72230,,,7,16,16,15,15,,,1,69,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,19,19,,73617,73617,,,63,18,18,16,16,,,2,68,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,10,10,,71786,72107,71786,,20,,PL,17,17,,,2,68,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,robert-kubica,Robert Kubica,williams,Williams,,KNOCKOUT,88,20,20,,74393,74393,,,88,19,19,18,18,,,3,67,false,
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alexander-albon,Alexander Albon,toro-rosso,Toro Rosso,,KNOCKOUT,23,14,14,,72020,72020,72193,,23,13,13,,DNF,,,,59,false,Collision damage
+1004,2019,7,2019-06-09,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,8,8,,71735,71780,71735,71863,4,8,8,,DNF,,,,8,false,Suspension

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,brawn,Brawn,,KNOCKOUT,22,1,1,,84855,85211,84855,86202,22,1,1,1,1,5655784,0,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,brawn,Brawn,,KNOCKOUT,23,2,2,,84783,85006,84783,86505,23,2,2,2,2,5656591,807,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,9,,EX,,,,,,9,,PL,3,3,5657388,1604,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,timo-glock,Timo Glock,toyota,Toyota,,KNOCKOUT,10,,EX,,,,,,10,,PL,4,4,5660219,4435,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,7,10,10,,85605,86026,85605,,7,10,10,5,5,5660663,4879,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,5,5,,85123,85846,85123,86973,16,5,5,6,6,5661506,5722,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,12,14,14,,86503,86503,,,12,13,13,7,7,5661788,6004,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,sebastien-bourdais,Sébastien Bourdais,toro-rosso,Toro Rosso,,KNOCKOUT,11,18,18,,86964,86964,,,11,17,17,8,8,5662082,6298,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,20,17,17,,86742,86742,,,20,16,16,9,9,5662119,6335,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,6,9,9,,85504,85827,85504,,6,9,9,10,10,5662869,7085,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,force-india,Force India,,KNOCKOUT,21,16,16,,86677,86677,,,21,15,15,11,11,5663158,7374,,58,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,14,8,8,,85241,85427,85241,87246,14,8,8,12,12,,,1,57,false,
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,15,3,3,,85121,85938,85121,86830,15,3,3,13,13,,,,56,false,Collision damage
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,5,4,4,,85152,85922,85152,86914,5,4,4,14,14,,,,55,false,Collision damage
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,4,7,7,,85380,85899,85380,87163,4,7,7,15,15,,,,55,false,Differential
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,3,6,6,,85319,85844,85319,87033,3,6,6,,DNF,,,,45,false,Suspension
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,nelson-piquet-jr,Nelson Piquet Jr.,renault,Renault,,KNOCKOUT,8,15,15,,86598,86598,,,8,14,14,,DNF,,,,24,false,Brakes
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,kazuki-nakajima,Kazuki Nakajima,williams,Williams,,KNOCKOUT,17,11,11,,85607,86074,85607,,17,11,11,,DNF,,,,17,false,Accident
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,heikki-kovalainen,Heikki Kovalainen,mclaren,McLaren,,KNOCKOUT,2,12,12,,85726,86184,85726,,2,12,12,,DNF,,,,0,false,Collision damage
+804,2009,1,2009-03-29,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,1,13,13,,86454,86454,,,1,18,18,,DSQ,5658698,,,58,false,Misled stewards

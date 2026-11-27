@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-manuel-fangio,Juan Manuel Fangio,mercedes,Mercedes,,TWO_SESSION,16,1,1,119000,119000,,,,16,1,1,1,1,10067900,0,,80,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,40,7,7,120200,120200,,,,40,7,7,2,2,,,1,79,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,umberto-maglioli,Umberto Maglioli,ferrari,Ferrari,,TWO_SESSION,38,13,13,123500,123500,,,,38,13,13,3,3,,,2,78,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,38,,,3,3,,,,,true,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,hans-herrmann,Hans Herrmann,mercedes,Mercedes,,TWO_SESSION,12,8,8,121400,121400,,,,12,8,8,4,4,,,3,77,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,30,11,11,122300,122300,,,,30,11,11,5,5,,,5,75,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,fred-wacker,Fred Wacker,gordini,Gordini,,TWO_SESSION,42,18,18,128000,128000,,,,42,18,18,6,6,,,5,75,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-collins,Peter Collins,vanwall,Vanwall,,TWO_SESSION,10,16,16,125200,125200,,,,10,16,16,7,7,,,5,75,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-rosier,Louis Rosier,maserati,Maserati,,TWO_SESSION,26,20,20,131000,131000,,,,26,20,20,8,8,,,6,74,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,sergio-mantovani,Sergio Mantovani,maserati,Maserati,,TWO_SESSION,18,9,9,121600,121600,,,,18,9,9,9,9,,,6,74,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,stirling-moss,Stirling Moss,maserati,Maserati,,TWO_SESSION,28,3,3,119300,119300,,,,28,3,3,10,10,,,9,71,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,jorge-daponte,Jorge Daponte,maserati,Maserati,,TWO_SESSION,8,19,19,129500,129500,,,,8,19,19,11,11,,,10,70,false,
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,34,2,2,119200,119200,,,,34,2,2,,DNF,,,,48,false,Engine
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-villoresi,Luigi Villoresi,maserati,Maserati,,TWO_SESSION,22,6,6,120200,120200,,,,22,6,6,,DNF,,,,42,false,Clutch
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,karl-kling,Karl Kling,mercedes,Mercedes,,TWO_SESSION,14,4,4,119600,119600,,,,14,4,4,,DNF,,,,36,false,Accident
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-mieres,Roberto Mieres,maserati,Maserati,,TWO_SESSION,24,10,10,121700,121700,,,,24,10,10,,DNF,,,,34,false,Suspension
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-musso,Luigi Musso,maserati,Maserati,,TWO_SESSION,20,14,14,123500,123500,,,,20,14,14,,DNF,,,,33,false,Transmission
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-manzon,Robert Manzon,ferrari,Ferrari,,TWO_SESSION,6,15,15,124700,124700,,,,6,15,15,,DNF,,,,16,false,Engine
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,32,5,5,120000,120000,,,,32,5,5,,DNF,,,,16,false,Gearbox
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,clemar-bucci,Clemar Bucci,gordini,Gordini,,TWO_SESSION,46,17,17,125500,125500,,,,46,17,17,,DNF,,,,13,false,Transmission
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,44,12,12,122400,122400,,,,44,12,12,,DNF,,,,2,false,Engine
+40,1954,8,1954-09-05,Italian Grand Prix,Autodromo Nazionale Monza,monza,giovanni-de-riu,Giovanni de Riu,maserati,Maserati,,TWO_SESSION,2,21,21,227900,227900,,,,2,,,,DNQ,,,,,false,

@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,5,1,1,73188,73188,,,,5,1,1,1,1,6026136,0,,80,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,6,6,73553,73553,,,,11,6,6,2,2,6039170,13034,,80,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,1,10,10,74340,74340,,,,1,10,10,3,3,6040630,14494,,80,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,8,8,73736,73736,,,,24,8,8,4,4,6041805,15669,,80,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,7,7,73634,73634,,,,4,7,7,5,5,6081458,55322,,80,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,6,14,14,74754,74754,,,,6,14,14,6,6,,,1,79,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,55,16,16,74923,74923,,,,55,16,16,7,7,,,1,79,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,9,9,74100,74100,,,,8,9,9,8,8,,,1,79,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,4,4,73482,73482,,,,7,4,4,9,9,,,1,79,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,helmuth-koinigg,Helmuth Koinigg,surtees,Surtees,,TWO_SESSION,19,22,22,75668,75668,,,,19,22,22,10,10,,,2,78,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,rolf-stommelen,Rolf Stommelen,lola,Lola,,TWO_SESSION,27,11,11,74449,74449,,,,27,11,11,11,11,,,2,78,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,mark-donohue,Mark Donohue,penske,Penske,,TWO_SESSION,66,24,24,75741,75741,,,,66,24,24,12,12,,,2,78,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,2,21,21,75661,75661,,,,2,21,21,13,13,,,2,78,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,graham-hill,Graham Hill,lola,Lola,,TWO_SESSION,26,20,20,75538,75538,,,,26,20,20,14,14,,,3,77,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacques-laffite,Jacques Laffite,iso-marlboro,Iso-Marlboro,,TWO_SESSION,21,18,18,75218,75218,,,,21,18,18,15,15,,,,74,false,Puncture
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,33,12,12,74486,74486,,,,33,12,12,16,16,,,8,72,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,chris-amon,Chris Amon,brm,BRM,,TWO_SESSION,15,25,25,75815,75815,,,,15,25,25,,NC,,,10,70,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,2,2,73230,73230,,,,12,2,2,,DNF,,,,67,false,Accident
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,13,13,74631,74631,,,,16,13,13,,DNF,,,,65,false,Engine
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,28,15,15,74757,74757,,,,28,15,15,,DNF,,,,61,false,Suspension
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,14,17,17,75021,75021,,,,14,17,17,,NC,,,20,60,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,3,3,73302,73302,,,,3,3,3,,DNF,,,,48,false,Brakes
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,5,5,73538,73538,,,,17,5,5,,DNF,,,,46,false,Halfshaft
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,arturo-merzario,Arturo Merzario,iso-marlboro,Iso-Marlboro,,TWO_SESSION,20,19,19,75337,75337,,,,20,19,19,,DNF,,,,40,false,Handling
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,eppie-wietzes,Eppie Wietzes,brabham,Brabham,,TWO_SESSION,50,26,26,76311,76311,,,,50,26,26,,DNF,,,,33,false,Engine
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,9,23,23,75709,75709,,,,9,23,23,,DNF,,,,12,false,Fuel system
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,derek-bell,Derek Bell,surtees,Surtees,,TWO_SESSION,18,27,27,76600,76600,,,,18,,,,DNQ,,,,,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,mike-wilds,Mike Wilds,ensign,Ensign,,TWO_SESSION,22,28,28,76822,76822,,,,22,,,,DNQ,,,,,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,10,29,29,77216,77216,,,,10,,,,DNQ,,,,,false,
+249,1974,14,1974-09-22,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ian-ashley,Ian Ashley,brabham,Brabham,,TWO_SESSION,42,30,30,77305,77305,,,,42,,,,DNQ,,,,,false,

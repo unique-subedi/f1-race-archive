@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,3,3,91619,91619,,,,4,3,3,1,1,5683622,0,,60,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,4,4,91765,91765,,,,3,4,4,2,2,5700443,16821,,60,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,5,5,91780,91780,,,,2,5,5,3,3,5723295,39673,,60,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,8,8,92424,92424,,,,8,8,8,4,4,5749353,65731,,60,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,2,2,91555,91555,,,,1,2,2,5,5,5749784,66162,,60,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,11,11,93066,93066,,,,14,11,11,6,6,,,1,59,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,12,12,93395,93395,,,,17,12,12,7,7,,,1,59,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,20,20,,,,,,9,,PL,8,8,,,1,59,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,15,15,94000,94000,,,,10,15,15,9,9,,,1,59,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,antonio-pizzonia,Antônio Pizzonia,jaguar,Jaguar,,ONE_LAP,15,16,16,94159,94159,,,,15,16,16,10,10,,,1,59,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,ralph-firman,Ralph Firman,jordan,Jordan,,ONE_LAP,12,14,14,93827,93827,,,,12,14,14,11,11,,,2,58,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,13,13,93553,93553,,,,11,13,13,12,12,,,2,58,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,justin-wilson,Justin Wilson,minardi,Minardi,,ONE_LAP,18,19,19,96485,96485,,,,18,19,19,13,13,,,2,58,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,18,18,96318,96318,,,,19,18,18,14,14,,,3,57,false,
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,9,9,92742,92742,,,,5,9,9,15,15,,,,56,false,Spun off
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,10,10,92949,92949,,,,21,10,10,,DNF,,,,53,false,Engine
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,17,17,94596,94596,,,,16,17,17,,DNF,,,,51,false,Gearbox
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,6,6,91976,91976,,,,7,6,6,,DNF,,,,37,false,Fuel pressure
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,7,7,92350,92350,,,,20,7,7,,DNF,,,,37,false,Brakes
+706,2003,9,2003-06-29,European Grand Prix,Nürburgring,nurburgring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,1,1,91523,91523,,,,6,1,1,,DNF,,,,25,false,Engine

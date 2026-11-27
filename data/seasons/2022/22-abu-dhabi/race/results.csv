@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,1,1,,83824,84754,84622,83824,1,1,1,1,1,5265914,0,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,3,3,,84092,85211,84517,84092,16,3,3,2,2,5274685,8771,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,2,2,,84052,84820,84419,84052,11,2,2,3,3,5276007,10093,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,4,4,,84242,85090,84521,84242,55,4,4,4,4,5290806,24892,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,84511,85545,84940,84511,63,6,6,5,5,5301802,35888,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,7,7,,84769,85387,84903,84769,4,7,7,6,6,5322148,56234,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,8,8,,84830,85735,85007,84830,31,8,8,7,7,5323154,57240,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,14,14,,85359,85741,85359,,18,14,14,8,8,5342845,76931,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,10,10,,85045,85766,85068,85045,3,13,13,9,9,5349182,83268,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,9,9,,84961,85523,84974,84961,5,9,9,10,10,5349812,83898,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,12,12,,85219,85630,85219,,22,11,11,11,11,5355285,89371,,58,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,15,15,,85408,85594,85408,,24,15,15,12,12,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,19,19,,86028,86028,,,23,19,19,13,13,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,17,17,,85859,85859,,,10,17,17,14,14,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,18,18,,85892,85892,,,77,18,18,15,15,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,13,13,,85225,85711,85225,,47,12,12,16,16,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,85834,85834,,,20,16,16,17,17,,,1,57,false,
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,5,5,,84508,85594,84774,84508,44,5,5,18,18,,,,55,false,Gearbox
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,86054,86054,,,6,20,20,19,19,,,,55,false,Collision damage
+1079,2022,22,2022-11-20,Abu Dhabi Grand Prix,Yas Marina Circuit,yas-marina,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,11,11,,85096,85782,85096,,14,10,10,,DNF,,,,27,false,Water leak

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,4,5,5,74178,74178,,,,4,5,5,1,1,5940834,0,,71,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,73780,73780,,,,1,1,1,2,2,5956998,16164,,71,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,16,9,9,74810,74810,,,,16,9,9,3,3,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,9,11,11,75046,75046,,,,9,11,11,4,4,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,12,7,7,74630,74630,,,,12,7,7,5,5,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,7,18,18,76175,76175,,,,7,18,18,6,6,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,10,12,12,75182,75182,,,,10,12,12,7,7,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,22,15,15,75437,75437,,,,22,15,15,8,8,,,1,70,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,20,22,22,76784,76784,,,,20,22,22,9,9,,,3,68,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jenson-button,Jenson Button,benetton,Benetton,,ONE_SESSION,8,20,20,76229,76229,,,,8,20,20,10,10,,,7,64,false,
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,11,8,8,74633,74633,,,,11,8,8,11,11,,,,63,false,Electrical
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,kimi-raikkonen,Kimi Räikkönen,sauber,Sauber,,ONE_SESSION,17,10,10,74924,74924,,,,17,10,10,,DNF,,,,55,false,Spun off
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gaston-mazzacane,Gastón Mazzacane,prost,Prost,,ONE_SESSION,23,21,21,76520,76520,,,,23,21,21,,DNF,,,,54,false,Clutch
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,2,2,74090,74090,,,,5,2,2,,DNF,,,,54,false,Spun off
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,18,13,13,75192,75192,,,,18,13,13,,DNF,,,,52,false,Spun off
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,4,4,74165,74165,,,,6,4,4,,DNF,,,,38,false,Collision damage
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,14,17,17,75704,75704,,,,14,17,17,,DNF,,,,37,false,Collision
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,luciano-burti,Luciano Burti,jaguar,Jaguar,,ONE_SESSION,19,14,14,75371,75371,,,,19,14,14,,DNF,,,,30,false,Engine
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,fernando-alonso,Fernando Alonso,minardi,Minardi,,ONE_SESSION,21,19,19,76184,76184,,,,21,19,19,,DNF,,,,25,false,Electrical
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,15,16,16,75657,75657,,,,15,16,16,,DNF,,,,15,false,Hydraulics
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,6,6,74191,74191,,,,2,6,6,,DNF,,,,2,false,Collision
+666,2001,3,2001-04-01,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,3,3,3,74122,74122,,,,3,3,3,,DNF,,,,0,false,Gearbox

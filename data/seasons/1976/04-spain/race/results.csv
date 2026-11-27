@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,1,1,78520,78520,,,,11,1,1,1,1,6140430,0,,75,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,2,2,78840,78840,,,,1,2,2,2,2,6171400,30970,,75,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,7,7,79350,79350,,,,6,7,7,3,3,6188450,48020,,75,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,12,12,80120,80120,,,,7,12,12,4,4,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,chris-amon,Chris Amon,ensign,Ensign,,TWO_SESSION,22,10,10,79830,79830,,,,22,10,10,5,5,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,11,11,79930,79930,,,,8,11,11,6,6,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jacky-ickx,Jacky Ickx,wolf-williams,Wolf-Williams,,TWO_SESSION,20,21,21,81130,81130,,,,20,21,21,7,7,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,22,22,81190,81190,,,,16,22,22,8,8,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,alan-jones,Alan Jones,surtees,Surtees,,TWO_SESSION,19,20,20,80870,80870,,,,19,20,20,9,9,,,1,74,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,michel-leclere,Michel Leclère,wolf-williams,Wolf-Williams,,TWO_SESSION,21,23,23,81290,81290,,,,21,23,23,10,10,,,2,73,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,5,5,79150,79150,,,,2,5,5,11,11,,,3,72,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,8,8,79390,79390,,,,26,8,8,12,12,,,3,72,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,larry-perkins,Larry Perkins,boro,Boro,,TWO_SESSION,37,24,24,81520,81520,,,,37,24,24,13,13,,,3,72,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,4,4,79140,79140,,,,12,4,4,,DNF,,,,65,false,Engine
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,15,15,80210,80210,,,,17,15,15,,DNF,,,,61,false,Electrical
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,80190,80190,,,,3,14,14,,DNF,,,,53,false,Engine
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,13,13,80170,80170,,,,28,13,13,,DNF,,,,51,false,Engine
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,arturo-merzario,Arturo Merzario,march,March,,TWO_SESSION,35,18,18,80630,80630,,,,35,18,18,,DNF,,,,36,false,Gearbox
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,9,9,79590,79590,,,,5,9,9,,DNF,,,,34,false,Gearbox
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,3,3,79110,79110,,,,4,3,3,,DNF,,,,25,false,Accident
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,6,6,79270,79270,,,,9,6,6,,DNF,,,,21,false,Suspension
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,17,17,80400,80400,,,,34,17,17,,DNF,,,,16,false,Gearbox
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,16,16,80340,80340,,,,10,16,16,,DNF,,,,11,false,Transmission
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,19,19,80710,80710,,,,30,19,19,,DNF,,,,3,false,Transmission
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,brett-lunger,Brett Lunger,surtees,Surtees,,TWO_SESSION,18,25,25,81960,81960,,,,18,,,,DNQ,,,,,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,loris-kessel,Loris Kessel,brabham,Brabham,,TWO_SESSION,32,26,26,82050,82050,,,,32,,,,DNQ,,,,,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emilio-zapico,Emilio Zapico,wolf-williams,Wolf-Williams,,TWO_SESSION,25,27,27,82220,82220,,,,25,,,,DNQ,,,,,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emilio-de-villota,Emilio de Villota,brabham,Brabham,,TWO_SESSION,33,28,28,82890,82890,,,,33,,,,DNQ,,,,,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,29,29,82920,82920,,,,24,,,,DNQ,,,,,false,
+268,1976,4,1976-05-02,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,ingo-hoffmann,Ingo Hoffmann,fittipaldi,Fittipaldi,,TWO_SESSION,31,30,30,113120,113120,,,,31,,,,DNQ,,,,,false,

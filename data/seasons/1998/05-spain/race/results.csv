@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,8,1,1,80262,80262,,,,8,1,1,1,1,5617621,0,,65,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,7,2,2,80996,80996,,,,7,2,2,2,2,5627060,9439,,65,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,3,3,81785,81785,,,,3,3,3,3,3,5664715,47094,,65,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,6,5,5,81965,81965,,,,6,5,5,4,4,5680159,62538,,65,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,18,9,9,82860,82860,,,,18,9,9,5,5,,,1,64,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,1,10,10,82885,82885,,,,1,10,10,6,6,,,1,64,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,15,7,7,82794,82794,,,,15,7,7,7,7,,,1,64,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,2,13,13,83197,83197,,,,2,13,13,8,8,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,12,16,16,83748,83748,,,,12,16,16,9,9,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,14,14,14,83327,83327,,,,14,14,14,10,10,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,10,11,11,82927,82927,,,,10,11,11,11,11,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,19,18,18,84112,84112,,,,19,18,18,12,12,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,toranosuke-takagi,Toranosuke Takagi,tyrrell,Tyrrell,,ONE_SESSION,21,21,21,84722,84722,,,,21,21,21,13,13,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,shinji-nakano,Shinji Nakano,minardi,Minardi,,ONE_SESSION,22,20,20,84538,84538,,,,22,20,20,14,14,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,esteban-tuero,Esteban Tuero,minardi,Minardi,,ONE_SESSION,23,19,19,84265,84265,,,,23,19,19,15,15,,,2,63,false,
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,11,12,12,82963,82963,,,,11,12,12,16,16,,,,60,false,Engine
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,9,8,8,82835,82835,,,,9,8,8,,DNF,,,,46,false,Engine
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,6,6,82350,82350,,,,4,6,6,,DNF,,,,28,false,Collision
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,5,4,4,81894,81894,,,,5,4,4,,DNF,,,,28,false,Collision
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-salo,Mika Salo,arrows,Arrows,,ONE_SESSION,17,17,17,83887,83887,,,,17,17,17,,DNF,,,,21,false,Engine
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,16,15,15,83704,83704,,,,16,15,15,,DNF,,,,20,false,Engine
+619,1998,5,1998-05-10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ricardo-rosset,Ricardo Rosset,tyrrell,Tyrrell,,ONE_SESSION,20,22,22,85946,85946,,,,20,,,,DNQ,,,,,false,

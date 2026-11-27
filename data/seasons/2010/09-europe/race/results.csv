@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,1,1,,97587,98324,98015,97587,5,1,1,1,1,6029571,0,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,3,3,,97969,98697,98158,97969,2,3,3,2,2,6034613,5042,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,7,7,,98210,98360,98399,98210,1,7,7,3,3,6042229,12658,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,9,9,,98326,98449,98326,98428,9,9,9,4,4,6055198,25627,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,6,6,,98062,98132,98062,98137,11,6,6,5,5,6056693,27122,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,13,13,,98851,99021,98851,,14,13,13,6,6,6059739,30168,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,18,18,,99343,99343,,,23,18,18,7,7,6060536,30965,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,4,4,,98075,98472,98179,98075,8,4,4,8,8,6062380,32809,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,11,11,,98586,99096,98586,,16,11,11,9,9,6065870,36299,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,12,12,,98627,98752,98627,,4,12,12,10,10,6073953,44382,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,5,5,,98046,98657,98046,98127,7,5,5,11,11,6076192,46621,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,pedro-de-la-rosa,Pedro de la Rosa,sauber,Sauber,,KNOCKOUT,22,16,16,,99003,99003,99264,,22,16,16,12,12,6076985,47414,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,17,17,,99128,99128,99458,,17,17,17,13,13,6077810,48239,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,10,10,,98523,99004,98552,98523,12,10,10,14,14,6077858,48287,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,15,15,,98994,98994,99234,,3,15,15,15,15,6078397,48826,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,14,14,,98884,98969,98884,,15,14,14,16,16,6080461,50890,,57,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,21,21,,102086,102086,,,25,21,21,17,17,,,1,56,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,karun-chandhok,Karun Chandhok,hrt,HRT,,KNOCKOUT,20,23,23,,102600,102600,,,20,23,23,18,18,,,2,55,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,22,22,,102140,102140,,,24,22,22,19,19,,,2,55,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,24,24,,102851,102851,,,21,24,24,20,20,,,2,55,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,19,19,,100658,100658,,,18,19,19,21,21,,,4,53,false,
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,8,8,,98428,98843,98523,98428,10,8,8,,DNF,,,,49,false,Exhaust
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,20,20,,100882,100882,,,19,20,20,,DNF,,,,8,false,Collision damage
+829,2010,9,2010-06-27,European Grand Prix,Valencia Street Circuit,valencia,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,2,2,,97662,98549,98041,97662,6,2,2,,DNF,,,,8,false,Collision

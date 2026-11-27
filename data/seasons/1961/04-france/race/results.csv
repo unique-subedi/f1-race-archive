@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,giancarlo-baghetti,Giancarlo Baghetti,ferrari,Ferrari,,TWO_SESSION,50,12,12,150500,150500,,,,50,12,12,1,1,8057500,0,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,dan-gurney,Dan Gurney,porsche,Porsche,,TWO_SESSION,12,9,9,149600,149600,,,,12,9,9,2,2,8057600,100,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,8,5,5,149000,149000,,,,8,5,5,3,3,8118600,61100,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,6,10,10,149800,149800,,,,6,10,10,4,4,8127800,70300,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,4,8,8,149400,149400,,,,4,8,8,5,5,8159300,101800,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,22,6,6,149100,149100,,,,22,6,6,6,6,8159400,101900,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,jo-bonnier,Jo Bonnier,porsche,Porsche,,TWO_SESSION,10,13,13,150500,150500,,,,10,13,13,7,7,8252900,195400,,52,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,42,15,15,151200,151200,,,,42,15,15,8,8,,,1,51,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,16,1,1,144900,144900,,,,16,1,1,9,9,,,2,50,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,henry-taylor,Henry Taylor,lotus,Lotus,,TWO_SESSION,30,25,25,160300,160300,,,,30,25,25,10,10,,,3,49,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,michael-may,Michael May,lotus,Lotus,,TWO_SESSION,46,22,22,157900,157900,,,,46,22,22,11,11,,,4,48,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,masten-gregory,Masten Gregory,cooper,Cooper,,TWO_SESSION,36,16,16,151300,151300,,,,36,16,16,12,12,,,9,43,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,32,23,23,158800,158800,,,,32,23,23,13,13,,,10,42,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,ian-burgess,Ian Burgess,lotus,Lotus,,TWO_SESSION,38,24,24,159700,159700,,,,38,24,24,14,14,,,10,42,false,
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,richie-ginther,Richie Ginther,ferrari,Ferrari,,TWO_SESSION,18,3,3,146800,146800,,,,18,3,3,15,15,,,,40,false,Oil pressure
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,stirling-moss,Stirling Moss,lotus,Lotus,,TWO_SESSION,26,4,4,147600,147600,,,,26,4,4,,DNF,,,,31,false,Brakes
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,willy-mairesse,Willy Mairesse,lotus,Lotus,,TWO_SESSION,48,20,20,155800,155800,,,,48,20,20,,DNF,,,,27,false,Engine
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,14,17,17,151800,151800,,,,14,17,17,,DNF,,,,23,false,Overheating
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,lucien-bianchi,Lucien Bianchi,lotus,Lotus,,TWO_SESSION,28,19,19,153400,153400,,,,28,19,19,,DNF,,,,21,false,Overheating
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,20,2,2,146400,146400,,,,20,2,2,,DNF,,,,18,false,Engine
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,giorgio-scarlatti,Giorgio Scarlatti,de-tomaso,De Tomaso,,TWO_SESSION,34,26,26,167100,167100,,,,34,26,26,,DNF,,,,15,false,Engine
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,2,14,14,151000,151000,,,,2,14,14,,DNF,,,,14,false,Oil pressure
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,bernard-collomb,Bernard Collomb,cooper,Cooper,,TWO_SESSION,52,21,21,156800,156800,,,,52,21,21,,DNF,,,,6,false,Engine
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,40,7,7,149100,149100,,,,40,7,7,,DNF,,,,4,false,Accident
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,tony-brooks,Tony Brooks,brm,BRM,,TWO_SESSION,24,11,11,149900,149900,,,,24,11,11,,DNF,,,,4,false,Overheating
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,jackie-lewis,Jackie Lewis,cooper,Cooper,,TWO_SESSION,44,18,18,152000,152000,,,,44,18,18,,DNF,,,,4,false,Overheating
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,wolfgang-seidel,Wolfgang Seidel,lotus,Lotus,,TWO_SESSION,,,,,,,,,46,,,,DNS,,,,,false,Practice only
+98,1961,4,1961-07-02,French Grand Prix,Reims-Gueux,reims,juan-manuel-bordeu,Juan Manuel Bordeu,lotus,Lotus,,TWO_SESSION,,,,,,,,,28,,,,DNS,,,,,false,Practice only

@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,3,3,68059,68059,,,,5,3,3,1,1,5578109,0,,75,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,1,1,67169,67169,,,,12,1,1,2,2,5599505,21396,,75,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,4,4,68197,68197,,,,6,4,4,3,3,5636642,58533,,75,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,6,6,69429,69429,,,,2,6,6,4,4,5644230,66121,,75,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,9,9,70014,70014,,,,11,9,9,5,5,,,1,74,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,12,12,70323,70323,,,,18,12,12,6,6,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,1,21,21,72496,72496,,,,1,21,21,7,7,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,philippe-streiff,Philippe Streiff,ligier,Ligier,,TWO_SESSION,25,5,5,69080,69080,,,,25,5,5,8,8,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,11,11,70251,70251,,,,22,11,11,9,9,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,gerhard-berger,Gerhard Berger,arrows,Arrows,,TWO_SESSION,17,19,19,71608,71608,,,,17,19,19,10,10,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,18,18,71500,71500,,,,23,18,18,11,11,,,2,73,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,17,17,70934,70934,,,,15,17,17,12,12,,,3,72,false,
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,marc-surer,Marc Surer,brabham,Brabham,,TWO_SESSION,8,7,7,69762,69762,,,,8,7,7,,DNF,,,,62,false,Turbo
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,13,13,70517,70517,,,,28,13,13,,DNF,,,,59,false,Electrical
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,10,10,70081,70081,,,,26,10,10,,DNF,,,,58,false,Engine
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,30,25,25,75054,75054,,,,30,25,25,,DNF,,,,55,false,Engine
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,ivan-capelli,Ivan Capelli,tyrrell,Tyrrell,,TWO_SESSION,4,24,24,73721,73721,,,,4,24,24,,DNF,,,,44,false,Accident
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,70731,70731,,,,3,16,16,,DNF,,,,40,false,Water leak
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,19,20,20,72090,72090,,,,19,20,20,,DNF,,,,33,false,Engine
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,23,23,73537,73537,,,,9,23,23,,DNF,,,,31,false,Engine
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,piercarlo-ghinzani,Piercarlo Ghinzani,toleman,Toleman,,TWO_SESSION,20,14,14,70570,70570,,,,20,14,14,,DNF,,,,16,false,Engine
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,33,22,22,73084,73084,,,,33,22,22,,DNF,,,,13,false,Radiator
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,15,15,70659,70659,,,,27,15,15,,DNF,,,,13,false,Turbo
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,7,2,2,67482,67482,,,,7,2,2,,DNF,,,,6,false,Collision
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,8,8,69904,69904,,,,16,8,8,,DNF,,,,4,false,Injection
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,29,26,26,75127,75127,,,,29,26,26,,DNF,,,,3,false,Accident
+418,1985,14,1985-10-06,European Grand Prix,Brands Hatch,brands-hatch,huub-rothengatter,Huub Rothengatter,osella,Osella,,TWO_SESSION,24,27,27,76994,76994,,,,24,,,,DNQ,,,,,false,

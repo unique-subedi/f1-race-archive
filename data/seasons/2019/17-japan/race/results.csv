@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,87293,88896,87688,87293,77,3,3,1,1,4906755,0,,52,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,1,1,,87064,88988,88174,87064,5,1,1,2,2,4920098,13343,,52,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,87302,88735,87826,87302,44,4,4,3,3,4920613,13858,,52,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,6,6,,87851,89351,88156,87851,23,6,6,4,4,4966292,59537,,52,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,7,7,,88304,89018,88577,88304,55,7,7,5,5,4975856,69101,,52,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,2,2,,87253,88405,88179,87253,16,2,2,6,6,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,9,9,,88779,89411,88779,88836,10,9,9,7,7,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,17,17,,90344,90344,,,11,17,17,8,8,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,12,12,,89345,89594,89345,,18,12,12,9,9,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,14,14,,89563,89723,89563,,26,14,14,10,10,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,8,8,,88464,88873,88571,88464,4,8,8,11,11,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,13,13,,89358,89636,89358,,7,13,13,12,12,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,10,10,,89144,89572,89144,89341,8,10,10,13,13,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,11,11,,89254,89604,89254,,99,11,11,14,14,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,,NC,,,,,,20,19,19,15,15,,,1,51,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,18,18,,90364,90364,,,63,18,18,16,16,,,2,50,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,robert-kubica,Robert Kubica,williams,Williams,,KNOCKOUT,88,,NC,,,,,,88,,PL,17,17,,,2,50,false,
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,87851,88754,88499,87851,33,5,5,,DNF,,,,14,false,Collision damage
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,16,16,,89822,89822,,,3,16,16,,DSQ,,,1,51,false,Brake bias
+1014,2019,17,2019-10-13,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,15,15,,89619,89619,90112,,27,15,15,,DSQ,,,1,51,false,Brake bias

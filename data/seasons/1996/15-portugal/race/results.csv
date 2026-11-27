@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,6,2,2,80339,80339,,,,6,2,2,1,1,6022915,0,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,damon-hill,Damon Hill,williams,Williams,,ONE_SESSION,5,1,1,80330,80330,,,,5,1,1,2,2,6042881,19966,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,4,4,81236,81236,,,,1,4,4,3,3,6076680,53765,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,3,3,3,81088,81088,,,,3,3,3,4,4,6078024,55109,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,2,6,6,81362,81362,,,,2,6,6,5,5,6110304,87389,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,4,5,5,81293,81293,,,,4,5,5,6,6,6116056,93141,,70,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_SESSION,15,11,11,82325,82325,,,,15,11,11,7,7,,,1,69,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,14,12,12,82655,82655,,,,14,12,12,8,8,,,1,69,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,jordan,Jordan,,ONE_SESSION,12,10,10,82324,82324,,,,12,10,10,9,9,,,1,69,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,olivier-panis,Olivier Panis,ligier,Ligier,,ONE_SESSION,9,15,15,83055,83055,,,,9,15,15,10,10,,,1,69,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,13,13,82765,82765,,,,19,13,13,11,11,,,1,69,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,ONE_SESSION,18,14,14,83013,83013,,,,18,14,14,12,12,,,2,68,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,8,8,8,82066,82066,,,,8,8,8,13,13,,,2,68,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,ricardo-rosset,Ricardo Rosset,footwork,Footwork,,ONE_SESSION,16,17,17,84230,84230,,,,16,17,17,14,14,,,3,67,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,giovanni-lavaggi,Giovanni Lavaggi,minardi,Minardi,,ONE_SESSION,21,20,20,85612,85612,,,,21,20,20,15,15,,,5,65,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,pedro-lamy,Pedro Lamy,minardi,Minardi,,ONE_SESSION,20,19,19,84510,84510,,,,20,19,19,16,16,,,5,65,false,
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,7,7,7,81640,81640,,,,7,7,7,,DNF,,,,52,false,Collision damage
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,jos-verstappen,Jos Verstappen,footwork,Footwork,,ONE_SESSION,17,16,16,83531,83531,,,,17,16,16,,DNF,,,,47,false,Engine
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,pedro-diniz,Pedro Diniz,ligier,Ligier,,ONE_SESSION,10,18,18,84293,84293,,,,10,18,18,,DNF,,,,46,false,Collision
+596,1996,15,1996-09-22,Portuguese Grand Prix,Autódromo do Estoril,estoril,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,ONE_SESSION,11,9,9,82205,82205,,,,11,9,9,,DNF,,,,41,false,Spun off

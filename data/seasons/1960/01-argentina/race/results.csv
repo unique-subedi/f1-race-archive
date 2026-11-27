@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,16,13,13,101800,101800,,,,16,13,13,1,1,8269500,0,,80,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,cliff-allison,Cliff Allison,ferrari,Ferrari,,TWO_SESSION,24,7,7,99700,99700,,,,24,7,7,2,2,8295800,26300,,80,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,38,8,8,99900,99900,,,,38,8,8,3,3,8306400,36900,,80,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,stirling-moss,Stirling Moss,cooper,Cooper,,TWO_SESSION,,,,,,,,,38,,,3,3,,,,,true,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,carlos-menditeguy,Carlos Menditéguy,cooper,Cooper,,TWO_SESSION,6,12,12,101800,101800,,,,6,12,12,4,4,8322800,53300,,80,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,30,5,5,99200,99200,,,,30,5,5,5,5,,,1,79,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,20,2,2,98500,98500,,,,20,2,2,6,6,,,1,79,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,jo-bonnier,Jo Bonnier,brm,BRM,,TWO_SESSION,40,4,4,98900,98900,,,,40,4,4,7,7,,,1,79,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,26,6,6,99300,99300,,,,26,6,6,8,8,,,3,77,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,alberto-rodriguez-larreta,Alberto Rodriguez Larreta,lotus,Lotus,,TWO_SESSION,46,15,15,105000,105000,,,,46,15,15,9,9,,,3,77,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,32,11,11,101000,101000,,,,32,11,11,10,10,,,3,77,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,roberto-bonomi,Roberto Bonomi,cooper,Cooper,,TWO_SESSION,4,17,17,106100,106100,,,,4,17,17,11,11,,,4,76,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,masten-gregory,Masten Gregory,behra-porsche,Behra-Porsche,,TWO_SESSION,2,16,16,105500,105500,,,,2,16,16,12,12,,,4,76,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,gino-munaron,Gino Munaron,maserati,Maserati,,TWO_SESSION,14,19,19,109000,109000,,,,14,19,19,13,13,,,8,72,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,nasif-estefano,Nasif Estéfano,maserati,Maserati,,TWO_SESSION,10,20,20,110100,110100,,,,10,20,20,14,14,,,10,70,false,
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,harry-schell,Harry Schell,cooper,Cooper,,TWO_SESSION,34,9,9,100300,100300,,,,34,9,9,,DNF,,,,63,false,Fuel pump
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,18,10,10,100600,100600,,,,18,10,10,,DNF,,,,42,false,Gearbox
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,stirling-moss,Stirling Moss,cooper,Cooper,,TWO_SESSION,36,1,1,96900,96900,,,,36,1,1,,DNF,,,,40,false,Suspension
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,42,3,3,98900,98900,,,,42,3,3,,DNF,,,,37,false,Overheating
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,alan-stacey,Alan Stacey,lotus,Lotus,,TWO_SESSION,22,14,14,103600,103600,,,,22,14,14,,DNF,,,,24,false,Physical
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,ettore-chimeri,Ettore Chimeri,maserati,Maserati,,TWO_SESSION,44,21,21,110500,110500,,,,44,21,21,,DNF,,,,23,false,Physical
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,antonio-creus,Antonio Creus,maserati,Maserati,,TWO_SESSION,12,22,22,112800,112800,,,,12,22,22,,DNF,,,,16,false,Physical
+85,1960,1,1960-02-07,Argentine Grand Prix,Autódromo Juan y Oscar Gálvez,buenos-aires,giorgio-scarlatti,Giorgio Scarlatti,maserati,Maserati,,TWO_SESSION,8,18,18,106100,106100,,,,8,18,18,,DNF,,,,10,false,Overheating

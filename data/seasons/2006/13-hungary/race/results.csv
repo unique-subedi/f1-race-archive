@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,4,4,,79943,80820,79943,80092,12,14,14,1,1,6740941,0,,70,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-de-la-rosa,Pedro de la Rosa,mclaren,McLaren,,KNOCKOUT,4,5,5,,79991,81288,79991,80117,4,4,4,2,2,6771778,30837,,70,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,11,11,,80623,81437,80623,,16,10,10,3,3,6784763,43822,,70,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,3,3,,79783,81141,79783,80085,11,3,3,4,4,6786146,45205,,70,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,13,13,,80890,81163,80890,,14,12,12,5,5,,,1,69,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,7,7,,80243,81112,80243,80759,7,6,6,6,6,,,1,69,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,2,2,,79504,79742,79504,79886,6,2,2,7,7,,,1,69,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,12,12,,80875,81440,80875,,5,11,11,8,8,,,,67,false,Collision damage
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,16,16,,82009,82009,83767,,18,16,16,9,9,,,3,67,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,21,21,,83146,83146,,,19,22,22,10,10,,,3,67,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,19,19,,82317,82317,,,21,20,20,11,11,,,4,66,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,9,9,,80231,81434,80231,81132,8,8,8,12,12,,,,65,false,Engine
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,20,20,,82967,82967,,,22,19,19,13,13,,,5,65,false,
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,15,15,,81364,81792,81364,,1,15,15,,DNF,,,,51,false,Wheel nut
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,1,1,,79599,80080,79704,79599,3,1,1,,DNF,,,,25,false,Collision
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,17,17,,82068,82068,,,20,17,17,,DNF,,,,25,false,Collision damage
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,18,18,,82084,82084,,,10,18,18,,DNF,,,,19,false,Accident
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,8,8,,80154,81370,80154,80924,2,7,7,,DNF,,,,18,false,Accident damage
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,christian-klien,Christian Klien,red-bull,Red Bull,,KNOCKOUT,15,14,14,,81207,82027,81207,,15,13,13,,DNF,,,,6,false,Spun off
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,6,6,,80047,81335,80047,80266,9,5,5,,DNF,,,,1,false,Spun off
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,sakon-yamamoto,Sakon Yamamoto,super-aguri,Super Aguri,,KNOCKOUT,23,22,22,,84016,84016,,,23,21,21,,DNF,,,,0,false,Engine
+763,2006,13,2006-08-06,Hungarian Grand Prix,Hungaroring,hungaroring,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,17,10,10,,80256,80891,80256,82049,17,9,9,,DSQ,,,,69,false,Car underweight

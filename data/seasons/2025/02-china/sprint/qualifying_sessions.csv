@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2025-03-21,44,1,1,,90849,91212,91384,90849
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2025-03-21,1,2,2,,90867,91916,91521,90867
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2025-03-21,81,3,3,,90929,91723,91362,90929
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2025-03-21,16,4,4,,91057,91518,91561,91057
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2025-03-21,63,5,5,,91169,91952,91346,91169
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2025-03-21,4,6,6,,91174,91396,91174,91393
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2025-03-21,12,7,7,,91475,91999,91475,91738
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,yuki-tsunoda,Yuki Tsunoda,racing-bulls,Racing Bulls,sprint_qualifying,2025-03-21,22,8,8,,91773,92316,91794,91773
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2025-03-21,23,9,9,,91539,92462,91539,91852
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2025-03-21,18,10,10,,91742,92327,91742,91982
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2025-03-21,14,11,11,,91815,92121,91815,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2025-03-21,87,12,12,,91978,92269,91978,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2025-03-21,55,13,13,,92325,92457,92325,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,sprint_qualifying,2025-03-21,5,14,14,,92539,92539,92564,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,sprint_qualifying,2025-03-21,6,15,15,,92171,92171,,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,jack-doohan,Jack Doohan,alpine,Alpine,sprint_qualifying,2025-03-21,7,16,16,,92575,92575,,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2025-03-21,10,17,17,,92640,92640,,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2025-03-21,31,18,18,,92651,92651,,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,sprint_qualifying,2025-03-21,27,19,19,,92675,92675,,
+1127,2025,2,2025-03-23,Chinese Grand Prix,Shanghai International Circuit,shanghai,liam-lawson,Liam Lawson,red-bull,Red Bull,sprint_qualifying,2025-03-21,30,20,20,,92729,92729,,

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,7,7,83700,83700,,,,1,7,7,1,1,6498700,0,,75,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,4,3,3,82700,82700,,,,4,3,3,2,2,6541400,42700,,75,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,20,14,14,84700,84700,,,,20,14,14,3,3,6571800,73100,,75,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,6,5,5,83400,83400,,,,6,5,5,4,4,,,1,74,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,15,10,10,84200,84200,,,,15,10,10,5,5,,,1,74,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,5,2,2,82500,82500,,,,5,2,2,6,6,,,1,74,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,12,19,19,86200,86200,,,,12,19,19,7,7,,,1,74,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,11,18,18,86100,86100,,,,11,18,18,8,8,,,2,73,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,14,8,8,83700,83700,,,,14,8,8,9,9,,,6,69,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,17,12,12,84500,84500,,,,17,12,12,10,10,,,6,69,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,nanni-galli,Nanni Galli,iso-marlboro,Iso-Marlboro,,TWO_SESSION,24,20,20,86300,86300,,,,24,20,20,11,11,,,6,69,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,7,6,6,83500,83500,,,,7,6,6,12,12,,,6,69,false,
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,18,15,15,84700,84700,,,,18,15,15,,DNF,,,,66,false,Halfshaft
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,23,21,21,86500,86500,,,,23,21,21,,DNF,,,,63,false,Out of fuel
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,1,1,81800,81800,,,,2,1,1,,DNF,,,,56,false,Gearbox
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,3,4,4,83200,83200,,,,3,4,4,,DNF,,,,47,false,Brakes
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,16,11,11,84400,84400,,,,16,11,11,,DNF,,,,28,false,Tyre
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,25,22,22,90300,90300,,,,25,22,22,,DNF,,,,27,false,Brakes
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,9,9,9,84200,84200,,,,9,,PL,,DNF,,,,25,false,Oil leak
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,19,13,13,84600,84600,,,,19,13,13,,DNF,,,,23,false,Engine
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,andrea-de-adamich,Andrea de Adamich,brabham,Brabham,,TWO_SESSION,21,17,17,85200,85200,,,,21,17,17,,DNF,,,,17,false,Wheel
+224,1973,4,1973-04-29,Spanish Grand Prix,Circuito de Montjuïc,montjuic,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,10,16,16,85000,85000,,,,10,16,16,,DNF,,,,13,false,Halfshaft

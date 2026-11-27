@@ -1,0 +1,36 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,27,1,1,81314,81314,,,,27,1,1,1,1,6766982,0,,78,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,3,3,81801,81801,,,,4,3,3,2,2,6768069,1087,,78,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,28,5,5,82682,82682,,,,28,5,5,3,3,6769055,2073,,78,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,6,6,82691,82691,,,,5,6,6,4,4,,,1,77,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,alex-caffi,Alex Caffi,arrows,Arrows,,TWO_SESSION,10,22,22,85000,85000,,,,10,22,22,5,5,,,2,76,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,24,24,85398,85398,,,,29,24,24,6,6,,,2,76,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gregor-foitek,Gregor Foitek,onyx,Onyx,,TWO_SESSION,35,20,20,84367,84367,,,,35,20,20,7,7,,,,72,false,Collision
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,derek-warwick,Derek Warwick,lotus,Lotus,,TWO_SESSION,11,13,13,83656,83656,,,,11,13,13,,DNF,,,,66,false,Spun off
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,2,7,7,82733,82733,,,,2,7,7,,DNF,,,,63,false,Battery
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,paolo-barilla,Paolo Barilla,minardi,Minardi,,TWO_SESSION,24,19,19,84334,84334,,,,24,19,19,,DNF,,,,52,false,Gearbox
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jj-lehto,JJ Lehto,onyx,Onyx,,TWO_SESSION,36,26,26,85508,85508,,,,36,26,26,,DNF,,,,52,false,Gearbox
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,philippe-alliot,Philippe Alliot,ligier,Ligier,,TWO_SESSION,26,18,18,84294,84294,,,,26,18,18,,DNF,,,,47,false,Gearbox
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,4,4,82026,82026,,,,6,4,4,,DNF,,,,41,false,Distributor
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,12,12,83613,83613,,,,22,12,12,,DNF,,,,38,false,Engine
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,21,21,84371,84371,,,,3,21,21,,DNF,,,,36,false,Spun off
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,1,2,2,81776,81776,,,,1,2,2,,DNF,,,,30,false,Battery
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,16,16,84139,84139,,,,19,16,16,,DNF,,,,20,false,Gearbox
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,david-brabham,David Brabham,brabham,Brabham,,TWO_SESSION,7,25,25,85420,85420,,,,7,25,25,,DNF,,,,16,false,Transmission
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,23,23,85020,85020,,,,16,23,23,,DNF,,,,13,false,Brakes
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nicola-larini,Nicola Larini,ligier,Ligier,,TWO_SESSION,25,17,17,84206,84206,,,,25,17,17,,DNF,,,,12,false,Differential
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,15,15,84023,84023,,,,30,15,15,,DNF,,,,11,false,Steering
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,8,8,83149,83149,,,,23,8,8,,DNF,,,,7,false,Electrical
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,martin-donnelly,Martin Donnelly,lotus,Lotus,,TWO_SESSION,12,11,11,83600,83600,,,,12,11,11,,DNF,,,,6,false,Gearbox
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,14,14,83920,83920,,,,8,14,14,,DNF,,,,3,false,Transmission
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,21,9,9,83494,83494,,,,21,9,9,,DNF,,,,0,false,Engine
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,10,10,83566,83566,,,,20,10,10,,DSQ,,,,34,false,Push start
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,michele-alboreto,Michele Alboreto,arrows,Arrows,,TWO_SESSION,9,27,27,85622,85622,,,,9,,,,DNQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,olivier-grouillard,Olivier Grouillard,osella,Osella,,TWO_SESSION,14,28,28,85785,85785,,,,14,,,,DNQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,29,29,86192,86192,,,,15,,,,DNQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,roberto-moreno,Roberto Moreno,eurobrun,EuroBrun,,TWO_SESSION,33,30,30,86604,86604,,,,33,,,,DNQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,claudio-langes,Claudio Langes,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,bertrand-gachot,Bertrand Gachot,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,
+488,1990,4,1990-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,bruno-giacomelli,Bruno Giacomelli,life,Life,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,

@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,2,2,74835,74835,,,,0,2,2,1,1,6459098,0,,77,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,5,5,76561,76561,,,,6,5,5,2,2,6531013,71915,,77,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,6,6,76939,76939,,,,28,6,6,3,3,6537140,78042,,77,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,9,9,77682,77682,,,,9,9,9,4,4,,,1,76,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,13,13,78392,78392,,,,25,13,13,5,5,,,1,76,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,17,17,78840,78840,,,,29,17,17,6,6,,,1,76,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,12,12,78388,78388,,,,26,12,12,7,7,,,1,76,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,19,19,79320,79320,,,,19,19,19,8,8,,,2,75,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,thierry-boutsen,Thierry Boutsen,jordan,Jordan,,TWO_SESSION,15,24,24,80482,80482,,,,15,24,24,9,9,,,2,75,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,23,23,80270,80270,,,,3,23,23,10,10,,,4,73,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,79560,79560,,,,4,22,22,11,11,,,5,72,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,1,1,74631,74631,,,,2,1,1,12,12,,,7,70,false,
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,24,7,7,77366,77366,,,,24,7,7,,DNF,,,,59,false,Accident
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,18,18,79305,79305,,,,20,18,18,,DNF,,,,54,false,Engine
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,21,21,79485,79485,,,,11,21,21,,DNF,,,,45,false,Gearbox
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,10,10,77693,77693,,,,10,10,10,,DNF,,,,41,false,Spun off
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,25,25,81502,81502,,,,21,25,25,,DNF,,,,39,false,Overheating
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,20,20,79444,79444,,,,12,20,20,,DNF,,,,38,false,Spun off
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,26,26,82655,82655,,,,22,26,26,,DNF,,,,37,false,Spun off
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,3,3,75228,75228,,,,5,3,3,,DNF,,,,26,false,Fuel pump
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,14,14,78446,78446,,,,23,14,14,,DNF,,,,22,false,Suspension
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,8,8,77480,77480,,,,27,8,8,,DNF,,,,22,false,Spun off
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,15,15,78638,78638,,,,30,15,15,,DNF,,,,18,false,Engine
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,4,4,76451,76451,,,,8,4,4,,DNF,,,,17,false,Throttle
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,michael-andretti,Michael Andretti,mclaren,McLaren,,TWO_SESSION,7,11,11,78107,78107,,,,7,11,11,,DNF,,,,15,false,Throttle
+543,1993,11,1993-08-15,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,16,16,78721,78721,,,,14,16,16,,DNF,,,,0,false,Accident

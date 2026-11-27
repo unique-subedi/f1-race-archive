@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-04-19,4,1,1,,96047,96384,96047,117940
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-04-19,44,2,2,,96287,97181,96287,119201
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-04-19,14,3,3,,96119,96883,96119,119915
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-04-19,1,4,4,,95606,96456,95606,120028
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-04-19,55,5,5,,96052,96719,96052,120214
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-04-19,11,6,6,,95781,96110,95781,120375
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-04-19,16,7,7,,95711,96537,95711,120566
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-04-19,81,8,8,,95853,96542,95853,120990
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-04-19,77,9,9,,96056,97112,96056,121044
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-04-19,24,10,10,,96307,97544,96307,123537
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-04-19,63,11,11,,96345,97310,96345,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,2024-04-19,20,12,12,,96473,97033,96473,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-04-19,27,13,13,,96478,96924,96478,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,daniel-ricciardo,Daniel Ricciardo,rb,RB,sprint_qualifying,2024-04-19,3,14,14,,96553,97321,96553,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-04-19,18,15,15,,96677,96961,96677,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-04-19,10,16,16,,97632,97632,,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-04-19,31,17,17,,97720,97720,,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-04-19,23,18,18,,97812,97812,,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-04-19,22,19,19,,97892,97892,,
+1106,2024,5,2024-04-21,Chinese Grand Prix,Shanghai International Circuit,shanghai,logan-sargeant,Logan Sargeant,williams,Williams,sprint_qualifying,2024-04-19,2,20,20,,97923,97923,,

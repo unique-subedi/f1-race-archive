@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,66755,66755,,,,5,2,2,1,1,5839272,0,,80,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,5,5,67266,67266,,,,1,5,5,2,2,5856400,17128,,80,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,3,3,66797,66797,,,,6,3,3,3,3,5876817,37545,,80,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,keke-rosberg,Keke Rosberg,mclaren,McLaren,,TWO_SESSION,2,7,7,67545,67545,,,,2,7,7,4,4,5887975,48703,,80,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,4,4,67075,67075,,,,25,4,4,5,5,,,1,79,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,11,11,67913,67913,,,,26,11,11,6,6,,,1,79,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,16,16,69436,69436,,,,7,16,16,7,7,,,2,78,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,6,6,67365,67365,,,,27,6,6,8,8,,,2,78,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,derek-warwick,Derek Warwick,brabham,Brabham,,TWO_SESSION,8,14,14,68905,68905,,,,8,14,14,9,9,,,3,77,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,15,15,69044,69044,,,,3,15,15,10,10,,,3,77,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,christian-danner,Christian Danner,arrows,Arrows,,TWO_SESSION,17,18,18,69737,69737,,,,17,18,18,11,11,,,4,76,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,21,21,69987,69987,,,,18,21,21,,NC,,,13,67,false,
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,patrick-tambay,Patrick Tambay,lola,Lola,,TWO_SESSION,16,13,13,68616,68616,,,,16,13,13,,DNF,,,,64,false,Brakes
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,johnny-dumfries,Johnny Dumfries,lotus,Lotus,,TWO_SESSION,11,12,12,68544,68544,,,,11,12,12,,DNF,,,,56,false,Engine
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,14,22,22,70305,70305,,,,14,22,22,,DNF,,,,46,false,Engine
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,17,17,69700,69700,,,,4,17,17,,DNF,,,,43,false,Fire
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,huub-rothengatter,Huub Rothengatter,zakspeed,Zakspeed,,TWO_SESSION,29,24,24,72163,72163,,,,29,24,24,,DNF,,,,32,false,Accident
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,allen-berg,Allen Berg,osella,Osella,,TWO_SESSION,22,26,26,74264,74264,,,,22,26,26,,DNF,,,,25,false,Turbo
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,gerhard-berger,Gerhard Berger,benetton,Benetton,,TWO_SESSION,20,8,8,67554,67554,,,,20,8,8,,DNF,,,,22,false,Gearbox
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,9,9,67818,67818,,,,19,9,9,,DNF,,,,7,false,Engine
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,10,10,67874,67874,,,,28,10,10,,DNF,,,,5,false,Turbo
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,1,1,66526,66526,,,,12,1,1,,DNF,,,,3,false,Accident
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,21,25,25,72443,72443,,,,21,25,25,,DNF,,,,3,false,Accident
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,19,19,69792,69792,,,,24,19,19,,DNF,,,,3,false,Accident
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,andrea-de-cesaris,Andrea de Cesaris,minardi,Minardi,,TWO_SESSION,23,23,23,71483,71483,,,,23,23,23,,DNF,,,,3,false,Turbo
+428,1986,8,1986-07-06,French Grand Prix,Circuit Paul Ricard,paul-ricard,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,15,20,20,69929,69929,,,,15,20,20,,DNF,,,,2,false,Accident

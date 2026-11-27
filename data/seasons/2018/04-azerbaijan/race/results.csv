@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,101677,102693,102676,101677,44,2,2,1,1,6224291,0,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,6,6,,102490,102538,102510,102490,7,6,6,2,2,6226751,2460,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,8,8,,102547,103992,103366,102547,11,8,8,3,3,6228315,4024,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,1,1,,101498,102762,103015,101498,5,1,1,4,4,6229620,5329,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,10,10,,103351,103426,103464,103351,55,9,9,5,5,6231806,7515,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,14,14,,103752,103752,104074,,16,13,13,6,6,6233449,9158,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,13,13,,104010,104010,104019,,14,12,12,7,7,6235222,10931,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,11,11,,103585,104359,103585,,18,10,10,8,8,6236837,12546,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,16,16,,104489,104489,,,2,16,16,9,9,6238443,14152,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,28,,NC,,117354,117354,,,28,19,19,10,10,6242321,18030,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,18,18,,105541,105541,,,9,18,18,11,11,6242803,18512,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,17,17,,104496,104496,,,10,17,17,12,12,6249011,24720,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,15,15,,103674,103674,104759,,20,15,15,13,13,6264954,40663,,51,false,
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,101837,103355,102679,101837,77,3,3,14,14,,,,48,false,Puncture
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,,NC,,,,,,8,20,20,,DNF,,,,42,false,Accident
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,101994,102642,102901,101994,33,5,5,,DNF,,,,39,false,Collision
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,4,4,,101911,102857,103482,101911,3,4,4,,DNF,,,,39,false,Collision
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,9,9,,103066,103746,103232,103066,27,14,14,,DNF,,,,10,false,Accident
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,7,7,,102523,103021,102967,102523,31,7,7,,DNF,,,,0,false,Collision
+980,2018,4,2018-04-29,Azerbaijan Grand Prix,Baku City Circuit,baku,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,12,12,,103886,104261,103886,,35,11,11,,DNF,,,,0,false,Collision

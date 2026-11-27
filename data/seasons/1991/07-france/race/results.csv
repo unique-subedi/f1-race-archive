@@ -1,0 +1,35 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,4,4,74895,74895,,,,5,4,4,1,1,5880056,0,,72,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,27,2,2,74789,74789,,,,27,2,2,2,2,5885059,5003,,72,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,3,3,74857,74857,,,,1,3,3,3,3,5914990,34934,,72,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,28,6,6,75877,75877,,,,28,6,6,4,4,5915976,35920,,72,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,1,1,74559,74559,,,,6,1,1,5,5,,,1,71,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,andrea-de-cesaris,Andrea de Cesaris,jordan,Jordan,,TWO_SESSION,33,13,13,77163,77163,,,,33,13,13,6,6,,,1,71,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,9,9,77015,77015,,,,15,9,9,7,7,,,2,70,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,7,7,76816,76816,,,,20,7,7,8,8,,,2,70,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,12,12,77149,77149,,,,23,12,12,9,9,,,2,70,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,20,20,78185,78185,,,,12,20,20,10,10,,,2,70,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,erik-comas,Érik Comas,ligier,Ligier,,TWO_SESSION,26,14,14,77504,77504,,,,26,14,14,11,11,,,2,70,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,thierry-boutsen,Thierry Boutsen,ligier,Ligier,,TWO_SESSION,25,16,16,77775,77775,,,,25,16,16,12,12,,,3,69,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,roberto-moreno,Roberto Moreno,benetton,Benetton,,TWO_SESSION,19,8,8,76961,76961,,,,19,8,8,,DNF,,,,63,false,Physical
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,stefano-modena,Stefano Modena,tyrrell,Tyrrell,,TWO_SESSION,4,11,11,77114,77114,,,,4,11,11,,DNF,,,,57,false,Gearbox
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,olivier-grouillard,Olivier Grouillard,fondmetal,Fondmetal,,TWO_SESSION,14,21,21,78210,78210,,,,14,21,21,,DNF,,,,47,false,Oil leak
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,23,23,78540,78540,,,,29,23,23,,DNF,,,,43,false,Transmission
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jj-lehto,JJ Lehto,dallara,Dallara,,TWO_SESSION,22,26,26,79267,79267,,,,22,26,26,,DNF,,,,39,false,Tyre
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mark-blundell,Mark Blundell,brabham,Brabham,,TWO_SESSION,8,17,17,77836,77836,,,,8,17,17,,DNF,,,,36,false,Spun off
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,22,22,78224,78224,,,,30,22,22,,DNF,,,,32,false,Transmission
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michele-alboreto,Michele Alboreto,footwork,Footwork,,TWO_SESSION,9,25,25,78846,78846,,,,9,25,25,,DNF,,,,31,false,Gearbox
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,24,24,78826,78826,,,,7,24,24,,DNF,,,,21,false,Gearbox
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,78144,78144,,,,3,18,18,,DNF,,,,12,false,Spun off
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,10,10,77020,77020,,,,24,10,10,,DNF,,,,8,false,Collision
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,15,15,77533,77533,,,,16,15,15,,DNF,,,,7,false,Spun off
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,2,5,5,75376,75376,,,,2,5,5,,DNF,,,,6,false,Engine
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,bertrand-gachot,Bertrand Gachot,jordan,Jordan,,TWO_SESSION,32,19,19,78150,78150,,,,32,19,19,,DNF,,,,0,false,Spun off
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-hakkinen,Mika Häkkinen,lotus,Lotus,,TWO_SESSION,11,27,27,79491,79491,,,,11,,,,DNQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,fabrizio-barbazza,Fabrizio Barbazza,ags,AGS,,TWO_SESSION,18,28,28,80110,80110,,,,18,,,,DNQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,17,29,29,80262,80262,,,,17,,,,DNQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,stefan-johansson,Stefan Johansson,footwork,Footwork,,TWO_SESSION,10,30,30,81000,81000,,,,10,,,,DNQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,,,,,,,,,21,,,,DNPQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nicola-larini,Nicola Larini,modena,Modena,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eric-van-de-poele,Eric van de Poele,modena,Modena,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+507,1991,7,1991-07-07,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-chaves,Pedro Chaves,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,

@@ -1,0 +1,17 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,20,3,3,85820,85820,,,,20,3,3,1,1,5951260,0,,68,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,4,1,1,85480,85480,,,,4,1,1,2,2,5951340,80,,68,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,22,6,6,86720,86720,,,,22,6,6,3,3,5951430,170,,68,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,18,5,5,86480,86480,,,,18,5,5,4,4,5951450,190,,68,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,32,4,4,86480,86480,,,,32,4,4,5,5,5984700,33440,,68,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-rodriguez,Pedro Rodríguez,ferrari,Ferrari,,TWO_SESSION,10,12,12,88470,88470,,,,10,12,12,6,6,,,2,66,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,16,2,2,85690,85690,,,,16,2,2,7,7,,,2,66,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,30,8,8,87040,87040,,,,30,8,8,8,8,,,,64,false,Engine
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,2,9,9,87310,87310,,,,2,9,9,9,9,,,,63,false,Halfshaft
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,26,16,16,97960,97960,,,,26,15,15,10,10,,,,61,false,Out of fuel
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,14,10,10,87400,87400,,,,14,10,10,,NC,,,8,60,false,
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,12,11,11,88400,88400,,,,12,11,11,,DNF,,,,48,false,Oil pressure
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,36,13,13,88510,88510,,,,36,13,13,,DNF,,,,9,false,Fuel leak
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,28,7,7,86900,86900,,,,28,7,7,,DNF,,,,6,false,Oil leak
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,6,14,14,90560,90560,,,,6,14,14,,DNF,,,,3,false,Engine
+181,1969,8,1969-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,ernesto-brambilla,Ernesto Brambilla,ferrari,Ferrari,,TWO_SESSION,10,15,15,90860,90860,,,,10,,,,DNS,,,,,false,Car raced by Rodríguez

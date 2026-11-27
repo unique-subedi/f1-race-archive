@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,32,3,3,96600,96600,,,,32,3,3,1,1,7492800,0,,76,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,30,4,4,97100,97100,,,,30,4,4,2,2,7496100,3300,,76,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,12,9,9,98110,98110,,,,12,9,9,3,3,7509300,16500,,76,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,4,5,5,97200,97200,,,,4,5,5,4,4,7568700,75900,,76,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,16,11,11,98260,98260,,,,16,11,11,5,5,,,1,75,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,richard-attwood,Richard Attwood,lotus,Lotus,,TWO_SESSION,40,13,13,98850,98850,,,,40,13,13,6,6,,,1,75,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,42,14,14,98900,98900,,,,42,14,14,7,7,,,2,74,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,18,7,7,97700,97700,,,,18,7,7,8,8,,,2,74,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,38,18,18,99800,99800,,,,38,18,18,9,9,,,2,74,false,
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,24,1,1,95900,95900,,,,24,1,1,10,10,,,,63,false,Fuel pump
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,26,8,8,97800,97800,,,,26,8,8,11,11,,,,62,false,Alternator
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-vaccarella,Nino Vaccarella,ferrari,Ferrari,,TWO_SESSION,6,15,15,98910,98910,,,,6,15,15,12,12,,,,58,false,Engine
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-bussinello,Roberto Bussinello,brm,BRM,,TWO_SESSION,50,21,21,101760,101760,,,,50,21,21,13,13,,,,58,false,Oil pressure
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,richie-ginther,Richie Ginther,honda,Honda,,TWO_SESSION,20,17,17,99600,99600,,,,20,17,17,14,14,,,,56,false,Ignition
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,14,12,12,98300,98300,,,,14,12,12,,DNF,,,,46,false,Suspension
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,frank-gardner,Frank Gardner,brabham,Brabham,,TWO_SESSION,46,16,16,98980,98980,,,,46,16,16,,DNF,,,,45,false,Engine
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,44,10,10,98120,98120,,,,44,10,10,,DNF,,,,43,false,Gearbox
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,giacomo-russo,Giacomo Russo,lotus,Lotus,,TWO_SESSION,28,20,20,101730,101730,,,,28,20,20,,DNF,,,,37,false,Gearbox
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,8,2,2,96100,96100,,,,8,2,2,,DNF,,,,34,false,Clutch
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,ronnie-bucknum,Ronnie Bucknum,honda,Honda,,TWO_SESSION,22,6,6,97300,97300,,,,22,6,6,,DNF,,,,27,false,Ignition
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,masten-gregory,Masten Gregory,brm,BRM,,TWO_SESSION,48,23,23,105600,105600,,,,48,23,23,,DNF,,,,22,false,Gearbox
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-baghetti,Giancarlo Baghetti,brabham,Brabham,,TWO_SESSION,10,19,19,100900,100900,,,,10,19,19,,DNF,,,,12,false,Engine
+139,1965,8,1965-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,giorgio-bassi,Giorgio Bassi,brm,BRM,,TWO_SESSION,52,22,22,105400,105400,,,,52,22,22,,DNF,,,,8,false,Engine

@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,1,1,107012,107012,,,,7,1,1,1,1,5083210,0,,44,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,7,7,108912,108912,,,,8,7,7,2,2,5086359,3149,,44,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,3,3,108382,108382,,,,16,3,3,3,3,5119633,36423,,44,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,16,16,111715,111715,,,,12,16,16,4,4,5134873,51663,,44,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,4,4,108425,108425,,,,15,4,4,5,5,5155159,71949,,44,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,10,10,109857,109857,,,,28,10,10,6,6,,,1,43,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,11,11,110117,110117,,,,26,11,11,7,7,,,1,43,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,17,17,111872,111872,,,,25,17,17,8,8,,,1,43,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,24,24,116112,116112,,,,21,24,24,9,9,,,4,40,false,
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,13,13,110686,110686,,,,14,13,13,,DNF,,,,31,false,Gearbox
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,18,18,111950,111950,,,,23,18,18,,DNF,,,,29,false,Engine
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,8,8,109302,109302,,,,2,8,8,,DNF,,,,28,false,Turbo
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,5,5,108584,108584,,,,1,5,5,,DNF,,,,23,false,Gearbox
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,20,20,112769,112769,,,,22,20,20,,DNF,,,,16,false,Fuel system
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,21,21,114546,114546,,,,24,21,21,,DNF,,,,14,false,Electrical
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,jo-gartner,Jo Gartner,osella,Osella,,TWO_SESSION,30,23,23,115594,115594,,,,30,23,23,,DNF,,,,13,false,Turbo
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,6,6,108847,108847,,,,27,6,6,,DNF,,,,13,false,Engine
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,25,25,116797,116797,,,,10,25,25,,DNF,,,,11,false,Turbo
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,19,19,112003,112003,,,,6,19,19,,DNF,,,,10,false,Electrical
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,12,12,110511,110511,,,,5,12,12,,DNF,,,,10,false,Engine
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,15,15,111551,111551,,,,18,15,15,,DNF,,,,8,false,Engine
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,2,2,107065,107065,,,,11,2,2,,DNF,,,,8,false,Turbo
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,22,22,115505,115505,,,,9,22,22,,DNF,,,,7,false,Overheating
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,9,9,109395,109395,,,,19,9,9,,DNF,,,,4,false,Rear wing
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,14,14,111475,111475,,,,17,14,14,,DNF,,,,1,false,Turbo
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,stefan-johansson,Stefan Johansson,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements
+399,1984,11,1984-08-05,German Grand Prix,Hockenheimring,hockenheimring,mike-thackwell,Mike Thackwell,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements

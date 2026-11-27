@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,8,3,3,99000,99000,,,,8,3,3,1,1,8659600,0,,86,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,10,4,4,99200,99200,,,,10,4,4,2,2,8754600,95000,,86,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,18,8,8,100500,100500,,,,18,8,8,3,3,,,1,85,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,innes-ireland,Innes Ireland,brp,BRP,,TWO_SESSION,32,10,10,101600,101600,,,,32,10,10,4,4,,,,84,false,Engine
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,22,7,7,100400,100400,,,,22,7,7,5,5,,,2,84,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,20,13,13,102200,102200,,,,20,13,13,6,6,,,2,84,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,58,11,11,101900,101900,,,,58,11,11,7,7,,,2,84,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-hall,Jim Hall,lotus,Lotus,,TWO_SESSION,30,17,17,103800,103800,,,,30,16,16,8,8,,,2,84,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,brm,BRM,,TWO_SESSION,66,20,20,104400,104400,,,,66,19,19,9,9,,,3,83,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-hailwood,Mike Hailwood,lola,Lola,,TWO_SESSION,40,18,18,103900,103900,,,,40,17,17,10,10,,,4,82,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,phil-hill,Phil Hill,ats,ATS,,TWO_SESSION,16,14,14,102700,102700,,,,16,14,14,11,11,,,7,79,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,bob-anderson,Bob Anderson,lola,Lola,,TWO_SESSION,48,19,19,104200,104200,,,,48,18,18,12,12,,,7,79,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,6,9,9,100900,100900,,,,6,9,9,13,13,,,,73,false,Oil pressure
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,24,5,5,99200,99200,,,,24,5,5,14,14,,,,64,false,Fuel system
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-baghetti,Giancarlo Baghetti,ats,ATS,,TWO_SESSION,14,21,21,106800,106800,,,,14,20,20,15,15,,,23,63,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,12,2,2,98500,98500,,,,12,2,2,16,16,,,,59,false,Clutch
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,54,16,16,103300,103300,,,,54,15,15,,DNF,,,,40,false,Oil pressure
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,2,6,6,100100,100100,,,,2,6,6,,DNF,,,,37,false,Gearbox
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,42,12,12,102100,102100,,,,42,12,12,,DNF,,,,26,false,Engine
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,4,1,1,97300,97300,,,,4,1,1,,DNF,,,,16,false,Engine
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,chris-amon,Chris Amon,lola,Lola,,TWO_SESSION,38,15,15,102900,102900,,,,38,,,,DNS,,,,,false,Accident in practice
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,mario-de-araujo-cabral,Mário de Araújo Cabral,cooper,Cooper,,TWO_SESSION,64,22,22,104800,104800,,,,64,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,ian-raby,Ian Raby,gilby,Gilby,,TWO_SESSION,50,23,23,105100,105100,,,,50,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,tony-settember,Tony Settember,scirocco,Scirocco,,TWO_SESSION,34,24,24,105900,105900,,,,34,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,28,25,25,106400,106400,,,,28,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,ernesto-brambilla,Ernesto Brambilla,cooper,Cooper,,TWO_SESSION,62,26,26,110300,110300,,,,62,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,andre-pilette,André Pilette,lotus,Lotus,,TWO_SESSION,46,27,27,113700,113700,,,,46,,,,DNQ,,,,,false,
+118,1963,7,1963-09-08,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-lippi,Roberto Lippi,de-tomaso,De Tomaso,,TWO_SESSION,44,28,28,123900,123900,,,,44,,,,DNQ,,,,,false,

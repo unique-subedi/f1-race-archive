@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,2,2,,76612,78318,77547,76612,1,2,2,1,1,5888634,0,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,3,3,,76694,78697,77328,76694,4,3,3,2,2,5922365,33731,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,9,9,,77045,78360,77675,77045,11,9,9,3,3,5926237,37603,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,76609,78577,77427,76609,44,1,1,4,4,5927768,39134,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,oscar-piastri,Oscar Piastri,mclaren,McLaren,,KNOCKOUT,81,4,4,,76905,78464,77571,76905,81,4,4,5,5,5951206,62572,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,18,18,,79027,79027,,,63,18,18,6,6,5954459,65825,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,6,6,,76992,78440,77580,76992,16,6,6,7,7,5958951,70317,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,11,11,,77703,78393,77703,,55,11,11,8,8,5959707,71073,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,,KNOCKOUT,14,8,8,,77035,78580,77701,77035,14,8,8,9,9,5964343,75709,,70,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,14,14,,78144,78782,78144,,18,14,14,10,10,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,16,16,,78917,78917,,,23,16,16,11,11,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,7,7,,77034,78775,77563,77034,77,7,7,12,12,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,daniel-ricciardo,Daniel Ricciardo,alphatauri,AlphaTauri,,KNOCKOUT,3,13,13,,78002,78906,78002,,3,13,13,13,13,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,nico-hulkenberg,Nico Hülkenberg,haas,Haas,,KNOCKOUT,27,10,10,,77186,78695,77652,77186,27,10,10,14,14,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,17,17,,78919,78919,,,22,17,17,15,15,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,5,5,,76971,78143,77700,76971,24,5,5,16,16,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,19,19,,79206,79206,,,20,19,19,17,17,,,1,69,false,
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,logan-sargeant,Logan Sargeant,williams,Williams,,KNOCKOUT,2,20,20,,79248,79248,,,2,20,20,18,18,,,,67,false,Withdrew
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,12,12,,77841,78854,77841,,31,12,12,,DNF,,,,2,false,Collision
+1090,2023,11,2023-07-23,Hungarian Grand Prix,Hungaroring,hungaroring,pierre-gasly,Pierre Gasly,alpine,Alpine,,KNOCKOUT,10,15,15,,78217,78743,78217,,10,15,15,,DNF,,,,1,false,Collision

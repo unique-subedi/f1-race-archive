@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,2,1,1,77420,77420,,,,2,1,1,1,1,6980090,0,,70,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,8,2,2,77460,77460,,,,8,2,2,2,2,6988080,7990,,70,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,3,4,4,77980,77980,,,,3,4,4,3,3,,,1,69,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,16,13,13,79730,79730,,,,16,13,13,4,4,,,2,68,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,23,7,7,78710,78710,,,,23,7,7,5,5,,,2,68,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-siffert,Jo Siffert,brm,BRM,,TWO_SESSION,9,8,8,78910,78910,,,,9,8,8,6,6,,,2,68,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,10,9,9,79090,79090,,,,10,9,9,7,7,,,4,66,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gijs-van-lennep,Gijs van Lennep,surtees,Surtees,,TWO_SESSION,30,21,21,80790,80790,,,,30,21,21,8,8,,,5,65,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,21,11,11,79160,79160,,,,21,11,11,9,9,,,5,65,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,24,16,16,80070,80070,,,,24,16,16,10,10,,,5,65,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,3,3,77640,77640,,,,5,3,3,11,11,,,5,65,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,26,14,14,79740,79740,,,,26,14,14,12,12,,,7,63,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,31,15,15,80010,80010,,,,31,15,15,,NC,,,8,62,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,skip-barber,Skip Barber,march,March,,TWO_SESSION,22,24,24,82190,82190,,,,22,24,24,,NC,,,10,60,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,28,23,23,82070,82070,,,,28,23,23,,NC,,,10,60,false,
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alex-soler-roig,Alex Soler-Roig,march,March,,TWO_SESSION,19,17,17,80260,80260,,,,19,17,17,,DNF,,,,57,false,Engine
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tim-schenken,Tim Schenken,brabham,Brabham,,TWO_SESSION,25,19,19,80350,80350,,,,25,19,19,,DNF,,,,39,false,Suspension
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,12,12,79540,79540,,,,6,12,12,,DNF,,,,29,false,Accident
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nanni-galli,Nanni Galli,march,March,,TWO_SESSION,18,20,20,80610,80610,,,,18,20,20,,DNF,,,,7,false,Accident
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,david-walker,David Walker,lotus,Lotus,,TWO_SESSION,15,22,22,81830,81830,,,,15,22,22,,DNF,,,,6,false,Accident
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mario-andretti,Mario Andretti,ferrari,Ferrari,,TWO_SESSION,4,18,18,80320,80320,,,,4,18,18,,DNF,,,,5,false,Fuel pump
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,20,5,5,78460,78460,,,,20,5,5,,DNF,,,,2,false,Spun off
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rolf-stommelen,Rolf Stommelen,surtees,Surtees,,TWO_SESSION,29,10,10,79110,79110,,,,29,10,10,,DSQ,,,,19,false,Push start
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,reine-wisell,Reine Wisell,lotus,Lotus,,TWO_SESSION,14,6,6,78700,78700,,,,14,6,6,,DSQ,,,,17,false,Reversed in pits
+201,1971,4,1971-06-20,Dutch Grand Prix,Circuit Zandvoort,zandvoort,dave-charlton,Dave Charlton,lotus,Lotus,,TWO_SESSION,,,,,,,,,12,,,,DNS,,,,,false,Car damaged in practice

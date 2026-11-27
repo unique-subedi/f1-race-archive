@@ -1,4 +1,4 @@
-"""Check published lap, pit and weather tables against coverage and F1DB."""
+"""Check weekend results, lap, pit and weather tables against the archive."""
 
 import argparse
 import csv
@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from zipfile import ZipFile
 
-from build_data import ROOT, completed_races, load_rows, race_data_path
+from build_data import ROOT, completed_races, load_rows, race_data_path, weekend_result_path
 from build_lap_data import read_pit_stops
 from verify_sources import load_csv
 
@@ -34,6 +34,26 @@ def coverage_by_session(path, expected):
             race["year"], race["round"], race_data_path(race, key[1]).as_posix(),
         ), f"Coverage points to the wrong weekend: {path}, {key}")
     return coverage
+
+
+def verify_weekend_results(root, races, sessions):
+    partitions = defaultdict(list)
+    for table in ("grand_prix_results.csv", "sprint_results.csv", "qualifying_sessions.csv"):
+        for row in csv_rows(root / table):
+            path = weekend_result_path(races[row["event_id"]], table, row)
+            partitions[path].append(row)
+
+    required_paths = {
+        race_data_path(race, session) / "results.csv" for (_, session), race in sessions.items()
+    }
+    require(required_paths <= partitions.keys(), "Summary tables lack results for a completed session")
+    published = {
+        path.relative_to(root) for path in (root / "seasons").glob("*/*/*/*.csv")
+        if path.name in {"results.csv", "qualifying_sessions.csv"}
+    }
+    require(published == partitions.keys(), "Missing or unexpected separate weekend results")
+    for path, rows in partitions.items():
+        require(csv_rows(root / path) == rows, f"Weekend results disagree with the summary in {path}")
 
 
 def verify_timing(path, timing, event, entries, expected_stops, totals):
@@ -119,6 +139,7 @@ def main():
 
     expected = {(event, "race"): race for event, race in races.items()}
     expected.update({(event, "sprint"): race for event, race in races.items() if race["sprintRaceLaps"]})
+    verify_weekend_results(root, races, expected)
     timing = coverage_by_session(root / "lap_coverage.csv", expected)
     weather = coverage_by_session(root / "weather_coverage.csv", expected)
     known_paths = {root / row["race_directory"] for row in timing.values()}

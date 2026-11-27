@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,1,1,427800,427800,,,,5,1,1,1,1,6123000,0,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,3,3,429300,429300,,,,6,3,3,2,2,6124600,1600,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,jacky-ickx,Jacky Ickx,mclaren,McLaren,,TWO_SESSION,30,4,4,429700,429700,,,,30,4,4,3,3,6164200,41200,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,24,11,11,438800,438800,,,,24,11,11,4,4,6176800,53800,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,11,13,13,439100,439100,,,,11,13,13,5,5,6202900,79900,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,14,14,439700,439700,,,,1,14,14,6,6,6207300,84300,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,jochen-mass,Jochen Mass,surtees,Surtees,,TWO_SESSION,31,15,15,440400,440400,,,,31,15,15,7,7,6208200,85200,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,17,17,17,442300,442300,,,,17,17,17,8,8,6208700,85700,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,8,7,7,435900,435900,,,,8,7,7,9,9,6254800,131800,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,henri-pescarolo,Henri Pescarolo,iso-marlboro,Iso-Marlboro,,TWO_SESSION,26,12,12,438800,438800,,,,26,12,12,10,10,6265500,142500,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,9,16,16,442200,442200,,,,9,16,16,11,11,6330300,207300,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,8,8,436500,436500,,,,7,8,8,12,12,6341700,218700,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,12,21,21,447100,447100,,,,12,20,20,13,13,6352000,229000,,14,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,23,18,18,442300,442300,,,,23,18,18,14,14,,,1,13,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,david-purley,David Purley,march,March,,TWO_SESSION,18,23,23,474200,474200,,,,18,22,22,15,15,,,1,13,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,15,20,20,446600,446600,,,,15,19,19,16,16,,,1,13,false,
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,10,6,6,435100,435100,,,,10,6,6,,DNF,,,,7,false,Engine
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,19,10,10,438200,438200,,,,19,10,10,,DNF,,,,7,false,Engine
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,16,22,22,448300,448300,,,,16,21,21,,DNF,,,,5,false,Accident
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,20,9,9,438100,438100,,,,20,9,9,,DNF,,,,4,false,Gearbox
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,21,5,5,429900,429900,,,,21,5,5,,DNF,,,,1,false,Accident
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,2,2,428300,428300,,,,2,2,2,,DNF,,,,0,false,Ignition
+231,1973,11,1973-08-05,German Grand Prix,Nürburgring,nurburgring,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,25,19,19,445100,445100,,,,25,,,,DNS,,,,,false,Accident in qualifying

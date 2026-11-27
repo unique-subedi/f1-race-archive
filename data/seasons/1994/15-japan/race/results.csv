@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,2,2,97696,97696,,,,0,2,2,1,1,6953532,0,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,1,1,97209,97209,,,,5,1,1,2,2,6956897,3365,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,7,7,97907,97907,,,,27,7,7,3,3,7005577,52045,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,2,4,4,97768,97768,,,,2,4,4,4,4,7009606,56074,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,6,6,97880,97880,,,,15,6,6,5,5,7055639,102107,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,3,3,97742,97742,,,,30,3,3,6,6,7073395,119863,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,7,8,8,97998,97998,,,,7,8,8,7,7,7076517,122985,,50,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,christian-fittipaldi,Christian Fittipaldi,footwork,Footwork,,TWO_SESSION,9,18,18,99868,99868,,,,9,18,18,8,8,,,1,49,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,22,22,100978,100978,,,,20,22,22,9,9,,,1,49,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,mika-salo,Mika Salo,lotus,Lotus,,TWO_SESSION,11,25,25,101805,101805,,,,11,25,25,10,10,,,1,49,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,19,19,100042,100042,,,,26,19,19,11,11,,,1,49,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,david-brabham,David Brabham,simtek,Simtek,,TWO_SESSION,31,24,24,101659,101659,,,,31,24,24,12,12,,,2,48,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,12,17,17,99721,99721,,,,12,17,17,13,13,,,2,48,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-blundell,Mark Blundell,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,99266,99266,,,,4,13,13,,DNF,,,,26,false,Engine
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,10,10,98533,98533,,,,14,10,10,,DNF,,,,16,false,Gearbox
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,martin-brundle,Martin Brundle,mclaren,McLaren,,TWO_SESSION,8,9,9,98076,98076,,,,8,9,9,,DNF,,,,13,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,gianni-morbidelli,Gianni Morbidelli,footwork,Footwork,,TWO_SESSION,10,12,12,99030,99030,,,,10,12,12,,DNF,,,,13,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,11,11,98570,98570,,,,28,11,11,,DNF,,,,10,false,Battery
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,franck-lagorce,Franck Lagorce,ligier,Ligier,,TWO_SESSION,25,20,20,100577,100577,,,,25,20,20,,DNF,,,,10,false,Collision
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,16,16,99548,99548,,,,23,16,16,,DNF,,,,10,false,Collision
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,michele-alboreto,Michele Alboreto,minardi,Minardi,,TWO_SESSION,24,21,21,100652,100652,,,,24,21,21,,DNF,,,,10,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,6,5,5,97828,97828,,,,6,5,5,,DNF,,,,3,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,99462,99462,,,,3,14,14,,DNF,,,,3,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,taki-inoue,Taki Inoue,simtek,Simtek,,TWO_SESSION,32,26,26,105004,105004,,,,32,26,26,,DNF,,,,3,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,hideki-noda,Hideki Noda,larrousse,Larrousse,,TWO_SESSION,19,23,23,100990,100990,,,,19,,PL,,DNF,,,,0,false,Spun off
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,29,15,15,99483,99483,,,,29,15,15,,DNF,,,,0,false,Engine
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,bertrand-gachot,Bertrand Gachot,pacific,Pacific,,TWO_SESSION,34,27,27,106374,106374,,,,34,,,,DNQ,,,,,false,
+563,1994,15,1994-11-06,Japanese Grand Prix,Suzuka Circuit,suzuka,paul-belmondo,Paul Belmondo,pacific,Pacific,,TWO_SESSION,33,28,28,106629,106629,,,,33,,,,DNQ,,,,,false,

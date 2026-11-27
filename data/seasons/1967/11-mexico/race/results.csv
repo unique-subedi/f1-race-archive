@@ -1,0 +1,20 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,5,1,1,107560,107560,,,,5,1,1,1,1,7168700,0,,65,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,1,5,5,109080,109080,,,,1,5,5,2,2,7254060,85360,,65,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,2,6,6,109460,109460,,,,2,6,6,3,3,,,1,64,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,3,7,7,109800,109800,,,,3,7,7,4,4,,,1,64,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,8,11,11,112250,112250,,,,8,11,11,5,5,,,2,63,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,21,13,13,112850,112850,,,,21,13,13,6,6,,,2,63,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,22,14,14,113080,113080,,,,22,14,14,7,7,,,2,63,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jonathan-williams,Jonathan Williams,ferrari,Ferrari,,TWO_SESSION,12,16,16,114800,114800,,,,12,16,16,8,8,,,2,63,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,9,2,2,108040,108040,,,,9,2,2,9,9,,,3,62,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,16,17,17,115570,115570,,,,16,17,17,10,10,,,4,61,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,guy-ligier,Guy Ligier,brabham,Brabham,,TWO_SESSION,19,19,19,118450,118450,,,,19,19,19,11,11,,,4,61,false,
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,15,10,10,111890,111890,,,,15,10,10,12,12,,,,59,false,Overheating
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,14,8,8,110060,110060,,,,14,8,8,,DNF,,,,45,false,Oil pressure
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,17,15,15,114380,114380,,,,17,15,15,,DNF,,,,33,false,Oil leak
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,7,12,12,112340,112340,,,,7,12,12,,DNF,,,,24,false,Engine
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,6,4,4,108740,108740,,,,6,4,4,,DNF,,,,18,false,Halfshaft
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,moises-solana,Moisés Solana,lotus,Lotus,,TWO_SESSION,18,9,9,110520,110520,,,,18,9,9,,DNF,,,,12,false,Suspension
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,11,3,3,108100,108100,,,,11,3,3,,DNF,,,,4,false,Radiator
+161,1967,11,1967-10-22,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,mike-fisher,Mike Fisher,lotus,Lotus,,TWO_SESSION,10,18,18,117410,117410,,,,10,18,18,,DNF,,,,1,false,Fuel system

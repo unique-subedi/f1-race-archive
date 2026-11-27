@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,3,3,71973,71973,,,,4,3,3,1,1,5292438,0,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,71153,71153,,,,2,2,2,2,2,5292751,313,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,70954,70954,,,,1,1,1,3,3,5314720,22282,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,8,4,4,72266,72266,,,,8,4,4,4,4,5345241,52803,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,10,10,10,72850,72850,,,,10,10,10,5,5,5358796,66358,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,12,16,16,73223,73223,,,,12,16,16,6,6,5363371,70933,,71,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,19,13,13,72999,72999,,,,19,13,13,7,7,,,1,70,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,7,11,11,72901,72901,,,,7,11,11,8,8,,,1,70,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,mika-salo,Mika Salo,ferrari,Ferrari,,ONE_SESSION,3,7,7,72514,72514,,,,3,7,7,9,9,,,1,70,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,18,18,18,73457,73457,,,,18,18,18,10,10,,,1,70,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,21,22,22,74363,74363,,,,21,22,22,11,11,,,1,70,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,9,12,12,72924,72924,,,,9,12,12,12,12,,,,68,false,Engine
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,luca-badoer,Luca Badoer,minardi,Minardi,,ONE_SESSION,20,19,19,73606,73606,,,,20,19,19,13,13,,,3,68,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,johnny-herbert,Johnny Herbert,stewart,Stewart,,ONE_SESSION,17,6,6,72488,72488,,,,17,6,6,14,14,,,4,67,false,
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,15,15,73172,73172,,,,23,15,15,15,15,,,,63,false,Clutch
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,16,5,5,72342,72342,,,,16,5,5,,DNF,,,,55,false,Engine
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,11,17,17,73226,73226,,,,11,17,17,,DNF,,,,49,false,Out of fuel
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,14,21,21,74139,74139,,,,14,21,21,,DNF,,,,38,false,Spun off
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,alex-zanardi,Alex Zanardi,williams,Williams,,ONE_SESSION,5,14,14,73101,73101,,,,5,14,14,,DNF,,,,35,false,Out of fuel
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,9,9,72833,72833,,,,22,9,9,,DNF,,,,34,false,Halfshaft
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,toranosuke-takagi,Toranosuke Takagi,arrows,Arrows,,ONE_SESSION,15,20,20,73641,73641,,,,15,20,20,,DNF,,,,25,false,Engine
+639,1999,9,1999-07-25,Austrian Grand Prix,Red Bull Ring,spielberg,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,6,8,8,72515,72515,,,,6,8,8,,DNF,,,,8,false,Spun off

@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,3,3,71344,71344,,,,8,3,3,1,1,5368532,0,,71,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,71703,71703,,,,16,6,6,2,2,5410655,42123,,71,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,7,7,71890,71890,,,,19,7,7,3,3,5431860,63328,,71,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,4,4,71573,71573,,,,11,4,4,4,4,,,1,70,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,9,9,73122,73122,,,,27,9,9,5,5,,,1,70,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,13,13,73934,73934,,,,28,13,13,6,6,,,1,70,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,1,1,70869,70869,,,,1,1,1,7,7,,,1,70,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,10,10,73138,73138,,,,15,10,10,8,8,,,,69,false,Turbo
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,21,21,76466,76466,,,,24,21,21,9,9,,,3,68,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,19,19,75112,75112,,,,26,19,19,10,10,,,3,68,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,15,15,74336,74336,,,,17,15,15,11,11,,,4,67,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,17,17,74568,74568,,,,22,17,17,12,12,,,5,66,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,22,22,76759,76759,,,,21,22,22,,NC,,,9,62,false,
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,20,20,75837,75837,,,,25,20,20,,DNF,,,,43,false,Electrical
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,2,2,71076,71076,,,,7,2,2,,DNF,,,,37,false,Gearbox
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,8,8,72435,72435,,,,12,8,8,,DNF,,,,24,false,Gearbox
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,12,12,73528,73528,,,,18,12,12,,DNF,,,,24,false,Electrical
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,16,16,74568,74568,,,,5,16,16,,DNF,,,,14,false,Water pump
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,23,23,77265,77265,,,,10,23,23,,DNF,,,,10,false,Accident
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,14,14,74040,74040,,,,2,14,14,,DNF,,,,9,false,Electrical
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,11,11,73374,73374,,,,14,11,11,,DNF,,,,8,false,Spun off
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,5,5,71603,71603,,,,6,5,5,,DNF,,,,5,false,Engine
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,18,18,74609,74609,,,,23,18,18,,DNF,,,,0,false,Accident
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,24,24,77517,77517,,,,9,24,24,,DNF,,,,0,false,Accident
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,jo-gartner,Jo Gartner,osella,Osella,,TWO_SESSION,30,25,25,78121,78121,,,,30,25,25,,DNF,,,,0,false,Accident
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,stefan-johansson,Stefan Johansson,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements
+398,1984,10,1984-07-22,British Grand Prix,Brands Hatch,brands-hatch,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,,,,,,,,,20,,,,DNS,,,,,false,Injury

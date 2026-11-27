@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,2,2,95370,95370,,,,2,2,2,1,1,5328780,0,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,7,7,96440,96440,,,,5,7,7,2,2,5337790,9010,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,24,8,8,96480,96480,,,,24,8,8,3,3,5375420,46640,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,10,5,5,96010,96010,,,,10,5,5,4,4,5376690,47910,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,20,13,13,97460,97460,,,,20,13,13,5,5,5410380,81600,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,19,14,14,97520,97520,,,,19,14,14,6,6,5427180,98400,,54,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,arturo-merzario,Arturo Merzario,ferrari,Ferrari,,TWO_SESSION,4,6,6,96420,96420,,,,4,6,6,7,7,,,1,53,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,3,3,95690,95690,,,,7,3,3,8,8,,,1,53,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,gijs-van-lennep,Gijs van Lennep,iso-marlboro,Iso-Marlboro,,TWO_SESSION,26,24,24,101040,101040,,,,26,23,23,9,9,,,2,52,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,23,15,15,97600,97600,,,,23,15,15,10,10,,,5,49,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,1,1,94980,94980,,,,1,1,1,11,11,,,,48,false,Fuel system
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,25,21,21,99380,99380,,,,25,21,21,,NC,,,10,44,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jean-pierre-jarier,Jean-Pierre Jarier,march,March,,TWO_SESSION,18,12,12,96930,96930,,,,18,12,12,,DNF,,,,37,false,Engine
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,rikky-von-opel,Rikky von Opel,ensign,Ensign,,TWO_SESSION,28,19,19,98220,98220,,,,28,19,19,,DNF,,,,34,false,Fuel system
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,11,16,16,97810,97810,,,,11,16,16,,DNF,,,,31,false,Fuel system
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,12,22,22,99500,99500,,,,12,22,22,,DNF,,,,28,false,Suspension
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,16,20,20,98300,98300,,,,16,20,20,,DNF,,,,23,false,Differential
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,9,17,17,97850,97850,,,,9,17,17,,DNF,,,,21,false,Wheel
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,17,18,18,97970,97970,,,,17,18,18,,DNF,,,,9,false,Fuel system
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,10,10,96770,96770,,,,6,10,10,,DNF,,,,6,false,Suspension
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,james-hunt,James Hunt,march,March,,TWO_SESSION,27,9,9,96630,96630,,,,27,9,9,,DNF,,,,3,false,Injection
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,8,4,4,95860,95860,,,,8,4,4,,DNF,,,,0,false,Clutch
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,15,11,11,96830,96830,,,,15,11,11,,DNF,,,,0,false,Collision
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,chris-amon,Chris Amon,tecno,Tecno,,TWO_SESSION,22,23,23,100390,100390,,,,22,,,,DNS,,,,,false,
+232,1973,12,1973-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,,,,,,,,,21,,,,DNS,,,,,false,

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,91956,92656,92405,91956,77,3,3,1,1,5640364,0,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,91867,93630,93157,91867,33,2,2,2,2,5648093,7729,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,91304,92983,92835,91304,44,1,1,3,3,5663093,22729,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,4,4,,92317,93704,93038,92317,11,4,4,4,4,5670922,30558,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,5,5,,92218,93650,92218,92364,3,5,5,5,5,5692429,52065,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,11,11,,93239,94071,93239,,16,10,10,6,6,5702550,62186,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,7,7,,92624,93557,93196,92624,31,7,7,7,7,5708370,68006,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,12,12,,93249,93511,93249,,26,11,11,8,8,5709104,68740,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,9,9,,93000,93734,93139,93000,10,9,9,9,9,5730130,89766,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,10,10,,93008,93919,93153,93008,23,15,15,10,10,5738224,97860,,53,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,17,17,,94594,94594,,,99,17,17,11,11,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,18,18,,94681,94681,,,20,18,18,12,12,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,15,15,,93609,94134,93609,,5,14,14,13,13,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,20,20,,95267,95267,,,7,19,19,14,14,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,8,8,,92847,93804,93081,92847,4,8,8,15,15,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,19,19,,95066,95066,,,6,20,20,16,16,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,16,16,,94592,94592,,,8,16,16,17,17,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,14,14,,93583,94020,93583,,63,13,13,18,18,,,1,52,false,
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,6,6,,92550,93967,92757,92550,55,6,6,,DNF,,,,0,false,Accident
+1028,2020,10,2020-09-27,Russian Grand Prix,Sirius Autodrom,sirius,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,13,13,,93364,93852,93364,,18,12,12,,DNF,,,,0,false,Collision

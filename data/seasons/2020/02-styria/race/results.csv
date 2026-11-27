@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,77825,78188,77825,79273,44,1,1,1,1,4970683,0,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,4,4,,78657,78791,78657,80701,77,4,4,2,2,4984402,13719,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,77938,78297,77938,80489,33,2,2,3,3,5004381,33698,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,7,7,,79014,80882,79014,81011,23,6,6,4,4,5015083,44400,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,6,6,,78448,78504,78448,80925,4,9,9,5,5,5032153,61470,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,17,17,,81607,81607,,,11,17,17,6,6,5033070,62387,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,13,13,,79645,79697,79645,,18,13,13,7,7,5033136,62453,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,9,9,,79229,79662,79229,81192,3,8,8,8,8,5033274,62591,,71,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,3,3,,78590,78590,78836,80671,55,3,3,9,9,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,14,14,,79717,79824,79717,,26,14,14,10,10,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,16,16,,81372,81372,,,7,16,16,11,11,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,15,15,,80211,81140,80211,,20,15,15,12,12,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,20,20,,,,,,8,,PL,13,13,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,19,19,,81831,81831,,,99,19,19,14,14,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,8,8,,78744,80192,78744,81028,10,7,7,15,15,,,1,70,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,12,12,,79636,80382,79636,,63,12,12,16,16,,,2,69,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,18,18,,81759,81759,,,6,18,18,17,17,,,2,69,false,
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,5,5,,78764,79687,78764,80922,31,5,5,,DNF,,,,25,false,Overheating
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,11,11,,79628,80871,79628,,16,11,11,,DNF,,,,4,false,Collision damage
+1020,2020,2,2020-07-12,Styrian Grand Prix,Red Bull Ring,spielberg,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,10,10,,79545,80243,79545,81651,5,10,10,,DNF,,,,1,false,Collision damage

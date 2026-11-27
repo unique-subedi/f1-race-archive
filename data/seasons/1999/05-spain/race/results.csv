@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,82088,82088,,,,1,1,1,1,1,5653665,0,,65,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,3,3,82244,82244,,,,2,3,3,2,2,5659903,6238,,65,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,4,4,82277,82277,,,,3,4,4,3,3,5664510,10845,,65,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,2,2,82219,82219,,,,4,2,2,4,4,5683847,30182,,65,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,6,10,10,83303,83303,,,,6,10,10,5,5,5740873,87208,,65,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,19,9,9,83194,83194,,,,19,9,9,6,6,,,1,64,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,7,11,11,83317,83317,,,,7,11,11,7,7,,,1,64,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-salo,Mika Salo,bar,BAR,,ONE_SESSION,23,16,16,83683,83683,,,,23,16,16,8,8,,,1,64,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,9,13,13,83333,83333,,,,9,13,13,9,9,,,1,64,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,10,18,18,83824,83824,,,,10,18,18,10,10,,,1,64,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,14,19,19,84619,84619,,,,14,19,19,11,11,,,2,63,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,toranosuke-takagi,Toranosuke Takagi,arrows,Arrows,,ONE_SESSION,15,20,20,85280,85280,,,,15,20,20,12,12,,,3,62,false,
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,luca-badoer,Luca Badoer,minardi,Minardi,,ONE_SESSION,20,22,22,85833,85833,,,,20,22,22,,DNF,,,,50,false,Spun off
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,6,6,82703,82703,,,,22,6,6,,DNF,,,,40,false,Gearbox
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,12,12,12,83331,83331,,,,12,12,12,,DNF,,,,40,false,Transmission
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,johnny-herbert,Johnny Herbert,stewart,Stewart,,ONE_SESSION,17,14,14,83505,83505,,,,17,14,14,,DNF,,,,40,false,Transmission
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,8,8,8,82938,82938,,,,8,8,8,,DNF,,,,35,false,Halfshaft
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,11,5,5,82388,82388,,,,11,5,5,,DNF,,,,27,false,Transmission
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,alex-zanardi,Alex Zanardi,williams,Williams,,ONE_SESSION,5,17,17,83703,83703,,,,5,17,17,,DNF,,,,24,false,Gearbox
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,18,15,15,83559,83559,,,,18,15,15,,DNF,,,,24,false,Gearbox
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,21,21,21,85672,85672,,,,21,21,21,,DNF,,,,0,false,Gearbox
+635,1999,5,1999-05-30,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,16,7,7,82920,82920,,,,16,7,7,,DSQ,,,,64,false,Illegal undertray mounting

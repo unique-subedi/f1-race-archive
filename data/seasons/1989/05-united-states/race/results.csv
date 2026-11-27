@@ -1,0 +1,40 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,2,2,91517,91517,,,,2,2,2,1,1,7293133,0,,75,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,14,14,92795,92795,,,,6,14,14,2,2,7332829,39696,,75,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,10,17,17,93214,93214,,,,10,17,17,3,3,7336343,43210,,75,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,christian-danner,Christian Danner,rial,Rial,,TWO_SESSION,38,26,26,93848,93848,,,,38,26,26,4,4,,,1,74,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,20,25,25,93806,93806,,,,20,25,25,5,5,,,1,74,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,16,16,93044,93044,,,,5,16,16,6,6,,,1,74,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,40,24,24,93790,93790,,,,40,24,24,7,7,,,,73,false,Engine
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,13,13,92649,92649,,,,22,13,13,8,8,,,5,70,false,Out of fuel
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,21,21,93741,93741,,,,3,21,21,9,9,,,,69,false,Out of fuel
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,8,8,92364,92364,,,,28,8,8,,DNF,,,,61,false,Alternator
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,21,6,6,92160,92160,,,,21,6,6,,DNF,,,,52,false,Collision
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,11,22,22,93745,93745,,,,11,22,22,,DNF,,,,52,false,Spun off
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,stefan-johansson,Stefan Johansson,onyx,Onyx,,TWO_SESSION,36,19,19,93370,93370,,,,36,19,19,,DNF,,,,50,false,Suspension
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,20,20,93724,93724,,,,24,20,20,,DNF,,,,46,false,Engine
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,90108,90108,,,,1,1,1,,DNF,,,,44,false,Electrical
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,5,5,91960,91960,,,,7,5,5,,DNF,,,,43,false,Brakes
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,7,7,92286,92286,,,,8,7,7,,DNF,,,,37,false,Brakes
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,27,4,4,91927,91927,,,,27,4,4,,DNF,,,,31,false,Alternator
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,15,15,93031,93031,,,,23,15,15,,DNF,,,,26,false,Engine
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,12,23,23,93782,93782,,,,12,23,23,,DNF,,,,24,false,Throttle
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,11,11,92493,92493,,,,16,11,11,,DNF,,,,22,false,Transmission
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,9,9,92491,92491,,,,4,9,9,,DNF,,,,17,false,Gearbox
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,3,3,91799,91799,,,,19,3,3,,DNF,,,,10,false,Physical
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,9,10,10,92492,92492,,,,9,10,10,,DNF,,,,7,false,Collision
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,12,12,92562,92562,,,,30,12,12,,DNF,,,,3,false,Spun off
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,18,18,93324,93324,,,,15,18,18,,DSQ,,,,20,false,Additional brake fluid
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,olivier-grouillard,Olivier Grouillard,ligier,Ligier,,TWO_SESSION,26,27,27,94153,94153,,,,26,,,,DNQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,roberto-moreno,Roberto Moreno,coloni,Coloni,,TWO_SESSION,31,28,28,94352,94352,,,,31,,,,DNQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,29,29,94798,94798,,,,25,,,,DNQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,yannick-dalmas,Yannick Dalmas,lola,Lola,,TWO_SESSION,29,30,30,95496,95496,,,,29,,,,DNQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,pierre-henri-raphanel,Pierre-Henri Raphanel,coloni,Coloni,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,gregor-foitek,Gregor Foitek,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,joachim-winkelhock,Joachim Winkelhock,ags,AGS,,TWO_SESSION,,,,,,,,,41,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,volker-weidler,Volker Weidler,rial,Rial,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,aguri-suzuki,Aguri Suzuki,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+473,1989,5,1989-06-04,United States Grand Prix,Phoenix Street Circuit,phoenix,bertrand-gachot,Bertrand Gachot,onyx,Onyx,,TWO_SESSION,,,,,,,,,37,,,,DNPQ,,,,,false,

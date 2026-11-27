@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-06-28,1,1,1,,64686,65690,65186,64686
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-06-28,4,2,2,,64779,65786,65561,64779
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-06-28,81,3,3,,64987,66081,65379,64987
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-06-28,63,4,4,,65054,65764,65325,65054
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-06-28,55,5,5,,65126,65781,65435,65126
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-06-28,44,6,6,,65270,66504,65539,65270
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-06-28,11,7,7,,65612,66256,65612,66008
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-06-28,31,8,8,,65686,66343,65686,66101
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-06-28,10,9,9,,65757,66465,65757,66624
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-06-28,16,10,10,,65526,66149,65526,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,2024-06-28,20,11,11,,65806,66387,65806,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-06-28,18,12,12,,65847,66037,65847,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-06-28,14,13,13,,65878,66487,65878,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-06-28,22,14,14,,65960,66557,65960,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,logan-sargeant,Logan Sargeant,williams,Williams,sprint_qualifying,2024-06-28,2,15,15,,66518,66518,,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,daniel-ricciardo,Daniel Ricciardo,rb,RB,sprint_qualifying,2024-06-28,3,16,16,,66581,66581,,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-06-28,27,17,17,,66583,66583,,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-06-28,77,18,18,,66725,66725,,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-06-28,23,19,19,,66754,66754,,
+1112,2024,11,2024-06-30,Austrian Grand Prix,Red Bull Ring,spielberg,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-06-28,24,20,20,,67197,67197,,

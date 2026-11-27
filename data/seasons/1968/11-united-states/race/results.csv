@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,15,2,2,64270,64270,,,,15,2,2,1,1,7160290,0,,108,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,10,3,3,64280,64280,,,,10,3,3,2,2,7184970,24680,,108,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,5,9,9,65320,65320,,,,5,9,9,3,3,,,1,107,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,dan-gurney,Dan Gurney,mclaren,McLaren,,TWO_SESSION,14,7,7,65220,65220,,,,14,7,7,4,4,,,1,107,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,16,12,12,66170,66170,,,,16,12,12,5,5,,,3,105,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,10,10,65690,65690,,,,2,10,10,6,6,,,5,103,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,22,14,14,67020,67020,,,,22,14,14,,DNF,,,,93,false,Out of fuel
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,5,5,64570,64570,,,,1,5,5,,DNF,,,,92,false,Accident
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,lucien-bianchi,Lucien Bianchi,cooper,Cooper,,TWO_SESSION,19,20,20,69770,69770,,,,19,20,20,,NC,,,20,88,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,3,8,8,65250,65250,,,,3,8,8,,DNF,,,,77,false,Engine
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,4,6,6,64810,64810,,,,4,6,6,,DNF,,,,73,false,Engine
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,18,17,17,68530,68530,,,,18,17,17,,DNF,,,,71,false,Engine
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,8,11,11,66100,66100,,,,8,11,11,,DNF,,,,66,false,Suspension
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,17,18,18,68930,68930,,,,17,18,18,,NC,,,46,62,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,6,4,4,64370,64370,,,,6,4,4,,DNF,,,,59,false,Water pump
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,21,13,13,66960,66960,,,,21,13,13,,DNF,,,,44,false,Transmission
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,bobby-unser,Bobby Unser,brm,BRM,,TWO_SESSION,9,19,19,69600,69600,,,,9,19,19,,DNF,,,,35,false,Engine
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,12,1,1,64200,64200,,,,12,1,1,,DNF,,,,32,false,Clutch
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,derek-bell,Derek Bell,ferrari,Ferrari,,TWO_SESSION,7,15,15,67060,67060,,,,7,15,15,,DNF,,,,14,false,Engine
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,11,16,16,67460,67460,,,,11,16,16,,DNS,,,,,false,
+172,1968,11,1968-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,20,21,21,70430,70430,,,,20,,,,DNS,,,,,false,

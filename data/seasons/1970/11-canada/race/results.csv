@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,18,2,2,91600,91600,,,,18,2,2,1,1,8478400,0,,90,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,19,3,3,91900,91900,,,,19,3,3,2,2,8493200,14800,,90,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,chris-amon,Chris Amon,march,March,,TWO_SESSION,20,6,6,92600,92600,,,,20,6,6,3,3,8536300,57900,,90,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,14,7,7,92700,92700,,,,14,7,7,4,4,,,1,89,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,john-surtees,John Surtees,surtees,Surtees,,TWO_SESSION,4,5,5,92600,92600,,,,4,5,5,5,5,,,1,89,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,peter-gethin,Peter Gethin,mclaren,McLaren,,TWO_SESSION,6,11,11,93200,93200,,,,6,11,11,6,6,,,2,88,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,24,8,8,92900,92900,,,,24,8,8,7,7,,,3,87,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,23,13,13,93400,93400,,,,23,13,13,8,8,,,,85,false,Clutch
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,francois-cevert,François Cevert,march,March,,TWO_SESSION,2,4,4,92400,92400,,,,2,4,4,9,9,,,5,85,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,george-eaton,George Eaton,brm,BRM,,TWO_SESSION,16,9,9,92900,92900,,,,16,9,9,10,10,,,5,85,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,tim-schenken,Tim Schenken,de-tomaso,De Tomaso,,TWO_SESSION,10,17,17,94600,94600,,,,10,17,17,,NC,,,11,79,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,9,20,20,95800,95800,,,,9,20,20,,NC,,,13,77,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,andrea-de-adamich,Andrea de Adamich,mclaren,McLaren,,TWO_SESSION,8,12,12,93200,93200,,,,8,12,12,,DNF,,,,69,false,Oil pressure
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,26,16,16,94400,94400,,,,26,16,16,,NC,,,25,65,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,5,15,15,93900,93900,,,,5,15,15,,DNF,,,,58,false,Engine
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,11,19,19,95400,95400,,,,11,19,19,,DNF,,,,57,false,Oil leak
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,15,10,10,93100,93100,,,,15,10,10,,NC,,,38,52,false,
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,3,1,1,91500,91500,,,,3,1,1,,DNF,,,,31,false,Axle
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,12,18,18,94700,94700,,,,12,18,18,,DNF,,,,23,false,Handling
+195,1970,11,1970-09-20,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,21,14,14,93500,93500,,,,21,14,14,,DNF,,,,22,false,Engine

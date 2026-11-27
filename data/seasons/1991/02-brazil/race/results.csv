@@ -1,0 +1,35 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,76392,76392,,,,1,1,1,1,1,5908128,0,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,2,2,76775,76775,,,,6,2,2,2,2,5911119,2991,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,2,4,4,77471,77471,,,,2,4,4,3,3,5913544,5416,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,27,6,6,77739,77739,,,,27,6,6,4,4,5927497,19369,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,7,7,78577,78577,,,,20,7,7,5,5,5930088,21960,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,28,5,5,77601,77601,,,,28,5,5,6,6,5931769,23641,,71,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,roberto-moreno,Roberto Moreno,benetton,Benetton,,TWO_SESSION,19,14,14,79360,79360,,,,19,14,14,7,7,,,1,70,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,21,21,80502,80502,,,,24,21,21,8,8,,,2,69,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mika-hakkinen,Mika Häkkinen,lotus,Lotus,,TWO_SESSION,11,22,22,80611,80611,,,,11,22,22,9,9,,,3,68,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,thierry-boutsen,Thierry Boutsen,ligier,Ligier,,TWO_SESSION,25,18,18,79868,79868,,,,25,18,18,10,10,,,3,68,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,21,12,12,79305,79305,,,,21,12,12,11,11,,,3,68,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,26,26,81280,81280,,,,7,26,26,12,12,,,4,67,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,bertrand-gachot,Bertrand Gachot,jordan,Jordan,,TWO_SESSION,32,10,10,78882,78882,,,,32,10,10,13,13,,,,63,false,Fuel system
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,3,3,76843,76843,,,,5,3,3,,DNF,,,,59,false,Gearbox
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,erik-comas,Érik Comas,ligier,Ligier,,TWO_SESSION,26,23,23,81168,81168,,,,26,23,23,,DNF,,,,50,false,Engine
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,20,20,80175,80175,,,,23,20,20,,DNF,,,,47,false,Spun off
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mark-blundell,Mark Blundell,brabham,Brabham,,TWO_SESSION,8,25,25,81230,81230,,,,8,25,25,,DNF,,,,34,false,Engine
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,11,11,79291,79291,,,,29,11,11,,DNF,,,,33,false,Radiator
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jj-lehto,JJ Lehto,dallara,Dallara,,TWO_SESSION,22,19,19,79954,79954,,,,22,19,19,,DNF,,,,22,false,Electrical
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,andrea-de-cesaris,Andrea de Cesaris,jordan,Jordan,,TWO_SESSION,33,13,13,79339,79339,,,,33,13,13,,DNF,,,,20,false,Engine
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,stefano-modena,Stefano Modena,tyrrell,Tyrrell,,TWO_SESSION,4,9,9,78847,78847,,,,4,9,9,,DNF,,,,19,false,Gearbox
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,15,15,79517,79517,,,,16,15,15,,DNF,,,,16,false,Transmission
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,79546,79546,,,,3,16,16,,DNF,,,,12,false,Spun off
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,8,8,78664,78664,,,,15,8,8,,DNF,,,,9,false,Physical
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,17,24,24,81219,81219,,,,17,24,24,,DNF,,,,0,false,Suspension
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,17,17,79832,79832,,,,30,17,17,,DNF,,,,0,false,Fuel pump
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,alex-caffi,Alex Caffi,footwork,Footwork,,TWO_SESSION,10,27,27,82190,82190,,,,10,,,,DNQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,stefan-johansson,Stefan Johansson,ags,AGS,,TWO_SESSION,18,28,28,82432,82432,,,,18,,,,DNQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,michele-alboreto,Michele Alboreto,footwork,Footwork,,TWO_SESSION,9,29,29,82739,82739,,,,9,,,,DNQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,julian-bailey,Julian Bailey,lotus,Lotus,,TWO_SESSION,12,30,30,83590,83590,,,,12,,,,DNQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,olivier-grouillard,Olivier Grouillard,fondmetal,Fondmetal,,TWO_SESSION,,,,,,,,,14,,,,DNPQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,eric-van-de-poele,Eric van de Poele,modena,Modena,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nicola-larini,Nicola Larini,modena,Modena,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+502,1991,2,1991-03-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,pedro-chaves,Pedro Chaves,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,

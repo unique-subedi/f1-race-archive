@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,3,3,85127,85127,,,,27,3,3,1,1,6361813,0,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,4,4,85170,85170,,,,28,4,4,2,2,6363770,1957,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,5,5,85557,85557,,,,2,5,5,3,3,6366154,4341,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,8,8,86097,86097,,,,6,8,8,4,4,6389634,27821,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,1,1,84567,84567,,,,11,1,1,5,5,6405162,43349,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,16,16,87728,87728,,,,5,16,16,6,6,6439691,77878,,70,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,10,10,86340,86340,,,,15,10,10,7,7,,,1,69,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,19,19,88750,88750,,,,26,19,19,8,8,,,1,69,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,7,7,85846,85846,,,,18,7,7,9,9,,,2,68,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,13,13,86995,86995,,,,22,13,13,10,10,,,2,68,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,91733,91733,,,,4,23,23,11,11,,,2,68,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,24,24,91923,91923,,,,3,24,24,12,12,,,2,68,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gerhard-berger,Gerhard Berger,arrows,Arrows,,TWO_SESSION,17,12,12,86743,86743,,,,17,12,12,13,13,,,3,67,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,25,15,15,87403,87403,,,,25,15,15,14,14,,,3,67,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marc-surer,Marc Surer,brabham,Brabham,,TWO_SESSION,8,20,20,89473,89473,,,,8,20,20,15,15,,,3,67,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,2,2,84816,84816,,,,12,2,2,16,16,,,5,65,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,11,11,86354,86354,,,,23,11,11,17,17,,,6,64,false,
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,29,25,25,94985,94985,,,,29,25,25,,DNF,,,,57,false,Accident
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,1,17,17,88126,88126,,,,1,17,17,,DNF,,,,37,false,Engine
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,22,22,91576,91576,,,,24,22,22,,DNF,,,,35,false,Engine
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,10,21,21,89501,89501,,,,10,21,21,,DNF,,,,28,false,Accident
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,85622,85622,,,,16,6,6,,DNF,,,,25,false,Accident
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,manfred-winkelhock,Manfred Winkelhock,ram,RAM,,TWO_SESSION,9,14,14,87266,87266,,,,9,14,14,,DNF,,,,5,false,Accident
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,19,18,18,88625,88625,,,,19,18,18,,DNF,,,,3,false,Turbo
+409,1985,5,1985-06-16,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,7,9,9,86301,86301,,,,7,9,9,,DNS,,,,,false,Transmission

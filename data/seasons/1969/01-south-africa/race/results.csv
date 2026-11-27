@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,7,4,4,80400,80400,,,,7,4,4,1,1,6639100,0,,80,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,7,7,81100,81100,,,,1,7,7,2,2,6657900,18800,,80,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,5,3,3,80300,80300,,,,5,3,3,3,3,6670900,31800,,80,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,4,12,12,82200,82200,,,,4,12,12,4,4,6688300,49200,,80,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,6,8,8,81100,81100,,,,6,8,8,5,5,,,1,79,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,8,11,11,82200,82200,,,,8,11,11,6,6,,,2,78,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,11,14,14,84100,84100,,,,11,14,14,7,7,,,3,77,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,sam-tingle,Sam Tingle,brabham,Brabham,,TWO_SESSION,17,17,17,110400,110400,,,,17,17,17,8,8,,,7,73,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,peter-de-klerk,Peter de Klerk,brabham,Brabham,,TWO_SESSION,19,16,16,87200,87200,,,,19,16,16,,NC,,,13,67,false,
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,2,2,2,80200,80200,,,,2,2,2,,DNF,,,,44,false,Fuel pump
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,10,18,18,,,,,,10,18,18,,DNF,,,,40,false,Engine
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,12,15,15,85200,85200,,,,12,15,15,,DNF,,,,38,false,Water leak
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,9,5,5,80500,80500,,,,9,5,5,,DNF,,,,34,false,Engine
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,14,1,1,80000,80000,,,,14,1,1,,DNF,,,,32,false,Handling
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,3,6,6,80800,80800,,,,3,6,6,,DNF,,,,31,false,Gearbox
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-love,John Love,lotus,Lotus,,TWO_SESSION,16,10,10,82100,82100,,,,16,10,10,,DNF,,,,31,false,Ignition
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,15,13,13,83100,83100,,,,15,13,13,,DNF,,,,20,false,Ignition
+174,1969,1,1969-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,basil-van-rooyen,Basil van Rooyen,mclaren,McLaren,,TWO_SESSION,18,9,9,81800,81800,,,,18,9,9,,DNF,,,,12,false,Brakes

@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,7,1,1,518400,518400,,,,7,1,1,1,1,7924800,0,,15,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,3,5,5,523800,523800,,,,3,5,5,2,2,8000400,75600,,15,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,8,4,4,522600,522600,,,,8,4,4,3,3,8217600,292800,,15,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,jo-siffert,Jo Siffert,brabham,Brabham,,TWO_SESSION,19,10,10,536900,536900,,,,19,10,10,4,4,8247900,323100,,15,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,maurice-trintignant,Maurice Trintignant,brm,BRM,,TWO_SESSION,22,14,14,546800,546800,,,,22,14,14,5,5,,,,14,false,Battery
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,tony-maggs,Tony Maggs,brm,BRM,,TWO_SESSION,26,16,16,549600,549600,,,,26,16,16,6,6,,,1,14,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,4,11,11,537900,537900,,,,4,11,11,7,7,,,1,14,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,2,17,17,549900,549900,,,,2,17,17,8,8,,,1,14,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,gerhard-mitter,Gerhard Mitter,lotus,Lotus,,TWO_SESSION,23,19,19,554100,554100,,,,23,19,19,9,9,,,1,14,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,5,3,3,519300,519300,,,,5,3,3,10,10,,,1,14,false,
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,lotus,Lotus,,TWO_SESSION,14,9,9,534000,534000,,,,14,9,9,11,11,,,,12,false,Suspension
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,6,6,6,526600,526600,,,,6,6,6,12,12,,,,11,false,Transmission
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,ronnie-bucknum,Ronnie Bucknum,honda,Honda,,TWO_SESSION,20,22,22,574300,574300,,,,20,22,22,13,13,,,,11,false,Accident
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,peter-revson,Peter Revson,lotus,Lotus,,TWO_SESSION,27,18,18,553000,553000,,,,27,18,18,14,14,,,,10,false,Accident
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,1,2,2,518800,518800,,,,1,2,2,,DNF,,,,7,false,Engine valve
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,9,7,7,527100,527100,,,,9,7,7,,DNF,,,,4,false,Engine valve
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,16,15,15,547500,547500,,,,16,15,15,,DNF,,,,4,false,Suspension
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,edgar-barth,Edgar Barth,cooper,Cooper,,TWO_SESSION,12,20,20,554200,554200,,,,12,20,20,,DNF,,,,3,false,Clutch
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,giancarlo-baghetti,Giancarlo Baghetti,brm,BRM,,TWO_SESSION,18,21,21,554600,554600,,,,18,21,21,,DNF,,,,2,false,Throttle
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,phil-hill,Phil Hill,cooper,Cooper,,TWO_SESSION,10,8,8,532700,532700,,,,10,8,8,,DNF,,,,1,false,Engine
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,mike-hailwood,Mike Hailwood,lotus,Lotus,,TWO_SESSION,15,13,13,541900,541900,,,,15,13,13,,DNF,,,,0,false,Engine
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,11,12,12,541300,541300,,,,11,12,12,,DNF,,,,0,false,Ignition
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,29,23,23,577900,577900,,,,29,,,,DNS,,,,,false,Fatal accident in qualifying
+127,1964,6,1964-08-02,German Grand Prix,Nürburgring,nurburgring,andre-pilette,André Pilette,scirocco,Scirocco,,TWO_SESSION,28,24,24,629400,629400,,,,28,,,,DNQ,,,,,false,

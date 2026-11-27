@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,78383,78383,,,,5,1,1,1,1,5184207,0,,63,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,3,3,78463,78463,,,,6,3,3,2,2,5210383,26176,,63,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,8,8,79889,79889,,,,7,8,8,3,3,5271086,86879,,63,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,12,12,81705,81705,,,,18,12,12,4,4,5285559,101352,,63,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,6,6,78992,78992,,,,19,6,6,5,5,,,2,61,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,24,24,85096,85096,,,,30,24,24,6,6,,,3,60,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,84723,84723,,,,3,22,22,7,7,,,3,60,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,25,25,86305,86305,,,,4,25,25,8,8,,,3,60,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,yannick-dalmas,Yannick Dalmas,lola,Lola,,TWO_SESSION,29,23,23,84745,84745,,,,29,23,23,9,9,,,4,59,false,
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,7,7,79089,79089,,,,12,7,7,,DNF,,,,54,false,Clutch
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,20,20,84404,84404,,,,16,20,20,,DNF,,,,51,false,Water leak
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alex-caffi,Alex Caffi,osella,Osella,,TWO_SESSION,21,26,26,87670,87670,,,,21,26,26,,DNF,,,,50,false,Engine
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,Ligier,,TWO_SESSION,26,21,21,84553,84553,,,,26,21,21,,DNF,,,,43,false,Water leak
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,adrian-campos,Adrián Campos,minardi,Minardi,,TWO_SESSION,23,19,19,83955,83955,,,,23,19,19,,DNF,,,,32,false,Transmission
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,18,18,83053,83053,,,,25,18,18,,DNF,,,,29,false,Overheating
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,11,11,81664,81664,,,,17,11,11,,DNF,,,,26,false,Accident
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,andrea-de-cesaris,Andrea de Cesaris,brabham,Brabham,,TWO_SESSION,8,10,10,80141,80141,,,,8,10,10,,DNF,,,,22,false,Accident
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,2,2,78426,78426,,,,28,2,2,,DNF,,,,20,false,Turbo
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,4,4,78691,78691,,,,20,4,4,,DNF,,,,15,false,Electrical
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,14,14,82035,82035,,,,24,14,14,,DNF,,,,13,false,Turbo
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,9,9,79967,79967,,,,27,9,9,,DNF,,,,12,false,Engine
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,martin-brundle,Martin Brundle,zakspeed,Zakspeed,,TWO_SESSION,9,13,13,81711,81711,,,,9,13,13,,DNF,,,,3,false,Turbo
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,stefan-johansson,Stefan Johansson,mclaren,McLaren,,TWO_SESSION,2,15,15,82185,82185,,,,2,15,15,,DNF,,,,1,false,Collision
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,11,16,16,82214,82214,,,,11,16,16,,DNF,,,,1,false,Collision
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,10,17,17,82593,82593,,,,10,17,17,,DNF,,,,1,false,Collision
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,5,5,78742,78742,,,,1,5,5,,DNF,,,,0,false,Collision
+450,1987,14,1987-10-18,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pascal-fabre,Pascal Fabre,ags,AGS,,TWO_SESSION,14,27,27,88655,88655,,,,14,,,,DNQ,,,,,false,

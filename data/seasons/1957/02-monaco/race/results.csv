@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,juan-manuel-fangio,Juan Manuel Fangio,maserati,Maserati,,TWO_SESSION,32,1,1,102700,102700,,,,32,1,1,1,1,11412800,0,,105,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,20,4,4,104400,104400,,,,20,4,4,2,2,11438000,25200,,105,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,masten-gregory,Masten Gregory,maserati,Maserati,,TWO_SESSION,2,10,10,108400,108400,,,,2,10,10,3,3,,,2,103,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,stuart-lewis-evans,Stuart Lewis-Evans,connaught,Connaught,,TWO_SESSION,10,13,13,109100,109100,,,,10,13,13,4,4,,,3,102,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,30,6,6,106700,106700,,,,30,6,6,5,5,,,5,100,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,14,15,15,109300,109300,,,,14,15,15,6,6,,,5,100,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,24,9,9,107900,107900,,,,24,9,9,7,7,,,,95,false,Engine
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,24,,,7,7,,,,,true,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,giorgio-scarlatti,Giorgio Scarlatti,maserati,Maserati,,TWO_SESSION,34,14,14,109200,109200,,,,34,14,14,,DNF,,,,64,false,Oil leak
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,harry-schell,Harry Schell,maserati,Maserati,,TWO_SESSION,,,,,,,,,34,,,,DNF,,,,,true,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,ron-flockhart,Ron Flockhart,brm,BRM,,TWO_SESSION,6,11,11,108600,108600,,,,6,11,11,,DNF,,,,60,false,Engine
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-menditeguy,Carlos Menditéguy,maserati,Maserati,,TWO_SESSION,36,7,7,106700,106700,,,,36,7,7,,DNF,,,,51,false,Spun off
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,ivor-bueb,Ivor Bueb,connaught,Connaught,,TWO_SESSION,12,16,16,109400,109400,,,,12,16,16,,DNF,,,,47,false,Fuel leak
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,harry-schell,Harry Schell,maserati,Maserati,,TWO_SESSION,38,8,8,107300,107300,,,,38,8,8,,DNF,,,,23,false,Suspension
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,22,12,12,108700,108700,,,,22,12,12,,DNF,,,,10,false,Accident
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,28,5,5,106400,106400,,,,28,5,5,,DNF,,,,4,false,Accident
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,26,2,2,103300,103300,,,,26,2,2,,DNF,,,,4,false,Accident
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,18,3,3,103600,103600,,,,18,3,3,,DNF,,,,4,false,Accident
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,roy-salvadori,Roy Salvadori,brm,BRM,,TWO_SESSION,8,17,17,109600,109600,,,,8,,,,DNQ,,,,,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,hans-herrmann,Hans Herrmann,maserati,Maserati,,TWO_SESSION,40,18,18,109900,109900,,,,40,,,,DNQ,,,,,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,andre-simon,André Simon,maserati,Maserati,,TWO_SESSION,4,19,19,111700,111700,,,,4,,,,DNQ,,,,,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-piotti,Luigi Piotti,maserati,Maserati,,TWO_SESSION,42,20,20,114300,114300,,,,42,,,,DNQ,,,,,false,
+58,1957,2,1957-05-19,Monaco Grand Prix,Circuit de Monaco,monaco,les-leston,Les Leston,cooper,Cooper,,TWO_SESSION,16,21,21,118900,118900,,,,16,,,,DNQ,,,,,false,

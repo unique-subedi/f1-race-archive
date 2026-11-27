@@ -1,0 +1,18 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,3,2,2,89600,89600,,,,3,2,2,1,1,7683300,0,,82,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,8,8,8,91700,91700,,,,8,8,8,2,2,7733100,49800,,82,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,9,6,6,91700,91700,,,,9,6,6,3,3,7733600,50300,,82,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,10,3,3,91000,91000,,,,10,3,3,4,4,7737100,53800,,82,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,11,4,4,91100,91100,,,,11,4,4,5,5,,,1,81,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,neville-lederle,Neville Lederle,lotus,Lotus,,TWO_SESSION,20,10,10,93600,93600,,,,20,10,10,6,6,,,4,78,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,4,7,7,91700,91700,,,,4,7,7,7,7,,,4,78,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,john-love,John Love,cooper,Cooper,,TWO_SESSION,18,12,12,96400,96400,,,,18,12,12,8,8,,,4,78,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,bruce-johnstone,Bruce Johnstone,brm,BRM,,TWO_SESSION,5,17,17,,,,,,5,17,17,9,9,,,6,76,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,ernie-pieterse,Ernie Pieterse,lotus,Lotus,,TWO_SESSION,14,13,13,96800,96800,,,,14,13,13,10,10,,,11,71,false,
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,15,16,16,99200,99200,,,,15,16,16,11,11,,,,70,false,Fuel system
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,1,1,1,89300,89300,,,,1,1,1,,DNF,,,,62,false,Oil leak
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,doug-serrurier,Doug Serrurier,lds,LDS,,TWO_SESSION,21,14,14,96800,96800,,,,21,14,14,,DNF,,,,62,false,Radiator
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,roy-salvadori,Roy Salvadori,lola,Lola,,TWO_SESSION,7,11,11,95400,95400,,,,7,11,11,,DNF,,,,56,false,Fuel leak
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,mike-harris,Mike Harris,cooper,Cooper,,TWO_SESSION,22,15,15,99100,99100,,,,22,15,15,,DNF,,,,31,false,Wheel bearing
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,john-surtees,John Surtees,lola,Lola,,TWO_SESSION,6,5,5,91500,91500,,,,6,5,5,,DNF,,,,26,false,Engine
+111,1962,9,1962-12-29,South African Grand Prix,Prince George Circuit,east-london,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,2,9,9,92700,92700,,,,2,9,9,,DNF,,,,11,false,Gearbox

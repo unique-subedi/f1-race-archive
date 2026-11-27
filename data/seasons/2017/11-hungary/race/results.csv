@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,1,1,,76276,77244,76802,76276,5,1,1,1,1,5986713,0,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,2,2,,76444,77364,77207,76444,7,2,2,2,2,5987621,908,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,76530,78058,77362,76530,77,3,3,3,3,5999175,12462,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,76693,77492,76693,76707,44,4,4,4,4,5999598,12885,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,76797,77266,77028,76797,33,5,5,5,5,5999989,13276,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,8,8,,77549,78395,77919,77549,14,7,7,6,6,6057936,71223,,70,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,10,10,,78311,78948,78311,78912,55,9,9,7,7,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,14,14,,78639,79095,78639,,11,13,13,8,8,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,12,12,,78495,78843,78495,,31,11,11,9,9,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,9,9,,77894,78479,78000,77894,2,8,8,10,10,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,13,13,,78538,78702,78538,,26,16,16,11,11,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,jolyon-palmer,Jolyon Palmer,renault,Renault,,KNOCKOUT,30,11,11,,78415,78699,78415,,30,10,10,12,12,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,79095,79095,,,20,15,15,13,13,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,17,17,,79102,79102,,,18,17,17,14,14,,,1,69,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,pascal-wehrlein,Pascal Wehrlein,sauber,Sauber,,KNOCKOUT,94,18,18,,79839,79839,,,94,18,18,15,15,,,2,68,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,20,20,,79972,79972,,,9,20,20,16,16,,,2,68,false,
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,7,7,,77468,78137,77655,77468,27,12,12,17,17,,,,67,false,Brakes
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,paul-di-resta,Paul di Resta,williams,Williams,,KNOCKOUT,40,19,19,,79868,79868,,,40,19,19,,DNF,,,,60,false,Oil leak
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,15,15,,78771,79085,78771,,8,14,14,,DNF,,,,20,false,Wheel nut
+967,2017,11,2017-07-30,Hungarian Grand Prix,Hungaroring,hungaroring,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,6,6,,76818,77702,77698,76818,3,6,6,,DNF,,,,0,false,Radiator

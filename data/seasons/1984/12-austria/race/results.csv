@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,4,4,86715,86715,,,,8,4,4,1,1,4872851,0,,51,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,1,1,86173,86173,,,,1,1,1,2,2,4896376,23525,,51,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,12,12,89694,89694,,,,27,12,12,3,3,4921849,48998,,51,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,teo-fabi,Teo Fabi,brabham,Brabham,,TWO_SESSION,2,7,7,87201,87201,,,,2,7,7,4,4,4929163,56312,,51,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,17,17,91189,91189,,,,18,17,17,5,5,,,1,50,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,19,19,91655,91655,,,,17,19,19,6,6,,,1,50,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,15,15,91003,91003,,,,28,15,15,7,7,,,1,50,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,21,21,92270,92270,,,,25,21,21,8,8,,,2,49,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,24,24,94128,94128,,,,10,24,24,9,9,,,2,49,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,13,13,90736,90736,,,,22,13,13,10,10,,,,48,false,Out of fuel
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,25,25,94495,94495,,,,9,25,25,11,11,,,3,48,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,gerhard-berger,Gerhard Berger,ats-wheels,ATS,,TWO_SESSION,31,20,20,91904,91904,,,,31,20,20,12,12,,,3,48,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,5,5,86748,86748,,,,15,5,5,,DNF,,,,42,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,10,10,89200,89200,,,,19,10,10,,DNF,,,,35,false,Oil pressure
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,8,8,87558,87558,,,,12,8,8,,DNF,,,,32,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,2,2,86203,86203,,,,7,2,2,,DNF,,,,28,false,Spun off
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,3,3,86318,86318,,,,11,3,3,,DNF,,,,28,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,26,26,95605,95605,,,,21,26,26,,NC,,,28,23,false,
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,16,16,91045,91045,,,,23,16,16,,DNF,,,,18,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,87123,87123,,,,16,6,6,,DNF,,,,17,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,18,18,91588,91588,,,,26,18,18,,DNF,,,,15,false,Injection
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,9,9,88760,88760,,,,6,9,9,,DNF,,,,15,false,Handling
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,11,11,89228,89228,,,,5,11,11,,DNF,,,,12,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,jo-gartner,Jo Gartner,osella,Osella,,TWO_SESSION,30,22,22,93019,93019,,,,30,22,22,,DNF,,,,6,false,Engine
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,23,23,93172,93172,,,,24,23,23,,DNF,,,,4,false,Gearbox
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,14,14,90853,90853,,,,14,14,14,,DNS,,,,,false,Gearbox
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements
+400,1984,12,1984-08-19,Austrian Grand Prix,Red Bull Ring,spielberg,stefan-johansson,Stefan Johansson,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements

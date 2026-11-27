@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,6,6,73403,73403,,,,5,6,6,1,1,5566309,0,,71,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,2,2,71683,71683,,,,2,2,2,2,2,5567291,982,,71,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,1,1,71494,71494,,,,0,1,1,3,3,5574515,8206,,71,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,5,5,73101,73101,,,,27,5,5,4,4,5633914,67605,,71,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,13,13,75016,75016,,,,29,13,13,5,5,,,1,70,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,11,11,74708,74708,,,,25,11,11,6,6,,,1,70,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,12,12,74833,74833,,,,30,12,12,7,7,,,2,69,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,24,19,19,75942,75942,,,,24,19,19,8,8,,,2,69,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,24,24,76651,76651,,,,23,24,24,9,9,,,2,69,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,20,20,76144,76144,,,,19,20,20,10,10,,,2,69,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,22,22,76417,76417,,,,20,22,22,11,11,,,3,68,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,17,17,75904,75904,,,,4,17,17,12,12,,,3,68,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,15,15,75433,75433,,,,14,15,15,13,13,,,3,68,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,26,26,77739,77739,,,,22,26,26,14,14,,,3,68,false,
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,9,9,74388,74388,,,,9,9,9,15,15,,,,63,false,Collision
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,7,7,73863,73863,,,,6,7,7,16,16,,,,63,false,Collision
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,pedro-lamy,Pedro Lamy,lotus,Lotus,,TWO_SESSION,11,18,18,75920,75920,,,,11,18,18,,DNF,,,,61,false,Spun off
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,14,14,75183,75183,,,,12,14,14,,DNF,,,,60,false,Spun off
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,10,10,74577,74577,,,,26,10,10,,DNF,,,,51,false,Collision
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,25,25,77118,77118,,,,21,25,25,,DNF,,,,38,false,Gearbox
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,8,8,73933,73933,,,,28,8,8,,DNF,,,,35,false,Suspension
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,7,3,3,72443,72443,,,,7,3,3,,DNF,,,,32,false,Accident
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,16,16,75491,75491,,,,10,16,16,,DNF,,,,27,false,Gearbox
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,4,4,72491,72491,,,,8,4,4,,DNF,,,,19,false,Engine
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,21,21,76186,76186,,,,3,21,21,,DNF,,,,12,false,Spun off
+546,1993,14,1993-09-26,Portuguese Grand Prix,Autódromo do Estoril,estoril,emanuele-naspetti,Emanuele Naspetti,jordan,Jordan,,TWO_SESSION,15,23,23,76566,76566,,,,15,23,23,,DNF,,,,8,false,Engine

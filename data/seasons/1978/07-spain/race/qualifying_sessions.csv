@@ -1,0 +1,6 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,hector-rebaque,Héctor Rebaque,lotus,Lotus,pre_qualifying,,25,1,1,79840,79840,,,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,rolf-stommelen,Rolf Stommelen,arrows,Arrows,pre_qualifying,,36,2,2,79970,79970,,,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,arturo-merzario,Arturo Merzario,merzario,Merzario,pre_qualifying,,37,3,3,80030,80030,,,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,brett-lunger,Brett Lunger,mclaren,McLaren,pre_qualifying,,30,4,4,80190,80190,,,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,keke-rosberg,Keke Rosberg,theodore,Theodore,pre_qualifying,,32,5,5,81250,81250,,,

@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,84118,84118,,,,5,1,1,1,1,6146415,0,,69,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,4,4,85192,85192,,,,1,4,4,2,2,6167074,20659,,69,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,3,3,84384,84384,,,,6,3,3,3,3,6182677,36262,,69,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,mclaren,McLaren,,TWO_SESSION,2,6,6,85533,85533,,,,2,6,6,4,4,6242088,95673,,69,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,2,2,84188,84188,,,,12,2,2,5,5,,,1,68,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,5,5,85224,85224,,,,25,5,5,6,6,,,1,68,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,8,8,86447,86447,,,,26,8,8,7,7,,,1,68,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,11,11,87495,87495,,,,27,11,11,8,8,,,1,68,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,19,19,89111,89111,,,,3,18,18,9,9,,,2,67,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,15,13,13,88058,88058,,,,15,13,13,10,10,,,3,66,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,17,17,88639,88639,,,,4,16,16,11,11,,,4,65,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,huub-rothengatter,Huub Rothengatter,zakspeed,Zakspeed,,TWO_SESSION,29,24,24,92113,92113,,,,29,23,23,12,12,,,6,63,false,
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,9,9,86483,86483,,,,7,9,9,,DNF,,,,44,false,Turbo
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,21,23,23,91479,91479,,,,21,22,22,,DNF,,,,43,false,Gearbox
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-de-cesaris,Andrea de Cesaris,minardi,Minardi,,TWO_SESSION,23,21,21,89854,89854,,,,23,20,20,,DNF,,,,40,false,Gearbox
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,12,12,87614,87614,,,,18,12,12,,DNF,,,,38,false,Electrical
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gerhard-berger,Gerhard Berger,benetton,Benetton,,TWO_SESSION,20,7,7,86439,86439,,,,20,7,7,,DNF,,,,34,false,Turbo
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,18,18,88881,88881,,,,28,17,17,,DNF,,,,29,false,Accident
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-dumfries,Johnny Dumfries,lotus,Lotus,,TWO_SESSION,11,16,16,88521,88521,,,,11,15,15,,DNF,,,,28,false,Accident
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,14,22,22,90005,90005,,,,14,21,21,,DNF,,,,24,false,Engine
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-warwick,Derek Warwick,brabham,Brabham,,TWO_SESSION,8,10,10,87413,87413,,,,8,10,10,,DNF,,,,20,false,Engine
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,20,20,89653,89653,,,,24,19,19,,DNF,,,,17,false,Turbo
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,15,15,88102,88102,,,,19,14,14,,DNF,,,,13,false,Battery
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,christian-danner,Christian Danner,osella,Osella,,TWO_SESSION,22,25,25,101436,101436,,,,22,24,24,,DNF,,,,6,false,Turbo
+426,1986,6,1986-06-15,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,lola,Lola,,TWO_SESSION,16,14,14,88095,88095,,,,16,,,,DNS,,,,,false,Accident in warm-up

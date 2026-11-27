@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,77762,77762,,,,1,1,1,1,1,5626933,0,,65,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,3,3,78233,78233,,,,8,3,3,2,2,5632649,5716,,65,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,2,2,78020,78020,,,,2,2,2,3,3,5644934,18001,,65,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,9,9,79377,79377,,,,3,9,9,4,4,5688955,62022,,65,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,7,7,79006,79006,,,,4,7,7,5,5,,,1,64,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,13,13,79623,79623,,,,21,13,13,6,6,,,1,64,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,79615,79615,,,,14,12,12,7,7,,,1,64,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralph-firman,Ralph Firman,jordan,Jordan,,ONE_LAP,12,15,15,80215,80215,,,,12,15,15,8,8,,,2,63,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,5,5,78704,78704,,,,17,5,5,9,9,,,2,63,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,14,14,79646,79646,,,,9,14,14,10,10,,,2,63,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,justin-wilson,Justin Wilson,minardi,Minardi,,ONE_LAP,18,18,18,82104,82104,,,,18,18,18,11,11,,,2,63,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,19,19,82237,82237,,,,19,19,19,12,12,,,3,62,false,
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,17,17,80976,80976,,,,11,17,17,,DNF,,,,43,false,Engine
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,6,6,78811,78811,,,,20,6,6,,DNF,,,,41,false,Gearbox
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,10,10,79427,79427,,,,10,10,10,,DNF,,,,38,false,Suspension
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,8,8,79128,79128,,,,5,8,8,,DNF,,,,17,false,Collision
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,11,11,79563,79563,,,,16,11,11,,DNF,,,,12,false,Electrical
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,4,4,78615,78615,,,,7,4,4,,DNF,,,,0,false,Collision
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,antonio-pizzonia,Antônio Pizzonia,jaguar,Jaguar,,ONE_LAP,15,16,16,80308,80308,,,,15,16,16,,DNF,,,,0,false,Collision
+702,2003,5,2003-05-04,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,20,20,,,,,,6,20,20,,DNF,,,,0,false,Collision

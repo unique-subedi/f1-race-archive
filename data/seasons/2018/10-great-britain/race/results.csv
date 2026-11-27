@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,2,2,,85936,86585,86372,85936,5,2,2,1,1,5249784,0,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,85892,86818,86256,85892,44,1,1,2,2,5252048,2264,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,3,3,,85990,87549,86483,85990,7,3,3,3,3,5253436,3652,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,4,4,,86217,87025,86413,86217,77,4,4,4,4,5258667,8883,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,6,6,,87099,87979,87369,87099,3,6,6,5,5,5259284,9500,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,11,11,,87901,88017,87901,,27,11,11,6,6,5278004,28220,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,10,10,,87843,88279,87843,88194,31,10,10,7,7,5279714,29930,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,13,13,,88139,88187,88139,,14,13,13,8,8,5280899,31115,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,7,7,,87244,88143,87730,87244,20,7,7,9,9,5282972,33188,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,12,12,,87928,88210,87928,,11,12,12,10,10,5284492,34708,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,17,17,,89096,89096,,,2,17,17,11,11,5285558,35774,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,,NC,,,,,,18,,PL,12,12,5287890,38106,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,14,14,,88343,88399,88343,,10,14,14,13,13,5288913,39129,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,sergey-sirotkin,Sergey Sirotkin,williams,Williams,,KNOCKOUT,35,18,18,,89252,89252,,,35,,PL,14,14,5297897,48113,,52,false,
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,86602,87309,87013,86602,33,5,5,15,15,,,,46,false,Brakes
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,8,8,,87455,88086,87522,87455,8,8,8,,DNF,,,,37,false,Collision
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,carlos-sainz-jr,Carlos Sainz Jr.,renault,Renault,,KNOCKOUT,55,16,16,,88456,88456,,,55,16,16,,DNF,,,,37,false,Collision
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,15,15,,88249,88249,88391,,9,15,15,,DNF,,,,31,false,Accident
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,charles-leclerc,Charles Leclerc,sauber,Sauber,,KNOCKOUT,16,9,9,,87790,87962,87790,87879,16,9,9,,DNF,,,,18,false,Wheel
+986,2018,10,2018-07-08,British Grand Prix,Silverstone Circuit,silverstone,brendon-hartley,Brendon Hartley,toro-rosso,Toro Rosso,,KNOCKOUT,,,,,,,,,28,,PL,,DNF,,,,1,false,Power unit

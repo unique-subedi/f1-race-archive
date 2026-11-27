@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,80827,81901,81682,80827,44,1,1,1,1,5068471,0,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,81424,81996,81984,81424,33,7,7,2,2,5094214,25743,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,5,5,,81670,82422,81894,81670,14,3,3,3,3,5127928,59457,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,11,11,,82346,82398,82346,,11,11,11,4,4,5130777,62306,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,9,9,,82012,82565,82012,82028,31,9,9,5,5,5149041,80570,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,12,12,,82460,82551,82460,,18,12,12,6,6,5149745,81274,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,7,7,,81840,82304,82241,81840,55,5,5,7,7,5150382,81911,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,13,13,,82463,82742,82463,,16,13,13,8,8,5151597,83126,,57,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,6,6,,81731,82839,82216,81731,4,4,4,9,9,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,10,10,,82146,82549,82146,82785,5,10,10,10,10,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,4,4,,81640,82535,81728,81640,10,2,2,11,11,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,14,14,,82597,82688,82597,,3,14,14,12,12,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,8,8,,81881,82458,82058,81881,22,8,8,13,13,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,16,16,,83156,83156,,,7,16,16,14,14,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,18,18,,83262,83262,,,99,18,18,15,15,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,19,19,,83407,83407,,,47,19,19,16,16,,,1,56,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,15,15,,82756,82863,82756,,63,15,15,17,17,,,2,55,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,nikita-mazepin,Nikita Mazepin,haas,Haas,,KNOCKOUT,9,20,20,,85859,85859,,,9,20,20,18,18,,,2,55,false,
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,17,17,,83213,83213,,,6,17,17,,DNF,,,,50,false,Puncture
+1055,2021,20,2021-11-21,Qatar Grand Prix,Lusail International Circuit,lusail,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,81478,82016,81991,81478,77,6,6,,DNF,,,,48,false,Puncture damage

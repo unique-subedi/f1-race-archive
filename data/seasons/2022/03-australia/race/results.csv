@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,1,1,,77868,78881,78606,77868,16,1,1,1,1,5266548,0,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,3,3,,78240,78834,78340,78240,11,3,3,2,2,5287072,20524,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,78933,79405,79076,78933,63,6,6,3,3,5292141,25593,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,5,5,,78825,79401,79106,78825,44,5,5,4,4,5295091,28543,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,4,4,,78703,79280,79066,78703,4,4,4,5,5,5319851,53303,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,7,7,,79032,79665,79130,79032,3,7,7,6,6,5320285,53737,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,8,8,,79061,79605,79136,79061,31,8,8,7,7,5328231,61683,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,12,12,,79251,79251,79410,,77,12,12,8,8,5334987,68439,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,11,11,,79226,79580,79226,,10,11,11,9,9,5342769,76221,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,,DSQ,,80135,80135,,,23,20,20,10,10,5345930,79382,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,14,14,,79910,79910,80155,,24,14,14,11,11,5348243,81695,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,,NC,,,,,,18,19,19,12,12,5355146,88598,,58,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,15,15,,80104,80104,80465,,47,15,15,13,13,,,1,57,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,80254,80254,,,20,16,16,14,14,,,1,57,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,13,13,,79424,79742,79424,,22,13,13,15,15,,,1,57,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,18,18,,81372,81372,,,6,18,18,16,16,,,1,57,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,10,10,,78815,79192,78815,,14,10,10,17,17,,,1,57,false,
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,2,2,,78154,78580,78611,78154,1,2,2,,DNF,,,,38,false,Fuel leak
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,17,17,,81149,81149,,,5,17,17,,DNF,,,,22,false,Accident
+1060,2022,3,2022-04-10,Australian Grand Prix,Albert Park Circuit,melbourne,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,9,9,,78469,78983,78469,79408,55,9,9,,DNF,,,,1,false,Spun off

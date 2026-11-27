@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,8,8,86259,86259,,,,26,8,8,1,1,6415520,0,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,9,9,86380,86380,,,,2,9,9,2,2,6423969,8449,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,12,12,86542,86542,,,,12,12,12,3,3,6429887,14367,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,6,6,86209,86209,,,,4,6,6,4,4,6431828,16308,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,2,2,85545,85545,,,,7,2,2,5,5,6434255,18735,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,85404,85404,,,,5,1,1,6,6,6440797,25277,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,14,14,86616,86616,,,,22,14,14,7,7,6446786,31266,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jean-pierre-jarier,Jean-Pierre Jarier,penske,Penske,,TWO_SESSION,34,17,17,87537,87537,,,,34,17,17,8,8,6480087,64567,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,16,16,16,87492,87492,,,,16,16,16,9,9,6497999,82479,,72,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,5,5,86127,86127,,,,8,5,5,10,10,,,1,71,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,22,22,88205,88205,,,,30,22,22,11,11,,,1,71,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,3,3,85626,85626,,,,1,3,3,12,12,,,1,71,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,rupert-keegan,Rupert Keegan,hesketh,Hesketh,,TWO_SESSION,24,24,24,88404,88404,,,,24,24,24,13,13,,,1,71,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,david-purley,David Purley,lec,LEC,,TWO_SESSION,31,19,19,87716,87716,,,,31,19,19,14,14,,,2,70,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,patrick-neve,Patrick Nève,march,March,,TWO_SESSION,27,20,20,87758,87758,,,,27,20,20,15,15,,,3,69,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,25,23,23,88377,88377,,,,25,23,23,16,16,,,4,68,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,11,11,86529,86529,,,,17,11,11,17,17,,,5,67,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,28,18,18,87620,87620,,,,28,18,18,18,18,,,6,66,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,7,7,86227,86227,,,,6,7,7,19,19,,,,64,false,Wheel bearing
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,ian-scheckter,Ian Scheckter,march,March,,TWO_SESSION,10,21,21,87806,87806,,,,10,21,21,,DNF,,,,61,false,Transmission
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,13,13,86573,86573,,,,19,13,13,,DNF,,,,52,false,Fuel pressure
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,11,15,15,86826,86826,,,,11,15,15,,DNF,,,,47,false,Handling
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,4,4,85681,85681,,,,20,4,4,,DNF,,,,29,false,Accident
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,10,10,86383,86383,,,,3,10,10,,DNF,,,,7,false,Ignition
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,25,25,88463,88463,,,,9,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,emilio-de-villota,Emilio de Villota,mclaren,McLaren,,TWO_SESSION,36,26,26,88708,88708,,,,36,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,larry-perkins,Larry Perkins,surtees,Surtees,,TWO_SESSION,18,27,27,88766,88766,,,,18,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,boy-hayje,Boy Hayje,march,March,,TWO_SESSION,33,28,28,89086,89086,,,,33,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,hector-rebaque,Héctor Rebaque,hesketh,Hesketh,,TWO_SESSION,39,29,29,89889,89889,,,,39,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,conny-andersson,Conny Andersson,brm,BRM,,TWO_SESSION,35,30,30,90286,90286,,,,35,,,,DNQ,,,,,false,
+288,1977,8,1977-06-19,Swedish Grand Prix,Anderstorp Raceway,anderstorp,mikko-kozarowitzky,Mikko Kozarowitzky,march,March,,TWO_SESSION,32,31,31,91079,91079,,,,32,,,,DNQ,,,,,false,

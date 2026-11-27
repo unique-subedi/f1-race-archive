@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,4,1,1,427000,427000,,,,4,1,1,1,1,6132300,0,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,9,7,7,433400,433400,,,,9,7,7,2,2,6180600,48300,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,4,4,431600,431600,,,,10,4,4,3,3,6199000,66700,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,howden-ganley,Howden Ganley,brm,BRM,,TWO_SESSION,17,18,18,442300,442300,,,,17,18,18,4,4,6272500,140200,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,brian-redman,Brian Redman,mclaren,McLaren,,TWO_SESSION,5,19,19,443200,443200,,,,5,19,19,5,5,6288000,155700,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,graham-hill,Graham Hill,brabham,Brabham,,TWO_SESSION,11,15,15,438400,438400,,,,11,15,15,6,6,6311900,179600,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,26,21,21,444800,444800,,,,26,21,21,7,7,6312400,180100,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,28,27,27,455900,455900,,,,28,27,27,8,8,6443000,310700,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,6,13,13,437300,437300,,,,6,13,13,9,9,6452500,320200,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,7,5,5,432200,432200,,,,7,5,5,10,10,6476000,343700,,14,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,1,2,2,428700,428700,,,,1,2,2,11,11,,,,13,false,Collision
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,arturo-merzario,Arturo Merzario,ferrari,Ferrari,,TWO_SESSION,19,22,22,445900,445900,,,,19,22,22,12,12,,,1,13,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,andrea-de-adamich,Andrea de Adamich,surtees,Surtees,,TWO_SESSION,16,20,20,443700,443700,,,,16,20,20,13,13,,,1,13,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,tim-schenken,Tim Schenken,surtees,Surtees,,TWO_SESSION,15,12,12,437200,437200,,,,15,12,12,14,14,,,1,13,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,chris-amon,Chris Amon,matra,Matra,,TWO_SESSION,8,8,8,433900,433900,,,,8,8,8,15,15,,,1,13,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,carlos-pace,Carlos Pace,march,March,,TWO_SESSION,21,11,11,436600,436600,,,,21,11,11,,NC,,,3,11,false,
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,henri-pescarolo,Henri Pescarolo,march,March,,TWO_SESSION,20,9,9,434400,434400,,,,20,9,9,,DNF,,,,10,false,Accident
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,2,3,3,429900,429900,,,,2,3,3,,DNF,,,,10,false,Gearbox
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,3,10,10,434500,434500,,,,3,10,10,,DNF,,,,8,false,Engine
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,14,16,16,441000,441000,,,,14,16,16,,DNF,,,,8,false,Suspension
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,12,6,6,432400,432400,,,,12,6,6,,DNF,,,,6,false,Differential
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,rolf-stommelen,Rolf Stommelen,eifelland,Eifelland,,TWO_SESSION,22,14,14,437500,437500,,,,22,14,14,,DNF,,,,6,false,Electrical
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,david-walker,David Walker,lotus,Lotus,,TWO_SESSION,25,23,23,449500,449500,,,,25,23,23,,DNF,,,,6,false,Oil leak
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,derek-bell,Derek Bell,tecno,Tecno,,TWO_SESSION,27,25,25,453300,453300,,,,27,25,25,,DNF,,,,4,false,Engine
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,dave-charlton,Dave Charlton,lotus,Lotus,,TWO_SESSION,29,26,26,454100,454100,,,,29,26,26,,DNF,,,,4,false,Physical
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,niki-lauda,Niki Lauda,march,March,,TWO_SESSION,23,24,24,452200,452200,,,,23,24,24,,DNF,,,,4,false,Oil leak
+216,1972,8,1972-07-30,German Grand Prix,Nürburgring,nurburgring,reine-wisell,Reine Wisell,brm,BRM,,TWO_SESSION,18,17,17,441400,441400,,,,18,17,17,,DNF,,,,3,false,Engine

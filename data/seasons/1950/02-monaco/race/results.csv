@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,34,1,1,110200,110200,,,,34,1,1,1,1,11598700,0,,100,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,40,7,7,113800,113800,,,,40,7,7,2,2,,,1,99,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,48,8,8,116300,116300,,,,48,8,8,3,3,,,2,98,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,raymond-sommer,Raymond Sommer,ferrari,Ferrari,,TWO_SESSION,42,9,9,116600,116600,,,,42,9,9,4,4,,,3,97,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,birabongse-bhanudej,Birabongse Bhanudej,maserati,Maserati,,TWO_SESSION,50,15,15,122200,122200,,,,50,15,15,5,5,,,5,95,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,bob-gerard,Bob Gerard,era,ERA,,TWO_SESSION,26,16,16,123400,123400,,,,26,16,16,6,6,,,6,94,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,6,19,19,132000,132000,,,,6,19,19,7,7,,,6,94,false,
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,38,6,6,112300,112300,,,,38,6,6,,DNF,,,,63,false,Axle
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,14,4,4,114100,114100,,,,14,4,4,,DNF,,,,36,false,Oil leak
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,jose-froilan-gonzalez,José Froilán González,maserati,Maserati,,TWO_SESSION,2,3,3,113700,113700,,,,2,3,3,,DNF,,,,1,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,36,5,5,114200,114200,,,,36,5,5,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,32,2,2,112800,112800,,,,32,2,2,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,16,10,10,117700,117700,,,,16,10,10,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,10,11,11,120400,120400,,,,10,11,11,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,harry-schell,Harry Schell,cooper,Cooper,,TWO_SESSION,8,20,20,,,,,,8,20,20,,DNF,,,,0,false,Collision
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,52,12,12,120700,120700,,,,52,12,12,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,simca-gordini,Simca-Gordini,,TWO_SESSION,12,13,13,121400,121400,,,,12,13,13,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,cuth-harrison,Cuth Harrison,era,ERA,,TWO_SESSION,24,14,14,121600,121600,,,,24,14,14,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,franco-rol,Franco Rol,maserati,Maserati,,TWO_SESSION,44,17,17,124500,124500,,,,44,17,17,,DNF,,,,0,false,Accident
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,28,21,21,,,,,,28,,,,DNS,,,,,false,Engine
+2,1950,2,1950-05-21,Monaco Grand Prix,Circuit de Monaco,monaco,alfredo-pian,Alfredo Pián,maserati,Maserati,,TWO_SESSION,4,18,18,,,,,,4,18,18,,DNS,,,,,false,Accident in practice

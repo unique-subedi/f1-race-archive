@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,20,5,5,101100,101100,,,,20,5,5,1,1,10347900,0,,100,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-musso,Luigi Musso,ferrari,Ferrari,,TWO_SESSION,34,10,10,102600,102600,,,,34,10,10,2,2,10368100,20200,,100,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,36,9,9,102400,102400,,,,36,9,9,3,3,10386700,38800,,100,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,16,3,3,101000,101000,,,,16,3,3,4,4,,,3,97,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,8,11,11,103800,103800,,,,8,12,12,5,5,,,9,91,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,cliff-allison,Cliff Allison,lotus,Lotus,,TWO_SESSION,24,13,13,104600,104600,,,,24,13,13,6,6,,,13,87,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,40,12,12,104300,104300,,,,40,11,11,,DNF,,,,91,false,Engine
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jo-bonnier,Jo Bonnier,maserati,Maserati,,TWO_SESSION,58,16,16,105000,105000,,,,58,16,16,,DNF,,,,71,false,Accident
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,26,15,15,105000,105000,,,,26,15,15,,DNF,,,,69,false,Halfshaft
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,18,4,4,101000,101000,,,,18,4,4,,DNF,,,,56,false,Gearbox
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,38,6,6,101500,101500,,,,38,6,6,,DNF,,,,47,false,Fuel pump
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,28,8,8,102300,102300,,,,28,8,8,,DNF,,,,38,false,Engine
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jean-behra,Jean Behra,brm,BRM,,TWO_SESSION,6,2,2,100800,100800,,,,6,2,2,,DNF,,,,30,false,Brakes
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,giorgio-scarlatti,Giorgio Scarlatti,maserati,Maserati,,TWO_SESSION,46,14,14,104700,104700,,,,46,14,14,,DNF,,,,27,false,Engine
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,30,1,1,99800,99800,,,,30,1,1,,DNF,,,,22,false,Engine
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,stuart-lewis-evans,Stuart Lewis-Evans,vanwall,Vanwall,,TWO_SESSION,32,7,7,101800,101800,,,,32,7,7,,DNF,,,,12,false,Overheating
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,ron-flockhart,Ron Flockhart,cooper,Cooper,,TWO_SESSION,22,17,17,105900,105900,,,,22,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,paco-godia,Paco Godia,maserati,Maserati,,TWO_SESSION,4,18,18,106000,106000,,,,4,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-taramazzo,Luigi Taramazzo,maserati,Maserati,,TWO_SESSION,50,19,19,109000,109000,,,,50,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,gerino-gerini,Gerino Gerini,maserati,Maserati,,TWO_SESSION,48,20,20,109800,109800,,,,48,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-kessler,Bruce Kessler,connaught,Connaught,,TWO_SESSION,12,21,21,110500,110500,,,,12,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,maria-teresa-de-filippis,Maria Teresa de Filippis,maserati,Maserati,,TWO_SESSION,44,22,22,110800,110800,,,,44,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,paul-emery,Paul Emery,connaught,Connaught,,TWO_SESSION,14,23,23,110800,110800,,,,14,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,andre-testut,André Testut,maserati,Maserati,,TWO_SESSION,56,24,24,111400,111400,,,,56,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,giulio-cabianca,Giulio Cabianca,osca,O.S.C.A.,,TWO_SESSION,52,25,25,112000,112000,,,,52,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-piotti,Luigi Piotti,osca,O.S.C.A.,,TWO_SESSION,54,26,26,112400,112400,,,,54,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,42,27,27,114000,114000,,,,42,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,bernie-ecclestone,Bernie Ecclestone,connaught,Connaught,,TWO_SESSION,,,,,,,,,12,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,ken-kavanagh,Ken Kavanagh,maserati,Maserati,,TWO_SESSION,,,,,,,,,50,,,,DNQ,,,,,false,
+66,1958,2,1958-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,,,,,,,,,56,,,,DNQ,,,,,false,

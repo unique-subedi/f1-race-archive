@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,5,1,1,94080,94080,,,,5,1,1,1,1,5993618,0,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,9,3,3,94488,94488,,,,9,3,3,2,2,5997633,4015,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,ONE_LAP,17,9,9,95723,95723,,,,17,9,9,3,3,6018994,25376,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,ONE_LAP,6,2,2,94401,94401,,,,6,2,2,4,4,6019732,26114,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,christian-klien,Christian Klien,red-bull,Red Bull,,ONE_LAP,15,14,14,96472,96472,,,,15,14,14,5,5,6025457,31839,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,11,11,95898,95898,,,,12,11,11,6,6,6030018,36400,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,mark-webber,Mark Webber,williams,Williams,,ONE_LAP,7,10,10,95739,95739,,,,7,10,10,7,7,6030460,36842,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,3,4,4,94801,94801,,,,3,4,4,8,8,6034867,41249,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,david-coulthard,David Coulthard,red-bull,Red Bull,,ONE_LAP,14,7,7,95428,95428,,,,14,7,7,9,9,6037865,44247,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,jacques-villeneuve,Jacques Villeneuve,sauber,Sauber,,ONE_LAP,11,16,16,96788,96788,,,,11,16,16,10,10,6053595,59977,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,tiago-monteiro,Tiago Monteiro,jordan,Jordan,,ONE_LAP,18,19,19,99233,99233,,,,18,19,19,11,11,6078266,84648,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,8,8,95610,95610,,,,2,8,8,12,12,6086430,92812,,56,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,antonio-pizzonia,Antônio Pizzonia,williams,Williams,,ONE_LAP,8,13,13,96445,96445,,,,8,13,13,13,13,,,,55,false,Tyre
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,robert-doornbos,Robert Doornbos,minardi,Minardi,,ONE_LAP,20,20,20,99460,99460,,,,20,20,20,14,14,,,1,55,false,Out of fuel
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,jarno-trulli,Jarno Trulli,toyota,Toyota,,ONE_LAP,16,12,12,96044,96044,,,,16,12,12,15,15,,,1,55,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,christijan-albers,Christijan Albers,minardi,Minardi,,ONE_LAP,21,18,18,99105,99105,,,,21,,PL,16,16,,,5,51,false,
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,4,17,17,97083,97083,,,,4,17,17,,DNF,,,,34,false,Gearbox
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,narain-karthikeyan,Narain Karthikeyan,jordan,Jordan,,ONE_LAP,19,15,15,96707,96707,,,,19,,PL,,DNF,,,,28,false,Accident
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,ONE_LAP,10,5,5,95188,95188,,,,10,5,5,,DNF,,,,24,false,Engine
+750,2005,19,2005-10-16,Chinese Grand Prix,Shanghai International Circuit,shanghai,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,6,6,95301,95301,,,,1,,PL,,DNF,,,,22,false,Spun off

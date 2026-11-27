@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,4,4,96028,96028,,,,5,4,4,1,1,5652912,0,,56,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,2,2,95497,95497,,,,6,2,2,2,2,5692612,39700,,56,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,95266,95266,,,,1,1,1,3,3,5714707,61795,,56,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,8,8,97245,97245,,,,15,8,8,4,4,5722679,69767,,56,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,7,7,97199,97199,,,,7,7,7,5,5,,,1,55,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,14,14,98057,98057,,,,8,14,14,6,6,,,1,55,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,19,19,98959,98959,,,,25,19,19,7,7,,,1,55,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,13,13,98039,98039,,,,11,13,13,8,8,,,1,55,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,15,15,98141,98141,,,,10,15,15,9,9,,,2,54,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,17,17,98374,98374,,,,17,17,17,10,10,,,2,54,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,heinz-harald-frentzen,Heinz-Harald Frentzen,arrows,Arrows,,ONE_SESSION,20,11,11,97919,97919,,,,20,11,11,11,11,,,2,54,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,10,10,97694,97694,,,,24,10,10,12,12,,,3,53,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,9,9,97536,97536,,,,9,9,9,13,13,,,3,53,false,
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,3,3,95891,95891,,,,2,3,3,,DNF,,,,39,false,Engine
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,21,21,99454,99454,,,,23,21,21,,DNF,,,,34,false,Electrical
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,20,20,99121,99121,,,,16,20,20,,DNF,,,,30,false,Hydraulics
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,22,22,100158,100158,,,,22,22,22,,DNF,,,,29,false,Gearbox
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,5,5,96468,96468,,,,4,5,5,,DNF,,,,24,false,Engine
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,21,16,16,98284,98284,,,,21,16,16,,DNF,,,,20,false,Fuel pressure
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,6,6,96477,96477,,,,3,6,6,,DNF,,,,15,false,Engine
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,18,18,98390,98390,,,,12,18,18,,DNF,,,,9,false,Clutch
+682,2002,2,2002-03-17,Malaysian Grand Prix,Sepang International Circuit,sepang,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,12,12,97920,97920,,,,14,12,12,,DNF,,,,9,false,Overheating

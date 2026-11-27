@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,1,6,6,100600,100600,,,,1,6,6,1,1,7744200,0,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,2,4,4,100400,100400,,,,2,4,4,2,2,7768400,24200,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,10,3,3,100000,100000,,,,10,3,3,3,3,7794800,50600,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,stuart-lewis-evans,Stuart Lewis-Evans,vanwall,Vanwall,,TWO_SESSION,9,7,7,101400,101400,,,,9,7,7,4,4,7795000,50800,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,20,2,2,99800,99800,,,,20,2,2,5,5,7819000,74800,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,11,10,10,102000,102000,,,,11,10,10,6,6,7827400,83200,,75,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,8,9,9,101600,101600,,,,8,9,9,7,7,,,1,74,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,4,12,12,102600,102600,,,,4,12,12,8,8,,,2,73,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,carroll-shelby,Carroll Shelby,maserati,Maserati,,TWO_SESSION,5,15,15,104200,104200,,,,5,15,15,9,9,,,3,72,false,
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,3,11,11,102000,102000,,,,3,11,11,,DNF,,,,59,false,Engine
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,jo-bonnier,Jo Bonnier,maserati,Maserati,,TWO_SESSION,22,13,13,103000,103000,,,,22,13,13,,DNF,,,,49,false,Gearbox
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,gerino-gerini,Gerino Gerini,maserati,Maserati,,TWO_SESSION,6,18,18,113000,113000,,,,6,18,18,,DNF,,,,43,false,Gearbox
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,ian-burgess,Ian Burgess,cooper,Cooper,,TWO_SESSION,12,16,16,108400,108400,,,,12,16,16,,DNF,,,,40,false,Clutch
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,7,1,1,99400,99400,,,,7,1,1,,DNF,,,,25,false,Engine
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,cliff-allison,Cliff Allison,lotus,Lotus,,TWO_SESSION,17,5,5,100400,100400,,,,17,5,5,,DNF,,,,21,false,Engine
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,ivor-bueb,Ivor Bueb,connaught,Connaught,,TWO_SESSION,15,17,17,111400,111400,,,,15,17,17,,DNF,,,,19,false,Gearbox
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,jean-behra,Jean Behra,brm,BRM,,TWO_SESSION,19,8,8,101400,101400,,,,19,8,8,,DNF,,,,19,false,Suspension
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,alan-stacey,Alan Stacey,lotus,Lotus,,TWO_SESSION,18,20,20,118800,118800,,,,18,20,20,,DNF,,,,19,false,Overheating
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,16,14,14,103000,103000,,,,16,14,14,,DNF,,,,17,false,Overheating
+71,1958,7,1958-07-19,British Grand Prix,Silverstone Circuit,silverstone,jack-fairman,Jack Fairman,connaught,Connaught,,TWO_SESSION,14,19,19,118800,118800,,,,14,19,19,,DNF,,,,7,false,Ignition

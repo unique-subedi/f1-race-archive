@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,2,2,73971,73971,,,,1,2,2,1,1,5418133,0,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,1,1,73698,73698,,,,8,1,1,2,2,5426462,8329,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,10,10,74478,74478,,,,2,10,10,3,3,5449755,31622,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,5,5,74070,74070,,,,7,5,5,4,4,5450215,32082,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,4,4,73995,73995,,,,9,4,4,5,5,5450617,32484,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,3,3,73987,73987,,,,5,3,3,6,6,5453653,35520,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,9,9,74346,74346,,,,6,9,9,7,7,5454363,36230,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,6,6,74172,74172,,,,3,6,6,8,8,5461552,43419,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,74798,74798,,,,14,12,12,9,9,5470527,52394,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,marc-gene,Marc Gené,williams,Williams,,ONE_LAP,4,8,8,74275,74275,,,,4,8,8,10,10,5476299,58166,,70,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,13,13,75065,75065,,,,15,13,13,11,11,,,1,69,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,15,15,76177,76177,,,,11,15,15,12,12,,,1,69,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,16,16,76200,76200,,,,12,16,16,13,13,,,1,69,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,11,11,74553,74553,,,,16,11,11,14,14,,,1,69,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,14,14,75130,75130,,,,17,14,14,15,15,,,2,68,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,17,17,76807,76807,,,,18,17,17,16,16,,,2,68,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,18,18,77462,77462,,,,19,18,18,17,17,,,3,67,false,
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,19,19,77913,77913,,,,20,19,19,18,18,,,,65,false,Gearbox
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,20,20,78247,78247,,,,21,20,20,,DNF,,,,31,false,Spin
+723,2004,10,2004-07-04,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,7,7,74240,74240,,,,10,7,7,,DNF,,,,15,false,Engine

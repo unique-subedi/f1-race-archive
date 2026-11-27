@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,71,1,1,595800,595800,,,,71,1,1,1,1,12183300,0,,20,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,75,3,3,599000,599000,,,,75,3,3,2,2,12213800,30500,,20,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,74,2,2,597500,597500,,,,74,2,2,3,3,12462300,279000,,20,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,72,5,5,606600,606600,,,,72,5,5,4,4,12533500,350200,,20,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,piero-taruffi,Piero Taruffi,ferrari,Ferrari,,TWO_SESSION,73,6,6,612900,612900,,,,73,6,6,5,5,12652400,469100,,20,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,rudi-fischer,Rudi Fischer,ferrari,Ferrari,,TWO_SESSION,91,8,8,623800,623800,,,,91,8,8,6,6,,,1,19,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,82,9,9,628900,628900,,,,82,9,9,7,7,,,1,19,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,84,15,15,668200,668200,,,,84,15,15,8,8,,,1,19,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,pierre-levegh,Pierre Levegh,talbot-lago,Talbot-Lago,,TWO_SESSION,90,19,19,701900,701900,,,,90,19,19,9,9,,,2,18,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,jacques-swaters,Jacques Swaters,talbot-lago,Talbot-Lago,,TWO_SESSION,93,22,22,729100,729100,,,,93,22,22,10,10,,,2,18,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,94,18,18,693600,693600,,,,94,18,18,11,11,,,3,17,false,
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,87,11,11,652800,652800,,,,87,11,11,,DNF,,,,17,false,Accident
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,maurice-trintignant,Maurice Trintignant,simca-gordini,Simca-Gordini,,TWO_SESSION,81,14,14,667500,667500,,,,81,14,14,,DNF,,,,13,false,Engine
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,felice-bonetto,Felice Bonetto,alfa-romeo,Alfa Romeo,,TWO_SESSION,77,10,10,646100,646100,,,,77,10,10,,DNF,,,,12,false,Magneto
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,duncan-hamilton,Duncan Hamilton,talbot-lago,Talbot-Lago,,TWO_SESSION,88,20,20,709300,709300,,,,88,20,20,,DNF,,,,12,false,Oil pressure
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,paul-pietsch,Paul Pietsch,alfa-romeo,Alfa Romeo,,TWO_SESSION,78,7,7,615700,615700,,,,78,7,7,,DNF,,,,11,false,Accident
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,andre-simon,André Simon,simca-gordini,Simca-Gordini,,TWO_SESSION,83,12,12,657500,657500,,,,83,12,12,,DNF,,,,11,false,Engine
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,76,4,4,601000,601000,,,,76,4,4,,DNF,,,,8,false,Overheating
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,86,21,21,712900,712900,,,,86,21,21,,DNF,,,,4,false,Gearbox
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,toni-branca,Toni Branca,maserati,Maserati,,TWO_SESSION,92,17,17,686700,686700,,,,92,17,17,,DNF,,,,3,false,Engine
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,louis-chiron,Louis Chiron,talbot-lago,Talbot-Lago,,TWO_SESSION,85,13,13,660200,660200,,,,85,13,13,,DNF,,,,3,false,Ignition
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,79,16,16,685600,685600,,,,79,16,16,,DNF,,,,2,false,Engine
+13,1951,6,1951-07-29,German Grand Prix,Nürburgring,nurburgring,david-murray,David Murray,maserati,Maserati,,TWO_SESSION,,,,,,,,,89,,,,DNS,,,,,false,Engine

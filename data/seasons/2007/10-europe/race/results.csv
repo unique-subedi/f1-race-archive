@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,1,2,2,,90983,91074,90983,91741,1,2,2,1,1,7586358,0,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,5,3,3,,90912,91447,90912,91778,5,3,3,2,2,7594513,8155,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,15,6,6,,91661,92629,91661,92476,15,6,6,3,3,7652032,65674,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,alexander-wurz,Alexander Wurz,williams,Williams,,KNOCKOUT,17,12,12,,91996,92173,91996,,17,12,12,4,4,7652295,65937,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,20,20,,93151,93151,,,14,20,20,5,5,7660014,73656,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,9,4,4,,91652,91889,91652,91840,9,4,4,6,6,7666656,80298,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,10,5,5,,91444,91961,91444,92123,10,5,5,7,7,7668773,82415,,60,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,heikki-kovalainen,Heikki Kovalainen,renault,Renault,,KNOCKOUT,4,7,7,,91783,92594,91783,92478,4,7,7,8,8,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,10,10,,91185,91587,91185,93833,2,10,10,9,9,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,3,13,13,,92010,92378,92010,,3,13,13,10,10,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,8,14,14,,92221,92674,92221,,8,14,14,11,11,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,anthony-davidson,Anthony Davidson,super-aguri,Super Aguri,,KNOCKOUT,23,15,15,,92451,92793,92451,,23,15,15,12,12,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,12,8,8,,91859,92381,91859,92501,12,8,8,13,13,,,1,59,false,
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,6,1,1,,91237,91522,91237,91450,6,1,1,,DNF,,,,34,false,Hydraulics
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,16,16,,92678,92678,92838,,22,16,16,,DNF,,,,19,false,Hydraulics
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,11,9,9,,91843,92446,91843,92570,11,9,9,,DNF,,,,18,false,Collision
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,markus-winkelhock,Markus Winkelhock,spyker,Spyker,,KNOCKOUT,21,22,22,,95940,95940,,,21,22,22,,DNF,,,,13,false,Hydraulics
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,7,17,17,,92983,92983,,,7,17,17,,DNF,,,,2,false,Spun off
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,adrian-sutil,Adrian Sutil,spyker,Spyker,,KNOCKOUT,20,21,21,,94500,94500,,,20,21,21,,DNF,,,,2,false,Spun off
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,16,11,11,,91978,92117,91978,,16,11,11,,DNF,,,,2,false,Spun off
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,19,18,18,,93038,93038,,,19,18,18,,DNF,,,,2,false,Spun off
+778,2007,10,2007-07-22,European Grand Prix,Nürburgring,nurburgring,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,18,19,19,,93148,93148,,,18,19,19,,DNF,,,,2,false,Spun off

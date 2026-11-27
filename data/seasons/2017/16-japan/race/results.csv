@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,87319,89047,87819,87319,44,1,1,1,1,5251194,0,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,5,5,,88332,89181,88747,88332,33,4,4,2,2,5252405,1211,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,4,4,,88306,89475,88935,88306,3,3,3,3,3,5260873,9679,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,87651,89332,88543,87651,77,6,6,4,4,5261774,10580,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,6,6,,88498,89163,89079,88498,7,10,10,5,5,5283816,32622,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,esteban-ocon,Esteban Ocon,force-india,Force India,,KNOCKOUT,31,7,7,,89111,90115,89199,89111,31,5,5,6,6,5318982,67788,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,8,8,,89260,89696,89343,89260,11,7,7,7,7,5322618,71424,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,13,13,,89972,90774,89972,,20,12,12,8,8,5340147,88953,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,16,16,,90849,90849,,,8,13,13,9,9,5341077,89883,,53,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,9,9,,89480,90352,89687,89480,19,8,8,10,10,,,1,52,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,10,10,,89749,90525,89749,90687,14,20,20,11,11,,,1,52,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jolyon-palmer,Jolyon Palmer,renault,Renault,,KNOCKOUT,30,14,14,,90022,90516,90022,,30,18,18,12,12,,,1,52,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,pierre-gasly,Pierre Gasly,toro-rosso,Toro Rosso,,KNOCKOUT,10,17,17,,91317,91317,,,10,14,14,13,13,,,1,52,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,stoffel-vandoorne,Stoffel Vandoorne,mclaren,McLaren,,KNOCKOUT,2,11,11,,89778,90654,89778,,2,9,9,14,14,,,1,52,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,pascal-wehrlein,Pascal Wehrlein,sauber,Sauber,,KNOCKOUT,94,20,20,,91885,91885,,,94,17,17,15,15,,,2,51,false,
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,lance-stroll,Lance Stroll,williams,Williams,,KNOCKOUT,18,18,18,,91409,91409,,,18,15,15,,DNF,,,,45,false,Suspension
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,12,12,,89879,90252,89879,,27,11,11,,DNF,,,,40,false,Rear wing
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,19,19,,91597,91597,,,9,16,16,,DNF,,,,7,false,Accident
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,3,3,,87791,89352,88225,87791,5,2,2,,DNF,,,,4,false,Spark plugs
+972,2017,16,2017-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,15,15,,90413,90565,90413,,55,19,19,,DNF,,,,0,false,Accident

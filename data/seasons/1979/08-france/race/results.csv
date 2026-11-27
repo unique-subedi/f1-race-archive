@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,1,1,67190,67190,,,,15,1,1,1,1,5720420,0,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,3,3,67650,67650,,,,12,3,3,2,2,5735010,14590,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,67450,67450,,,,16,2,2,3,3,5735250,14830,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,7,7,68230,68230,,,,27,7,7,4,4,5757030,36610,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,10,10,68800,68800,,,,4,10,10,5,5,5784930,64510,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,9,9,68650,68650,,,,28,9,9,6,6,5785930,65510,,80,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,5,5,68150,68150,,,,11,5,5,7,7,,,1,79,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,8,8,68550,68550,,,,26,8,8,8,8,,,1,79,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,keke-rosberg,Keke Rosberg,wolf,Wolf,,TWO_SESSION,20,16,16,70150,70150,,,,20,16,16,9,9,,,1,79,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,20,20,70920,70920,,,,8,20,20,10,10,,,2,78,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,15,15,69970,69970,,,,7,15,15,11,11,,,2,78,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,31,24,24,71970,71970,,,,31,23,23,12,12,,,2,78,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,13,13,69360,69360,,,,2,13,13,13,13,,,3,77,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,19,19,70700,70700,,,,29,19,19,14,14,,,3,77,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,22,22,71140,71140,,,,30,22,22,15,15,,,5,75,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,25,25,72230,72230,,,,18,24,24,16,16,,,5,75,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,35,17,17,70590,70590,,,,35,17,17,17,17,,,5,75,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,21,21,71140,71140,,,,17,21,21,18,18,,,7,73,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,11,11,68950,68950,,,,3,11,11,,DNF,,,,71,false,Suspension
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,18,18,70610,70610,,,,14,18,18,,DNF,,,,53,false,Engine
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,4,4,68130,68130,,,,6,4,4,,DNF,,,,52,false,Accident
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,12,12,69350,69350,,,,1,12,12,,DNF,,,,51,false,Brakes
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,jacky-ickx,Jacky Ickx,ligier,Ligier,,TWO_SESSION,25,14,14,69680,69680,,,,25,14,14,,DNF,,,,45,false,Engine
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,6,6,68200,68200,,,,5,6,6,,DNF,,,,23,false,Spun off
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,23,23,71750,71750,,,,9,,,,DNS,,,,,false,Tyre dispute
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,patrick-gaillard,Patrick Gaillard,ensign,Ensign,,TWO_SESSION,22,26,26,73000,73000,,,,22,,,,DNQ,,,,,false,
+321,1979,8,1979-07-01,French Grand Prix,Dijon-Prenois,dijon,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,27,27,74950,74950,,,,24,,,,DNQ,,,,,false,

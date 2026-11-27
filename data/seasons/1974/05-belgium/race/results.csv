@@ -1,0 +1,33 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,5,4,4,71070,71070,,,,5,4,4,1,1,6260570,0,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,3,3,71040,71040,,,,12,3,3,2,2,6260920,350,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,2,2,70860,70860,,,,3,2,2,3,3,6306180,45610,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,1,1,69820,69820,,,,11,1,1,4,4,6312590,52020,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,14,7,7,71390,71390,,,,14,7,7,5,5,6328620,68050,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,6,12,12,71610,71610,,,,6,12,12,6,6,6331110,70540,,85,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,mike-hailwood,Mike Hailwood,mclaren,McLaren,,TWO_SESSION,33,13,13,71980,71980,,,,33,13,13,7,7,,,1,84,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,graham-hill,Graham Hill,lola,Lola,,TWO_SESSION,26,29,29,74300,74300,,,,26,29,29,8,8,,,2,83,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,10,31,31,79880,79880,,,,10,31,31,9,9,,,2,83,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,tim-schenken,Tim Schenken,trojan,Trojan,,TWO_SESSION,41,23,23,73360,73360,,,,41,23,23,10,10,,,2,83,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,28,19,19,72760,72760,,,,28,19,19,11,11,,,2,83,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,guy-edwards,Guy Edwards,lola,Lola,,TWO_SESSION,27,21,21,73330,73330,,,,27,21,21,12,12,,,3,82,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,17,17,72530,72530,,,,17,17,17,13,13,,,3,82,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,gijs-van-lennep,Gijs van Lennep,iso-marlboro,Iso-Marlboro,,TWO_SESSION,21,30,30,75600,75600,,,,21,30,30,14,14,,,3,82,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,vern-schuppan,Vern Schuppan,ensign,Ensign,,TWO_SESSION,22,14,14,72020,72020,,,,22,14,14,15,15,,,3,82,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,francois-migault,François Migault,brm,BRM,,TWO_SESSION,37,25,25,73490,73490,,,,37,25,25,16,16,,,3,82,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,teddy-pilette,Teddy Pilette,brabham,Brabham,,TWO_SESSION,34,27,27,74050,74050,,,,34,27,27,17,17,,,4,81,false,
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,brian-redman,Brian Redman,shadow,Shadow,,TWO_SESSION,16,18,18,72730,72730,,,,16,18,18,18,18,,,,80,false,Engine
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,2,16,16,72420,72420,,,,2,16,16,,DNF,,,,72,false,Overheating
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,tom-pryce,Tom Pryce,token,Token,,TWO_SESSION,42,20,20,72850,72850,,,,42,20,20,,DNF,,,,66,false,Collision
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,24,24,73470,73470,,,,7,24,24,,DNF,,,,62,false,Engine
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,1,5,5,71210,71210,,,,1,5,5,,DNF,,,,56,false,Fuel leak
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,gerard-larrousse,Gérard Larrousse,brabham,Brabham,,TWO_SESSION,43,28,28,74220,74220,,,,43,28,28,,DNF,,,,53,false,Tyre
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,jochen-mass,Jochen Mass,surtees,Surtees,,TWO_SESSION,19,26,26,73810,73810,,,,19,26,26,,DNF,,,,53,false,Suspension
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,11,11,71600,71600,,,,4,11,11,,DNF,,,,53,false,Brakes
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,18,8,8,71460,71460,,,,18,8,8,,DNF,,,,50,false,Handling
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,rikky-von-opel,Rikky von Opel,brabham,Brabham,,TWO_SESSION,8,22,22,73340,73340,,,,8,22,22,,DNF,,,,49,false,Engine
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,9,9,71530,71530,,,,24,9,9,,DNF,,,,45,false,Accident
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,arturo-merzario,Arturo Merzario,iso-marlboro,Iso-Marlboro,,TWO_SESSION,20,6,6,71290,71290,,,,20,6,6,,DNF,,,,29,false,Transmission
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,henri-pescarolo,Henri Pescarolo,brm,BRM,,TWO_SESSION,15,15,15,72330,72330,,,,15,15,15,,DNF,,,,12,false,Collision
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,9,10,10,71570,71570,,,,9,10,10,,DNF,,,,6,false,Clutch
+240,1974,5,1974-05-12,Belgian Grand Prix,Nivelles-Baulers,nivelles,leo-kinnunen,Leo Kinnunen,surtees,Surtees,,TWO_SESSION,44,32,32,88770,88770,,,,44,,,,DNQ,,,,,false,

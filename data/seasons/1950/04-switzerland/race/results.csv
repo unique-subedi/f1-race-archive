@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,16,2,2,162800,162800,,,,16,2,2,1,1,7373700,0,,42,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,12,3,3,165200,165200,,,,12,3,3,2,2,7374100,400,,42,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,10,10,10,174000,174000,,,,10,10,10,3,3,,,1,41,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,birabongse-bhanudej,Birabongse Bhanudej,maserati,Maserati,,TWO_SESSION,30,8,8,173200,173200,,,,30,8,8,4,4,,,2,40,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,34,12,12,174600,174600,,,,34,12,12,5,5,,,2,40,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,32,11,11,174200,174200,,,,32,11,11,6,6,,,2,40,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,nello-pagani,Nello Pagani,maserati,Maserati,,TWO_SESSION,2,15,15,186900,186900,,,,2,15,15,7,7,,,3,39,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,harry-schell,Harry Schell,talbot-lago,Talbot-Lago,,TWO_SESSION,44,18,18,191500,191500,,,,44,18,18,8,8,,,3,39,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,26,16,16,186900,186900,,,,26,16,16,9,9,,,3,39,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,4,14,14,179000,179000,,,,4,14,14,10,10,,,3,39,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,toni-branca,Toni Branca,maserati,Maserati,,TWO_SESSION,40,17,17,190000,190000,,,,40,17,17,11,11,,,7,35,false,
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,14,1,1,162100,162100,,,,14,1,1,,DNF,,,,33,false,Engine
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,42,6,6,171100,171100,,,,42,6,6,,DNF,,,,25,false,Gearbox
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,raymond-sommer,Raymond Sommer,ferrari,Ferrari,,TWO_SESSION,20,13,13,174600,174600,,,,20,13,13,,DNF,,,,19,false,Suspension
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,eugene-martin,Eugène Martin,talbot-lago,Talbot-Lago,,TWO_SESSION,8,9,9,173700,173700,,,,8,9,9,,DNF,,,,19,false,Accident
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,22,4,4,166100,166100,,,,22,4,4,,DNF,,,,9,false,Engine
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,18,5,5,166800,166800,,,,18,5,5,,DNF,,,,4,false,Oil pump
+4,1950,4,1950-06-04,Swiss Grand Prix,Circuit Bremgarten,bremgarten,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,6,7,7,172700,172700,,,,6,7,7,,DNF,,,,0,false,Accident

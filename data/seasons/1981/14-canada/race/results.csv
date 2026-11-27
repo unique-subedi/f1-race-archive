@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,10,10,90705,90705,,,,26,10,10,1,1,7285205,0,,63,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,9,9,90566,90566,,,,7,9,9,2,2,7291438,6233,,63,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,11,11,91115,91115,,,,27,11,11,3,3,7395480,110275,,63,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,15,15,91600,91600,,,,23,15,15,4,4,,,1,62,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,1,1,89211,89211,,,,5,1,1,5,5,,,1,62,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,7,7,90231,90231,,,,11,7,7,6,6,,,1,62,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mario-andretti,Mario Andretti,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,16,16,91740,91740,,,,22,16,16,7,7,,,1,62,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-daly,Derek Daly,march,March,,TWO_SESSION,17,20,20,92305,92305,,,,17,20,20,8,8,,,2,61,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marc-surer,Marc Surer,theodore,Theodore,,TWO_SESSION,33,19,19,92253,92253,,,,33,19,19,9,9,,,2,61,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,2,2,2,89359,89359,,,,2,2,2,10,10,,,3,60,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,92709,92709,,,,4,22,22,11,11,,,4,59,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-cheever,Eddie Cheever,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,91547,91547,,,,3,14,14,12,12,,,,56,false,Engine
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-de-cesaris,Andrea de Cesaris,mclaren,McLaren,,TWO_SESSION,8,13,13,91507,91507,,,,8,13,13,,DNF,,,,51,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,4,4,89908,89908,,,,15,4,4,,DNF,,,,48,false,Collision
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,5,5,89997,89997,,,,12,5,5,,DNF,,,,45,false,Collision
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,slim-borgudd,Slim Borgudd,ats-wheels,ATS,,TWO_SESSION,9,21,21,92652,92652,,,,9,21,21,,DNF,,,,39,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,6,6,90182,90182,,,,6,6,6,,DNF,,,,35,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,32,23,23,93432,93432,,,,32,23,23,,DNF,,,,26,false,Collision
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,1,3,3,89728,89728,,,,1,3,3,,DNF,,,,24,false,Handling
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,12,12,91350,91350,,,,28,12,12,,DNF,,,,24,false,Ignition
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eliseo-salazar,Eliseo Salazar,ensign,Ensign,,TWO_SESSION,14,24,24,93848,93848,,,,14,24,24,,DNF,,,,8,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,ligier,Ligier,,TWO_SESSION,25,17,17,91747,91747,,,,25,17,17,,DNF,,,,6,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,18,18,91969,91969,,,,29,18,18,,DNF,,,,6,false,Spun off
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,8,8,90232,90232,,,,16,8,8,,DNF,,,,0,false,Collision
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,20,25,25,94310,94310,,,,20,,,,DNQ,,,,,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,21,26,26,96546,96546,,,,21,,,,DNQ,,,,,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,brian-henton,Brian Henton,toleman,Toleman,,TWO_SESSION,35,27,27,96648,96648,,,,35,,,,DNQ,,,,,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve-sr,"Jacques Villeneuve, Sr.",arrows,Arrows,,TWO_SESSION,30,28,28,96720,96720,,,,30,,,,DNQ,,,,,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,36,29,29,96999,96999,,,,36,,,,DNQ,,,,,false,
+356,1981,14,1981-09-27,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,beppe-gabbiani,Beppe Gabbiani,osella,Osella,,TWO_SESSION,31,30,30,97493,97493,,,,31,,,,DNQ,,,,,false,

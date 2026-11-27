@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,6,6,100049,100049,,,,20,6,6,1,1,5676824,0,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,roberto-moreno,Roberto Moreno,benetton,Benetton,,TWO_SESSION,19,9,9,100579,100579,,,,19,8,8,2,2,5684047,7223,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,10,10,100888,100888,,,,30,9,9,3,3,5699293,22469,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,8,8,100355,100355,,,,6,7,7,4,4,5713082,36258,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,5,5,99324,99324,,,,5,5,5,5,5,5723708,46884,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,101078,101078,,,,3,13,13,6,6,5749174,72350,,53,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,nicola-larini,Nicola Larini,ligier,Ligier,,TWO_SESSION,25,18,18,102339,102339,,,,25,17,17,7,7,,,1,52,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,11,11,100899,100899,,,,23,10,10,8,8,,,1,52,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,alex-caffi,Alex Caffi,arrows,Arrows,,TWO_SESSION,10,24,24,103270,103270,,,,10,23,23,9,9,,,1,52,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,philippe-alliot,Philippe Alliot,ligier,Ligier,,TWO_SESSION,26,21,21,102593,102593,,,,26,20,20,10,10,,,1,52,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,derek-warwick,Derek Warwick,lotus,Lotus,,TWO_SESSION,11,12,12,101024,101024,,,,11,11,11,,DNF,,,,38,false,Gearbox
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,15,15,101558,101558,,,,12,14,14,,DNF,,,,31,false,Engine
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,michele-alboreto,Michele Alboreto,arrows,Arrows,,TWO_SESSION,9,25,25,103304,103304,,,,9,24,24,,DNF,,,,28,false,Engine
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,2,3,3,97719,97719,,,,2,3,3,,DNF,,,,26,false,Halfshaft
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,21,19,19,102361,102361,,,,21,18,18,,DNF,,,,24,false,Alternator
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,17,17,101709,101709,,,,29,16,16,,DNF,,,,24,false,Engine
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,gianni-morbidelli,Gianni Morbidelli,minardi,Minardi,,TWO_SESSION,24,20,20,102364,102364,,,,24,19,19,,DNF,,,,18,false,Spun off
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,13,13,101033,101033,,,,16,12,12,,DNF,,,,16,false,Ignition
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,26,26,103601,103601,,,,22,25,25,,DNF,,,,13,false,Spun off
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,16,16,101698,101698,,,,15,15,15,,DNF,,,,5,false,Engine
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,david-brabham,David Brabham,brabham,Brabham,,TWO_SESSION,7,23,23,103156,103156,,,,7,22,22,,DNF,,,,2,false,Clutch
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,28,4,4,98118,98118,,,,28,4,4,,DNF,,,,1,false,Spun off
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,27,1,1,96996,96996,,,,27,1,1,,DNF,,,,0,false,Collision
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,1,2,2,97228,97228,,,,1,2,2,,DNF,,,,0,false,Collision
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,22,22,102617,102617,,,,8,21,21,,DNF,,,,0,false,Collision
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,7,7,100052,100052,,,,4,,,,DNS,,,,,false,Injury
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,olivier-grouillard,Olivier Grouillard,osella,Osella,,TWO_SESSION,14,27,27,103782,103782,,,,14,,,,DNQ,,,,,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,17,28,28,104281,104281,,,,17,,,,DNQ,,,,,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,18,29,29,104410,104410,,,,18,,,,DNQ,,,,,false,
+499,1990,15,1990-10-21,Japanese Grand Prix,Suzuka Circuit,suzuka,bertrand-gachot,Bertrand Gachot,coloni,Coloni,,TWO_SESSION,31,30,30,105393,105393,,,,31,,,,DNQ,,,,,false,

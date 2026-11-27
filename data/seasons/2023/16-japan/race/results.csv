@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,1,1,,88877,89878,89964,88877,1,1,1,1,1,5458421,0,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,3,3,,89493,90063,90296,89493,4,3,3,2,2,5477808,19387,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,oscar-piastri,Oscar Piastri,mclaren,McLaren,,KNOCKOUT,81,2,2,,89458,90439,90122,89458,81,2,2,3,3,5494915,36494,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,4,4,,89542,90393,89940,89542,16,4,4,4,4,5502419,43998,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,7,7,,89908,90811,90040,89908,44,7,7,5,5,5507797,49376,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,6,6,,89850,90651,90067,89850,55,6,6,6,6,5508642,50221,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,8,8,,90219,90811,90268,90219,63,8,8,7,7,5516080,57659,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,,KNOCKOUT,14,10,10,,90465,90971,90465,90560,14,10,10,8,8,5533146,74725,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,14,14,,90586,90960,90586,,31,14,14,9,9,5538099,79678,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,pierre-gasly,Pierre Gasly,alpine,Alpine,,KNOCKOUT,10,12,12,,90509,90843,90509,,10,12,12,10,10,5541576,83155,,53,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,liam-lawson,Liam Lawson,alphatauri,AlphaTauri,,KNOCKOUT,40,11,11,,90425,90425,90508,,40,11,11,11,11,,,1,52,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,9,9,,90204,90733,90204,90303,22,9,9,12,12,,,1,52,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,19,19,,91398,91398,,,24,19,19,13,13,,,1,52,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,haas,Haas,,KNOCKOUT,27,18,18,,91299,91299,,,27,18,18,14,14,,,1,52,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,15,15,,90665,90976,90665,,20,15,15,15,15,,,1,52,false,
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,13,13,,90537,90941,90537,,23,13,13,,DNF,,,,26,false,Undertray
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,logan-sargeant,Logan Sargeant,williams,Williams,,KNOCKOUT,2,,NC,,,,,,2,20,20,,DNF,,,,22,false,Undertray
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,17,17,,91181,91181,,,18,17,17,,DNF,,,,20,false,Rear wing
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,5,5,,89650,90652,89965,89650,11,5,5,,DNF,,,,15,false,Withdrew
+1095,2023,16,2023-09-24,Japanese Grand Prix,Suzuka Circuit,suzuka,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,16,16,,91049,91049,,,77,16,16,,DNF,,,,7,false,Undertray

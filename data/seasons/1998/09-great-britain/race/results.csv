@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,2,2,83720,83720,,,,3,2,2,1,1,6422450,0,,60,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,8,1,1,83271,83271,,,,8,1,1,2,2,6444915,22465,,60,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,4,5,5,84436,84436,,,,4,5,5,3,3,6451649,29199,,60,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,6,11,11,85760,85760,,,,6,11,11,4,4,,,1,59,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,5,10,10,85654,85654,,,,5,10,10,5,5,,,1,59,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,10,21,21,,,,,,10,21,21,6,6,,,1,59,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,1,3,3,84102,84102,,,,1,3,3,7,7,,,1,59,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,shinji-nakano,Shinji Nakano,minardi,Minardi,,ONE_SESSION,22,19,19,88123,88123,,,,22,19,19,8,8,,,2,58,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,toranosuke-takagi,Toranosuke Takagi,tyrrell,Tyrrell,,ONE_SESSION,21,17,17,87061,87061,,,,21,17,17,9,9,,,4,56,false,
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,jean-alesi,Jean Alesi,sauber,Sauber,,ONE_SESSION,14,8,8,85081,85081,,,,14,8,8,,DNF,,,,53,false,Electrical
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,16,12,12,86376,86376,,,,16,12,12,,DNF,,,,45,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,olivier-panis,Olivier Panis,prost,Prost,,ONE_SESSION,11,22,22,,,,,,11,22,22,,DNF,,,,40,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,18,16,16,86990,86990,,,,18,16,16,,DNF,,,,39,false,Accident
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,jos-verstappen,Jos Verstappen,stewart,Stewart,,ONE_SESSION,19,15,15,86948,86948,,,,19,15,15,,DNF,,,,38,false,Engine
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,7,4,4,84310,84310,,,,7,4,4,,DNF,,,,37,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,12,14,14,86808,86808,,,,12,14,14,,DNF,,,,37,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,ricardo-rosset,Ricardo Rosset,tyrrell,Tyrrell,,ONE_SESSION,20,20,20,88608,88608,,,,20,20,20,,DNF,,,,29,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,esteban-tuero,Esteban Tuero,minardi,Minardi,,ONE_SESSION,23,18,18,88051,88051,,,,23,18,18,,DNF,,,,29,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,15,9,9,85084,85084,,,,15,9,9,,DNF,,,,27,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,mika-salo,Mika Salo,arrows,Arrows,,ONE_SESSION,17,13,13,86487,86487,,,,17,13,13,,DNF,,,,27,false,Throttle
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,2,6,6,84442,84442,,,,2,6,6,,DNF,,,,15,false,Spun off
+623,1998,9,1998-07-12,British Grand Prix,Silverstone Circuit,silverstone,damon-hill,Damon Hill,jordan,Jordan,,ONE_SESSION,9,7,7,84542,84542,,,,9,7,7,,DNF,,,,13,false,Spun off

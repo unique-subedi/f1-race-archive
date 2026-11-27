@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,6,6,94900,94900,,,,1,6,6,1,1,8831200,0,,90,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,8,8,95000,95000,,,,2,8,8,2,2,,,1,89,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,16,12,12,95700,95700,,,,16,12,12,3,3,,,2,88,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,3,5,5,94800,94800,,,,3,5,5,4,4,,,4,86,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,21,17,17,99400,99400,,,,21,16,16,5,5,,,4,86,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,14,11,11,95400,95400,,,,14,11,11,6,6,,,7,83,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,18,16,16,98700,98700,,,,18,15,15,,DNF,,,,77,false,Gearbox
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,9,2,2,93800,93800,,,,9,2,2,,DNF,,,,72,false,Transmission
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,15,13,13,96600,96600,,,,15,13,13,,DNF,,,,71,false,Accident
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,lucien-bianchi,Lucien Bianchi,cooper,Cooper,,TWO_SESSION,20,19,19,100500,100500,,,,20,18,18,,NC,,,34,56,false,
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,19,20,20,101200,101200,,,,19,19,19,,DNF,,,,54,false,Oil pressure
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,6,1,1,93800,93800,,,,6,1,1,,DNF,,,,39,false,Overheating
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,4,9,9,95200,95200,,,,4,9,9,,DNF,,,,32,false,Halfshaft
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,10,10,95400,95400,,,,5,10,10,,DNF,,,,31,false,Suspension
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,12,3,3,94500,94500,,,,12,3,3,,DNF,,,,29,false,Oil leak
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,dan-gurney,Dan Gurney,mclaren,McLaren,,TWO_SESSION,11,4,4,94500,94500,,,,11,4,4,,DNF,,,,29,false,Radiator
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,24,15,15,97300,97300,,,,24,14,14,,DNF,,,,22,false,Gearbox
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,bill-brack,Bill Brack,lotus,Lotus,,TWO_SESSION,27,21,21,101200,101200,,,,27,20,20,,DNF,,,,18,false,Halfshaft
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,8,7,7,94900,94900,,,,8,7,7,,DNF,,,,10,false,Gearbox
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jo-bonnier,Jo Bonnier,mclaren,McLaren,,TWO_SESSION,22,18,18,99600,99600,,,,22,17,17,,DNF,,,,0,false,Fuel system
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,10,14,14,96600,96600,,,,10,,,,DNS,,,,,false,Injury
+171,1968,10,1968-09-22,Canadian Grand Prix,Circuit Mont-Tremblant,mont-tremblant,al-pease,Al Pease,eagle,Eagle,,TWO_SESSION,25,22,22,109600,109600,,,,25,,,,DNS,,,,,false,Engine

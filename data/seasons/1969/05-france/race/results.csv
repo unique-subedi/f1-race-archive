@@ -1,0 +1,14 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,2,1,1,180600,180600,,,,2,1,1,1,1,7007400,0,,38,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,7,5,5,182900,182900,,,,7,5,5,2,2,7064500,57100,,38,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,11,4,4,182600,182600,,,,11,4,4,3,3,7064700,57300,,38,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,5,7,7,185500,185500,,,,5,7,7,4,4,,,1,37,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,vic-elford,Vic Elford,mclaren,McLaren,,TWO_SESSION,10,10,10,188000,188000,,,,10,10,10,5,5,,,1,37,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,8,8,185900,185900,,,,1,8,8,6,6,,,1,37,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,12,13,13,194600,194600,,,,12,13,13,7,7,,,2,36,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,4,2,2,182400,182400,,,,4,2,2,8,8,,,3,35,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,3,9,9,186300,186300,,,,3,9,9,9,9,,,4,34,false,
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,6,6,6,184200,184200,,,,6,6,6,,DNF,,,,30,false,Engine
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,15,3,3,182500,182500,,,,15,3,3,,DNF,,,,22,false,Physical
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,9,11,11,189900,189900,,,,9,11,11,,DNF,,,,21,false,Chassis
+178,1969,5,1969-07-06,French Grand Prix,Charade Circuit,clermont-ferrand,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,14,12,12,192800,192800,,,,14,12,12,,DNF,,,,1,false,Fuel pump

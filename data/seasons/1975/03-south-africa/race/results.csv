@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,3,3,76640,76640,,,,3,3,3,1,1,6196900,0,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,2,2,76480,76480,,,,7,2,2,2,2,6200640,3740,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,5,5,76830,76830,,,,4,5,5,3,3,6213820,16920,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,1,1,76410,76410,,,,8,1,1,4,4,6214210,17310,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,4,4,76830,76830,,,,12,4,4,5,5,6225540,28640,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,16,16,77790,77790,,,,2,16,16,6,6,6260240,63340,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,rolf-stommelen,Rolf Stommelen,lola,Lola,,TWO_SESSION,23,14,14,77470,77470,,,,23,14,14,7,7,6269810,72910,,78,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,mark-donohue,Mark Donohue,penske,Penske,,TWO_SESSION,28,18,18,78280,78280,,,,28,18,18,8,8,,,1,77,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,19,19,78360,78360,,,,16,19,19,9,9,,,1,77,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,5,8,8,77140,77140,,,,5,8,8,10,10,,,1,77,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,guy-tunmer,Guy Tunmer,lotus,Lotus,,TWO_SESSION,34,25,25,79520,79520,,,,34,25,25,11,11,,,2,76,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,6,21,21,78680,78680,,,,6,21,21,12,12,,,2,76,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,eddie-keizan,Eddie Keizan,lotus,Lotus,,TWO_SESSION,33,22,22,79010,79010,,,,33,22,22,13,13,,,2,76,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,dave-charlton,Dave Charlton,mclaren,McLaren,,TWO_SESSION,31,20,20,78510,78510,,,,31,20,20,14,14,,,2,76,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,bob-evans,Bob Evans,brm,BRM,,TWO_SESSION,14,24,24,79170,79170,,,,14,24,24,15,15,,,2,76,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,9,9,77160,77160,,,,11,9,9,16,16,,,,71,false,Throttle
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,parnelli,Parnelli,,TWO_SESSION,27,6,6,76890,76890,,,,27,6,6,17,17,,,,70,false,Transmission
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacques-laffite,Jacques Laffite,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,21,23,23,79150,79150,,,,21,23,23,,NC,,,9,69,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,1,11,11,77220,77220,,,,1,11,11,,NC,,,13,65,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,ian-scheckter,Ian Scheckter,tyrrell,Tyrrell,,TWO_SESSION,32,17,17,78010,78010,,,,32,17,17,,DNF,,,,55,false,Accident
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,james-hunt,James Hunt,hesketh,Hesketh,,TWO_SESSION,24,12,12,77300,77300,,,,24,12,12,,DNF,,,,53,false,Fuel system
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,13,13,77320,77320,,,,17,13,13,,DNF,,,,37,false,Overheating
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,lella-lombardi,Lella Lombardi,march,March,,TWO_SESSION,10,26,26,79680,79680,,,,10,26,26,,DNF,,,,23,false,Fuel system
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,arturo-merzario,Arturo Merzario,frank-williams-racing-cars,Frank Williams Racing Cars,,TWO_SESSION,20,15,15,77530,77530,,,,20,15,15,,DNF,,,,22,false,Engine
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-watson,John Watson,surtees,Surtees,,TWO_SESSION,18,10,10,77170,77170,,,,18,10,10,,DNF,,,,19,false,Clutch
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,7,7,77050,77050,,,,9,7,7,,DNF,,,,16,false,Radiator
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,wilson-fittipaldi,Wilson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,27,27,79730,79730,,,,30,,,,DNQ,,,,,false,
+253,1975,3,1975-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,graham-hill,Graham Hill,lola,Lola,,TWO_SESSION,22,28,28,81450,81450,,,,22,,,,DNQ,,,,,false,

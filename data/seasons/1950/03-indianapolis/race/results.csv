@@ -1,0 +1,37 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnnie-parsons,Johnnie Parsons,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,1,5,5,272640,,,,,1,5,5,1,1,10015970,0,,138,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-holland,Bill Holland,deidt,Deidt,,FOUR_LAPS,3,10,10,275900,,,,,3,10,10,2,2,,,1,137,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,mauri-rose,Mauri Rose,deidt,Deidt,,FOUR_LAPS,31,3,3,272070,,,,,31,3,3,3,3,,,1,137,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,cecil-green,Cecil Green,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,54,12,12,270860,,,,,54,12,12,4,4,,,1,137,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,joie-chitwood,Joie Chitwood,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,17,9,9,275320,,,,,17,9,9,5,5,,,2,136,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,,,,,,,,,17,,,5,5,,,,,true,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,lee-wallard,Lee Wallard,moore,Moore,,FOUR_LAPS,8,23,23,271830,,,,,8,23,23,6,6,,,2,136,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,walt-faulkner,Walt Faulkner,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,98,1,1,267970,,,,,98,1,1,7,7,,,3,135,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,george-connor,George Connor,lesovsky,Lesovsky,,FOUR_LAPS,5,4,4,272390,,,,,5,4,4,8,8,,,3,135,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,paul-russo,Paul Russo,nichels,Nichels,,FOUR_LAPS,7,19,19,275250,,,,,7,19,19,9,9,,,3,135,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,pat-flaherty,Pat Flaherty,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,59,11,11,277760,,,,,59,11,11,10,10,,,3,135,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,myron-fohr,Myron Fohr,marchese,Marchese,,FOUR_LAPS,2,16,16,273320,,,,,2,16,16,11,11,,,5,133,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duane-carter,Duane Carter,stevens,Stevens,,FOUR_LAPS,18,13,13,273420,,,,,18,13,13,12,12,,,5,133,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,mack-hellings,Mack Hellings,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,15,26,26,275470,,,,,15,26,26,13,13,,,6,132,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jack-mcgrath,Jack McGrath,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,49,6,6,273000,,,,,49,6,6,14,14,,,,131,false,Spun off
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,troy-ruttman,Troy Ruttman,lesovsky,Lesovsky,,FOUR_LAPS,55,24,24,272910,,,,,55,24,24,15,15,,,8,130,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,gene-hartley,Gene Hartley,langley,Langley,,FOUR_LAPS,75,31,31,278610,,,,,75,31,31,16,16,,,10,128,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-davies,Jimmy Davies,ewing,Ewing,,FOUR_LAPS,22,27,27,276070,,,,,22,27,27,17,17,,,10,128,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,johnny-mcdowell,Johnny McDowell,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,62,33,33,277580,,,,,62,33,33,18,18,,,10,128,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,walt-brown,Walt Brown,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,4,20,20,275960,,,,,4,20,20,19,19,,,11,127,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,spider-webb,Spider Webb,maserati,Maserati,,FOUR_LAPS,21,14,14,277460,,,,,21,14,14,20,20,,,12,126,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jerry-hoyt,Jerry Hoyt,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,81,15,15,277950,,,,,81,15,15,21,21,,,13,125,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,walt-ader,Walt Ader,rae,Rae,,FOUR_LAPS,27,29,29,277050,,,,,27,29,29,22,22,,,15,123,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jackie-holmes,Jackie Holmes,olson,Olson,,FOUR_LAPS,77,30,30,277570,,,,,77,30,30,23,23,,,,123,false,Spun off
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jim-rathmann,Jim Rathmann,wetteroth,Wetteroth,,FOUR_LAPS,76,28,28,277010,,,,,76,28,28,24,24,,,16,122,false,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,henry-banks,Henry Banks,maserati,Maserati,,FOUR_LAPS,12,21,21,277680,,,,,12,21,21,25,25,,,,112,false,Oil line
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,fred-agabashian,Fred Agabashian,maserati,Maserati,,FOUR_LAPS,,,,,,,,,12,,,25,25,,,,,true,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-schindler,Bill Schindler,snowberger,Snowberger,,FOUR_LAPS,67,22,22,271310,,,,,67,22,22,26,26,,,,111,false,Transmission
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bayliss-levrett,Bayliss Levrett,adams,Adams,,FOUR_LAPS,24,17,17,274430,,,,,24,17,17,27,27,,,,108,false,Oil pressure
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,bill-cantrell,Bill Cantrell,adams,Adams,,FOUR_LAPS,,,,,,,,,24,,,27,27,,,,,true,
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,fred-agabashian,Fred Agabashian,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,28,2,2,271100,,,,,28,2,2,28,28,,,,64,false,Oil leak
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,jimmy-jackson,Jimmy Jackson,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,61,32,32,278620,,,,,61,32,32,29,29,,,,52,false,Compressor
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,sam-hanks,Sam Hanks,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,23,25,25,273570,,,,,23,25,25,30,30,,,,42,false,Oil pressure
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,tony-bettenhausen,Tony Bettenhausen,deidt,Deidt,,FOUR_LAPS,14,8,8,274920,,,,,14,8,8,31,31,,,,30,false,Wheel bearing
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,dick-rathmann,Dick Rathmann,watson,Watson,,FOUR_LAPS,45,18,18,274960,,,,,45,18,18,32,32,,,,25,false,Stalled
+3,1950,3,1950-05-30,Indianapolis 500,Indianapolis Motor Speedway,indianapolis,duke-dinsmore,Duke Dinsmore,kurtis-kraft,Kurtis Kraft,,FOUR_LAPS,69,7,7,274670,,,,,69,7,7,33,33,,,,10,false,Oil leak

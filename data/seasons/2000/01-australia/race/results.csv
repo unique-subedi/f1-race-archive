@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,3,3,91075,91075,,,,3,3,3,1,1,5641987,0,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,4,4,91102,91102,,,,4,4,4,2,2,5653402,11415,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,11,11,92220,92220,,,,9,11,11,3,3,5661996,20009,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,8,8,91968,91968,,,,22,8,8,4,4,5686434,44447,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,9,9,91992,91992,,,,11,9,9,5,5,5687152,45165,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,16,16,93117,93117,,,,23,16,16,6,6,5688455,46468,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,14,14,92775,92775,,,,12,14,14,7,7,5688902,46915,,58,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,18,18,93261,93261,,,,20,18,18,8,8,,,1,57,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,15,15,93024,93024,,,,15,15,15,9,9,,,2,56,false,
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,21,21,93828,93828,,,,10,21,21,,DNF,,,,46,false,Engine
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,19,19,93378,93378,,,,16,19,19,,DNF,,,,41,false,Transmission
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,94705,94705,,,,21,22,22,,DNF,,,,40,false,Gearbox
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,5,5,91359,91359,,,,5,5,5,,DNF,,,,39,false,Hydraulics
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,6,6,91504,91504,,,,6,6,6,,DNF,,,,35,false,Engine
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,17,17,93197,93197,,,,14,,PL,,DNF,,,,27,false,Hydraulics
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,1,1,90556,90556,,,,1,1,1,,DNF,,,,18,false,Engine
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,13,13,92477,92477,,,,19,13,13,,DNF,,,,16,false,Suspension
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,90910,90910,,,,2,2,2,,DNF,,,,11,false,Engine
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,12,12,92323,92323,,,,18,12,12,,DNF,,,,6,false,Suspension
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,7,7,91514,91514,,,,7,7,7,,DNF,,,,6,false,Spun off
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,20,20,93638,93638,,,,8,20,20,,DNF,,,,1,false,Clutch
+647,2000,1,2000-03-12,Australian Grand Prix,Albert Park Circuit,melbourne,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,10,10,92018,92018,,,,17,10,10,,DSQ,5687611,,,58,false,Illegal bodywork

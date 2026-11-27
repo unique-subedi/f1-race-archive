@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,36,2,2,211200,211200,,,,36,2,2,1,1,6049400,0,,28,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,14,6,6,214800,214800,,,,14,6,6,2,2,6112400,63000,,28,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,1,5,5,214300,214300,,,,1,5,5,3,3,6149400,100000,,28,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,29,4,4,214300,214300,,,,29,4,4,4,4,6183300,133900,,28,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,12,11,11,218500,218500,,,,12,11,11,5,5,,,1,27,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,21,1,1,208100,208100,,,,21,1,1,6,6,,,1,27,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,34,16,16,225400,225400,,,,34,16,16,7,7,,,1,27,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,19,17,17,229500,229500,,,,19,17,17,8,8,,,2,26,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,30,13,13,219500,219500,,,,30,13,13,9,9,,,,25,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,guy-ligier,Guy Ligier,cooper,Cooper,,TWO_SESSION,32,18,18,241200,241200,,,,32,18,18,10,10,,,3,25,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,ludovico-scarfiotti,Ludovico Scarfiotti,ferrari,Ferrari,,TWO_SESSION,2,9,9,217700,217700,,,,2,9,9,,NC,,,4,24,false,
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,25,7,7,215000,215000,,,,25,7,7,,DNF,,,,15,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,26,14,14,220300,220300,,,,26,14,14,,DNF,,,,14,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,39,12,12,219100,219100,,,,39,12,12,,DNF,,,,10,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,22,3,3,212900,212900,,,,22,3,3,,DNF,,,,3,false,Clutch
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,17,15,15,224300,224300,,,,17,15,15,,DNF,,,,1,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,7,10,10,218400,218400,,,,7,10,10,,DNF,,,,1,false,Engine
+154,1967,4,1967-06-18,Belgian Grand Prix,Circuit de Spa-Francorchamps,spa-francorchamps,mike-parkes,Mike Parkes,ferrari,Ferrari,,TWO_SESSION,3,8,8,216600,216600,,,,3,8,8,,DNF,,,,0,false,Accident

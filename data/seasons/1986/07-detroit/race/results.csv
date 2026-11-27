@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,1,1,98301,98301,,,,12,1,1,1,1,6672847,0,,63,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,100676,100676,,,,26,6,6,2,2,6703864,31017,,63,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,7,7,100715,100715,,,,1,7,7,3,3,6704671,31824,,63,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,11,11,101606,101606,,,,27,11,11,4,4,6763783,90936,,63,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,98839,98839,,,,5,2,2,5,5,,,1,62,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,8,8,100819,100819,,,,7,8,8,6,6,,,1,62,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,johnny-dumfries,Johnny Dumfries,lotus,Lotus,,TWO_SESSION,11,14,14,102511,102511,,,,11,14,14,7,7,,,2,61,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,14,20,20,104401,104401,,,,14,20,20,8,8,,,2,61,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,18,18,103796,103796,,,,4,18,18,9,9,,,2,61,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,derek-warwick,Derek Warwick,brabham,Brabham,,TWO_SESSION,8,15,15,102558,102558,,,,8,15,15,10,10,,,3,60,false,
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,christian-danner,Christian Danner,arrows,Arrows,,TWO_SESSION,17,19,19,104259,104259,,,,17,19,19,,DNF,,,,51,false,Electrical
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,4,4,99689,99689,,,,25,4,4,,DNF,,,,46,false,Accident
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,13,13,102279,102279,,,,18,13,13,,DNF,,,,44,false,Accident
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,andrea-de-cesaris,Andrea de Cesaris,minardi,Minardi,,TWO_SESSION,23,23,23,106705,106705,,,,23,23,23,,DNF,,,,43,false,Gearbox
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,3,3,99076,99076,,,,6,3,3,,DNF,,,,41,false,Accident
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,5,5,100312,100312,,,,28,5,5,,DNF,,,,40,false,Electrical
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,17,17,103658,103658,,,,19,17,17,,DNF,,,,38,false,Gearbox
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,eddie-cheever,Eddie Cheever,lola,Lola,,TWO_SESSION,16,10,10,101540,101540,,,,16,10,10,,DNF,,,,37,false,Steering
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,15,21,21,104450,104450,,,,15,21,21,,DNF,,,,33,false,Steering
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,allen-berg,Allen Berg,osella,Osella,,TWO_SESSION,22,25,25,108682,108682,,,,22,25,25,,DNF,,,,28,false,Electrical
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,102815,102815,,,,3,16,16,,DNF,,,,15,false,Electrical
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,21,22,22,105059,105059,,,,21,22,22,,DNF,,,,14,false,Turbo
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,keke-rosberg,Keke Rosberg,mclaren,McLaren,,TWO_SESSION,2,9,9,100848,100848,,,,2,9,9,,DNF,,,,12,false,Transmission
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,gerhard-berger,Gerhard Berger,benetton,Benetton,,TWO_SESSION,20,12,12,101836,101836,,,,20,12,12,,DNF,,,,8,false,Engine
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,24,24,107230,107230,,,,24,24,24,,DNF,,,,3,false,Turbo
+427,1986,7,1986-06-22,Detroit Grand Prix,Detroit Street Circuit,detroit,huub-rothengatter,Huub Rothengatter,zakspeed,Zakspeed,,TWO_SESSION,29,26,26,109680,109680,,,,29,26,26,,DNS,,,,,false,Electrical

@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,66454,66454,,,,5,1,1,1,1,5823839,0,,80,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,4,4,67140,67140,,,,6,4,4,2,2,5831550,7711,,80,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,2,2,66877,66877,,,,1,2,2,3,3,5879094,55255,,80,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,3,3,67024,67024,,,,12,3,3,4,4,,,1,79,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,7,7,68293,68293,,,,19,7,7,5,5,,,3,77,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,25,25,73525,73525,,,,4,25,25,6,6,,,4,76,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,24,24,73443,73443,,,,3,24,24,7,7,,,4,76,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,stefan-johansson,Stefan Johansson,mclaren,McLaren,,TWO_SESSION,2,9,9,68577,68577,,,,2,9,9,8,8,,,6,74,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,pascal-fabre,Pascal Fabre,ags,AGS,,TWO_SESSION,14,26,26,74699,74699,,,,14,26,26,9,9,,,6,74,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,6,6,68198,68198,,,,28,6,6,,DNF,,,,71,false,Suspension
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,11,16,16,70652,70652,,,,11,16,16,,NC,,,9,71,false,
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,8,8,68390,68390,,,,27,8,8,,DNF,,,,64,false,Engine
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,10,10,68800,68800,,,,17,10,10,,DNF,,,,62,false,Turbo
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,23,23,73026,73026,,,,30,23,23,,DNF,,,,57,false,Gearbox
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,22,22,72654,72654,,,,16,22,22,,DNF,,,,52,false,Engine
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,adrian-campos,Adrián Campos,minardi,Minardi,,TWO_SESSION,23,21,21,72551,72551,,,,23,21,21,,DNF,,,,52,false,Turbo
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,13,13,69430,69430,,,,25,13,13,,DNF,,,,33,false,Exhaust
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,5,5,68077,68077,,,,20,5,5,,DNF,,,,31,false,Engine
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,10,19,19,71389,71389,,,,10,19,19,,DNF,,,,26,false,Overheating
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,Ligier,,TWO_SESSION,26,17,17,70798,70798,,,,26,17,17,,DNF,,,,24,false,Engine
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,15,15,69868,69868,,,,24,15,15,,DNF,,,,23,false,Turbo
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,12,12,68993,68993,,,,7,12,12,,DNF,,,,19,false,Differential
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,martin-brundle,Martin Brundle,zakspeed,Zakspeed,,TWO_SESSION,9,18,18,71170,71170,,,,9,18,18,,DNF,,,,18,false,Wheel
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,alex-caffi,Alex Caffi,osella,Osella,,TWO_SESSION,21,20,20,72167,72167,,,,21,20,20,,DNF,,,,11,false,Engine
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,andrea-de-cesaris,Andrea de Cesaris,brabham,Brabham,,TWO_SESSION,8,11,11,68949,68949,,,,8,11,11,,DNF,,,,2,false,Turbo
+442,1987,6,1987-07-05,French Grand Prix,Circuit Paul Ricard,paul-ricard,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,14,14,69828,69828,,,,18,14,14,,DNF,,,,0,false,Electrical

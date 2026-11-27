@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,1,1,85442,85442,,,,1,1,1,1,1,6383748,0,,70,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,8,8,87392,87392,,,,8,8,8,2,2,6386360,2612,,70,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,2,2,86198,86198,,,,7,2,2,3,3,6471780,88032,,70,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,3,3,86306,86306,,,,11,3,3,4,4,,,1,69,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,5,5,86549,86549,,,,28,5,5,5,5,,,2,68,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,7,7,87246,87246,,,,12,7,7,6,6,,,2,68,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,9,9,87448,87448,,,,19,9,9,7,7,,,2,68,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,12,12,88909,88909,,,,14,12,12,8,8,,,2,68,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,20,20,20,91459,91459,,,,20,20,20,9,9,,,2,68,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,24,24,95286,95286,,,,9,24,24,10,10,,,5,65,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,11,11,88032,88032,,,,23,11,11,11,11,,,,63,false,Out of fuel
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,21,21,92756,92756,,,,17,21,21,,DNF,,,,59,false,Engine
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,4,4,86420,86420,,,,16,4,4,,DNF,,,,57,false,Chassis
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,22,22,92920,92920,,,,21,22,22,,NC,,,14,56,false,
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,10,10,87922,87922,,,,26,10,10,,DNF,,,,40,false,Brakes
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,corrado-fabi,Corrado Fabi,brabham,Brabham,,TWO_SESSION,2,16,16,89764,89764,,,,2,16,16,,DNF,,,,39,false,Turbo
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,18,18,90073,90073,,,,18,18,18,,DNF,,,,38,false,Engine
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,14,14,89205,89205,,,,22,14,14,,DNF,,,,37,false,Accident
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,15,15,89284,89284,,,,6,15,15,,DNF,,,,32,false,Fuel system
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,17,17,89915,89915,,,,5,17,17,,DNF,,,,31,false,Turbo
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mike-thackwell,Mike Thackwell,ram,RAM,,TWO_SESSION,10,23,23,93750,93750,,,,10,23,23,,DNF,,,,29,false,Turbo
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,19,19,90918,90918,,,,24,19,19,,DNF,,,,11,false,Gearbox
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,6,6,86764,86764,,,,27,6,6,,DNF,,,,10,false,Engine
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,13,13,89187,89187,,,,25,13,13,,DNF,,,,7,false,Turbo
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,,,,,,,,,15,,,,DNS,,,,,false,Injury
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements
+395,1984,7,1984-06-17,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements

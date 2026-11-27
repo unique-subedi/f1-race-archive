@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,2,2,85848,85848,,,,1,2,2,1,1,5736792,0,,58,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,6,6,87249,87249,,,,6,6,6,2,2,5755420,18628,,58,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,5,5,87161,87161,,,,4,5,5,3,3,5761859,25067,,58,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,19,19,90113,90113,,,,16,19,19,4,4,,,1,57,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,18,18,90086,90086,,,,23,18,18,5,5,,,2,56,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,14,14,89205,89205,,,,24,14,14,6,6,,,2,56,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,21,21,91504,91504,,,,22,21,21,7,7,,,3,55,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,20,20,90192,90192,,,,17,20,20,8,8,,,5,53,false,
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,4,4,86446,86446,,,,3,4,4,,DNF,,,,33,false,Gearbox
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,13,13,88657,88657,,,,11,13,13,,DNF,,,,27,false,Broken wing
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,,NC,113351,113351,,,,10,22,22,,DNF,,,,12,false,Electrical
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,7,7,87710,87710,,,,14,7,7,,DNF,,,,8,false,Accident
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,1,1,85843,85843,,,,2,1,1,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,3,3,86279,86279,,,,5,3,3,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,8,8,87869,87869,,,,9,8,8,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,9,9,87972,87972,,,,8,9,9,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,10,10,88232,88232,,,,7,10,10,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,11,11,88361,88361,,,,15,11,11,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,12,12,88381,88381,,,,12,12,12,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,16,16,89636,89636,,,,25,16,16,,DNF,,,,0,false,Collision
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,heinz-harald-frentzen,Heinz-Harald Frentzen,arrows,Arrows,,ONE_SESSION,20,15,15,89474,89474,,,,20,15,15,,DSQ,,,,16,false,Ignored red light
+681,2002,1,2002-03-03,Australian Grand Prix,Albert Park Circuit,melbourne,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,21,17,17,89738,89738,,,,21,17,17,,DSQ,,,,15,false,Illegal car change

@@ -1,0 +1,32 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,2,1,1,82280,82280,,,,2,1,1,1,1,4591610,0,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,9,9,84410,84410,,,,26,9,9,2,2,4627670,36060,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,10,10,84440,84440,,,,12,10,10,3,3,4635300,43690,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,7,7,83940,83940,,,,27,7,7,4,4,4639250,47640,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,14,14,84960,84960,,,,11,14,14,5,5,4640810,49200,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,eddie-cheever,Eddie Cheever,tyrrell,Tyrrell,,TWO_SESSION,3,8,8,84380,84380,,,,3,8,8,6,6,4644120,52510,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,5,5,83730,83730,,,,7,5,5,7,7,4653270,61660,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,3,3,83470,83470,,,,28,3,3,8,8,4683650,92040,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,17,17,85310,85310,,,,23,17,17,9,9,4687190,95580,,54,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,mario-andretti,Mario Andretti,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,18,18,85560,85560,,,,22,18,18,10,10,,,1,53,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,marc-surer,Marc Surer,ensign,Ensign,,TWO_SESSION,14,15,15,85190,85190,,,,14,15,15,11,11,,,2,52,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,85910,85910,,,,4,19,19,12,12,,,2,52,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,31,24,24,87480,87480,,,,31,24,24,13,13,,,4,50,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,21,21,86520,86520,,,,6,21,21,,DNF,,,,39,false,Accident
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,jean-pierre-jabouille,Jean-Pierre Jabouille,ligier,Ligier,,TWO_SESSION,25,16,16,85280,85280,,,,25,16,16,,DNF,,,,35,false,Transmission
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,21,20,20,85930,85930,,,,21,20,20,,DNF,,,,29,false,Engine
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,beppe-gabbiani,Beppe Gabbiani,osella,Osella,,TWO_SESSION,32,22,22,86690,86690,,,,32,22,22,,DNF,,,,22,false,Engine
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,1,6,6,83820,83820,,,,1,6,6,,DNF,,,,19,false,Accident
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,andrea-de-cesaris,Andrea de Cesaris,mclaren,McLaren,,TWO_SESSION,8,23,23,86950,86950,,,,8,23,23,,DNF,,,,11,false,Gearbox
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,2,2,83130,83130,,,,5,2,2,,DNF,,,,10,false,Accident
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,20,11,11,84460,84460,,,,20,11,11,,DNF,,,,10,false,Gearbox
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,12,12,84630,84630,,,,15,12,12,,DNF,,,,2,false,Clutch
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,siegfried-stohr,Siegfried Stohr,arrows,Arrows,,TWO_SESSION,30,13,13,84660,84660,,,,30,13,13,,DNF,,,,0,false,Collision
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,4,4,83670,83670,,,,29,4,4,,DNF,,,,0,false,Collision
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,derek-daly,Derek Daly,march,March,,TWO_SESSION,18,31,31,,,,,,18,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,25,25,87930,87930,,,,16,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,eliseo-salazar,Eliseo Salazar,march,March,,TWO_SESSION,17,26,26,88380,88380,,,,17,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,slim-borgudd,Slim Borgudd,ats-wheels,ATS,,TWO_SESSION,9,27,27,88980,88980,,,,9,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,patrick-tambay,Patrick Tambay,theodore,Theodore,,TWO_SESSION,33,28,28,92470,92470,,,,33,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,36,29,29,95970,95970,,,,36,,,,DNQ,,,,,false,
+347,1981,5,1981-05-17,Belgian Grand Prix,Circuit Zolder,zolder,brian-henton,Brian Henton,toleman,Toleman,,TWO_SESSION,35,30,30,96370,96370,,,,35,,,,DNQ,,,,,false,

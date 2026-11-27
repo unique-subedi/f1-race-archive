@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,2026-03-28,KNOCKOUT,12,1,1,,88778,90035,89048,88778,12,1,1,1,1,5283403,0,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,oscar-piastri,Oscar Piastri,mclaren,McLaren,2026-03-28,KNOCKOUT,81,3,3,,89132,90200,89451,89132,81,3,3,2,2,5297125,13722,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2026-03-28,KNOCKOUT,16,4,4,,89303,89915,89303,89405,16,4,4,3,3,5298673,15270,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,george-russell,George Russell,mercedes,Mercedes,2026-03-28,KNOCKOUT,63,2,2,,89076,89967,89686,89076,63,2,2,4,4,5299157,15754,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,lando-norris,Lando Norris,mclaren,McLaren,2026-03-28,KNOCKOUT,1,5,5,,89409,90401,89795,89409,1,5,5,5,5,5306882,23479,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,2026-03-28,KNOCKOUT,44,6,6,,89567,90309,89589,89567,44,6,6,6,6,5308440,25037,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,pierre-gasly,Pierre Gasly,alpine,Alpine,2026-03-28,KNOCKOUT,10,7,7,,89691,90584,89874,89691,10,7,7,7,7,5315743,32340,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,max-verstappen,Max Verstappen,red-bull,Red Bull,2026-03-28,KNOCKOUT,3,11,11,,90262,90519,90262,,3,11,11,8,8,5316080,32677,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,2026-03-28,KNOCKOUT,30,14,14,,90495,90657,90495,,30,14,14,9,9,5333583,50180,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,esteban-ocon,Esteban Ocon,haas,Haas,2026-03-28,KNOCKOUT,31,12,12,,90309,90915,90309,,31,12,12,10,10,5334619,51216,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-hulkenberg,Nico Hülkenberg,audi,Audi,2026-03-28,KNOCKOUT,27,13,13,,90358,90358,90387,,27,13,13,11,11,5335683,52280,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,isack-hadjar,Isack Hadjar,red-bull,Red Bull,2026-03-28,KNOCKOUT,6,8,8,,89978,90662,90104,89978,6,8,8,12,12,5339557,56154,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,2026-03-28,KNOCKOUT,5,9,9,,89990,90359,89990,90274,5,9,9,13,13,5342481,59078,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,2026-03-28,KNOCKOUT,41,10,10,,90109,90781,90109,90319,41,10,10,14,14,5343251,59848,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,2026-03-28,KNOCKOUT,55,16,16,,90927,90927,91033,,55,16,16,15,15,5348411,65008,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,franco-colapinto,Franco Colapinto,alpine,Alpine,2026-03-28,KNOCKOUT,43,15,15,,90627,90931,90627,,43,15,15,16,16,5349176,65773,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,sergio-perez,Sergio Pérez,cadillac,Cadillac,2026-03-28,KNOCKOUT,11,19,19,,92206,92206,,,11,19,19,17,17,5375856,92453,,53,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2026-03-28,KNOCKOUT,14,21,21,,92646,92646,,,14,21,21,18,18,,,1,52,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,2026-03-28,KNOCKOUT,77,20,20,,92330,92330,,,77,20,20,19,19,,,1,52,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,alexander-albon,Alexander Albon,williams,Williams,2026-03-28,KNOCKOUT,23,17,17,,91088,91088,,,23,17,17,20,20,,,2,51,false,
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2026-03-28,KNOCKOUT,18,22,22,,92920,92920,,,18,22,22,,DNF,,,,30,false,Mechanical
+1152,2026,3,2026-03-29,Japanese Grand Prix,Suzuka Circuit,suzuka,oliver-bearman,Oliver Bearman,haas,Haas,2026-03-28,KNOCKOUT,87,18,18,,91090,91090,,,87,18,18,,DNF,,,,20,false,Accident

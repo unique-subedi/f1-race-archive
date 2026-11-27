@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,16,1,1,88100,88100,,,,16,1,1,1,1,8432500,0,,90,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,12,7,7,89700,89700,,,,12,7,7,2,2,,,1,89,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,6,3,3,88700,88700,,,,6,3,3,3,3,,,2,88,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,14,8,8,89800,89800,,,,14,8,8,4,4,,,2,88,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,32,12,12,91400,91400,,,,32,12,12,5,5,,,3,87,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,2,9,9,90000,90000,,,,2,9,9,6,6,,,3,87,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,30,13,13,91700,91700,,,,30,13,13,7,7,,,6,84,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-taylor,John Taylor,brabham,Brabham,,TWO_SESSION,38,18,18,95700,95700,,,,38,17,17,8,8,,,6,84,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,guy-ligier,Guy Ligier,cooper,Cooper,,TWO_SESSION,36,17,17,95000,95000,,,,36,16,16,9,9,,,6,84,false,
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,28,11,11,91100,91100,,,,28,11,11,,DNF,,,,79,false,Engine
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,34,15,15,92000,92000,,,,34,14,14,,DNF,,,,73,false,Suspension
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,24,10,10,90600,90600,,,,24,10,10,,DNF,,,,44,false,Electrical
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,18,2,2,88700,88700,,,,18,2,2,,DNF,,,,37,false,Ignition
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,8,16,16,92000,92000,,,,8,15,15,,DNF,,,,28,false,Ignition
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,10,4,4,88800,88800,,,,10,4,4,,DNF,,,,26,false,Oil leak
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-parkes,Mike Parkes,ferrari,Ferrari,,TWO_SESSION,4,5,5,89000,89000,,,,4,5,5,,DNF,,,,10,false,Accident
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,26,6,6,89200,89200,,,,26,6,6,,DNF,,,,2,false,Accident
+146,1966,5,1966-07-24,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,20,14,14,91700,91700,,,,20,,,,DNS,,,,,false,Engine

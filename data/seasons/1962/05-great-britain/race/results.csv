@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,20,1,1,113600,113600,,,,20,1,1,1,1,8780800,0,,75,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,john-surtees,John Surtees,lola,Lola,,TWO_SESSION,24,2,2,114200,114200,,,,24,2,2,2,2,8830000,49200,,75,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,16,4,4,114600,114600,,,,16,4,4,3,3,8885600,104800,,75,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,12,5,5,114600,114600,,,,12,5,5,4,4,8897600,116800,,75,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-brabham,Jack Brabham,lotus,Lotus,,TWO_SESSION,30,9,9,115400,115400,,,,30,9,9,5,5,,,1,74,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,18,13,13,117000,117000,,,,18,13,13,6,6,,,1,74,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,34,14,14,117200,117200,,,,34,14,14,7,7,,,1,74,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,22,10,10,116000,116000,,,,22,10,10,8,8,,,1,74,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,dan-gurney,Dan Gurney,porsche,Porsche,,TWO_SESSION,8,6,6,114800,114800,,,,8,6,6,9,9,,,2,73,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,jackie-lewis,Jackie Lewis,cooper,Cooper,,TWO_SESSION,42,15,15,119400,119400,,,,42,15,15,10,10,,,3,72,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-settember,Tony Settember,emeryson,Emeryson,,TWO_SESSION,40,19,19,122400,122400,,,,40,19,19,11,11,,,4,71,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,ian-burgess,Ian Burgess,cooper,Cooper,,TWO_SESSION,36,16,16,120600,120600,,,,36,16,16,12,12,,,4,71,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,14,8,8,115200,115200,,,,14,8,8,13,13,,,5,70,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,54,17,17,121400,121400,,,,54,17,17,14,14,,,6,69,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,jay-chamberlain,Jay Chamberlain,lotus,Lotus,,TWO_SESSION,46,20,20,123400,123400,,,,46,20,20,15,15,,,11,64,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,32,3,3,114400,114400,,,,32,3,3,16,16,,,14,61,false,
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,2,12,12,116200,116200,,,,2,12,12,,DNF,,,,46,false,Engine
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,roy-salvadori,Roy Salvadori,lola,Lola,,TWO_SESSION,26,11,11,116200,116200,,,,26,11,11,,DNF,,,,34,false,Battery
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,jo-bonnier,Jo Bonnier,porsche,Porsche,,TWO_SESSION,10,7,7,115200,115200,,,,10,7,7,,DNF,,,,26,false,Differential
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,wolfgang-seidel,Wolfgang Seidel,lotus,Lotus,,TWO_SESSION,44,21,21,131600,131600,,,,44,21,21,,DNF,,,,10,false,Brakes
+107,1962,5,1962-07-21,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-shelly,Tony Shelly,lotus,Lotus,,TWO_SESSION,48,18,18,122400,122400,,,,48,18,18,,DNF,,,,5,false,Engine

@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,5,5,109450,109450,,,,2,5,5,1,1,6096520,0,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,4,4,109390,109390,,,,6,4,4,2,2,6137440,40920,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,10,8,8,110750,110750,,,,10,8,8,3,3,6143000,46480,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,1,1,108370,108370,,,,5,1,1,4,4,6143450,46930,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,3,12,12,111440,111440,,,,3,12,12,5,5,6145420,48900,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,james-hunt,James Hunt,march,March,,TWO_SESSION,27,14,14,111630,111630,,,,27,14,14,6,6,6179060,82540,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,arturo-merzario,Arturo Merzario,ferrari,Ferrari,,TWO_SESSION,4,10,10,111170,111170,,,,4,10,10,7,7,6185710,89190,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,6,6,109680,109680,,,,7,6,6,8,8,6186050,89530,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,21,17,17,111780,111780,,,,21,17,17,9,9,6202280,105760,,54,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,12,16,16,111700,111700,,,,12,16,16,10,10,,,1,53,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,20,15,15,111670,111670,,,,20,15,15,11,11,,,1,53,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,19,9,9,110990,110990,,,,19,9,9,12,12,,,1,53,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,24,18,18,111880,111880,,,,24,18,18,13,13,,,3,51,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,25,24,24,113870,113870,,,,25,24,24,14,14,,,3,51,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,rikky-von-opel,Rikky von Opel,ensign,Ensign,,TWO_SESSION,29,25,25,115550,115550,,,,29,25,25,15,15,,,3,51,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,11,19,19,112070,112070,,,,11,19,19,16,16,,,4,50,false,
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jody-scheckter,Jody Scheckter,mclaren,McLaren,,TWO_SESSION,8,2,2,109180,109180,,,,8,2,2,,DNF,,,,43,false,Collision damage
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,3,3,109360,109360,,,,1,3,3,,DNF,,,,41,false,Collision
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,23,11,11,111170,111170,,,,23,11,11,,DNF,,,,29,false,Oil leak
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,andrea-de-adamich,Andrea de Adamich,brabham,Brabham,,TWO_SESSION,9,13,13,111530,111530,,,,9,13,13,,DNF,,,,28,false,Halfshaft
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,reine-wisell,Reine Wisell,march,March,,TWO_SESSION,15,22,22,113200,113200,,,,15,22,22,,DNF,,,,20,false,Overheating
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,16,20,20,112300,112300,,,,16,20,20,,DNF,,,,16,false,Fuel system
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,henri-pescarolo,Henri Pescarolo,iso-marlboro,Iso-Marlboro,,TWO_SESSION,26,23,23,113560,113560,,,,26,23,23,,DNF,,,,16,false,Overheating
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jean-pierre-jarier,Jean-Pierre Jarier,march,March,,TWO_SESSION,14,7,7,110690,110690,,,,14,7,7,,DNF,,,,7,false,Halfshaft
+228,1973,8,1973-07-01,French Grand Prix,Circuit Paul Ricard,paul-ricard,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,17,21,21,112940,112940,,,,17,21,21,,DNF,,,,0,false,Clutch

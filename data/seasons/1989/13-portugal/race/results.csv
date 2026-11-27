@@ -1,0 +1,40 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,2,2,76059,76059,,,,28,2,2,1,1,5808546,0,,71,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,4,4,76204,76204,,,,2,4,4,2,2,5841183,32637,,71,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,stefan-johansson,Stefan Johansson,onyx,Onyx,,TWO_SESSION,36,12,12,78105,78105,,,,36,12,12,3,3,5863871,55325,,71,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,13,13,78115,78115,,,,19,13,13,4,4,5890915,82369,,71,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,5,5,76938,76938,,,,23,5,5,5,5,,,1,70,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,78404,78404,,,,3,18,18,6,6,,,1,70,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,12,25,25,79165,79165,,,,12,25,25,7,7,,,1,70,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,10,10,77874,77874,,,,7,10,10,8,8,,,1,70,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,17,17,78386,78386,,,,30,17,17,9,9,,,1,70,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,14,14,78124,78124,,,,15,14,14,10,10,,,2,69,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,29,21,21,78563,78563,,,,29,21,21,11,11,,,2,69,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,9,9,77844,77844,,,,24,9,9,12,12,,,2,69,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,23,23,78767,78767,,,,25,23,23,13,13,,,2,69,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,11,11,78093,78093,,,,8,11,11,14,14,,,2,69,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,6,6,77281,77281,,,,6,6,6,,DNF,,,,60,false,Overheating
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,8,8,77801,77801,,,,5,8,8,,DNF,,,,60,false,Overheating
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,75468,75468,,,,1,1,1,,DNF,,,,48,false,Collision
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,9,22,22,78711,78711,,,,9,22,22,,DNF,,,,37,false,Accident
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,11,20,20,78482,78482,,,,11,20,20,,DNF,,,,33,false,Suspension
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,21,7,7,77661,77661,,,,21,7,7,,DNF,,,,33,false,Suspension
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,emanuele-pirro,Emanuele Pirro,benetton,Benetton,,TWO_SESSION,20,16,16,78328,78328,,,,20,16,16,,DNF,,,,29,false,Suspension
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,24,24,78785,78785,,,,16,24,24,,DNF,,,,25,false,Engine
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,10,26,26,79247,79247,,,,10,26,26,,DNF,,,,24,false,Spun off
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,19,19,78442,78442,,,,22,19,19,,DNF,,,,17,false,Electrical
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,roberto-moreno,Roberto Moreno,coloni,Coloni,,TWO_SESSION,31,15,15,78196,78196,,,,31,15,15,,DNF,,,,11,false,Electrical
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,27,3,3,76193,76193,,,,27,3,3,,DSQ,,,,48,false,Reversed in pits
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,johnny-herbert,Johnny Herbert,tyrrell,Tyrrell,,TWO_SESSION,4,27,27,79264,79264,,,,4,,,,DNQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,olivier-grouillard,Olivier Grouillard,ligier,Ligier,,TWO_SESSION,26,28,28,79436,79436,,,,26,,,,DNQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,pierre-henri-raphanel,Pierre-Henri Raphanel,rial,Rial,,TWO_SESSION,39,29,29,81435,81435,,,,39,,,,DNQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,christian-danner,Christian Danner,rial,Rial,,TWO_SESSION,38,30,30,81678,81678,,,,38,,,,DNQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,jj-lehto,JJ Lehto,onyx,Onyx,,TWO_SESSION,,,,,,,,,37,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,oscar-larrauri,Oscar Larrauri,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,,,,,,,,,40,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,aguri-suzuki,Aguri Suzuki,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,enrico-bertaggia,Enrico Bertaggia,coloni,Coloni,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,,,,,,,,,41,,,,DNPQ,,,,,false,
+481,1989,13,1989-09-24,Portuguese Grand Prix,Autódromo do Estoril,estoril,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,

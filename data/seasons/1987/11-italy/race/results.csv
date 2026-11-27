@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,1,1,83460,83460,,,,6,1,1,1,1,4487707,0,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,4,4,84907,84907,,,,12,4,4,2,2,4489513,1806,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,83559,83559,,,,5,2,2,3,3,4536743,49036,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,3,3,83933,83933,,,,28,3,3,4,4,4545686,57979,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,6,6,85004,85004,,,,20,6,6,5,5,4569026,81319,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,stefan-johansson,Stefan Johansson,mclaren,McLaren,,TWO_SESSION,2,11,11,87031,87031,,,,2,11,11,6,6,4576494,88787,,50,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,7,7,85020,85020,,,,19,7,7,7,7,,,1,49,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,Ligier,,TWO_SESSION,26,19,19,89898,89898,,,,26,19,19,8,8,,,2,48,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,10,16,16,89465,89465,,,,10,16,16,9,9,,,2,48,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,15,15,88946,88946,,,,25,15,15,10,10,,,2,48,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,11,14,14,88160,88160,,,,11,14,14,11,11,,,3,47,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,24,24,93264,93264,,,,4,24,24,12,12,,,3,47,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,25,25,93311,93311,,,,16,25,25,13,13,,,3,47,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,93028,93028,,,,3,22,22,14,14,,,3,47,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,5,5,84946,84946,,,,1,5,5,15,15,,,4,46,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,18,18,89738,89738,,,,24,18,18,16,16,,,5,45,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,martin-brundle,Martin Brundle,zakspeed,Zakspeed,,TWO_SESSION,9,17,17,89725,89725,,,,9,17,17,,DNF,,,,43,false,Gearbox
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,23,23,93170,93170,,,,30,23,23,,DNF,,,,37,false,Spun off
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,adrian-campos,Adrián Campos,minardi,Minardi,,TWO_SESSION,23,20,20,90782,90782,,,,23,20,20,,DNF,,,,34,false,Engine
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,13,13,88022,88022,,,,18,13,13,,DNF,,,,27,false,Halfshaft
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,franco-forini,Franco Forini,osella,Osella,,TWO_SESSION,22,26,26,93816,93816,,,,22,26,26,,DNF,,,,27,false,Turbo
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,alex-caffi,Alex Caffi,osella,Osella,,TWO_SESSION,21,21,21,91029,91029,,,,21,21,21,,DNF,,,,16,false,Suspension
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,8,8,85247,85247,,,,27,8,8,,DNF,,,,13,false,Turbo
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,12,12,87543,87543,,,,17,12,12,,DNF,,,,9,false,Electrical
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,andrea-de-cesaris,Andrea de Cesaris,brabham,Brabham,,TWO_SESSION,8,10,10,86802,86802,,,,8,10,10,,DNF,,,,7,false,Suspension
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,9,9,85525,85525,,,,7,9,9,,DNF,,,,5,false,Engine
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,nicola-larini,Nicola Larini,coloni,Coloni,,TWO_SESSION,32,27,27,95721,95721,,,,32,,,,DNQ,,,,,false,
+447,1987,11,1987-09-06,Italian Grand Prix,Autodromo Nazionale Monza,monza,pascal-fabre,Pascal Fabre,ags,AGS,,TWO_SESSION,14,28,28,96679,96679,,,,14,,,,DNQ,,,,,false,

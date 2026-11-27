@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,8,8,98767,98767,,,,6,8,8,1,1,7282617,0,,67,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,4,4,97785,97785,,,,28,4,4,2,2,7305081,22464,,67,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,2,2,97635,97635,,,,11,2,2,3,3,,,1,66,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,5,24,24,103304,103304,,,,5,23,23,4,4,,,2,65,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,17,17,101176,101176,,,,24,17,17,5,5,,,2,65,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,1,1,97041,97041,,,,12,1,1,6,6,,,,64,false,Gearbox
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,corrado-fabi,Corrado Fabi,brabham,Brabham,,TWO_SESSION,2,11,11,98960,98960,,,,2,11,11,7,7,,,3,64,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,14,13,13,99860,99860,,,,14,13,13,8,8,,,3,64,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,5,5,97987,97987,,,,8,5,5,,DNF,,,,60,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,7,7,7,98544,98544,,,,7,7,7,,DNF,,,,56,false,Puncture
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,19,19,101318,101318,,,,18,19,19,,DNF,,,,55,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,9,9,98793,98793,,,,27,9,9,,DNF,,,,54,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,21,21,102592,102592,,,,17,21,21,,DNF,,,,54,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,ayrton-senna,Ayrton Senna,toleman,Toleman,,TWO_SESSION,19,6,6,98256,98256,,,,19,6,6,,DNF,,,,47,false,Driveshaft
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,jonathan-palmer,Jonathan Palmer,ram,RAM,,TWO_SESSION,10,25,25,104676,104676,,,,10,24,24,,DNF,,,,46,false,Electrical
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,1,12,12,99439,99439,,,,1,12,12,,DNF,,,,45,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,10,10,98907,98907,,,,15,10,10,,DNF,,,,25,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,johnny-cecotto,Johnny Cecotto,toleman,Toleman,,TWO_SESSION,20,15,15,100027,100027,,,,20,15,15,,DNF,,,,25,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,26,16,16,100095,100095,,,,26,16,16,,DNF,,,,15,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,huub-rothengatter,Huub Rothengatter,spirit,Spirit,,TWO_SESSION,21,22,22,103084,103084,,,,21,22,22,,DNF,,,,15,false,Fuel leak
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,20,20,101328,101328,,,,22,20,20,,DNF,,,,12,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,3,3,97708,97708,,,,16,3,3,,DNF,,,,10,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,14,14,99911,99911,,,,23,14,14,,DNF,,,,8,false,Spun off
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,francois-hesnault,François Hesnault,ligier,Ligier,,TWO_SESSION,25,18,18,101303,101303,,,,25,18,18,,DNF,,,,0,false,Accident
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,9,23,23,103222,103222,,,,9,,,,DNS,,,,,false,
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,4,,,,DSQ,,,,,false,Technical infringements
+397,1984,9,1984-07-08,Dallas Grand Prix,Fair Park,dallas,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,,,,,,,,,3,,,,DSQ,,,,,false,Technical infringements

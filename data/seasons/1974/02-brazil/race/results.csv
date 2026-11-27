@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,emerson-fittipaldi,Emerson Fittipaldi,mclaren,McLaren,,TWO_SESSION,5,1,1,152970,152970,,,,5,1,1,1,1,5077060,0,,32,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,11,8,8,155050,155050,,,,11,8,8,2,2,5090630,13570,,32,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacky-ickx,Jacky Ickx,lotus,Lotus,,TWO_SESSION,2,5,5,154640,154640,,,,2,5,5,3,3,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,18,12,12,155630,155630,,,,18,12,12,4,4,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mike-hailwood,Mike Hailwood,mclaren,McLaren,,TWO_SESSION,33,7,7,154950,154950,,,,33,7,7,5,5,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,1,4,4,153820,153820,,,,1,4,4,6,6,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,2,2,153210,153210,,,,7,2,2,7,7,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,16,16,156210,156210,,,,4,16,16,8,8,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,james-hunt,James Hunt,march,March,,TWO_SESSION,24,18,18,157240,157240,,,,24,18,18,9,9,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,14,17,17,156490,156490,,,,14,17,17,10,10,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,graham-hill,Graham Hill,lola,Lola,,TWO_SESSION,26,21,21,158620,158620,,,,26,21,21,11,11,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,6,11,11,155540,155540,,,,6,11,11,12,12,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,155780,155780,,,,3,14,14,13,13,,,1,31,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,henri-pescarolo,Henri Pescarolo,brm,BRM,,TWO_SESSION,15,22,22,158800,158800,,,,15,22,22,14,14,,,2,30,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,richard-robarts,Richard Robarts,brabham,Brabham,,TWO_SESSION,8,24,24,159850,159850,,,,8,24,24,15,15,,,2,30,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,francois-migault,François Migault,brm,BRM,,TWO_SESSION,37,23,23,159200,159200,,,,37,23,23,16,16,,,2,30,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jochen-mass,Jochen Mass,surtees,Surtees,,TWO_SESSION,19,10,10,155430,155430,,,,19,10,10,17,17,,,2,30,false,
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,28,15,15,156060,156060,,,,28,15,15,,DNF,,,,27,false,Clutch
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,9,13,13,155640,155640,,,,9,13,13,,DNF,,,,24,false,Transmission
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,19,19,157630,157630,,,,17,19,19,,DNF,,,,22,false,Brakes
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,arturo-merzario,Arturo Merzario,iso-marlboro,Iso-Marlboro,,TWO_SESSION,20,9,9,155150,155150,,,,20,9,9,,DNF,,,,20,false,Throttle
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,peter-revson,Peter Revson,shadow,Shadow,,TWO_SESSION,16,6,6,154660,154660,,,,16,6,6,,DNF,,,,11,false,Overheating
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,howden-ganley,Howden Ganley,march,March,,TWO_SESSION,10,20,20,157650,157650,,,,10,20,20,,DNF,,,,9,false,Ignition
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,guy-edwards,Guy Edwards,lola,Lola,,TWO_SESSION,27,25,25,162150,162150,,,,27,25,25,,DNF,,,,3,false,Chassis
+237,1974,2,1974-01-27,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,12,3,3,153770,153770,,,,12,3,3,,DNF,,,,3,false,Engine

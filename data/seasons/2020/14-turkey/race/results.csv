@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,6,6,,112560,127599,112709,112560,44,6,6,1,1,6139313,0,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,3,3,,109321,127614,114097,109321,11,3,3,2,2,6170946,31633,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,12,12,,115169,123356,115169,,5,11,11,3,3,6171273,31960,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,14,14,,116696,124464,116696,,16,12,12,4,4,6173171,33858,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,13,13,,115410,127489,115410,,55,15,15,5,5,6173676,34363,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,108055,117485,110293,108055,33,2,2,6,6,6184186,44873,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,alexander-albon,Alexander Albon,red-bull,Red Bull,,KNOCKOUT,23,4,4,,110448,119431,112282,110448,23,4,4,7,7,6185797,46484,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,11,11,,114945,127167,114945,,4,14,14,8,8,6200572,61259,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,1,1,,107765,127467,113372,107765,18,1,1,9,9,6211666,72353,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,5,5,,111595,125598,114278,111595,3,5,5,10,10,6234773,95460,,58,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,esteban-ocon,Esteban Ocon,renault,Renault,,KNOCKOUT,31,7,7,,112622,126115,113657,112622,31,7,7,11,11,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,daniil-kvyat,Daniil Kvyat,alphatauri,AlphaTauri,,KNOCKOUT,26,17,17,,129070,129070,,,26,16,16,12,12,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,15,15,,118556,125579,118556,,10,19,19,13,13,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,9,9,,113258,127001,113767,113258,77,9,9,14,14,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,8,8,,112745,121249,113793,112745,7,8,8,15,15,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,18,18,,130017,130017,,,63,,PL,16,16,,,1,57,false,
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,16,16,,128007,128007,,,20,13,13,17,17,,,,55,false,Withdrew
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,19,19,,132909,132909,,,8,17,17,,DNF,,,,49,false,Collision damage
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,141611,141611,,,6,,PL,,DNF,,,,39,false,Collision damage
+1032,2020,14,2020-11-15,Turkish Grand Prix,TOSFED İstanbul Park,istanbul,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,10,10,,113431,127341,113431,117226,99,10,10,,DNF,,,,11,false,Gearbox

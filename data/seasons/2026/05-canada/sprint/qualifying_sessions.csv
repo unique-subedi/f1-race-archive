@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2026-05-22,63,1,1,,72965,74772,73026,72965
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2026-05-22,12,2,2,,73033,74010,73551,73033
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2026-05-22,1,3,3,,73280,74265,73957,73280
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2026-05-22,81,4,4,,73299,74665,73858,73299
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2026-05-22,44,5,5,,73326,73889,73465,73326
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2026-05-22,16,6,6,,73410,75006,73554,73410
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2026-05-22,3,7,7,,73504,74028,74412,73504
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,isack-hadjar,Isack Hadjar,red-bull,Red Bull,sprint_qualifying,2026-05-22,6,8,8,,73605,74541,74239,73605
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,arvid-lindblad,Arvid Lindblad,racing-bulls,Racing Bulls,sprint_qualifying,2026-05-22,41,9,9,,73737,74517,74140,73737
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2026-05-22,55,10,10,,74536,75500,74547,74536
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nico-hulkenberg,Nico Hülkenberg,audi,Audi,sprint_qualifying,2026-05-22,27,11,11,,74595,75673,74595,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,gabriel-bortoleto,Gabriel Bortoleto,audi,Audi,sprint_qualifying,2026-05-22,5,12,12,,74627,75801,74627,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,franco-colapinto,Franco Colapinto,alpine,Alpine,sprint_qualifying,2026-05-22,43,13,13,,74702,75484,74702,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2026-05-22,31,14,14,,74928,75760,74928,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2026-05-22,87,15,15,,75197,75872,75197,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2026-05-22,14,16,16,,75760,75760,,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,sergio-perez,Sergio Pérez,cadillac,Cadillac,sprint_qualifying,2026-05-22,11,17,17,,76002,76002,,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2026-05-22,18,18,18,,76354,76354,,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2026-05-22,10,19,19,,76642,76642,,
+1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,sprint_qualifying,2026-05-22,77,20,20,,76866,76866,,

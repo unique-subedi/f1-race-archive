@@ -1,0 +1,16 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,3,2,2,96300,96300,,,,3,2,2,1,1,8001300,0,,80,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,4,6,6,97900,97900,,,,4,6,6,2,2,8050800,49500,,80,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,jackie-stewart,Jackie Stewart,brm,BRM,,TWO_SESSION,10,10,10,99600,99600,,,,10,10,10,3,3,,,1,79,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,18,11,11,100100,100100,,,,18,11,11,4,4,,,3,77,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,chris-irwin,Chris Irwin,brm,BRM,,TWO_SESSION,15,9,9,99400,99400,,,,15,9,9,5,5,,,,76,false,Engine
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,pedro-rodriguez,Pedro Rodríguez,cooper,Cooper,,TWO_SESSION,14,13,13,100500,100500,,,,14,13,13,6,6,,,4,76,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,guy-ligier,Guy Ligier,cooper,Cooper,,TWO_SESSION,16,15,15,105200,105200,,,,16,15,15,,NC,,,12,68,false,
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,2,7,7,98000,98000,,,,2,7,7,,DNF,,,,47,false,Throttle
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,9,3,3,97000,97000,,,,9,3,3,,DNF,,,,40,false,Fuel leak
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,12,8,8,98900,98900,,,,12,8,8,,DNF,,,,33,false,Engine
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,bruce-mclaren,Bruce McLaren,eagle,Eagle,,TWO_SESSION,8,5,5,97600,97600,,,,8,5,5,,DNF,,,,26,false,Ignition
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,6,4,4,97500,97500,,,,6,4,4,,DNF,,,,23,false,Differential
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,17,14,14,104900,104900,,,,17,14,14,,DNF,,,,16,false,Ignition
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,7,1,1,96200,96200,,,,7,1,1,,DNF,,,,13,false,Differential
+155,1967,5,1967-07-02,French Grand Prix,Bugatti Circuit,bugatti,mike-spence,Mike Spence,brm,BRM,,TWO_SESSION,11,12,12,100300,100300,,,,11,12,12,,DNF,,,,9,false,Halfshaft

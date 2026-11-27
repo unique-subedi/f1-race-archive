@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,10,3,3,106010,106010,,,,10,3,3,1,1,7003950,0,,65,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,2,9,9,107000,107000,,,,2,9,9,2,2,7083270,79320,,65,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jackie-oliver,Jackie Oliver,lotus,Lotus,,TWO_SESSION,11,14,14,108440,108440,,,,11,14,14,3,3,7104600,100650,,65,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,8,12,12,107800,107800,,,,8,12,12,4,4,7105040,101090,,65,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-bonnier,Jo Bonnier,honda,Honda,,TWO_SESSION,17,18,18,109960,109960,,,,17,18,18,5,5,,,1,64,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,16,1,1,105220,105220,,,,16,1,1,6,6,,,1,64,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,15,7,7,106690,106690,,,,15,7,7,7,7,,,1,64,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,18,17,17,109480,109480,,,,18,17,17,8,8,,,2,63,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,9,20,20,110430,110430,,,,9,20,20,9,9,,,3,62,false,
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,3,8,8,106800,106800,,,,3,8,8,10,10,,,,59,false,Oil pressure
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,23,16,16,109270,109270,,,,23,16,16,,DNF,,,,57,false,Ignition
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,dan-gurney,Dan Gurney,mclaren,McLaren,,TWO_SESSION,14,5,5,106290,106290,,,,14,5,5,,DNF,,,,28,false,Suspension
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,piers-courage,Piers Courage,brm,BRM,,TWO_SESSION,22,19,19,110280,110280,,,,22,19,19,,DNF,,,,25,false,Engine
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,lucien-bianchi,Lucien Bianchi,cooper,Cooper,,TWO_SESSION,19,21,21,110570,110570,,,,19,21,21,,DNF,,,,21,false,Engine
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,john-surtees,John Surtees,honda,Honda,,TWO_SESSION,5,6,6,106490,106490,,,,5,6,6,,DNF,,,,17,false,Overheating
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,6,2,2,105620,105620,,,,6,2,2,,DNF,,,,16,false,Transmission
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,moises-solana,Moisés Solana,lotus,Lotus,,TWO_SESSION,12,11,11,107670,107670,,,,12,11,11,,DNF,,,,14,false,Broken wing
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,21,13,13,108380,108380,,,,21,13,13,,DNF,,,,10,false,Suspension
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,1,4,4,106040,106040,,,,1,4,4,,DNF,,,,10,false,Suspension
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,7,15,15,109240,109240,,,,7,15,15,,DNF,,,,3,false,Ignition
+173,1968,12,1968-11-03,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jochen-rindt,Jochen Rindt,brabham,Brabham,,TWO_SESSION,4,10,10,107070,107070,,,,4,10,10,,DNF,,,,2,false,Ignition

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,1,1,75167,75167,,,,3,1,1,1,1,5328769,0,,67,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,10,10,76666,76666,,,,5,10,10,2,2,5394228,65459,,67,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,4,4,75679,75679,,,,7,4,4,3,3,5397829,69060,,67,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,8,8,76483,76483,,,,8,8,8,4,4,5398113,69344,,67,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,7,7,76034,76034,,,,20,7,7,5,5,,,1,66,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,9,9,76550,76550,,,,21,9,9,6,6,,,1,66,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,6,6,75898,75898,,,,1,6,6,7,7,,,1,66,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,17,17,78085,78085,,,,17,17,17,8,8,,,1,66,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,13,13,77090,77090,,,,16,13,13,9,9,,,2,65,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,15,15,77557,77557,,,,9,15,15,10,10,,,2,65,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,11,11,76775,76775,,,,14,11,11,11,11,,,,64,false,Accident
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,nicolas-kiesa,Nicolas Kiesa,minardi,Minardi,,ONE_LAP,18,20,20,79174,79174,,,,18,20,20,12,12,,,5,62,false,
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,12,12,76831,76831,,,,11,12,12,13,13,,,,60,false,Engine
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,19,19,79023,79023,,,,19,19,19,,DNF,,,,23,false,Hydraulics
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,justin-wilson,Justin Wilson,jaguar,Jaguar,,ONE_LAP,15,16,16,78021,78021,,,,15,16,16,,DNF,,,,6,false,Gearbox
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,2,2,75185,75185,,,,4,2,2,,DNF,,,,1,false,Collision damage
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,14,14,77169,77169,,,,10,14,14,,DNF,,,,1,false,Collision damage
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,3,3,75488,75488,,,,2,3,3,,DNF,,,,0,false,Collision
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,5,5,75874,75874,,,,6,5,5,,DNF,,,,0,false,Collision
+709,2003,12,2003-08-03,German Grand Prix,Hockenheimring,hockenheimring,ralph-firman,Ralph Firman,jordan,Jordan,,ONE_LAP,12,18,18,78341,78341,,,,12,18,18,,DNF,,,,0,false,Collision

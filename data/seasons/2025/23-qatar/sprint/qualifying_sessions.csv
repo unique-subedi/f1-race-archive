@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2025-11-28,81,1,1,,80055,81286,81005,80055
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2025-11-28,63,2,2,,80087,81432,81136,80087
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2025-11-28,4,3,3,,80285,81398,80956,80285
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2025-11-28,14,4,4,,80450,81276,81272,80450
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,yuki-tsunoda,Yuki Tsunoda,red-bull,Red Bull,sprint_qualifying,2025-11-28,22,5,5,,80519,81458,81152,80519
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2025-11-28,1,6,6,,80528,81172,81036,80528
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,kimi-antonelli,Kimi Antonelli,mercedes,Mercedes,sprint_qualifying,2025-11-28,12,7,7,,80532,81555,81376,80532
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,carlos-sainz-jr,Carlos Sainz Jr.,williams,Williams,sprint_qualifying,2025-11-28,55,8,8,,80542,81438,81172,80542
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2025-11-28,16,9,9,,80622,81636,81190,80622
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2025-11-28,23,10,10,,80788,81721,81212,80788
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,isack-hadjar,Isack Hadjar,racing-bulls,Racing Bulls,sprint_qualifying,2025-11-28,6,11,11,,81399,81399,81433,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,oliver-bearman,Oliver Bearman,haas,Haas,sprint_qualifying,2025-11-28,87,12,12,,81494,81526,81494,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,gabriel-bortoleto,Gabriel Bortoleto,kick-sauber,Kick Sauber,sprint_qualifying,2025-11-28,5,13,13,,81567,81623,81567,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,nico-hulkenberg,Nico Hülkenberg,kick-sauber,Kick Sauber,sprint_qualifying,2025-11-28,27,14,14,,81327,81327,81631,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2025-11-28,31,15,15,,81666,81773,81666,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2025-11-28,18,16,16,,81807,81807,,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,sprint_qualifying,2025-11-28,30,17,17,,81851,81851,,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,lewis-hamilton,Lewis Hamilton,ferrari,Ferrari,sprint_qualifying,2025-11-28,44,18,18,,82043,82043,,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2025-11-28,10,19,19,,82112,82112,,
+1148,2025,23,2025-11-30,Qatar Grand Prix,Lusail International Circuit,lusail,franco-colapinto,Franco Colapinto,alpine,Alpine,sprint_qualifying,2025-11-28,43,20,20,,82364,82364,,

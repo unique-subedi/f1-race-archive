@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,2024-05-03,1,1,1,,87641,88194,88001,87641
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,2024-05-03,16,2,2,,87749,88537,87977,87749
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,2024-05-03,11,3,3,,87865,88681,87865,87876
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,daniel-ricciardo,Daniel Ricciardo,rb,RB,sprint_qualifying,2024-05-03,3,4,4,,88044,88700,88122,88044
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,2024-05-03,55,5,5,,88103,88435,88262,88103
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,2024-05-03,81,6,6,,88056,88056,88163,88161
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,2024-05-03,18,7,7,,88323,88807,88323,88375
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2024-05-03,14,8,8,,88189,88192,88189,88419
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,2024-05-03,4,9,9,,87597,87939,87597,88472
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,2024-05-03,27,10,10,,88330,89040,88330,88476
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2024-05-03,63,11,11,,88343,88387,88343,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,2024-05-03,44,12,12,,88371,88736,88371,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,2024-05-03,31,13,13,,88379,88873,88379,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,2024-05-03,20,14,14,,88377,88377,88614,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,yuki-tsunoda,Yuki Tsunoda,rb,RB,sprint_qualifying,2024-05-03,22,15,15,,88687,88687,,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,2024-05-03,10,16,16,,89185,89185,,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,sprint_qualifying,2024-05-03,24,17,17,,89267,89267,,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,sprint_qualifying,2024-05-03,77,18,18,,89360,89360,,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,logan-sargeant,Logan Sargeant,williams,Williams,sprint_qualifying,2024-05-03,2,19,19,,89551,89551,,
+1107,2024,6,2024-05-05,Miami Grand Prix,Miami International Autodrome,miami,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2024-05-03,23,20,20,,89858,89858,,

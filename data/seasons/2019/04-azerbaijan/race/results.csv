@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,1,1,,100495,102026,101500,100495,77,1,1,1,1,5512942,0,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,2,2,,100554,101614,101580,100554,44,2,2,2,2,5514466,1524,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,3,3,,100797,102042,101889,100797,5,3,3,3,3,5524681,11739,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,4,4,,101069,101727,101388,101069,33,4,4,4,4,5530435,17493,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,9,9,,101426,101426,101995,,16,8,8,5,5,5582049,69107,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,5,5,,101593,102249,101870,101593,11,5,5,6,6,5589358,76416,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,10,10,,101936,101936,102398,,55,9,9,7,7,5596768,83826,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,7,7,,101886,102371,102084,101886,4,7,7,8,8,5613210,100268,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,14,14,,102630,102630,,,18,13,13,9,9,5616758,103816,,51,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,,EX,,102059,102059,102082,103068,7,,PL,10,10,,,1,50,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,alexander-albon,Alexander Albon,toro-rosso,Toro Rosso,,KNOCKOUT,23,12,12,,102154,102154,102494,,23,11,11,11,11,,,1,50,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,8,8,,102140,102140,102381,102424,99,17,17,12,12,,,1,50,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,13,13,,102382,102382,102699,,20,12,12,13,13,,,1,50,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,16,16,,103427,103427,,,27,15,15,14,14,,,1,50,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,17,17,,105062,105062,,,63,16,16,15,15,,,2,49,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,robert-kubica,Robert Kubica,williams,Williams,,KNOCKOUT,88,18,18,,105455,105455,,,88,,PL,16,16,,,2,49,false,
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,pierre-gasly,Pierre Gasly,red-bull,Red Bull,,KNOCKOUT,10,,EX,,101335,101335,,,10,,PL,,DNF,,,,38,false,Driveshaft
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,15,15,,103407,103407,,,8,14,14,,DNF,,,,38,false,Brakes
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,6,6,,101681,102324,102221,101681,26,6,6,,DNF,,,,33,false,Collision damage
+1001,2019,4,2019-04-28,Azerbaijan Grand Prix,Baku City Circuit,baku,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,11,11,,102477,102486,102477,,3,10,10,,DNF,,,,31,false,Collision damage

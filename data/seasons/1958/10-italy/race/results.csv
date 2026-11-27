@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,28,2,2,101400,101400,,,,28,2,2,1,1,7427800,0,,70,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,14,3,3,101800,101800,,,,14,3,3,2,2,7452000,24200,,70,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,18,7,7,102700,102700,,,,18,7,7,3,3,7456100,28300,,70,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,masten-gregory,Masten Gregory,maserati,Maserati,,TWO_SESSION,32,11,11,104900,104900,,,,32,11,11,4,4,,,1,69,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,carroll-shelby,Carroll Shelby,maserati,Maserati,,TWO_SESSION,,,,,,,,,32,,,4,4,,,,,true,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,6,14,14,107000,107000,,,,6,14,14,5,5,,,8,62,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,38,12,12,106000,106000,,,,38,12,12,6,6,,,8,62,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,cliff-allison,Cliff Allison,lotus,Lotus,,TWO_SESSION,36,16,16,107800,107800,,,,36,16,16,7,7,,,9,61,false,
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,maria-teresa-de-filippis,Maria Teresa de Filippis,maserati,Maserati,,TWO_SESSION,42,21,21,115900,115900,,,,42,21,21,,DNF,,,,57,false,Engine
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,giulio-cabianca,Giulio Cabianca,maserati,Maserati,,TWO_SESSION,22,20,20,114600,114600,,,,22,20,20,,DNF,,,,51,false,Engine
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-behra,Jean Behra,brm,BRM,,TWO_SESSION,8,8,8,103200,103200,,,,8,8,8,,DNF,,,,42,false,Clutch
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,hans-herrmann,Hans Herrmann,maserati,Maserati,,TWO_SESSION,24,18,18,109800,109800,,,,24,18,18,,DNF,,,,32,false,Engine
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,stuart-lewis-evans,Stuart Lewis-Evans,vanwall,Vanwall,,TWO_SESSION,30,4,4,102400,102400,,,,30,4,4,,DNF,,,,30,false,Overheating
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,2,13,13,106400,106400,,,,2,13,13,,DNF,,,,24,false,Gearbox
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,26,1,1,100500,100500,,,,26,1,1,,DNF,,,,17,false,Gearbox
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,brm,BRM,,TWO_SESSION,12,10,10,104700,104700,,,,12,10,10,,DNF,,,,14,false,Transmission
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,olivier-gendebien,Olivier Gendebien,ferrari,Ferrari,,TWO_SESSION,20,5,5,102500,102500,,,,20,5,5,,DNF,,,,4,false,Suspension
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerino-gerini,Gerino Gerini,maserati,Maserati,,TWO_SESSION,40,19,19,110100,110100,,,,40,19,19,,DNF,,,,2,false,Accident
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,carroll-shelby,Carroll Shelby,maserati,Maserati,,TWO_SESSION,34,17,17,108000,108000,,,,34,17,17,,DNF,,,,1,false,Handling
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,10,9,9,103200,103200,,,,10,9,9,,DNF,,,,0,false,Accident
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,16,6,6,102600,102600,,,,16,6,6,,DNF,,,,0,false,Accident
+74,1958,10,1958-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,4,15,15,107300,107300,,,,4,15,15,,DNF,,,,0,false,Suspension

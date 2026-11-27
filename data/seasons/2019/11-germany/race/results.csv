@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,2,2,,72113,72593,72427,72113,33,2,2,1,1,6271275,0,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,,NC,,,,,,5,20,20,2,2,6278608,7333,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,14,14,,73135,73278,73135,,26,14,14,3,3,6279580,8305,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,lance-stroll,Lance Stroll,racing-point,Racing Point,,KNOCKOUT,18,15,15,,73256,73256,73450,,18,15,15,4,4,6280241,8966,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,carlos-sainz-jr,Carlos Sainz Jr.,mclaren,McLaren,,KNOCKOUT,55,7,7,,72632,73221,72632,72897,55,7,7,5,5,6280858,9583,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,alexander-albon,Alexander Albon,toro-rosso,Toro Rosso,,KNOCKOUT,23,17,17,,73461,73461,,,23,16,16,6,6,6281327,10052,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,6,6,,72769,73146,72769,72851,8,6,6,7,7,6288113,16838,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,12,12,,72789,73103,72789,,20,12,12,8,8,6290040,18765,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,1,1,,71767,72852,72149,71767,44,1,1,9,9,6290942,19667,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,robert-kubica,Robert Kubica,williams,Williams,,KNOCKOUT,88,19,19,,74839,74839,,,88,18,18,10,10,6296262,24987,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,18,18,,74721,74721,,,63,17,17,11,11,6297679,26404,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,5,5,,72519,73066,72519,72538,7,5,5,12,12,6313489,42214,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,11,11,,72786,73170,72786,,99,11,11,13,13,6315124,43849,,64,false,
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,pierre-gasly,Pierre Gasly,red-bull,Red Bull,,KNOCKOUT,10,4,4,,72385,72991,72385,72522,10,4,4,14,14,,,,61,false,Collision
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,3,3,,72129,73075,72424,72129,77,3,3,,DNF,,,,56,false,Accident
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,nico-hulkenberg,Nico Hülkenberg,renault,Renault,,KNOCKOUT,27,9,9,,72766,73186,72766,73126,27,9,9,,DNF,,,,39,false,Accident
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,10,10,,72229,72229,72344,,16,10,10,,DNF,,,,27,false,Accident
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,16,16,,73333,73333,,,4,19,19,,DNF,,,,25,false,Power loss
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,daniel-ricciardo,Daniel Ricciardo,renault,Renault,,KNOCKOUT,3,13,13,,72799,73131,72799,,3,13,13,,DNF,,,,13,false,Exhaust
+1008,2019,11,2019-07-28,German Grand Prix,Hockenheimring,hockenheimring,sergio-perez,Sergio Pérez,racing-point,Racing Point,,KNOCKOUT,11,8,8,,72776,73194,72776,73065,11,8,8,,DNF,,,,1,false,Accident

@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,76390,76390,,,,5,1,1,1,1,6107060,0,,75,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,6,2,2,76680,76680,,,,6,2,2,2,2,6126620,19560,,75,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,10,10,78420,78420,,,,26,10,10,3,3,6144300,37240,,75,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,9,9,78240,78240,,,,20,9,9,4,4,6167120,60060,,75,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,2,7,7,77980,77980,,,,2,7,7,5,5,6172990,65930,,75,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,7,4,4,77660,77660,,,,7,4,4,6,6,,,1,74,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,16,16,79710,79710,,,,19,16,16,7,7,,,1,74,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,18,18,79990,79990,,,,27,18,18,8,8,,,1,74,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jochen-mass,Jochen Mass,ats-wheels,ATS,,TWO_SESSION,9,17,17,79980,79980,,,,9,17,17,9,9,,,1,74,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,5,5,77760,77760,,,,12,5,5,10,10,,,1,74,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,rupert-keegan,Rupert Keegan,surtees,Surtees,,TWO_SESSION,18,23,23,80770,80770,,,,18,23,23,11,11,,,2,73,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,79110,79110,,,,3,13,13,12,12,,,4,71,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,11,11,78990,78990,,,,15,11,11,13,13,,,4,71,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,rolf-stommelen,Rolf Stommelen,arrows,Arrows,,TWO_SESSION,36,19,19,80030,80030,,,,36,19,19,14,14,,,4,71,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,clay-regazzoni,Clay Regazzoni,shadow,Shadow,,TWO_SESSION,17,22,22,80670,80670,,,,17,22,22,15,15,,,,67,false,Fuel pipe
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,jacky-ickx,Jacky Ickx,ensign,Ensign,,TWO_SESSION,22,21,21,80360,80360,,,,22,21,21,,DNF,,,,64,false,Engine
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,15,15,79330,79330,,,,14,15,15,,DNF,,,,62,false,Throttle
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,11,3,3,77400,77400,,,,11,3,3,,DNF,,,,57,false,Accident
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,1,6,6,77940,77940,,,,1,6,6,,DNF,,,,56,false,Engine
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,79060,79060,,,,4,12,12,,DNF,,,,51,false,Engine
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,hans-joachim-stuck,Hans-Joachim Stuck,shadow,Shadow,,TWO_SESSION,16,24,24,80870,80870,,,,16,24,24,,DNF,,,,45,false,Suspension
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,25,20,20,80210,80210,,,,25,20,20,,DNF,,,,21,false,Exhaust
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,35,8,8,78140,78140,,,,35,8,8,,DNF,,,,21,false,Engine
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,14,14,79280,79280,,,,8,14,14,,DNF,,,,16,false,Spun off
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,37,25,25,80910,80910,,,,37,,,,DNQ,,,,,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,26,26,81170,81170,,,,30,,,,DNQ,,,,,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,emilio-de-villota,Emilio de Villota,mclaren,McLaren,,TWO_SESSION,28,27,27,81550,81550,,,,28,,,,DNQ,,,,,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,alberto-colombo,Alberto Colombo,ats-wheels,ATS,,TWO_SESSION,10,28,28,81590,81590,,,,10,,,,DNQ,,,,,false,
+304,1978,7,1978-06-04,Spanish Grand Prix,Circuito de Madrid Jarama - RACE,jarama,keke-rosberg,Keke Rosberg,theodore,Theodore,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,

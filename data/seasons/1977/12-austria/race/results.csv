@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,14,14,101000,101000,,,,17,14,14,1,1,5836490,0,,54,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,11,1,1,99320,99320,,,,11,1,1,2,2,5856620,20130,,54,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,4,4,99970,99970,,,,8,4,4,3,3,5870990,34500,,54,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,5,5,100120,100120,,,,12,5,5,4,4,5871240,34750,,54,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,15,15,101130,101130,,,,3,15,15,5,5,5898580,62090,,54,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,9,9,100440,100440,,,,2,9,9,6,6,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,rupert-keegan,Rupert Keegan,hesketh,Hesketh,,TWO_SESSION,24,20,20,101920,101920,,,,24,20,20,7,7,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,12,12,100920,100920,,,,7,12,12,8,8,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,patrick-neve,Patrick Nève,march,March,,TWO_SESSION,27,22,22,101960,101960,,,,27,22,22,9,9,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,17,17,101400,101400,,,,30,17,17,10,10,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,28,23,23,102150,102150,,,,28,23,23,11,11,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,hans-binder,Hans Binder,penske,Penske,,TWO_SESSION,33,19,19,101710,101710,,,,33,19,19,12,12,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,10,10,100620,100620,,,,4,10,10,13,13,,,1,53,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jean-pierre-jarier,Jean-Pierre Jarier,penske,Penske,,TWO_SESSION,34,18,18,101700,101700,,,,34,18,18,14,14,,,2,52,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,13,13,100930,100930,,,,19,13,13,15,15,,,2,52,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,vern-schuppan,Vern Schuppan,surtees,Surtees,,TWO_SESSION,18,25,25,102310,102310,,,,18,25,25,16,16,,,2,52,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,emilio-de-villota,Emilio de Villota,mclaren,McLaren,,TWO_SESSION,36,26,26,102380,102380,,,,36,26,26,17,17,,,,50,false,Accident
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,8,8,100400,100400,,,,20,8,8,,DNF,,,,45,false,Spun off
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,2,2,99450,99450,,,,1,2,2,,DNF,,,,43,false,Engine
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,patrick-tambay,Patrick Tambay,ensign,Ensign,,TWO_SESSION,23,7,7,100290,100290,,,,23,7,7,,DNF,,,,41,false,Engine
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,16,16,101240,101240,,,,6,16,16,,DNF,,,,38,false,Engine
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,arturo-merzario,Arturo Merzario,shadow,Shadow,,TWO_SESSION,16,21,21,101920,101920,,,,16,21,21,,DNF,,,,29,false,Gearbox
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,100220,100220,,,,26,6,6,,DNF,,,,21,false,Oil leak
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,3,3,99740,99740,,,,5,3,3,,DNF,,,,11,false,Engine
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,ian-scheckter,Ian Scheckter,march,March,,TWO_SESSION,10,24,24,102220,102220,,,,10,24,24,,DNF,,,,2,false,Accident
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,11,11,100740,100740,,,,22,11,11,,DNF,,,,0,false,Accident
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,brian-henton,Brian Henton,march,March,,TWO_SESSION,38,27,27,102430,102430,,,,38,,,,DNQ,,,,,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,ian-ashley,Ian Ashley,hesketh,Hesketh,,TWO_SESSION,39,28,28,102520,102520,,,,39,,,,DNQ,,,,,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,hector-rebaque,Héctor Rebaque,hesketh,Hesketh,,TWO_SESSION,25,29,29,102750,102750,,,,25,,,,DNQ,,,,,false,
+292,1977,12,1977-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,30,30,103030,103030,,,,9,,,,DNQ,,,,,false,

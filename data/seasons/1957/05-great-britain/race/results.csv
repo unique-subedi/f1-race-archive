@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,20,3,3,120400,120400,,,,20,3,3,1,1,11197800,0,,90,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,,,,,,,,,20,,,1,1,,0,,,true,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,luigi-musso,Luigi Musso,ferrari,Ferrari,,TWO_SESSION,14,10,10,123400,123400,,,,14,10,10,2,2,11223400,25600,,90,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,10,5,5,121200,121200,,,,10,5,5,3,3,11240600,42800,,90,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,16,9,9,123200,123200,,,,16,9,9,4,4,,,2,88,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,16,,,4,4,,,,,true,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,36,15,15,127400,127400,,,,36,15,15,5,5,,,5,85,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,bob-gerard,Bob Gerard,cooper,Cooper,,TWO_SESSION,38,18,18,132600,132600,,,,38,18,18,6,6,,,8,82,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,stuart-lewis-evans,Stuart Lewis-Evans,vanwall,Vanwall,,TWO_SESSION,22,6,6,121200,121200,,,,22,6,6,7,7,,,8,82,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,ivor-bueb,Ivor Bueb,maserati,Maserati,,TWO_SESSION,32,19,19,135400,135400,,,,32,19,19,8,8,,,19,71,false,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,34,13,13,127000,127000,,,,34,13,13,,DNF,,,,74,false,Clutch
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,jean-behra,Jean Behra,maserati,Maserati,,TWO_SESSION,4,2,2,120400,120400,,,,4,2,2,,DNF,,,,69,false,Clutch
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,12,8,8,121800,121800,,,,12,8,8,,DNF,,,,53,false,Water leak
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,18,1,1,120200,120200,,,,18,1,1,,DNF,,,,51,false,Engine
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,,,,,,,,,18,,,,DNF,,,,,true,
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,juan-manuel-fangio,Juan Manuel Fangio,maserati,Maserati,,TWO_SESSION,2,4,4,120600,120600,,,,2,4,4,,DNF,,,,49,false,Engine
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,jack-fairman,Jack Fairman,brm,BRM,,TWO_SESSION,24,16,16,128600,128600,,,,24,16,16,,DNF,,,,46,false,Engine
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,les-leston,Les Leston,brm,BRM,,TWO_SESSION,26,12,12,125600,125600,,,,26,12,12,,DNF,,,,44,false,Engine
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,harry-schell,Harry Schell,maserati,Maserati,,TWO_SESSION,6,7,7,121400,121400,,,,6,7,7,,DNF,,,,39,false,Water pump
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,carlos-menditeguy,Carlos Menditéguy,maserati,Maserati,,TWO_SESSION,8,11,11,125400,125400,,,,8,11,11,,DNF,,,,35,false,Transmission
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,jo-bonnier,Jo Bonnier,maserati,Maserati,,TWO_SESSION,28,17,17,132600,132600,,,,28,17,17,,DNF,,,,18,false,Gearbox
+61,1957,5,1957-07-20,British Grand Prix,Aintree Motor Racing Circuit,aintree,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,30,14,14,127000,127000,,,,30,14,14,,DNS,,,,,false,Accident

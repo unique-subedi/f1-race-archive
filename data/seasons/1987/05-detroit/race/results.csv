@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,2,2,100607,100607,,,,12,2,2,1,1,6616358,0,,63,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,3,3,100942,100942,,,,6,3,3,2,2,6650177,33819,,63,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,5,5,102357,102357,,,,1,5,5,3,3,6661685,45327,,63,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,12,12,103816,103816,,,,28,12,12,4,4,6678959,62601,,63,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,1,1,99264,99264,,,,5,1,1,5,5,,,1,62,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,18,6,6,102361,102361,,,,18,6,6,6,6,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,stefan-johansson,Stefan Johansson,mclaren,McLaren,,TWO_SESSION,2,11,11,103797,103797,,,,2,11,11,7,7,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,christian-danner,Christian Danner,zakspeed,Zakspeed,,TWO_SESSION,10,16,16,105740,105740,,,,10,16,16,8,8,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,9,9,103479,103479,,,,7,9,9,9,9,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,21,21,106211,106211,,,,25,21,21,10,10,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,104350,104350,,,,3,13,13,11,11,,,3,60,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,pascal-fabre,Pascal Fabre,ags,AGS,,TWO_SESSION,14,26,26,113644,113644,,,,14,26,26,12,12,,,5,58,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,thierry-boutsen,Thierry Boutsen,benetton,Benetton,,TWO_SESSION,20,4,4,102050,102050,,,,20,4,4,,DNF,,,,52,false,Brakes
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,Ligier,,TWO_SESSION,26,23,23,107471,107471,,,,26,23,23,,NC,,,12,51,false,
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,14,14,105037,105037,,,,4,14,14,,DNF,,,,44,false,Wheel
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,20,20,106194,106194,,,,30,20,20,,DNF,,,,38,false,Accident
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,7,7,102684,102684,,,,27,7,7,,DNF,,,,25,false,Gearbox
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,18,18,106083,106083,,,,24,18,18,,DNF,,,,22,false,Gearbox
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,martin-brundle,Martin Brundle,zakspeed,Zakspeed,,TWO_SESSION,9,15,15,105291,105291,,,,9,15,15,,DNF,,,,16,false,Turbo
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,17,10,10,103541,103541,,,,17,10,10,,DNF,,,,12,false,Accident
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,22,22,106269,106269,,,,16,22,22,,DNF,,,,9,false,Electrical
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,8,8,102918,102918,,,,19,8,8,,DNF,,,,6,false,Accident
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,alex-caffi,Alex Caffi,osella,Osella,,TWO_SESSION,21,19,19,106124,106124,,,,21,19,19,,DNF,,,,3,false,Transmission
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,andrea-de-cesaris,Andrea de Cesaris,brabham,Brabham,,TWO_SESSION,8,17,17,106046,106046,,,,8,17,17,,DNF,,,,2,false,Gearbox
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,adrian-campos,Adrián Campos,minardi,Minardi,,TWO_SESSION,23,25,25,110495,110495,,,,23,25,25,,DNF,,,,1,false,Accident
+441,1987,5,1987-06-21,Detroit Grand Prix,Detroit Street Circuit,detroit,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,11,24,24,108801,108801,,,,11,24,24,,DNF,,,,0,false,Collision

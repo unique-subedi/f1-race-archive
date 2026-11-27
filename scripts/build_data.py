@@ -135,6 +135,26 @@ def race_data_path(race, session):
     return Path("seasons") / race["year"] / f"{int(race['round']):02d}-{race['grandPrixId']}" / session
 
 
+def weekend_result_path(race, table, row):
+    if table == "qualifying_sessions.csv":
+        session = "sprint" if row["session"] == "sprint_qualifying" else "race"
+        return race_data_path(race, session) / table
+    session = "sprint" if table == "sprint_results.csv" else "race"
+    return race_data_path(race, session) / "results.csv"
+
+
+def write_results(output, table, fields, rows, events):
+    write_table(output / table, fields, rows)
+    by_weekend = defaultdict(list)
+    for row in rows:
+        path = weekend_result_path(events[row["event_id"]], table, row)
+        by_weekend[path].append(row)
+    for path, entries in by_weekend.items():
+        target = output / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        write_table(target, fields, entries)
+
+
 def select_races(races, parser, season, round_number):
     if round_number is not None and season is None:
         parser.error("--round requires --season")
@@ -163,16 +183,20 @@ def write_race_coverage(output, staged, fields, coverage):
     write_table(staged, fields, rows)
 
 
+def publish_weekend_tables(output, stage):
+    for path in (stage / "seasons").glob("*/*/*/*.csv"):
+        target = output / path.relative_to(stage)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        path.replace(target)
+
+
 def publish_race_tables(output, stage, coverage_file, coverage, tables):
     for row in coverage:
         for name, row_count in tables.items():
             path = Path(row["race_directory"]) / name
             if not row[row_count] and (output / path).exists():
                 raise ValueError(f"The source has no rows for existing {path}; check the source snapshot")
-    for path in (stage / "seasons").glob("*/*/*/*.csv"):
-        target = output / path.relative_to(stage)
-        target.parent.mkdir(parents=True, exist_ok=True)
-        path.replace(target)
+    publish_weekend_tables(output, stage)
     (stage / coverage_file).replace(output / coverage_file)
 
 
@@ -247,15 +271,19 @@ def build_tables(archive, output_dir):
         row.update(race_fields(entry, sprint_winners.get(row["event_id"])))
         sprint_results.append(row)
 
-    write_table(output_dir / "grand_prix_results.csv",
-                EVENT_FIELDS + ("qualifying_date", "qualifying_format")
-                + QUALIFYING_FIELDS + RACE_FIELDS,
-                (row for *_, row in sorted(gp_results, key=lambda entry: entry[:3])))
-    write_table(output_dir / "qualifying_sessions.csv",
-                EVENT_FIELDS + ("session", "session_date") + QUALIFYING_FIELDS,
-                session_results)
-    write_table(output_dir / "sprint_results.csv",
-                EVENT_FIELDS + ("sprint_date",) + RACE_FIELDS, sprint_results)
+    write_results(
+        output_dir, "grand_prix_results.csv",
+        EVENT_FIELDS + ("qualifying_date", "qualifying_format") + QUALIFYING_FIELDS + RACE_FIELDS,
+        [row for *_, row in sorted(gp_results, key=lambda entry: entry[:3])], events,
+    )
+    write_results(
+        output_dir, "qualifying_sessions.csv", EVENT_FIELDS + ("session", "session_date") + QUALIFYING_FIELDS,
+        session_results, events,
+    )
+    write_results(
+        output_dir, "sprint_results.csv", EVENT_FIELDS + ("sprint_date",) + RACE_FIELDS,
+        sprint_results, events,
+    )
 
 
 def main():
@@ -273,8 +301,10 @@ def main():
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=args.output_dir) as staging, ZipFile(io.BytesIO(contents)) as archive:
-        build_tables(archive, Path(staging))
-        for path in Path(staging).iterdir():
+        stage = Path(staging)
+        build_tables(archive, stage)
+        publish_weekend_tables(args.output_dir, stage)
+        for path in stage.glob("*.csv"):
             path.replace(args.output_dir / path.name)
     print(f"Built CSVs in {args.output_dir} from F1DB {RELEASE}")
 

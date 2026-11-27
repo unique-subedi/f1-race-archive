@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,2,2,152520,152520,,,,1,2,2,1,1,6316780,0,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,9,9,154490,154490,,,,4,9,9,2,2,6338250,21470,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,12,12,154840,154840,,,,16,12,12,3,3,6340620,23840,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,14,14,155380,155380,,,,34,14,14,4,4,6404950,88170,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,155020,155020,,,,3,13,13,5,5,6433240,116460,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,6,6,153590,153590,,,,12,6,6,6,6,6435050,118270,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,4,4,153170,153170,,,,2,4,4,7,7,6452020,135240,,40,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacky-ickx,Jacky Ickx,wolf-williams,Wolf-Williams,,TWO_SESSION,20,19,19,157620,157620,,,,20,19,19,8,8,,,1,39,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,renzo-zorzi,Renzo Zorzi,wolf-williams,Wolf-Williams,,TWO_SESSION,21,17,17,157070,157070,,,,21,17,17,9,9,,,1,39,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,10,10,154540,154540,,,,8,10,10,10,10,,,1,39,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ingo-hoffmann,Ingo Hoffmann,fittipaldi,Fittipaldi,,TWO_SESSION,31,20,20,160250,160250,,,,31,20,20,11,11,,,1,39,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,7,15,15,155970,155970,,,,7,15,15,12,12,,,,37,false,Out of fuel
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,5,5,153330,153330,,,,30,5,5,13,13,,,3,37,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,lella-lombardi,Lella Lombardi,march,March,,TWO_SESSION,10,22,22,160950,160950,,,,10,22,22,14,14,,,4,36,false,
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,3,3,152660,152660,,,,17,3,3,,DNF,,,,33,false,Accident
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,1,1,152500,152500,,,,11,1,1,,DNF,,,,32,false,Throttle
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,7,7,153630,153630,,,,9,7,7,,DNF,,,,15,false,Oil leak
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,11,11,154670,154670,,,,26,11,11,,DNF,,,,14,false,Transmission
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,5,18,18,157190,157190,,,,5,18,18,,DNF,,,,10,false,Accident
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,6,16,16,156010,156010,,,,6,16,16,,DNF,,,,6,false,Accident
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,8,8,153870,153870,,,,28,8,8,,DNF,,,,2,false,Fuel system
+265,1976,1,1976-01-25,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ian-ashley,Ian Ashley,brm,BRM,,TWO_SESSION,14,21,21,160940,160940,,,,14,21,21,,DNF,,,,2,false,Oil pump

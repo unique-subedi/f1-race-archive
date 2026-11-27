@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,2,2,150700,150700,,,,1,2,2,1,1,6235600,0,,40,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,3,8,8,153300,153300,,,,3,8,8,2,2,6249100,13500,,40,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,5,5,152700,152700,,,,7,5,5,3,3,6342000,106400,,40,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,arturo-merzario,Arturo Merzario,ferrari,Ferrari,,TWO_SESSION,10,17,17,157700,157700,,,,10,17,17,4,4,,,1,39,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,9,3,3,152000,152000,,,,9,3,3,5,5,,,1,39,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,14,4,4,152400,152400,,,,14,4,4,6,6,,,1,39,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,19,16,16,157600,157600,,,,19,16,16,7,7,,,1,39,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,16,13,13,155100,155100,,,,16,13,13,8,8,,,2,38,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nanni-galli,Nanni Galli,iso-marlboro,Iso-Marlboro,,TWO_SESSION,20,18,18,158700,158700,,,,20,18,18,9,9,,,2,38,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,4,9,9,153400,153400,,,,4,9,9,10,10,,,2,38,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,17,7,7,152900,152900,,,,17,7,7,11,11,,,2,38,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,luiz-bueno,Luiz Bueno,surtees,Surtees,,TWO_SESSION,23,20,20,162500,162500,,,,23,20,20,12,12,,,4,36,false,
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,15,10,10,153500,153500,,,,15,10,10,,DNF,,,,23,false,Electrical
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,12,19,19,159900,159900,,,,12,19,19,,DNF,,,,18,false,Overheating
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,6,6,6,152700,152700,,,,6,6,6,,DNF,,,,9,false,Suspension
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,5,14,14,155500,155500,,,,5,14,14,,DNF,,,,6,false,Gearbox
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jean-pierre-jarier,Jean-Pierre Jarier,march,March,,TWO_SESSION,11,15,15,157600,157600,,,,11,15,15,,DNF,,,,5,false,Gearbox
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,1,1,150500,150500,,,,2,1,1,,DNF,,,,5,false,Wheel
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,18,11,11,154300,154300,,,,18,11,11,,DNF,,,,5,false,Overheating
+222,1973,2,1973-02-11,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,8,12,12,154300,154300,,,,8,12,12,,DNF,,,,3,false,Gearbox

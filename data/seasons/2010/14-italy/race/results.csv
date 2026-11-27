@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,fernando-alonso,Fernando Alonso,ferrari,Ferrari,,KNOCKOUT,8,1,1,,81962,82646,82297,81962,8,1,1,1,1,4584572,0,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,1,2,2,,82084,83085,82354,82084,1,2,2,2,2,4587510,2938,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,7,3,3,,82293,82421,82610,82293,7,3,3,3,3,4588795,4223,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastian-vettel,Sebastian Vettel,red-bull,Red Bull,,KNOCKOUT,5,6,6,,82675,83235,82701,82675,5,6,6,4,4,4612768,28196,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,4,7,7,,83027,83529,83055,83027,4,7,7,5,5,4614514,29942,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,red-bull,Red Bull,,KNOCKOUT,6,4,4,,82433,83431,82706,82433,6,4,4,6,6,4615848,31276,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,nico-hulkenberg,Nico Hülkenberg,williams,Williams,,KNOCKOUT,10,8,8,,82989,83516,82989,83037,10,8,8,7,7,4617384,32812,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-kubica,Robert Kubica,renault,Renault,,KNOCKOUT,11,9,9,,82880,83234,82880,83039,11,9,9,8,8,4618600,34028,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,mercedes,Mercedes,,KNOCKOUT,3,12,12,,83388,83840,83388,,3,12,12,9,9,4629520,44948,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,williams,Williams,,KNOCKOUT,9,10,10,,83142,83695,83142,83328,9,10,10,10,10,4648785,64213,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,sebastien-buemi,Sébastien Buemi,toro-rosso,Toro Rosso,,KNOCKOUT,16,14,14,,83681,83744,83681,,16,14,14,11,11,4649628,65056,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,Force India,,KNOCKOUT,15,20,20,,85774,85774,,,15,19,19,12,12,4650678,66106,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,vitaly-petrov,Vitaly Petrov,renault,Renault,,KNOCKOUT,12,15,15,,83819,84086,83819,,12,20,20,13,13,4663491,78919,,53,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-de-la-rosa,Pedro de la Rosa,sauber,Sauber,,KNOCKOUT,22,17,17,,84044,84442,84044,,22,16,16,14,14,,,1,52,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jaime-alguersuari,Jaime Alguersuari,toro-rosso,Toro Rosso,,KNOCKOUT,17,16,16,,83919,84083,83919,,17,15,15,15,15,,,1,52,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,adrian-sutil,Adrian Sutil,force-india,Force India,,KNOCKOUT,14,11,11,,83199,83493,83199,,14,11,11,16,16,,,1,52,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,timo-glock,Timo Glock,virgin,Virgin,,KNOCKOUT,24,21,21,,85934,85934,,,24,24,24,17,17,,,2,51,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,heikki-kovalainen,Heikki Kovalainen,lotus-racing,Lotus Racing,,KNOCKOUT,19,19,19,,85742,85742,,,19,18,18,18,18,,,2,51,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,sakon-yamamoto,Sakon Yamamoto,hrt,HRT,,KNOCKOUT,20,24,24,,87020,87020,,,20,23,23,19,19,,,2,51,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,lucas-di-grassi,Lucas di Grassi,virgin,Virgin,,KNOCKOUT,25,22,22,,85974,85974,,,25,21,21,20,20,,,3,50,false,
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,lotus-racing,Lotus Racing,,KNOCKOUT,18,18,18,,85540,85540,,,18,17,17,,DNF,,,,46,false,Gearbox
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruno-senna,Bruno Senna,hrt,HRT,,KNOCKOUT,21,23,23,,86847,86847,,,21,22,22,,DNF,,,,11,false,Hydraulics
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,lewis-hamilton,Lewis Hamilton,mclaren,McLaren,,KNOCKOUT,2,5,5,,82394,82830,82394,82623,2,5,5,,DNF,,,,0,false,Collision
+834,2010,14,2010-09-12,Italian Grand Prix,Autodromo Nazionale Monza,monza,kamui-kobayashi,Kamui Kobayashi,sauber,Sauber,,KNOCKOUT,23,13,13,,83659,84273,83659,,23,,PL,,DNF,,,,0,false,Gearbox

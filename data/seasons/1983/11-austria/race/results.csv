@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,5,5,90841,90841,,,,15,5,5,1,1,5072745,0,,53,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,2,2,89935,89935,,,,28,2,2,2,2,5079580,6835,,53,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,4,4,90566,90566,,,,5,4,4,3,3,5100404,27659,,53,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,8,8,91695,91695,,,,16,8,8,4,4,5101140,28395,,53,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,3,3,90457,90457,,,,12,3,3,5,5,,,1,52,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,14,14,94518,94518,,,,8,14,14,6,6,,,2,51,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,20,20,96435,96435,,,,25,20,20,7,7,,,2,51,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,15,15,95380,95380,,,,1,15,15,8,8,,,2,51,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,17,17,96059,96059,,,,7,17,17,9,9,,,2,51,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,26,26,97217,97217,,,,31,26,26,10,10,,,3,50,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,25,25,97117,97117,,,,32,25,25,11,11,,,4,49,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,stefan-johansson,Stefan Johansson,spirit,Spirit,,TWO_SESSION,40,16,16,95892,95892,,,,40,16,16,12,12,,,5,48,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,30,19,19,96357,96357,,,,30,19,19,13,13,,,5,48,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,13,13,93211,93211,,,,9,13,13,,DNF,,,,33,false,Water leak
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,11,11,92359,92359,,,,22,11,11,,DNF,,,,31,false,Out of fuel
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,1,1,89871,89871,,,,27,1,1,,DNF,,,,30,false,Ignition
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,6,6,91440,91440,,,,6,6,6,,DNF,,,,29,false,Engine
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,33,21,21,96532,96532,,,,33,21,21,,DNF,,,,25,false,Gearbox
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,24,24,97017,97017,,,,2,24,24,,DNF,,,,21,false,Vibrations
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,9,9,91769,91769,,,,23,9,9,,DNF,,,,13,false,Oil leak
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,96079,96079,,,,3,18,18,,DNF,,,,8,false,Collision
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,10,10,91962,91962,,,,35,10,10,,DNF,,,,2,false,Turbo
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,7,7,91693,91693,,,,36,7,7,,DNF,,,,1,false,Radiator
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,12,12,92451,92451,,,,11,12,12,,DNF,,,,0,false,Collision
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,22,22,96619,96619,,,,29,22,22,,DNF,,,,0,false,Collision
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,96772,96772,,,,4,23,23,,DNF,,,,0,false,Collision
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,27,27,97400,97400,,,,26,,,,DNQ,,,,,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,johnny-cecotto,Johnny Cecotto,theodore,Theodore,,TWO_SESSION,34,28,28,97497,97497,,,,34,,,,DNQ,,,,,false,
+384,1983,11,1983-08-14,Austrian Grand Prix,Red Bull Ring,spielberg,kenny-acheson,Kenny Acheson,ram,RAM,,TWO_SESSION,17,29,29,98974,98974,,,,17,,,,DNQ,,,,,false,

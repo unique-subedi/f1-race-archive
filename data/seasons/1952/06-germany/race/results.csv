@@ -1,0 +1,35 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,101,1,1,604400,604400,,,,101,1,1,1,1,11173300,0,,18,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,nino-farina,Nino Farina,ferrari,Ferrari,,TWO_SESSION,102,2,2,607300,607300,,,,102,2,2,2,2,11187400,14100,,18,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,rudi-fischer,Rudi Fischer,ferrari,Ferrari,,TWO_SESSION,117,6,6,641900,641900,,,,117,6,6,3,3,11603400,430100,,18,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,piero-taruffi,Piero Taruffi,ferrari,Ferrari,,TWO_SESSION,103,5,5,626300,626300,,,,103,5,5,4,4,,,1,17,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,108,11,11,,,,,,108,11,11,5,5,,,1,17,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,roger-laurent,Roger Laurent,ferrari,Ferrari,,TWO_SESSION,119,17,17,,,,,,119,17,17,6,6,,,2,16,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,fritz-riess,Fritz Riess,veritas,Veritas,,TWO_SESSION,121,12,12,,,,,,121,12,12,7,7,,,2,16,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,toni-ulmen,Toni Ulmen,veritas,Veritas,,TWO_SESSION,125,15,15,,,,,,125,15,15,8,8,,,2,16,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,helmut-niedermayr,Helmut Niedermayr,afm,AFM,,TWO_SESSION,124,22,22,,,,,,124,22,22,9,9,,,3,15,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,johnny-claes,Johnny Claes,hwm,HWM,,TWO_SESSION,113,32,32,,,,,,113,32,32,10,10,,,3,15,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,hans-klenk,Hans Klenk,veritas,Veritas,,TWO_SESSION,128,8,8,,,,,,128,8,8,11,11,,,4,14,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,ernst-klodwig,Ernst Klodwig,heck,Heck,,TWO_SESSION,135,29,29,,,,,,135,29,29,12,12,,,4,14,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,robert-manzon,Robert Manzon,gordini,Gordini,,TWO_SESSION,107,4,4,625300,625300,,,,107,4,4,,DNF,,,,8,false,Accident
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,willi-heeks,Willi Heeks,afm,AFM,,TWO_SESSION,123,9,9,,,,,,123,9,9,,DNF,,,,7,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,tony-gaze,Tony Gaze,hwm,HWM,,TWO_SESSION,120,14,14,,,,,,120,14,14,,DNF,,,,6,false,Gearbox
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,marcel-balsa,Marcel Balsa,balsa,Balsa,,TWO_SESSION,110,25,25,,,,,,110,25,25,,DNF,,,,5,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,adolf-brudes,Adolf Brudes,veritas,Veritas,,TWO_SESSION,126,19,19,,,,,,126,19,19,,DNF,,,,5,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,karl-gunther-bechem,Karl-Günther Bechem,nacke,Nacke,,TWO_SESSION,130,30,30,,,,,,130,30,30,,DNF,,,,5,false,Ignition
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,eitel-cantoni,Eitel Cantoni,maserati,Maserati,,TWO_SESSION,116,26,26,,,,,,116,26,26,,DNF,,,,4,false,Axle
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,rudolf-krause,Rudolf Krause,reif,Reif,,TWO_SESSION,136,23,23,,,,,,136,23,23,,DNF,,,,3,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,rudolf-schoeller,Rudolf Schoeller,ferrari,Ferrari,,TWO_SESSION,118,24,24,,,,,,118,24,24,,DNF,,,,3,false,Suspension
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,bill-aston,Bill Aston,aston-butterworth,Aston Butterworth,,TWO_SESSION,114,21,21,,,,,,114,21,21,,DNF,,,,2,false,Oil pressure
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,piero-carini,Piero Carini,ferrari,Ferrari,,TWO_SESSION,104,27,27,,,,,,104,27,27,,DNF,,,,1,false,Brakes
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,paul-pietsch,Paul Pietsch,veritas,Veritas,,TWO_SESSION,127,7,7,656300,656300,,,,127,7,7,,DNF,,,,1,false,Gearbox
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,theo-helfrich,Theo Helfrich,veritas,Veritas,,TWO_SESSION,122,18,18,,,,,,122,18,18,,DNF,,,,1,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,paul-frere,Paul Frère,hwm,HWM,,TWO_SESSION,112,13,13,,,,,,112,13,13,,DNF,,,,1,false,Gearbox
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,josef-peters,Josef Peters,veritas,Veritas,,TWO_SESSION,129,20,20,,,,,,129,20,20,,DNF,,,,1,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,maurice-trintignant,Maurice Trintignant,gordini,Gordini,,TWO_SESSION,109,3,3,619100,619100,,,,109,3,3,,DNF,,,,1,false,Accident
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,gino-bianco,Gino Bianco,maserati,Maserati,,TWO_SESSION,115,16,16,,,,,,115,16,16,,DNF,,,,0,false,Engine
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,105,10,10,,,,,,105,10,10,,DSQ,,,,1,false,Push start
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,willi-krakau,Willi Krakau,afm,AFM,,TWO_SESSION,,,,,,,,,133,,,,DNS,,,,,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,ludwig-fischer,Ludwig Fischer,afm,AFM,,TWO_SESSION,,,,,,,,,131,,,,DNS,,,,,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,harry-merkel,Harry Merkel,krakau,Krakau,,TWO_SESSION,,,,,,,,,134,,,,DNS,,,,,false,
+21,1952,6,1952-08-03,German Grand Prix,Nürburgring,nurburgring,peter-collins,Peter Collins,hwm,HWM,,TWO_SESSION,,,,,,,,,111,,,,DNS,,,,,false,Engine

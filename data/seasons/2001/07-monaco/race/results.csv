@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,2,2,77631,77631,,,,1,2,2,1,1,6442561,0,,78,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,4,4,77856,77856,,,,2,4,4,2,2,6442992,431,,78,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,18,6,6,78432,78432,,,,18,6,6,3,3,6473259,30698,,78,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,10,9,9,79086,79086,,,,10,9,9,4,4,6475015,32454,,78,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,4,1,1,77430,77430,,,,4,1,1,5,5,,,1,77,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,22,11,11,79245,79245,,,,22,11,11,6,6,,,1,77,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jenson-button,Jenson Button,benetton,Benetton,,ONE_SESSION,8,17,17,80342,80342,,,,8,17,17,7,7,,,1,77,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,14,19,19,80823,80823,,,,14,19,19,8,8,,,1,77,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,15,20,20,81336,81336,,,,15,20,20,9,9,,,2,76,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,kimi-raikkonen,Kimi Räikkönen,sauber,Sauber,,ONE_SESSION,17,15,15,80081,80081,,,,17,15,15,10,10,,,5,73,false,
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,5,5,78029,78029,,,,5,5,5,,DNF,,,,57,false,Electrical
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,20,22,22,82201,82201,,,,20,22,22,,DNF,,,,56,false,Transmission
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,minardi,Minardi,,ONE_SESSION,21,18,18,80788,80788,,,,21,18,18,,DNF,,,,54,false,Gearbox
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,11,13,13,79316,79316,,,,11,13,13,,DNF,,,,49,false,Accident
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,7,10,10,79220,79220,,,,7,10,10,,DNF,,,,43,false,Gearbox
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,12,8,8,78921,78921,,,,12,8,8,,DNF,,,,30,false,Hydraulics
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,luciano-burti,Luciano Burti,prost,Prost,,ONE_SESSION,23,21,21,81771,81771,,,,23,21,21,,DNF,,,,24,false,Gearbox
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,19,14,14,80033,80033,,,,19,14,14,,DNF,,,,18,false,Hydraulics
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,3,3,3,77749,77749,,,,3,3,3,,DNF,,,,15,false,Steering
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,9,12,12,79294,79294,,,,9,12,12,,DNF,,,,13,false,Steering
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,7,7,78751,78751,,,,6,7,7,,DNF,,,,2,false,Accident
+670,2001,7,2001-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,16,16,16,80261,80261,,,,16,16,16,,DNF,,,,0,false,Collision

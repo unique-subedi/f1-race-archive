@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,3,2,2,74859,74859,,,,3,2,2,1,1,6347149,0,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,damon-hill,Damon Hill,arrows,Arrows,,ONE_SESSION,1,3,3,75044,75044,,,,1,3,3,2,2,6356228,9079,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,16,10,10,76138,76138,,,,16,10,10,3,3,6367594,20445,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,5,1,1,74672,74672,,,,5,1,1,4,4,6377650,30501,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,ralf-schumacher,Ralf Schumacher,jordan,Jordan,,ONE_SESSION,11,14,14,76686,76686,,,,11,14,14,5,5,6377864,30715,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,shinji-nakano,Shinji Nakano,prost,Prost,,ONE_SESSION,15,16,16,76784,76784,,,,15,16,16,6,6,6388661,41512,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,jarno-trulli,Jarno Trulli,prost,Prost,,ONE_SESSION,14,12,12,76297,76297,,,,14,12,12,7,7,6422701,75552,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,8,7,7,75699,75699,,,,8,7,7,8,8,6423558,76409,,77,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,6,5,5,75424,75424,,,,6,5,5,9,9,,,,76,false,Spun off
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,ukyo-katayama,Ukyo Katayama,minardi,Minardi,,ONE_SESSION,20,20,20,77232,77232,,,,20,20,20,10,10,,,1,76,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,7,9,9,75905,75905,,,,7,9,9,11,11,,,1,76,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,tarso-marques,Tarso Marques,minardi,Minardi,,ONE_SESSION,21,22,22,78020,78020,,,,21,22,22,12,12,,,2,75,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,21,21,77482,77482,,,,19,21,21,13,13,,,2,75,false,
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,10,8,8,75705,75705,,,,10,8,8,,DNF,,,,65,false,Electrical
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,jos-verstappen,Jos Verstappen,tyrrell,Tyrrell,,ONE_SESSION,18,18,18,77095,77095,,,,18,18,18,,DNF,,,,61,false,Gearbox
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,pedro-diniz,Pedro Diniz,arrows,Arrows,,ONE_SESSION,2,19,19,77118,77118,,,,2,19,19,,DNF,,,,53,false,Electrical
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,12,13,13,76300,76300,,,,12,13,13,,DNF,,,,42,false,Spun off
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,heinz-harald-frentzen,Heinz-Harald Frentzen,williams,Williams,,ONE_SESSION,4,6,6,75520,75520,,,,4,6,6,,DNF,,,,29,false,Fuel leak
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,rubens-barrichello,Rubens Barrichello,stewart,Stewart,,ONE_SESSION,22,11,11,76138,76138,,,,22,11,11,,DNF,,,,29,false,Engine
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,9,4,4,75140,75140,,,,9,4,4,,DNF,,,,12,false,Hydraulics
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,gianni-morbidelli,Gianni Morbidelli,sauber,Sauber,,ONE_SESSION,17,15,15,76766,76766,,,,17,15,15,,DNF,,,,7,false,Engine
+608,1997,11,1997-08-10,Hungarian Grand Prix,Hungaroring,hungaroring,jan-magnussen,Jan Magnussen,stewart,Stewart,,ONE_SESSION,23,17,17,76858,76858,,,,23,17,17,,DNF,,,,5,false,Accident

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,1,1,,70342,71317,70927,70342,1,1,1,1,1,5802773,0,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,6,6,,70824,71561,70824,71147,63,6,6,2,2,5806844,4071,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,2,2,,70363,71443,70988,70363,16,2,2,3,3,5813702,10929,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,4,4,,70648,71331,71075,70648,44,4,4,4,4,5815789,13016,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,5,5,,71077,71641,71314,71077,11,5,5,5,5,5820941,18168,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,13,13,,71613,71667,71613,,14,13,13,6,6,5821527,18754,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,7,7,,71116,71556,71116,71174,4,7,7,7,7,5822079,19306,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,3,3,,70434,71767,70814,70434,55,3,3,8,8,5823689,20916,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,12,12,,71605,71748,71605,,31,12,12,9,9,5823890,21117,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,10,10,,71416,71568,71416,,18,10,10,10,10,5825232,22459,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,11,11,,71512,71705,71512,,10,11,11,11,11,5829782,27009,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,15,15,,71695,71695,71802,,23,15,15,12,12,5833163,30390,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,8,8,,71420,71741,71420,71442,47,8,8,13,13,5835768,32995,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,19,19,,72391,72391,,,5,19,19,14,14,5838780,36007,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,18,18,,72319,72319,,,20,18,18,15,15,5839642,36869,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,14,14,,71704,71826,71704,,24,14,14,16,16,5840093,37320,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,17,17,,72081,72081,,,3,17,17,17,17,5840537,37764,,72,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,20,20,,73353,73353,,,6,20,20,18,18,,,1,71,false,
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,16,16,,71961,71961,,,77,16,16,,DNF,,,,53,false,Engine
+1072,2022,15,2022-09-04,Dutch Grand Prix,Circuit Zandvoort,zandvoort,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,9,9,,71427,71427,71428,72556,22,9,9,,DNF,,,,43,false,Differential

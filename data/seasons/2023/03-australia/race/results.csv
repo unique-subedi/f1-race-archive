@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,1,1,1,,76732,77384,77056,76732,1,1,1,1,1,9158371,0,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,3,3,,77104,77689,77551,77104,44,3,3,2,2,9158550,179,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,,KNOCKOUT,14,4,4,,77139,77832,77283,77139,14,4,4,3,3,9159140,769,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,6,6,,77308,77873,77616,77308,18,6,6,4,4,9161453,3082,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,,NC,,,,,,11,,PL,5,5,9161691,3320,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,13,13,,78119,78243,78119,,4,13,13,6,6,9162072,3701,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,nico-hulkenberg,Nico Hülkenberg,haas,Haas,,KNOCKOUT,27,10,10,,77412,78029,77412,77735,27,10,10,7,7,9163310,4939,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,oscar-piastri,Oscar Piastri,mclaren,McLaren,,KNOCKOUT,81,16,16,,78517,78517,,,81,16,16,8,8,9163753,5382,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,,KNOCKOUT,24,17,17,,78540,78540,,,24,17,17,9,9,9164084,5713,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,12,12,,78099,78471,78099,,22,12,12,10,10,9164423,6052,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,,KNOCKOUT,77,19,19,,78714,78714,,,77,,PL,11,11,9164884,6513,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,5,5,,77270,77928,77349,77270,55,5,5,12,12,9164965,6594,,58,false,
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,pierre-gasly,Pierre Gasly,alpine,Alpine,,KNOCKOUT,10,9,9,,77574,78312,77574,77675,10,9,9,13,13,,,,56,false,Collision
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,11,11,,77768,77770,77768,,31,11,11,14,14,,,,56,false,Collision
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,nyck-de-vries,Nyck de Vries,alphatauri,AlphaTauri,,KNOCKOUT,21,15,15,,78335,78450,78335,,21,15,15,15,15,,,,56,false,Collision
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,logan-sargeant,Logan Sargeant,williams,Williams,,KNOCKOUT,2,18,18,,78557,78557,,,2,18,18,16,16,,,,56,false,Collision
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,kevin-magnussen,Kevin Magnussen,haas,Haas,,KNOCKOUT,20,14,14,,78129,78159,78129,,20,14,14,17,17,,,,52,false,Accident
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,george-russell,George Russell,mercedes,Mercedes,,KNOCKOUT,63,2,2,,76968,77654,77513,76968,63,2,2,,DNF,,,,17,false,Engine
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,alexander-albon,Alexander Albon,williams,Williams,,KNOCKOUT,23,8,8,,77609,77962,77761,77609,23,8,8,,DNF,,,,6,false,Accident
+1082,2023,3,2023-04-02,Australian Grand Prix,Albert Park Circuit,melbourne,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,7,7,,77369,78218,77390,77369,16,7,7,,DNF,,,,0,false,Collision

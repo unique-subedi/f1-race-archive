@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,10,10,77397,77397,,,,28,10,10,1,1,5921950,0,,72,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,2,2,76370,76370,,,,27,2,2,2,2,5942789,20839,,72,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,15,15,79787,79787,,,,7,15,15,3,3,5965691,43741,,72,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,7,7,77198,77198,,,,35,7,7,4,4,5998789,76839,,72,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,12,12,77887,77887,,,,23,12,12,5,5,6006242,84292,,72,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,80149,80149,,,,3,18,18,6,6,,,1,71,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,stefan-johansson,Stefan Johansson,spirit,Spirit,,TWO_SESSION,40,16,16,79966,79966,,,,40,16,16,7,7,,,2,70,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,14,14,79696,79696,,,,29,14,14,8,8,,,2,70,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,6,6,76940,76940,,,,6,6,6,9,9,,,2,70,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,24,24,80660,80660,,,,26,24,24,10,10,,,2,70,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,25,25,80815,80815,,,,31,25,25,11,11,,,,68,false,Engine
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,33,20,20,80190,80190,,,,33,20,20,12,12,,,4,68,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,13,13,77902,77902,,,,36,13,13,13,13,,,4,68,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,30,21,21,80245,80245,,,,30,21,21,14,14,,,,65,false,Engine
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,23,23,80391,80391,,,,1,23,23,,DNF,,,,53,false,Ignition
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,1,1,75630,75630,,,,5,1,1,,DNF,,,,41,false,Collision
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,4,4,76611,76611,,,,15,4,4,,DNF,,,,41,false,Suspension
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,11,11,77676,77676,,,,16,11,11,,DNF,,,,39,false,Electrical
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,17,17,79979,79979,,,,2,17,17,,DNF,,,,37,false,Handling
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,5,5,76711,76711,,,,12,5,5,,DNF,,,,26,false,Spun off
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,19,19,80169,80169,,,,8,19,19,,DNF,,,,25,false,Brakes
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,26,26,80842,80842,,,,4,26,26,,DNF,,,,20,false,Engine
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,3,3,76411,76411,,,,11,3,3,,DNF,,,,12,false,Electrical
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,8,8,77233,77233,,,,22,8,8,,DNF,,,,5,false,Engine
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,22,22,80247,80247,,,,25,22,22,,DNF,,,,3,false,Suspension
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,9,9,77306,77306,,,,9,9,9,,DSQ,,,,50,false,Overtaking on formation lap
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,27,27,80926,80926,,,,32,,,,DNQ,,,,,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,johnny-cecotto,Johnny Cecotto,theodore,Theodore,,TWO_SESSION,34,28,28,80955,80955,,,,34,,,,DNQ,,,,,false,
+385,1983,12,1983-08-28,Dutch Grand Prix,Circuit Zandvoort,zandvoort,kenny-acheson,Kenny Acheson,ram,RAM,,TWO_SESSION,17,29,29,83093,83093,,,,17,,,,DNQ,,,,,false,

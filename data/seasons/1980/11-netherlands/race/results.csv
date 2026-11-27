@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,5,5,77850,77850,,,,5,5,5,1,1,5893830,0,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,1,1,77440,77440,,,,16,1,1,2,2,5906760,12930,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,6,6,78150,78150,,,,26,6,6,3,3,5907260,13430,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,28,3,3,77810,77810,,,,28,3,3,4,4,5909120,15290,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,78980,78980,,,,3,17,17,5,5,5953850,60020,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,8,18,18,79070,79070,,,,8,18,18,6,6,5976450,82620,,72,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,2,7,7,78400,78400,,,,2,7,7,7,7,,,1,71,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,11,10,10,78600,78600,,,,11,10,10,8,8,,,,70,false,Out of fuel
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,1,12,12,78870,78870,,,,1,12,12,9,9,,,2,70,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,marc-surer,Marc Surer,ats-wheels,ATS,,TWO_SESSION,9,20,20,79440,79440,,,,9,20,20,10,10,,,3,69,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,4,4,77820,77820,,,,27,4,4,11,11,,,3,69,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,derek-daly,Derek Daly,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,79680,79680,,,,4,23,23,,DNF,,,,60,false,Brakes
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,8,8,78520,78520,,,,23,8,8,,DNF,,,,58,false,Accident
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,eddie-cheever,Eddie Cheever,osella,Osella,,TWO_SESSION,31,19,19,79380,79380,,,,31,19,19,,DNF,,,,38,false,Engine
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,14,14,78900,78900,,,,29,14,14,,DNF,,,,29,false,Engine
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,2,2,77740,77740,,,,15,2,2,,DNF,,,,23,false,Handling
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,geoff-lees,Geoff Lees,ensign,Ensign,,TWO_SESSION,41,24,24,79720,79720,,,,41,24,24,,DNF,,,,21,false,Accident
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,vittorio-brambilla,Vittorio Brambilla,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,22,22,79600,79600,,,,22,22,22,,DNF,,,,21,false,Accident
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,9,9,78530,78530,,,,7,9,9,,DNF,,,,18,false,Engine
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,20,21,21,79570,79570,,,,20,21,21,,DNF,,,,16,false,Brakes
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,43,16,16,78970,78970,,,,43,16,16,,DNF,,,,15,false,Brakes
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,didier-pironi,Didier Pironi,ligier,Ligier,,TWO_SESSION,25,15,15,78940,78940,,,,25,15,15,,DNF,,,,2,false,Accident
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,12,11,11,78740,78740,,,,12,11,11,,DNF,,,,2,false,Accident
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,13,13,78890,78890,,,,6,13,13,,DNF,,,,1,false,Gearbox
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rupert-keegan,Rupert Keegan,williams,Williams,,TWO_SESSION,50,25,25,79960,79960,,,,50,,,,DNQ,,,,,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jan-lammers,Jan Lammers,ensign,Ensign,,TWO_SESSION,14,26,26,80110,80110,,,,14,,,,DNQ,,,,,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-thackwell,Mike Thackwell,arrows,Arrows,,TWO_SESSION,30,27,27,80220,80220,,,,30,,,,DNQ,,,,,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,21,28,28,80530,80530,,,,21,,,,DNQ,,,,,false,
+339,1980,11,1980-08-31,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,,,,,,,,,30,,,,DNS,,,,,false,

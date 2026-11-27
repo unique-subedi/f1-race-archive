@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,juan-manuel-fangio,Juan Manuel Fangio,mercedes,Mercedes,,TWO_SESSION,18,1,1,590100,590100,,,,18,1,1,1,1,13545800,0,,22,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,1,5,5,601800,601800,,,,1,5,5,2,2,13642300,96500,,22,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,1,,,2,2,,,,,true,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,maurice-trintignant,Maurice Trintignant,ferrari,Ferrari,,TWO_SESSION,2,7,7,607500,607500,,,,2,7,7,3,3,13854400,308600,,22,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,karl-kling,Karl Kling,mercedes,Mercedes,,TWO_SESSION,19,23,23,,,,,,19,23,23,4,4,13912300,366500,,22,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,sergio-mantovani,Sergio Mantovani,maserati,Maserati,,TWO_SESSION,7,15,15,639100,639100,,,,7,15,15,5,5,14076300,530500,,22,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,piero-taruffi,Piero Taruffi,ferrari,Ferrari,,TWO_SESSION,4,13,13,623000,623000,,,,4,13,13,6,6,,,1,21,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,harry-schell,Harry Schell,maserati,Maserati,,TWO_SESSION,15,14,14,628700,628700,,,,15,14,14,7,7,,,1,21,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,louis-rosier,Louis Rosier,ferrari,Ferrari,,TWO_SESSION,25,18,18,664300,664300,,,,25,18,18,8,8,,,1,21,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,robert-manzon,Robert Manzon,ferrari,Ferrari,,TWO_SESSION,24,12,12,616100,616100,,,,24,12,12,9,9,,,2,20,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,9,9,9,611900,611900,,,,9,9,9,10,10,,,2,20,false,
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,birabongse-bhanudej,Birabongse Bhanudej,maserati,Maserati,,TWO_SESSION,14,19,19,670300,670300,,,,14,19,19,,DNF,,,,18,false,Steering
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,hermann-lang,Hermann Lang,mercedes,Mercedes,,TWO_SESSION,21,11,11,613100,613100,,,,21,11,11,,DNF,,,,10,false,Spun off
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,clemar-bucci,Clemar Bucci,gordini,Gordini,,TWO_SESSION,11,16,16,643700,643700,,,,11,16,16,,DNF,,,,8,false,Wheel
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,theo-helfrich,Theo Helfrich,klenk,Klenk,,TWO_SESSION,22,21,21,678300,678300,,,,22,21,21,,DNF,,,,8,false,Engine
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,hans-herrmann,Hans Herrmann,mercedes,Mercedes,,TWO_SESSION,20,4,4,601500,601500,,,,20,4,4,,DNF,,,,7,false,Fuel leak
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,paul-frere,Paul Frère,gordini,Gordini,,TWO_SESSION,10,6,6,605900,605900,,,,10,6,6,,DNF,,,,4,false,Wheel
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,3,2,2,593300,593300,,,,3,2,2,,DNF,,,,3,false,Transmission
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,roberto-mieres,Roberto Mieres,maserati,Maserati,,TWO_SESSION,8,17,17,647000,647000,,,,8,17,17,,DNF,,,,2,false,Fuel leak
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,stirling-moss,Stirling Moss,maserati,Maserati,,TWO_SESSION,16,3,3,600700,600700,,,,16,3,3,,DNF,,,,1,false,Wheel bearing
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,andre-pilette,André Pilette,gordini,Gordini,,TWO_SESSION,12,20,20,673400,673400,,,,12,20,20,,DNF,,,,0,false,Suspension
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,onofre-marimon,Onofre Marimón,maserati,Maserati,,TWO_SESSION,6,8,8,611300,611300,,,,6,8,8,,DNS,,,,,false,Fatal accident in practice
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,luigi-villoresi,Luigi Villoresi,maserati,Maserati,,TWO_SESSION,5,10,10,,,,,,5,10,10,,DNS,,,,,false,Withdrew
+38,1954,6,1954-08-01,German Grand Prix,Nürburgring,nurburgring,ken-wharton,Ken Wharton,maserati,Maserati,,TWO_SESSION,17,22,22,,,,,,17,22,22,,DNS,,,,,false,Withdrew

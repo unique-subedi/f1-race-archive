@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,1,1,88729,88729,,,,28,1,1,1,1,6511838,0,,70,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,6,6,89863,89863,,,,16,6,6,2,2,6553867,42029,,70,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,4,4,88992,88992,,,,27,4,4,3,3,6564448,52610,,70,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,9,9,91480,91480,,,,1,9,9,4,4,6588886,77048,,70,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,2,2,88830,88830,,,,15,2,2,5,5,,,1,69,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,20,20,93705,93705,,,,7,20,20,6,6,,,1,69,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,30,15,15,92576,92576,,,,30,15,15,7,7,,,1,69,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,93175,93175,,,,3,17,17,8,8,,,2,68,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,7,7,90966,90966,,,,9,7,7,9,9,,,3,67,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,26,26,94755,94755,,,,23,26,26,10,10,,,3,67,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,5,5,89549,89549,,,,6,5,5,,DNF,,,,56,false,Gearbox
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,12,12,92116,92116,,,,35,12,12,,DNF,,,,47,false,Turbo
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,10,10,91586,91586,,,,36,10,10,,DNF,,,,43,false,Engine
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,18,18,93588,93588,,,,12,18,18,,DNF,,,,43,false,Handling
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,8,8,91173,91173,,,,22,8,8,,DNF,,,,42,false,Engine
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,13,13,92185,92185,,,,2,13,13,,DNF,,,,37,false,Gearbox
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,24,24,94486,94486,,,,26,24,24,,DNF,,,,32,false,Halfshaft
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,33,21,21,93721,93721,,,,33,21,21,,DNF,,,,27,false,Engine
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,25,25,94544,94544,,,,31,25,25,,DNF,,,,26,false,Engine
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,johnny-cecotto,Johnny Cecotto,theodore,Theodore,,TWO_SESSION,34,23,23,94314,94314,,,,34,23,23,,DNF,,,,17,false,Differential
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,3,3,88887,88887,,,,5,3,3,,DNF,,,,15,false,Throttle
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,19,19,93671,93671,,,,8,19,19,,DNF,,,,11,false,Spun off
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,11,11,91822,91822,,,,11,11,11,,DNF,,,,1,false,Throttle
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,14,14,92540,92540,,,,29,14,14,,DNF,,,,1,false,Transmission
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,16,16,92642,92642,,,,25,16,16,,DNF,,,,0,false,Gearbox
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,93791,93791,,,,4,22,22,,DSQ,,,,68,false,Car underweight
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,jacques-villeneuve-sr,"Jacques Villeneuve, Sr.",ram,RAM,,TWO_SESSION,17,27,27,95133,95133,,,,17,,,,DNQ,,,,,false,
+381,1983,8,1983-06-12,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,28,28,95171,95171,,,,32,,,,DNQ,,,,,false,

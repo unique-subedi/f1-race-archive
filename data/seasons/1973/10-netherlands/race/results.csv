@@ -1,0 +1,25 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-stewart,Jackie Stewart,tyrrell,Tyrrell,,TWO_SESSION,5,2,2,79970,79970,,,,5,2,2,1,1,5952450,0,,72,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,francois-cevert,François Cevert,tyrrell,Tyrrell,,TWO_SESSION,6,3,3,80120,80120,,,,6,3,3,2,2,5968280,15830,,72,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,james-hunt,James Hunt,march,March,,TWO_SESSION,27,7,7,80700,80700,,,,27,7,7,3,3,6015460,63010,,72,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,peter-revson,Peter Revson,mclaren,McLaren,,TWO_SESSION,8,6,6,80600,80600,,,,8,6,6,4,4,6021580,69130,,72,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,BRM,,TWO_SESSION,20,9,9,81140,81140,,,,20,9,9,5,5,6025820,73370,,72,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gijs-van-lennep,Gijs van Lennep,iso-marlboro,Iso-Marlboro,,TWO_SESSION,26,20,20,82950,82950,,,,26,20,20,6,6,,,2,70,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-pace,Carlos Pace,surtees,Surtees,,TWO_SESSION,24,8,8,81020,81020,,,,24,8,8,7,7,,,3,69,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,clay-regazzoni,Clay Regazzoni,brm,BRM,,TWO_SESSION,19,12,12,81560,81560,,,,19,12,12,8,8,,,4,68,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,howden-ganley,Howden Ganley,iso-marlboro,Iso-Marlboro,,TWO_SESSION,25,15,15,82100,82100,,,,25,15,15,9,9,,,4,68,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,george-follmer,George Follmer,shadow,Shadow,,TWO_SESSION,16,22,22,84140,84140,,,,16,22,22,10,10,,,5,67,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,2,1,1,79470,79470,,,,2,1,1,11,11,,,,66,false,Engine
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,shadow,Shadow,,TWO_SESSION,12,17,17,82500,82500,,,,12,17,17,,NC,,,16,56,false,
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-hailwood,Mike Hailwood,surtees,Surtees,,TWO_SESSION,23,24,24,92330,92330,,,,23,24,24,,DNF,,,,52,false,Electrical
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,brm,BRM,,TWO_SESSION,21,11,11,81430,81430,,,,21,11,11,,DNF,,,,51,false,Fuel pump
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,4,4,80310,80310,,,,7,4,4,,DNF,,,,31,false,Engine
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,wilson-fittipaldi,Wilson Fittipaldi,brabham,Brabham,,TWO_SESSION,11,13,13,81820,81820,,,,11,13,13,,DNF,,,,27,false,Accident
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,chris-amon,Chris Amon,tecno,Tecno,,TWO_SESSION,22,19,19,82730,82730,,,,22,19,19,,DNF,,,,22,false,Fuel system
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-reutemann,Carlos Reutemann,brabham,Brabham,,TWO_SESSION,10,5,5,80590,80590,,,,10,5,5,,DNF,,,,9,false,Tyre
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,david-purley,David Purley,march,March,,TWO_SESSION,18,21,21,83090,83090,,,,18,21,21,,DNF,,,,8,false,Withdrew
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roger-williamson,Roger Williamson,march,March,,TWO_SESSION,14,18,18,82720,82720,,,,14,18,18,,DNF,,,,7,false,Fatal accident
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-beuttler,Mike Beuttler,march,March,,TWO_SESSION,15,23,23,84450,84450,,,,15,23,23,,DNF,,,,2,false,Electrical
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emerson-fittipaldi,Emerson Fittipaldi,lotus,Lotus,,TWO_SESSION,1,16,16,82240,82240,,,,1,16,16,,DNF,,,,2,false,Physical
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-oliver,Jackie Oliver,shadow,Shadow,,TWO_SESSION,17,10,10,81230,81230,,,,17,10,10,,DNF,,,,1,false,Accident
+230,1973,10,1973-07-29,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rikky-von-opel,Rikky von Opel,ensign,Ensign,,TWO_SESSION,28,14,14,82010,82010,,,,28,14,14,,DNS,,,,,false,Fuel system

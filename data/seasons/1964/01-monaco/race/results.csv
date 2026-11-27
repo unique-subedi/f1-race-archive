@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,8,3,3,94500,94500,,,,8,3,3,1,1,9679500,0,,100,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,7,8,8,95900,95900,,,,7,8,8,2,2,,,1,99,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,11,6,6,95500,95500,,,,11,6,6,3,3,,,3,97,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,12,1,1,94000,94000,,,,12,1,1,4,4,,,,96,false,Engine
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,19,11,11,97400,97400,,,,19,11,11,5,5,,,4,96,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hailwood,Mike Hailwood,lotus,Lotus,,TWO_SESSION,18,16,16,98500,98500,,,,18,15,15,6,6,,,4,96,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,16,12,12,98000,98000,,,,16,12,12,7,7,,,,86,false,Gearbox
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,24,17,17,98700,98700,,,,24,16,16,8,8,,,22,78,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,phil-hill,Phil Hill,cooper,Cooper,,TWO_SESSION,9,9,9,95900,95900,,,,9,9,9,9,9,,,,70,false,Suspension
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,20,7,7,95500,95500,,,,20,7,7,10,10,,,,67,false,Gearbox
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,6,5,5,94700,94700,,,,6,5,5,,DNF,,,,61,false,Gearbox
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,brm,BRM,,TWO_SESSION,4,13,13,98100,98100,,,,4,13,13,,DNF,,,,53,false,Overheating
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,2,2,94100,94100,,,,5,2,2,,DNF,,,,29,false,Injection
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,10,10,10,96600,96600,,,,10,10,10,,DNF,,,,17,false,Wheel bearing
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,21,4,4,94500,94500,,,,21,4,4,,DNF,,,,14,false,Gearbox
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,trevor-taylor,Trevor Taylor,brp,BRP,,TWO_SESSION,15,14,14,98100,98100,,,,15,14,14,,DNF,,,,7,false,Fuel leak
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,lotus,Lotus,,TWO_SESSION,17,18,18,99100,99100,,,,17,,,,DNQ,,,,,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,peter-revson,Peter Revson,lotus,Lotus,,TWO_SESSION,2,19,19,99900,99900,,,,2,,,,DNQ,,,,,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,bernard-collomb,Bernard Collomb,lotus,Lotus,,TWO_SESSION,3,20,20,101400,101400,,,,3,,,,DNQ,,,,,false,
+122,1964,1,1964-05-10,Monaco Grand Prix,Circuit de Monaco,monaco,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,14,15,15,98200,98200,,,,14,,,,DNS,,,,,false,Accident in practice

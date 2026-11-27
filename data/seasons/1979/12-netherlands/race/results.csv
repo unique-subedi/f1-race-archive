@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,2,2,75646,75646,,,,27,2,2,1,1,6079775,0,,75,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,5,5,76392,76392,,,,11,5,5,2,2,6101558,21783,,75,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,7,7,77129,77129,,,,26,7,7,3,3,6143028,63253,,75,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,11,11,77667,77667,,,,6,11,11,4,4,,,1,74,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacky-ickx,Jacky Ickx,ligier,Ligier,,TWO_SESSION,25,20,20,78706,78706,,,,25,20,20,5,5,,,1,74,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,18,18,78606,78606,,,,30,18,18,6,6,,,2,73,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,31,24,24,81344,81344,,,,31,24,24,7,7,,,2,73,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,10,10,77625,77625,,,,3,10,10,,DNF,,,,51,false,Suspension
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,6,6,76939,76939,,,,12,6,6,,DNF,,,,49,false,Tyre
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,22,22,80709,80709,,,,18,22,22,,DNF,,,,40,false,Transmission
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,keke-rosberg,Keke Rosberg,wolf,Wolf,,TWO_SESSION,20,8,8,77280,77280,,,,20,8,8,,DNF,,,,33,false,Engine
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,4,4,76304,76304,,,,15,4,4,,DNF,,,,26,false,Clutch
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,12,12,77750,77750,,,,7,12,12,,DNF,,,,22,false,Engine
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,16,16,78430,78430,,,,4,16,16,,DNF,,,,20,false,Spun off
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,15,15,78256,78256,,,,9,15,15,,DNF,,,,19,false,Transmission
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,23,23,81084,81084,,,,17,23,23,,DNF,,,,12,false,Gearbox
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,17,17,78452,78452,,,,1,17,17,,DNF,,,,9,false,Suspension
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,19,19,78629,78629,,,,29,19,19,,DNF,,,,7,false,Brakes
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,14,14,78147,78147,,,,8,14,14,,DNF,,,,6,false,Engine
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,9,9,77495,77495,,,,5,9,9,,DNF,,,,4,false,Withdrew
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,21,21,79433,79433,,,,14,21,21,,DNF,,,,2,false,Electrical
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,13,13,78001,78001,,,,2,13,13,,DNF,,,,1,false,Suspension
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,1,1,75461,75461,,,,16,1,1,,DNF,,,,1,false,Suspension
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,3,3,76288,76288,,,,28,3,3,,DNF,,,,0,false,Collision
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,patrick-gaillard,Patrick Gaillard,ensign,Ensign,,TWO_SESSION,22,25,25,82922,82922,,,,22,,,,DNQ,,,,,false,
+325,1979,12,1979-08-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,24,26,26,83613,83613,,,,24,,,,DNQ,,,,,false,

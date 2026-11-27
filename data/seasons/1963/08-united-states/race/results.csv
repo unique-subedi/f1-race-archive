@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,1,1,1,73400,73400,,,,1,1,1,1,1,8362100,0,,110,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,richie-ginther,Richie Ginther,brm,BRM,,TWO_SESSION,2,4,4,74000,74000,,,,2,4,4,2,2,8396400,34300,,110,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,8,2,2,73500,73500,,,,8,2,2,3,3,,,1,109,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,5,5,74200,74200,,,,5,5,5,4,4,,,2,108,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,24,9,9,75800,75800,,,,24,9,9,5,5,,,4,106,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,12,19,19,82300,82300,,,,12,19,19,6,6,,,11,99,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,peter-broeker,Peter Broeker,stebro,Stebro,,TWO_SESSION,21,21,21,88600,88600,,,,21,21,21,7,7,,,22,88,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jo-bonnier,Jo Bonnier,cooper,Cooper,,TWO_SESSION,11,12,12,76300,76300,,,,11,12,12,8,8,,,25,85,false,
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,john-surtees,John Surtees,ferrari,Ferrari,,TWO_SESSION,23,3,3,73700,73700,,,,23,3,3,9,9,,,,82,false,Engine
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jim-hall,Jim Hall,lotus,Lotus,,TWO_SESSION,16,16,16,77700,77700,,,,16,16,16,10,10,,,,76,false,Gearbox
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,3,11,11,75900,75900,,,,3,11,11,11,11,,,,74,false,Fuel pump
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,14,14,14,76500,76500,,,,14,14,14,,DNF,,,,56,false,Gearbox
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,rodger-ward,Rodger Ward,lotus,Lotus,,TWO_SESSION,18,17,17,79200,79200,,,,18,17,17,,DNF,,,,44,false,Gearbox
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,tony-maggs,Tony Maggs,cooper,Cooper,,TWO_SESSION,4,10,10,75800,75800,,,,4,10,10,,DNF,,,,44,false,Ignition
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,dan-gurney,Dan Gurney,brabham,Brabham,,TWO_SESSION,6,6,6,74500,74500,,,,6,6,6,,DNF,,,,42,false,Chassis
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,pedro-rodriguez,Pedro Rodríguez,lotus,Lotus,,TWO_SESSION,10,13,13,76500,76500,,,,10,13,13,,DNF,,,,36,false,Engine
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,trevor-taylor,Trevor Taylor,lotus,Lotus,,TWO_SESSION,9,7,7,75600,75600,,,,9,7,7,,DNF,,,,24,false,Electrical
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,masten-gregory,Masten Gregory,lola,Lola,,TWO_SESSION,17,8,8,75600,75600,,,,17,8,8,,DNF,,,,14,false,Engine
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,hap-sharp,Hap Sharp,lotus,Lotus,,TWO_SESSION,22,18,18,80000,80000,,,,22,18,18,,DNF,,,,6,false,Retirement
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,phil-hill,Phil Hill,ats,ATS,,TWO_SESSION,25,15,15,77100,77100,,,,25,15,15,,DNF,,,,4,false,Oil pump
+119,1963,8,1963-10-06,United States Grand Prix,Watkins Glen International,watkins-glen,giancarlo-baghetti,Giancarlo Baghetti,ats,ATS,,TWO_SESSION,26,20,20,85200,85200,,,,26,20,20,,DNF,,,,0,false,Oil pump

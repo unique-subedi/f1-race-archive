@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,session,session_date,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,charles-leclerc,Charles Leclerc,ferrari,Ferrari,sprint_qualifying,,16,1,1,,101697,102820,102500,101697
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,sergio-perez,Sergio Pérez,red-bull,Red Bull,sprint_qualifying,,11,2,2,,101844,103858,102925,101844
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,max-verstappen,Max Verstappen,red-bull,Red Bull,sprint_qualifying,,1,3,3,,101987,103288,102417,101987
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,,63,4,4,,102252,103763,103112,102252
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,sprint_qualifying,,55,5,5,,102287,103622,102909,102287
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,sprint_qualifying,,44,6,6,,102502,103561,103061,102502
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,,23,7,7,,102846,103987,103376,102846
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,,14,8,8,,102976,103789,102976,103010
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,lance-stroll,Lance Stroll,aston-martin,Aston Martin,sprint_qualifying,,18,9,9,,103064,103879,103375,103064
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,lando-norris,Lando Norris,mclaren,McLaren,sprint_qualifying,,4,10,10,,103395,103938,103395,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,oscar-piastri,Oscar Piastri,mclaren,McLaren,sprint_qualifying,,81,11,11,,103427,104179,103427,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,nico-hulkenberg,Nico Hülkenberg,haas,Haas,sprint_qualifying,,27,12,12,,103806,104843,103806,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,esteban-ocon,Esteban Ocon,alpine,Alpine,sprint_qualifying,,31,13,13,,104088,104433,104088,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,kevin-magnussen,Kevin Magnussen,haas,Haas,sprint_qualifying,,20,14,14,,104101,104101,104332,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,logan-sargeant,Logan Sargeant,williams,Williams,sprint_qualifying,,2,15,15,,104042,104042,,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,guanyu-zhou,Guanyu Zhou,alfa-romeo,Alfa Romeo,sprint_qualifying,,24,16,16,,105177,105177,,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,valtteri-bottas,Valtteri Bottas,alfa-romeo,Alfa Romeo,sprint_qualifying,,77,17,17,,105352,105352,,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,sprint_qualifying,,22,18,18,,105436,105436,,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,pierre-gasly,Pierre Gasly,alpine,Alpine,sprint_qualifying,,10,19,19,,106951,106951,,
+1083,2023,4,2023-04-30,Azerbaijan Grand Prix,Baku City Circuit,baku,nyck-de-vries,Nyck de Vries,alphatauri,AlphaTauri,sprint_qualifying,,21,20,20,,108180,108180,,

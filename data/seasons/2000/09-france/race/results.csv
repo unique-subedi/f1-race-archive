@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,2,2,2,75734,75734,,,,2,2,2,1,1,5885538,0,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,1,4,4,76050,76050,,,,1,4,4,2,2,5900286,14748,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,4,3,3,76047,76047,,,,4,3,3,3,3,5917947,32409,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,22,7,7,76653,76653,,,,22,7,7,4,4,5946860,61322,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,9,5,5,76291,76291,,,,9,5,5,5,5,5949519,63981,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jarno-trulli,Jarno Trulli,jordan,Jordan,,ONE_SESSION,6,9,9,76669,76669,,,,6,9,9,6,6,5961142,75604,,72,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,Jordan,,ONE_SESSION,5,8,8,76658,76658,,,,5,8,8,7,7,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jenson-button,Jenson Button,williams,Williams,,ONE_SESSION,10,10,10,76905,76905,,,,10,10,10,8,8,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,giancarlo-fisichella,Giancarlo Fisichella,benetton,Benetton,,ONE_SESSION,11,14,14,77317,77317,,,,11,14,14,9,9,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-salo,Mika Salo,sauber,Sauber,,ONE_SESSION,17,12,12,77223,77223,,,,17,12,12,10,10,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-diniz,Pedro Diniz,sauber,Sauber,,ONE_SESSION,16,15,15,77361,77361,,,,16,15,15,11,11,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,nick-heidfeld,Nick Heidfeld,prost,Prost,,ONE_SESSION,15,16,16,77374,77374,,,,15,16,16,12,12,,,1,71,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,7,6,6,76399,76399,,,,7,6,6,13,13,,,2,70,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jean-alesi,Jean Alesi,prost,Prost,,ONE_SESSION,14,18,18,77569,77569,,,,14,18,18,14,14,,,2,70,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,marc-gene,Marc Gené,minardi,Minardi,,ONE_SESSION,20,21,21,78130,78130,,,,20,21,21,15,15,,,2,70,false,
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,3,1,1,75632,75632,,,,3,1,1,,DNF,,,,58,false,Engine
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-de-la-rosa,Pedro de la Rosa,arrows,Arrows,,ONE_SESSION,18,13,13,77279,77279,,,,18,13,13,,DNF,,,,45,false,Transmission
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,alexander-wurz,Alexander Wurz,benetton,Benetton,,ONE_SESSION,12,17,17,77408,77408,,,,12,17,17,,DNF,,,,34,false,Spun off
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gaston-mazzacane,Gastón Mazzacane,minardi,Minardi,,ONE_SESSION,21,22,22,78302,78302,,,,21,22,22,,DNF,,,,31,false,Spun off
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jos-verstappen,Jos Verstappen,arrows,Arrows,,ONE_SESSION,19,20,20,77933,77933,,,,19,20,20,,DNF,,,,25,false,Transmission
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,johnny-herbert,Johnny Herbert,jaguar,Jaguar,,ONE_SESSION,8,11,11,77176,77176,,,,8,11,11,,DNF,,,,20,false,Gearbox
+655,2000,9,2000-07-02,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ricardo-zonta,Ricardo Zonta,bar,BAR,,ONE_SESSION,23,19,19,77668,77668,,,,23,19,19,,DNF,,,,16,false,Spun off

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,84408,84408,,,,1,1,1,1,1,5055757,0,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,2,2,84482,84482,,,,2,2,2,2,2,5069362,13605,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,5,5,85699,85699,,,,8,5,5,3,3,5090430,34673,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,8,8,85925,85925,,,,4,8,8,4,4,5116180,60423,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,3,3,84998,84998,,,,3,3,3,5,5,5124293,68536,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,4,4,84998,84998,,,,9,4,4,6,6,5126355,70598,,58,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,9,9,86290,86290,,,,7,9,9,7,7,,,1,57,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,12,12,87294,87294,,,,5,12,12,8,8,,,1,57,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,7,7,85851,85851,,,,10,7,7,9,9,,,1,57,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,14,14,87845,87845,,,,11,14,14,10,10,,,1,57,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,19,19,,,,,,15,19,19,11,11,,,2,56,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,16,13,13,87823,87823,,,,16,13,13,12,12,,,2,56,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,17,18,18,,,,,,17,18,18,13,13,,,2,56,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,giorgio-pantano,Giorgio Pantano,jordan,Jordan,,ONE_LAP,19,16,16,90140,90140,,,,19,16,16,14,14,,,3,55,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,11,11,87065,87065,,,,12,11,11,,DNF,,,,44,false,Engine
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,15,15,88178,88178,,,,18,15,15,,DNF,,,,43,false,Transmission
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,20,20,,,,,,20,20,20,,NC,,,15,43,false,
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,6,6,85805,85805,,,,14,6,6,,DNF,,,,29,false,Transmission
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,17,17,90681,90681,,,,21,17,17,,DNF,,,,13,false,Electrical
+714,2004,1,2004-03-07,Australian Grand Prix,Albert Park Circuit,melbourne,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,10,10,86297,86297,,,,6,10,10,,DNF,,,,9,false,Engine

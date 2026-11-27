@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,charles-leclerc,Charles Leclerc,ferrari,Ferrari,2024-05-25,KNOCKOUT,16,1,1,,70270,71584,70825,70270,16,1,1,1,1,8595554,0,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,oscar-piastri,Oscar Piastri,mclaren,McLaren,2024-05-25,KNOCKOUT,81,2,2,,70424,71500,70756,70424,81,2,2,2,2,8602706,7152,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,2024-05-25,KNOCKOUT,55,3,3,,70518,71543,71075,70518,55,3,3,3,3,8603139,7585,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,lando-norris,Lando Norris,mclaren,McLaren,2024-05-25,KNOCKOUT,4,4,4,,70542,71760,70732,70542,4,4,4,4,4,8604204,8650,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,george-russell,George Russell,mercedes,Mercedes,2024-05-25,KNOCKOUT,63,5,5,,70543,71492,70929,70543,63,5,5,5,5,8608863,13309,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,max-verstappen,Max Verstappen,red-bull,Red Bull,2024-05-25,KNOCKOUT,1,6,6,,70567,71711,70745,70567,1,6,6,6,6,8609407,13853,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,2024-05-25,KNOCKOUT,44,7,7,,70621,71528,71056,70621,44,7,7,7,7,8610462,14908,,78,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,yuki-tsunoda,Yuki Tsunoda,rb,RB,2024-05-25,KNOCKOUT,22,8,8,,70858,71852,71106,70858,22,8,8,8,8,,,1,77,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,alexander-albon,Alexander Albon,williams,Williams,2024-05-25,KNOCKOUT,23,9,9,,70948,71623,71216,70948,23,9,9,9,9,,,1,77,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,pierre-gasly,Pierre Gasly,alpine,Alpine,2024-05-25,KNOCKOUT,10,10,10,,70896,71714,70896,71311,10,10,10,10,10,,,1,77,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,2024-05-25,KNOCKOUT,14,14,14,,72019,72019,,,14,14,14,11,11,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,daniel-ricciardo,Daniel Ricciardo,rb,RB,2024-05-25,KNOCKOUT,3,12,12,,71482,71785,71482,,3,12,12,12,12,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,valtteri-bottas,Valtteri Bottas,kick-sauber,Kick Sauber,2024-05-25,KNOCKOUT,77,17,17,,72512,72512,,,77,17,17,13,13,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,lance-stroll,Lance Stroll,aston-martin,Aston Martin,2024-05-25,KNOCKOUT,18,13,13,,71563,71728,71563,,18,13,13,14,14,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,logan-sargeant,Logan Sargeant,williams,Williams,2024-05-25,KNOCKOUT,2,15,15,,72020,72020,,,2,15,15,15,15,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,guanyu-zhou,Guanyu Zhou,kick-sauber,Kick Sauber,2024-05-25,KNOCKOUT,24,18,18,,73028,73028,,,24,18,18,16,16,,,2,76,false,
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,esteban-ocon,Esteban Ocon,alpine,Alpine,2024-05-25,KNOCKOUT,31,11,11,,71285,71887,71285,,31,11,11,,DNF,,,,0,false,Collision damage
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,sergio-perez,Sergio Pérez,red-bull,Red Bull,2024-05-25,KNOCKOUT,11,16,16,,72060,72060,,,11,16,16,,DNF,,,,0,false,Collision
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,nico-hulkenberg,Nico Hülkenberg,haas,Haas,2024-05-25,KNOCKOUT,27,,DSQ,,71440,71876,71440,,27,19,19,,DNF,,,,0,false,Collision
+1109,2024,8,2024-05-26,Monaco Grand Prix,Circuit de Monaco,monaco,kevin-magnussen,Kevin Magnussen,haas,Haas,2024-05-25,KNOCKOUT,20,,DSQ,,71725,71832,71725,,20,20,20,,DNF,,,,0,false,Collision

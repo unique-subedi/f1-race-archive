@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,8,7,7,153100,153100,,,,8,7,7,1,1,12131000,0,,77,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,,,,,,,,,8,,,1,1,,0,,,true,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,jose-froilan-gonzalez,José Froilán González,ferrari,Ferrari,,TWO_SESSION,14,6,6,150800,150800,,,,14,6,6,2,2,12189200,58200,,77,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,14,,,2,2,,,,,true,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,10,4,4,148500,148500,,,,10,4,4,3,3,,,3,74,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,reg-parnell,Reg Parnell,ferrari,Ferrari,,TWO_SESSION,26,9,9,164000,164000,,,,26,9,9,4,4,,,4,73,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,2,2,2,147400,147400,,,,2,2,2,5,5,,,4,73,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,louis-chiron,Louis Chiron,talbot-lago,Talbot-Lago,,TWO_SESSION,42,8,8,163700,163700,,,,42,8,8,6,6,,,6,71,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,46,11,11,165700,165700,,,,46,11,11,7,7,,,6,71,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,eugene-chaboud,Eugène Chaboud,talbot-lago,Talbot-Lago,,TWO_SESSION,44,14,14,169600,169600,,,,44,14,14,8,8,,,8,69,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,guy-mairesse,Guy Mairesse,talbot-lago,Talbot-Lago,,TWO_SESSION,48,19,19,178400,178400,,,,48,19,19,9,9,,,11,66,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,consalvo-sanesi,Consalvo Sanesi,alfa-romeo,Alfa Romeo,,TWO_SESSION,6,5,5,148900,148900,,,,6,5,5,10,10,,,19,58,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,4,1,1,145700,145700,,,,4,1,1,11,11,,,22,55,false,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,,,,,,,,,4,,,11,11,,,,,true,
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,28,12,12,166600,166600,,,,28,12,12,,DNF,,,,54,false,Accident
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,40,13,13,168000,168000,,,,40,13,13,,DNF,,,,43,false,Transmission
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,38,10,10,164800,164800,,,,38,10,10,,DNF,,,,37,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,aldo-gordini,Aldo Gordini,simca-gordini,Simca-Gordini,,TWO_SESSION,36,17,17,170300,170300,,,,36,17,17,,DNF,,,,27,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,harry-schell,Harry Schell,maserati,Maserati,,TWO_SESSION,20,22,22,182000,182000,,,,20,22,22,,DNF,,,,24,false,Overheating
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,maurice-trintignant,Maurice Trintignant,simca-gordini,Simca-Gordini,,TWO_SESSION,32,18,18,170300,170300,,,,32,18,18,,DNF,,,,11,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,12,3,3,148100,148100,,,,12,3,3,,DNF,,,,10,false,Gearbox
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,andre-simon,André Simon,simca-gordini,Simca-Gordini,,TWO_SESSION,34,21,21,179500,179500,,,,34,21,21,,DNF,,,,7,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,30,23,23,186000,186000,,,,30,23,23,,DNF,,,,3,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,onofre-marimon,Onofre Marimón,maserati,Maserati,,TWO_SESSION,50,15,15,169800,169800,,,,50,15,15,,DNF,,,,2,false,Engine
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,18,16,16,170100,170100,,,,18,16,16,,DNF,,,,1,false,Transmission
+11,1951,4,1951-07-01,French Grand Prix,Reims-Gueux,reims,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,24,20,20,179000,179000,,,,24,20,20,,DNF,,,,1,false,Engine

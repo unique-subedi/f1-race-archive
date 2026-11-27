@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,12,4,4,130200,130200,,,,12,4,4,1,1,6511300,0,,48,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,mike-parkes,Mike Parkes,ferrari,Ferrari,,TWO_SESSION,22,3,3,129100,129100,,,,22,3,3,2,2,6520800,9500,,48,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,denny-hulme,Denny Hulme,brabham,Brabham,,TWO_SESSION,14,9,9,133300,133300,,,,14,9,9,3,3,,,2,46,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,jochen-rindt,Jochen Rindt,cooper,Cooper,,TWO_SESSION,6,5,5,130900,130900,,,,6,5,5,4,4,,,2,46,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,dan-gurney,Dan Gurney,eagle,Eagle,,TWO_SESSION,26,15,15,137900,137900,,,,26,14,14,5,5,,,3,45,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,john-taylor,John Taylor,brabham,Brabham,,TWO_SESSION,44,16,16,139200,139200,,,,44,15,15,6,6,,,3,45,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,bob-anderson,Bob Anderson,brabham,Brabham,,TWO_SESSION,36,12,12,135600,135600,,,,36,12,12,7,7,,,4,44,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,chris-amon,Chris Amon,cooper,Cooper,,TWO_SESSION,8,7,7,132400,132400,,,,8,7,7,8,8,,,4,44,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,guy-ligier,Guy Ligier,cooper,Cooper,,TWO_SESSION,42,11,11,135400,135400,,,,42,11,11,,NC,,,6,42,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,pedro-rodriguez,Pedro Rodríguez,lotus,Lotus,,TWO_SESSION,2,14,14,136500,136500,,,,2,13,13,,DNF,,,,40,false,Oil leak
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,lorenzo-bandini,Lorenzo Bandini,ferrari,Ferrari,,TWO_SESSION,20,1,1,127800,127800,,,,20,1,1,,NC,,,11,37,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,jo-bonnier,Jo Bonnier,brabham,Brabham,,TWO_SESSION,30,18,18,143500,143500,,,,30,17,17,,NC,,,16,32,false,
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,16,8,8,132800,132800,,,,16,8,8,,DNF,,,,13,false,Engine
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,jo-siffert,Jo Siffert,cooper,Cooper,,TWO_SESSION,38,6,6,132200,132200,,,,38,6,6,,DNF,,,,10,false,Fuel system
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,mike-spence,Mike Spence,lotus,Lotus,,TWO_SESSION,32,10,10,134200,134200,,,,32,10,10,,DNF,,,,8,false,Clutch
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,10,2,2,128400,128400,,,,10,2,2,,DNF,,,,5,false,Fuel system
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,peter-arundell,Peter Arundell,lotus,Lotus,,TWO_SESSION,4,17,17,139600,139600,,,,4,16,16,,DNF,,,,3,false,Gearbox
+144,1966,3,1966-07-03,French Grand Prix,Reims-Gueux,reims,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,2,13,13,135600,135600,,,,2,,,,DNS,,,,,false,Accident

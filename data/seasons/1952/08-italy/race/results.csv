@@ -1,0 +1,36 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-ascari,Alberto Ascari,ferrari,Ferrari,,TWO_SESSION,12,1,1,125700,125700,,,,12,1,1,1,1,10245600,0,,80,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jose-froilan-gonzalez,José Froilán González,maserati,Maserati,,TWO_SESSION,26,5,5,127600,127600,,,,26,5,5,2,2,10307400,61800,,80,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,luigi-villoresi,Luigi Villoresi,ferrari,Ferrari,,TWO_SESSION,16,2,2,126600,126600,,,,16,2,2,3,3,10369800,124200,,80,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-farina,Nino Farina,ferrari,Ferrari,,TWO_SESSION,10,3,3,127000,127000,,,,10,3,3,4,4,10377000,131400,,80,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,22,13,13,131600,131600,,,,22,13,13,5,5,,,1,79,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,andre-simon,André Simon,ferrari,Ferrari,,TWO_SESSION,8,8,8,129100,129100,,,,8,8,8,6,6,,,1,79,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,piero-taruffi,Piero Taruffi,ferrari,Ferrari,,TWO_SESSION,14,6,6,127800,127800,,,,14,6,6,7,7,,,3,77,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,chico-landi,Chico Landi,maserati,Maserati,,TWO_SESSION,48,18,18,133000,133000,,,,48,18,18,8,8,,,4,76,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,ken-wharton,Ken Wharton,cooper,Cooper,,TWO_SESSION,40,15,15,132200,132200,,,,40,15,15,9,9,,,4,76,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,louis-rosier,Louis Rosier,ferrari,Ferrari,,TWO_SESSION,62,17,17,132700,132700,,,,62,17,17,10,10,,,5,75,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,eitel-cantoni,Eitel Cantoni,maserati,Maserati,,TWO_SESSION,50,23,23,135900,135900,,,,50,23,23,11,11,,,5,75,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,dennis-poore,Dennis Poore,connaught,Connaught,,TWO_SESSION,30,19,19,134000,134000,,,,30,19,19,12,12,,,6,74,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,eric-brandon,Eric Brandon,cooper,Cooper,,TWO_SESSION,36,20,20,134000,134000,,,,36,20,20,13,13,,,7,73,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,robert-manzon,Robert Manzon,gordini,Gordini,,TWO_SESSION,2,7,7,128200,128200,,,,2,7,7,14,14,,,9,71,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,alan-brown,Alan Brown,cooper,Cooper,,TWO_SESSION,38,21,21,135000,135000,,,,38,21,21,15,15,,,12,68,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,stirling-moss,Stirling Moss,connaught,Connaught,,TWO_SESSION,32,9,9,129800,129800,,,,32,9,9,,DNF,,,,60,false,Suspension
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,gino-bianco,Gino Bianco,maserati,Maserati,,TWO_SESSION,46,24,24,137100,137100,,,,46,24,24,,DNF,,,,46,false,Engine
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-behra,Jean Behra,gordini,Gordini,,TWO_SESSION,6,11,11,130800,130800,,,,6,11,11,,DNF,,,,42,false,Engine
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,mike-hawthorn,Mike Hawthorn,cooper,Cooper,,TWO_SESSION,42,12,12,131200,131200,,,,42,12,12,,NC,,,42,38,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,franco-rol,Franco Rol,maserati,Maserati,,TWO_SESSION,24,16,16,132700,132700,,,,24,16,16,,DNF,,,,24,false,Engine
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,gordini,Gordini,,TWO_SESSION,4,4,4,127200,127200,,,,4,4,4,,DNF,,,,5,false,Engine
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,kenneth-mcalpine,Kenneth McAlpine,connaught,Connaught,,TWO_SESSION,28,22,22,135100,135100,,,,28,22,22,,DNF,,,,4,false,Suspension
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,rudi-fischer,Rudi Fischer,ferrari,Ferrari,,TWO_SESSION,18,14,14,131800,131800,,,,18,14,14,,DNF,,,,3,false,Engine
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,elie-bayol,Élie Bayol,osca,O.S.C.A.,,TWO_SESSION,34,10,10,130600,130600,,,,34,10,10,,DNF,,,,0,false,Gearbox
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,charles-de-tornaco,Charles de Tornaco,ferrari,Ferrari,,TWO_SESSION,70,25,25,137500,137500,,,,70,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,alberto-crespo,Alberto Crespo,maserati,Maserati,,TWO_SESSION,58,26,26,137800,137800,,,,58,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,Maserati,,TWO_SESSION,60,27,27,138400,138400,,,,60,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-collins,Peter Collins,hwm,HWM,,TWO_SESSION,54,28,28,138600,138600,,,,54,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,68,29,29,138800,138800,,,,68,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,tony-gaze,Tony Gaze,hwm,HWM,,TWO_SESSION,56,30,30,140300,140300,,,,56,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,bill-aston,Bill Aston,aston-butterworth,Aston Butterworth,,TWO_SESSION,64,31,31,140700,140700,,,,64,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,lance-macklin,Lance Macklin,hwm,HWM,,TWO_SESSION,52,32,32,141000,141000,,,,52,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,hans-stuck,Hans Stuck,ferrari,Ferrari,,TWO_SESSION,20,33,33,142800,142800,,,,20,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,johnny-claes,Johnny Claes,simca-gordini,Simca-Gordini,,TWO_SESSION,66,34,34,,,,,,66,,,,DNQ,,,,,false,
+23,1952,8,1952-09-07,Italian Grand Prix,Autodromo Nazionale Monza,monza,piero-dusio,Piero Dusio,cisitalia,Cisitalia,,TWO_SESSION,44,35,35,,,,,,44,,,,DNQ,,,,,false,

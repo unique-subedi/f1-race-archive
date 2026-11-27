@@ -1,0 +1,40 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,2,2,69266,69266,,,,2,2,2,1,1,4762131,0,,64,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,27,3,3,69488,69488,,,,27,3,3,2,2,4781500,19369,,64,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,9,9,70798,70798,,,,19,9,9,3,3,4810150,48019,,64,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,11,10,10,70925,70925,,,,11,10,10,4,4,4828866,66735,,64,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,11,11,71368,71368,,,,23,11,11,5,5,,,1,63,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,15,15,71826,71826,,,,24,15,15,6,6,,,1,63,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,olivier-grouillard,Olivier Grouillard,ligier,Ligier,,TWO_SESSION,26,24,24,72605,72605,,,,26,24,24,7,7,,,1,63,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,12,16,16,71960,71960,,,,12,16,16,8,8,,,1,63,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,9,19,19,72208,72208,,,,9,19,19,9,9,,,2,62,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,7,7,70376,70376,,,,5,7,7,10,10,,,2,62,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,emanuele-pirro,Emanuele Pirro,benetton,Benetton,,TWO_SESSION,20,26,26,73148,73148,,,,20,26,26,11,11,,,2,62,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,bertrand-gachot,Bertrand Gachot,onyx,Onyx,,TWO_SESSION,37,21,21,72329,72329,,,,37,21,21,12,12,,,2,62,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,6,6,70336,70336,,,,15,6,6,,DNF,,,,54,false,Gearbox
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,20,20,72327,72327,,,,7,20,20,,DNF,,,,49,false,Engine
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,4,4,69855,69855,,,,28,4,4,,DNF,,,,49,false,Gearbox
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,13,13,71687,71687,,,,29,13,13,,DNF,,,,46,false,Engine
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,12,12,71541,71541,,,,30,12,12,,DNF,,,,39,false,Engine
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,72070,72070,,,,3,18,18,,DNF,,,,32,false,Accident
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,14,14,71755,71755,,,,8,14,14,,DNF,,,,31,false,Engine
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,72341,72341,,,,4,22,22,,DNF,,,,28,false,Spun off
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,17,17,17,72061,72061,,,,17,17,17,,DNF,,,,23,false,Handling
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,5,5,69865,69865,,,,6,5,5,,DNF,,,,19,false,Radiator
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,8,8,70650,70650,,,,16,8,8,,DNF,,,,15,false,Transmission
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,25,25,72904,72904,,,,22,25,25,,DNF,,,,14,false,Engine
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,69099,69099,,,,1,1,1,,DNF,,,,11,false,Spun off
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,roberto-moreno,Roberto Moreno,coloni,Coloni,,TWO_SESSION,31,23,23,72412,72412,,,,31,23,23,,DNF,,,,2,false,Gearbox
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,27,27,73240,73240,,,,25,,,,DNQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,10,28,28,73386,73386,,,,10,,,,DNQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,40,29,29,73496,73496,,,,40,,,,DNQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,christian-danner,Christian Danner,rial,Rial,,TWO_SESSION,38,30,30,75387,75387,,,,38,,,,DNQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,stefan-johansson,Stefan Johansson,onyx,Onyx,,TWO_SESSION,,,,,,,,,36,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,,,,,,,,,21,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,gregor-foitek,Gregor Foitek,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,,,,,,,,,41,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,pierre-henri-raphanel,Pierre-Henri Raphanel,coloni,Coloni,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,aguri-suzuki,Aguri Suzuki,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+476,1989,8,1989-07-16,British Grand Prix,Silverstone Circuit,silverstone,volker-weidler,Volker Weidler,rial,Rial,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,

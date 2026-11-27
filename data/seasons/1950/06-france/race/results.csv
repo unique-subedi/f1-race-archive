@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,Alfa Romeo,,TWO_SESSION,6,1,1,150600,150600,,,,6,1,1,1,1,10672800,0,,64,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,luigi-fagioli,Luigi Fagioli,alfa-romeo,Alfa Romeo,,TWO_SESSION,4,3,3,154700,154700,,,,4,3,3,2,2,10698500,25700,,64,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,peter-whitehead,Peter Whitehead,ferrari,Ferrari,,TWO_SESSION,14,19,19,181000,181000,,,,14,19,19,3,3,,,3,61,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,robert-manzon,Robert Manzon,simca-gordini,Simca-Gordini,,TWO_SESSION,44,13,13,175500,175500,,,,44,13,13,4,4,,,3,61,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,philippe-etancelin,Philippe Étancelin,talbot-lago,Talbot-Lago,,TWO_SESSION,16,4,4,159000,159000,,,,16,4,4,5,5,,,5,59,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,eugene-chaboud,Eugène Chaboud,talbot-lago,Talbot-Lago,,TWO_SESSION,16,10,10,,,,,,16,,,5,5,,,,,true,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,charles-pozzi,Charles Pozzi,talbot-lago,Talbot-Lago,,TWO_SESSION,26,16,16,178000,178000,,,,26,16,16,6,6,,,8,56,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,,,,,,,,,26,,,6,6,,,,,true,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,nino-farina,Nino Farina,alfa-romeo,Alfa Romeo,,TWO_SESSION,2,2,2,152500,152500,,,,2,2,2,7,7,,,,55,false,Fuel pump
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,Talbot-Lago,,TWO_SESSION,18,5,5,162700,162700,,,,18,5,5,8,8,,,12,52,false,
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,pierre-levegh,Pierre Levegh,talbot-lago,Talbot-Lago,,TWO_SESSION,22,9,9,169000,169000,,,,22,9,9,,DNF,,,,37,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,felice-bonetto,Felice Bonetto,maserati,Maserati,,TWO_SESSION,40,11,11,171000,171000,,,,40,11,11,,DNF,,,,15,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,johnny-claes,Johnny Claes,talbot-lago,Talbot-Lago,,TWO_SESSION,42,15,15,177400,177400,,,,42,15,15,,DNF,,,,12,false,Overheating
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,louis-rosier,Louis Rosier,talbot-lago,Talbot-Lago,,TWO_SESSION,20,6,6,166000,166000,,,,20,6,6,,DNF,,,,11,false,Overheating
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,reg-parnell,Reg Parnell,maserati,Maserati,,TWO_SESSION,32,12,12,174000,174000,,,,32,12,12,,DNF,,,,10,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,franco-rol,Franco Rol,maserati,Maserati,,TWO_SESSION,28,7,7,166700,166700,,,,28,7,7,,DNF,,,,7,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,30,14,14,175900,175900,,,,30,14,14,,DNF,,,,7,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,david-hampshire,David Hampshire,maserati,Maserati,,TWO_SESSION,34,18,18,179500,179500,,,,34,18,18,,DNF,,,,6,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,raymond-sommer,Raymond Sommer,talbot-lago,Talbot-Lago,,TWO_SESSION,12,17,17,179300,179300,,,,12,17,17,,DNF,,,,5,false,Overheating
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,jose-froilan-gonzalez,José Froilán González,maserati,Maserati,,TWO_SESSION,36,8,8,168000,168000,,,,36,8,8,,DNF,,,,4,false,Engine
+6,1950,6,1950-07-02,French Grand Prix,Reims-Gueux,reims,eugene-chaboud,Eugène Chaboud,talbot-lago,Talbot-Lago,,TWO_SESSION,,,,,,,,,24,,,,DNS,,,,,false,Practice only

@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,ronnie-peterson,Ronnie Peterson,lotus,Lotus,,TWO_SESSION,6,11,11,75940,75940,,,,6,11,11,1,1,6135767,0,,78,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,12,12,75970,75970,,,,4,12,12,2,2,6136233,466,,78,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,2,10,10,75620,75620,,,,2,10,10,3,3,6140209,4442,,78,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,18,18,77160,77160,,,,27,18,18,4,4,6174757,38990,,78,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,14,14,76400,76400,,,,26,14,14,5,5,6204987,69220,,78,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,76380,76380,,,,3,13,13,6,6,,,1,77,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,2,2,74900,74900,,,,5,2,2,7,7,,,1,77,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jarier,Jean-Pierre Jarier,ats-wheels,ATS,,TWO_SESSION,10,17,17,77120,77120,,,,10,17,17,8,8,,,1,77,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,rolf-stommelen,Rolf Stommelen,arrows,Arrows,,TWO_SESSION,36,21,21,77490,77490,,,,36,21,21,9,9,,,1,77,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,hector-rebaque,Héctor Rebaque,lotus,Lotus,,TWO_SESSION,25,22,22,77500,77500,,,,25,22,22,10,10,,,1,77,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,brett-lunger,Brett Lunger,mclaren,McLaren,,TWO_SESSION,30,19,19,77300,77300,,,,30,19,19,11,11,,,2,76,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,20,20,77320,77320,,,,19,20,20,12,12,,,2,76,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,35,7,7,75480,75480,,,,35,7,7,,DNF,,,,63,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,5,5,75320,75320,,,,20,5,5,,DNF,,,,59,false,Spun off
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,4,4,75300,75300,,,,8,4,4,,DNF,,,,56,false,Accident
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,11,9,9,75520,75520,,,,11,9,9,,DNF,,,,55,false,Spun off
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,8,8,75500,75500,,,,12,8,8,,DNF,,,,55,false,Oil leak
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,rupert-keegan,Rupert Keegan,surtees,Surtees,,TWO_SESSION,18,23,23,77570,77570,,,,18,23,23,,DNF,,,,52,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,1,1,1,74650,74650,,,,1,1,1,,DNF,,,,52,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-mass,Jochen Mass,ats-wheels,ATS,,TWO_SESSION,9,16,16,76600,76600,,,,9,16,16,,DNF,,,,43,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,arturo-merzario,Arturo Merzario,merzario,Merzario,,TWO_SESSION,37,26,26,78150,78150,,,,37,26,26,,DNF,,,,39,false,Suspension
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,6,6,75360,75360,,,,15,6,6,,DNF,,,,38,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,keke-rosberg,Keke Rosberg,theodore,Theodore,,TWO_SESSION,32,24,24,77620,77620,,,,32,24,24,,DNF,,,,15,false,Clutch
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,15,15,76470,76470,,,,14,15,15,,DNF,,,,8,false,Transmission
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,eddie-cheever,Eddie Cheever,hesketh,Hesketh,,TWO_SESSION,24,25,25,77830,77830,,,,24,25,25,,DNF,,,,8,false,Oil leak
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,7,3,3,75140,75140,,,,7,3,3,,DNF,,,,5,false,Engine
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,rene-arnoux,René Arnoux,martini,Martini,,TWO_SESSION,31,27,27,78210,78210,,,,31,,,,DNQ,,,,,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,shadow,Shadow,,TWO_SESSION,17,28,28,78300,78300,,,,17,,,,DNQ,,,,,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,lamberto-leoni,Lamberto Leoni,ensign,Ensign,,TWO_SESSION,22,29,29,78380,78380,,,,22,,,,DNQ,,,,,false,
+300,1978,3,1978-03-04,South African Grand Prix,Kyalami Racing Circuit,kyalami,hans-joachim-stuck,Hans-Joachim Stuck,shadow,Shadow,,TWO_SESSION,16,30,30,78450,78450,,,,16,,,,DNQ,,,,,false,

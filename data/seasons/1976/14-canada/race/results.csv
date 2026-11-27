@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,1,1,72389,72389,,,,11,1,1,1,1,6009626,0,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,4,4,72837,72837,,,,4,4,4,2,2,6015957,6331,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,5,5,73028,73028,,,,5,5,5,3,3,6019992,10366,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,7,7,73191,73191,,,,3,7,7,4,4,6029371,19745,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,11,11,73439,73439,,,,12,11,11,5,5,6051437,41811,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,12,12,73500,73500,,,,2,12,12,6,6,6055882,46256,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,10,10,73438,73438,,,,8,10,10,7,7,6056098,46472,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,6,6,73060,73060,,,,1,6,6,8,8,6082583,72957,,80,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,2,2,72783,72783,,,,10,2,2,9,9,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,14,14,73973,73973,,,,28,14,14,10,10,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,13,13,73665,73665,,,,16,13,13,11,11,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,15,15,74397,74397,,,,6,,PL,12,12,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacky-ickx,Jacky Ickx,ensign,Ensign,,TWO_SESSION,22,16,16,74461,74461,,,,22,16,16,13,13,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,3,3,72799,72799,,,,9,3,3,14,14,,,1,79,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,brett-lunger,Brett Lunger,surtees,Surtees,,TWO_SESSION,18,22,22,76201,76201,,,,18,22,22,15,15,,,2,78,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,alan-jones,Alan Jones,surtees,Surtees,,TWO_SESSION,19,20,20,75652,75652,,,,19,20,20,16,16,,,2,78,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,larry-perkins,Larry Perkins,brabham,Brabham,,TWO_SESSION,7,19,19,75598,75598,,,,7,19,19,17,17,,,2,78,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,18,18,75113,75113,,,,17,18,18,18,18,,,3,77,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,henri-pescarolo,Henri Pescarolo,surtees,Surtees,,TWO_SESSION,38,21,21,75846,75846,,,,38,21,21,19,19,,,3,77,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,guy-edwards,Guy Edwards,hesketh,Hesketh,,TWO_SESSION,25,24,24,77217,77217,,,,25,23,23,20,20,,,5,75,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,9,9,73425,73425,,,,26,9,9,,DNF,,,,43,false,Oil pressure
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,17,17,74471,74471,,,,30,17,17,,DNF,,,,41,false,Exhaust
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,8,8,73322,73322,,,,34,8,8,,DNF,,,,36,false,Handling
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,arturo-merzario,Arturo Merzario,wolf-williams,Wolf-Williams,,TWO_SESSION,20,25,25,77288,77288,,,,20,24,24,,DNF,,,,11,false,Accident
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,23,23,76534,76534,,,,24,,,,DNS,,,,,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,chris-amon,Chris Amon,wolf-williams,Wolf-Williams,,TWO_SESSION,21,26,26,78202,78202,,,,21,,,,DNS,,,,,false,
+278,1976,14,1976-10-03,Canadian Grand Prix,Canadian Tire Motorsport Park,mosport,otto-stuppacher,Otto Stuppacher,tyrrell,Tyrrell,,TWO_SESSION,39,27,27,85084,85084,,,,39,,,,DNQ,,,,,false,

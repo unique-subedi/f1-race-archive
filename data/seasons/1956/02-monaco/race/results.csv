@@ -1,0 +1,22 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,stirling-moss,Stirling Moss,maserati,Maserati,,TWO_SESSION,28,2,2,104600,104600,,,,28,2,2,1,1,10832900,0,,100,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,26,9,9,107000,107000,,,,26,9,9,2,2,10839000,6100,,100,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,juan-manuel-fangio,Juan Manuel Fangio,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,26,,,2,2,,,,,true,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,jean-behra,Jean Behra,maserati,Maserati,,TWO_SESSION,30,4,4,105300,105300,,,,30,4,4,3,3,,,1,99,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,juan-manuel-fangio,Juan Manuel Fangio,ferrari,Ferrari,,TWO_SESSION,20,1,1,104000,104000,,,,20,1,1,4,4,,,6,94,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,,,,,,,,,20,,,4,4,,,,,true,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,Gordini,,TWO_SESSION,6,14,14,110600,110600,,,,6,14,14,5,5,,,7,93,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,elie-bayol,Élie Bayol,gordini,Gordini,,TWO_SESSION,4,11,11,110000,110000,,,,4,11,11,6,6,,,12,88,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,andre-pilette,André Pilette,gordini,Gordini,,TWO_SESSION,,,,,,,,,4,,,6,6,,,,,true,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,cesare-perdisa,Cesare Perdisa,maserati,Maserati,,TWO_SESSION,32,7,7,106000,106000,,,,32,7,7,7,7,,,14,86,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,18,16,16,111700,111700,,,,18,16,16,8,8,,,15,85,false,
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,robert-manzon,Robert Manzon,gordini,Gordini,,TWO_SESSION,2,12,12,110300,110300,,,,2,12,12,,DNF,,,,90,false,Accident
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,louis-rosier,Louis Rosier,maserati,Maserati,,TWO_SESSION,8,15,15,111600,111600,,,,8,15,15,,DNF,,,,72,false,Engine
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,eugenio-castellotti,Eugenio Castellotti,ferrari,Ferrari,,TWO_SESSION,22,3,3,104900,104900,,,,22,3,3,,DNF,,,,14,false,Clutch
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,maurice-trintignant,Maurice Trintignant,vanwall,Vanwall,,TWO_SESSION,14,6,6,105600,105600,,,,14,6,6,,DNF,,,,13,false,Overheating
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,harry-schell,Harry Schell,vanwall,Vanwall,,TWO_SESSION,16,5,5,105600,105600,,,,16,5,5,,DNF,,,,2,false,Accident
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,luigi-musso,Luigi Musso,ferrari,Ferrari,,TWO_SESSION,24,8,8,106800,106800,,,,24,8,8,,DNF,,,,2,false,Accident
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,mike-hawthorn,Mike Hawthorn,brm,BRM,,TWO_SESSION,10,10,10,109300,109300,,,,10,,,,DNS,,,,,false,Engine valve
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,tony-brooks,Tony Brooks,brm,BRM,,TWO_SESSION,12,13,13,110400,110400,,,,12,,,,DNS,,,,,false,Engine valve
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,louis-chiron,Louis Chiron,maserati,Maserati,,TWO_SESSION,,,,,,,,,34,,,,DNS,,,,,false,Engine
+50,1956,2,1956-05-13,Monaco Grand Prix,Circuit de Monaco,monaco,giorgio-scarlatti,Giorgio Scarlatti,ferrari,Ferrari,,TWO_SESSION,36,17,17,129100,129100,,,,36,,,,DNQ,,,,,false,

@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,stirling-moss,Stirling Moss,vanwall,Vanwall,,TWO_SESSION,1,2,2,98000,98000,,,,1,2,2,1,1,7489200,0,,75,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,15,7,7,99200,99200,,,,15,7,7,2,2,7537100,47900,,75,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-behra,Jean Behra,brm,BRM,,TWO_SESSION,14,4,4,98400,98400,,,,14,4,4,3,3,7591500,102300,,75,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,7,9,9,99200,99200,,,,7,9,9,4,4,,,1,74,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,mike-hawthorn,Mike Hawthorn,ferrari,Ferrari,,TWO_SESSION,5,6,6,99100,99100,,,,5,6,6,5,5,,,1,74,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,cliff-allison,Cliff Allison,lotus,Lotus,,TWO_SESSION,17,11,11,99400,99400,,,,17,11,11,6,6,,,2,73,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,luigi-musso,Luigi Musso,ferrari,Ferrari,,TWO_SESSION,6,12,12,99500,99500,,,,6,12,12,7,7,,,2,73,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,8,5,5,98500,98500,,,,8,5,5,8,8,,,2,73,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,9,8,8,99200,99200,,,,9,8,8,9,9,,,3,72,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-bonnier,Jo Bonnier,maserati,Maserati,,TWO_SESSION,11,15,15,102300,102300,,,,11,15,15,10,10,,,4,71,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,18,17,17,106700,106700,,,,18,17,17,11,11,,,6,69,false,
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,giorgio-scarlatti,Giorgio Scarlatti,maserati,Maserati,,TWO_SESSION,10,16,16,104600,104600,,,,10,16,16,,DNF,,,,51,false,Halfshaft
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,stuart-lewis-evans,Stuart Lewis-Evans,vanwall,Vanwall,,TWO_SESSION,3,1,1,97100,97100,,,,3,1,1,,DNF,,,,45,false,Engine
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,16,13,13,99800,99800,,,,16,13,13,,DNF,,,,41,false,Overheating
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,peter-collins,Peter Collins,ferrari,Ferrari,,TWO_SESSION,4,10,10,99300,99300,,,,4,10,10,,DNF,,,,32,false,Gearbox
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,masten-gregory,Masten Gregory,maserati,Maserati,,TWO_SESSION,12,14,14,102000,102000,,,,12,14,14,,DNF,,,,16,false,Fuel pump
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,tony-brooks,Tony Brooks,vanwall,Vanwall,,TWO_SESSION,2,3,3,98100,98100,,,,2,3,3,,DNF,,,,13,false,Halfshaft
+67,1958,3,1958-05-26,Dutch Grand Prix,Circuit Zandvoort,zandvoort,horace-gould,Horace Gould,maserati,Maserati,,TWO_SESSION,,,,,,,,,12,,,,DNS,,,,,false,Car raced by Gregory

@@ -1,0 +1,36 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,27,1,1,100198,100198,,,,27,1,1,1,1,4847164,0,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,9,9,103594,103594,,,,19,9,9,2,2,4853684,6520,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,gerhard-berger,Gerhard Berger,mclaren,McLaren,,TWO_SESSION,28,2,2,100434,100434,,,,28,2,2,3,3,4855717,8553,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,ferrari,Ferrari,,TWO_SESSION,1,3,3,101732,101732,,,,1,3,3,4,4,4892434,45270,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,5,5,102195,102195,,,,6,5,5,5,5,4895192,48028,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,6,6,102380,102380,,,,5,6,6,6,6,4928655,81491,,45,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,ivan-capelli,Ivan Capelli,leyton-house,Leyton House,,TWO_SESSION,16,10,10,104349,104349,,,,16,10,10,7,7,,,1,44,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,lotus,Lotus,,TWO_SESSION,11,16,16,105244,105244,,,,11,16,16,8,8,,,1,44,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,alex-caffi,Alex Caffi,arrows,Arrows,,TWO_SESSION,10,18,18,105604,105604,,,,10,18,18,9,9,,,1,44,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,nicola-larini,Nicola Larini,ligier,Ligier,,TWO_SESSION,25,22,22,106187,106187,,,,25,22,22,10,10,,,2,43,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,jean-alesi,Jean Alesi,tyrrell,Tyrrell,,TWO_SESSION,4,8,8,103255,103255,,,,4,8,8,11,11,,,,40,false,Transmission
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,jj-lehto,JJ Lehto,onyx,Onyx,,TWO_SESSION,36,25,25,106857,106857,,,,36,25,25,,NC,,,6,39,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,eric-bernard,Éric Bernard,lola,Lola,,TWO_SESSION,29,12,12,104496,104496,,,,29,12,12,,DNF,,,,35,false,Fuel pump
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,aguri-suzuki,Aguri Suzuki,lola,Lola,,TWO_SESSION,30,11,11,104363,104363,,,,30,11,11,,DNF,,,,33,false,Clutch
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,satoru-nakajima,Satoru Nakajima,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,104650,104650,,,,3,13,13,,DNF,,,,24,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,nelson-piquet,Nelson Piquet,benetton,Benetton,,TWO_SESSION,20,7,7,102872,102872,,,,20,7,7,,DNF,,,,23,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,15,15,105237,105237,,,,23,15,15,,DNF,,,,20,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,gregor-foitek,Gregor Foitek,onyx,Onyx,,TWO_SESSION,35,26,26,107209,107209,,,,35,26,26,,DNF,,,,19,false,Spun off
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,2,4,4,102057,102057,,,,2,4,4,,DNF,,,,15,false,Broken wing
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,mauricio-gugelmin,Maurício Gugelmin,leyton-house,Leyton House,,TWO_SESSION,15,14,14,105193,105193,,,,15,14,14,,DNF,,,,12,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,david-brabham,David Brabham,brabham,Brabham,,TWO_SESSION,7,21,21,106110,106110,,,,7,21,21,,DNF,,,,12,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,arrows,Arrows,,TWO_SESSION,9,19,19,105755,105755,,,,9,19,19,,DNF,,,,10,false,Engine
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,martin-donnelly,Martin Donnelly,lotus,Lotus,,TWO_SESSION,12,20,20,105790,105790,,,,12,20,20,,DNF,,,,1,false,Clutch
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,17,17,105547,105547,,,,8,17,17,,DNF,,,,0,false,Clutch
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,emanuele-pirro,Emanuele Pirro,dallara,Dallara,,TWO_SESSION,21,23,23,106506,106506,,,,21,23,23,,DNF,,,,0,false,Collision
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,philippe-alliot,Philippe Alliot,ligier,Ligier,,TWO_SESSION,26,24,24,106596,106596,,,,26,24,24,,DSQ,,,,0,false,Received outside assistance
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,olivier-grouillard,Olivier Grouillard,osella,Osella,,TWO_SESSION,14,27,27,107429,107429,,,,14,,,,DNQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,paolo-barilla,Paolo Barilla,minardi,Minardi,,TWO_SESSION,24,28,28,107747,107747,,,,24,,,,DNQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,yannick-dalmas,Yannick Dalmas,ags,AGS,,TWO_SESSION,18,29,29,107789,107789,,,,18,,,,DNQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,30,30,108032,108032,,,,22,,,,DNQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,roberto-moreno,Roberto Moreno,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,bertrand-gachot,Bertrand Gachot,coloni,Coloni,,TWO_SESSION,,,,,,,,,31,,,,DNPQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,claudio-langes,Claudio Langes,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+493,1990,9,1990-07-29,German Grand Prix,Hockenheimring,hockenheimring,bruno-giacomelli,Bruno Giacomelli,life,Life,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,

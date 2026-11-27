@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,6,6,6,179740,179740,,,,6,6,6,1,1,6957000,0,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,chris-amon,Chris Amon,march,March,,TWO_SESSION,14,3,3,179140,179140,,,,14,3,3,2,2,6964610,7610,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,23,5,5,179670,179670,,,,23,5,5,3,3,7001830,44830,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,19,7,7,180420,180420,,,,19,7,7,4,4,7002660,45660,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,henri-pescarolo,Henri Pescarolo,matra,Matra,,TWO_SESSION,20,8,8,180590,180590,,,,20,8,8,5,5,7036420,79420,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,dan-gurney,Dan Gurney,mclaren,McLaren,,TWO_SESSION,17,17,17,184040,184040,,,,17,17,17,6,6,7036650,79650,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,rolf-stommelen,Rolf Stommelen,brabham,Brabham,,TWO_SESSION,22,14,14,183410,183410,,,,22,14,14,7,7,7097160,140160,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,john-miles,John Miles,lotus,Lotus,,TWO_SESSION,7,18,18,184160,184160,,,,7,18,18,8,8,7124170,167170,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jackie-stewart,Jackie Stewart,march,March,,TWO_SESSION,1,4,4,179240,179240,,,,1,4,4,9,9,7146610,189610,,38,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,8,20,20,187840,187840,,,,8,20,20,10,10,,,1,37,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,francois-cevert,François Cevert,march,March,,TWO_SESSION,2,13,13,182870,182870,,,,2,13,13,11,11,,,1,37,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,george-eaton,George Eaton,brm,BRM,,TWO_SESSION,4,19,19,184920,184920,,,,4,19,19,12,12,,,2,36,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,21,2,2,178700,178700,,,,21,2,2,13,13,,,,35,false,Out of fuel
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,ignazio-giunti,Ignazio Giunti,ferrari,Ferrari,,TWO_SESSION,11,11,11,181850,181850,,,,11,11,11,14,14,,,3,35,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,andrea-de-adamich,Andrea de Adamich,mclaren,McLaren,,TWO_SESSION,16,15,15,183480,183480,,,,16,15,15,,NC,,,9,29,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jo-siffert,Jo Siffert,march,March,,TWO_SESSION,12,16,16,183780,183780,,,,12,16,16,,DNF,,,,23,false,Accident
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,18,9,9,181210,181210,,,,18,9,9,,DNF,,,,17,false,Differential
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jacky-ickx,Jacky Ickx,ferrari,Ferrari,,TWO_SESSION,10,1,1,178220,178220,,,,10,1,1,,DNF,,,,16,false,Engine
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,3,10,10,181290,181290,,,,3,10,10,,DNF,,,,6,false,Gearbox
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,5,12,12,182770,182770,,,,5,12,12,,DNF,,,,5,false,Engine
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,silvio-moser,Silvio Moser,bellasi,Bellasi,,TWO_SESSION,24,21,21,192310,192310,,,,24,,,,DNQ,,,,,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,alex-soler-roig,Alex Soler-Roig,lotus,Lotus,,TWO_SESSION,9,22,22,194490,194490,,,,9,,,,DNQ,,,,,false,
+190,1970,6,1970-07-05,French Grand Prix,Charade Circuit,clermont-ferrand,pete-lovely,Pete Lovely,lotus,Lotus,,TWO_SESSION,25,23,23,195580,195580,,,,25,,,,DNQ,,,,,false,

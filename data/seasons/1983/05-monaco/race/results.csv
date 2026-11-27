@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,5,5,86307,86307,,,,1,5,5,1,1,6998121,0,,76,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,6,6,87273,87273,,,,5,6,6,2,2,7016596,18475,,76,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,1,1,84840,84840,,,,15,1,1,3,3,7029487,31366,,76,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,4,4,86298,86298,,,,27,4,4,4,4,7062418,64297,,76,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,20,20,89530,89530,,,,4,20,20,5,5,,,2,74,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,13,13,88639,88639,,,,23,13,13,6,6,,,2,74,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,chico-serra,Chico Serra,arrows,Arrows,,TWO_SESSION,30,15,15,88784,88784,,,,30,15,15,7,7,,,2,74,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,17,17,89200,89200,,,,6,17,17,,DNF,,,,64,false,Electrical
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,8,8,87726,87726,,,,2,8,8,,DNF,,,,53,false,Gearbox
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,12,12,88346,88346,,,,29,12,12,,DNF,,,,49,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,10,10,88017,88017,,,,35,10,10,,DNF,,,,49,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,19,19,89518,89518,,,,11,19,19,,DNF,,,,49,false,Halfshaft
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,9,9,87906,87906,,,,25,9,9,,DNF,,,,32,false,Suspension
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,3,3,86279,86279,,,,16,3,3,,DNF,,,,30,false,Engine
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,7,7,87680,87680,,,,22,7,7,,DNF,,,,13,false,Gearbox
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,2,2,85182,85182,,,,28,2,2,,DNF,,,,6,false,Suspension
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,18,18,89222,89222,,,,26,18,18,,DNF,,,,3,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,16,16,88975,88975,,,,9,16,16,,DNF,,,,3,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,11,11,88256,88256,,,,3,11,11,,DNF,,,,0,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,14,14,88721,88721,,,,12,14,14,,DNF,,,,0,false,Collision
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,21,21,89552,89552,,,,36,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,22,22,89898,89898,,,,8,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,23,23,90283,90283,,,,7,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,24,24,90495,90495,,,,31,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,eliseo-salazar,Eliseo Salazar,ram,RAM,,TWO_SESSION,17,25,25,91229,91229,,,,17,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,26,26,95572,95572,,,,32,,,,DNQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-cecotto,Johnny Cecotto,theodore,Theodore,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+378,1983,5,1983-05-15,Monaco Grand Prix,Circuit de Monaco,monaco,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,

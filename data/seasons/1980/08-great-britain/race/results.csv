@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,3,3,71609,71609,,,,27,3,3,1,1,5689228,0,,76,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,5,5,71634,71634,,,,5,5,5,2,2,5700238,11010,,76,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,28,4,4,71629,71629,,,,28,4,4,3,3,5702518,13290,,76,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,derek-daly,Derek Daly,tyrrell,Tyrrell,,TWO_SESSION,4,10,10,73469,73469,,,,4,10,10,4,4,,,1,75,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,3,11,11,73666,73666,,,,3,11,11,5,5,,,1,75,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,8,7,7,72634,72634,,,,8,7,7,6,6,,,1,75,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,17,17,74226,74226,,,,6,17,17,7,7,,,2,74,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,12,12,73717,73717,,,,7,12,12,8,8,,,2,74,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,21,21,74560,74560,,,,29,21,21,9,9,,,3,73,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,1,23,23,75370,75370,,,,1,23,23,10,10,,,3,73,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,rupert-keegan,Rupert Keegan,williams,Williams,,TWO_SESSION,50,18,18,74236,74236,,,,50,18,18,11,11,,,3,73,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,20,22,22,74580,74580,,,,20,22,22,12,12,,,4,72,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,24,24,75423,75423,,,,30,24,24,13,13,,,7,69,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,16,16,73967,73967,,,,16,16,16,,NC,,,9,67,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,didier-pironi,Didier Pironi,ligier,Ligier,,TWO_SESSION,25,1,1,71004,71004,,,,25,1,1,,DNF,,,,63,false,Tyre
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,marc-surer,Marc Surer,ats-wheels,ATS,,TWO_SESSION,9,15,15,73953,73953,,,,9,15,15,,DNF,,,,59,false,Engine
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,11,9,9,73400,73400,,,,11,9,9,,DNF,,,,57,false,Gearbox
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,6,6,72128,72128,,,,23,6,6,,DNF,,,,42,false,Spun off
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,2,19,19,74296,74296,,,,2,19,19,,DNF,,,,35,false,Engine
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,2,2,71395,71395,,,,26,2,2,,DNF,,,,30,false,Tyre
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,patrick-depailler,Patrick Depailler,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,8,8,73189,73189,,,,22,8,8,,DNF,,,,27,false,Engine
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,eddie-cheever,Eddie Cheever,osella,Osella,,TWO_SESSION,31,20,20,74517,74517,,,,31,20,20,,DNF,,,,17,false,Suspension
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,12,14,14,73859,73859,,,,12,14,14,,DNF,,,,16,false,Suspension
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,13,13,73749,73749,,,,15,13,13,,DNF,,,,6,false,Engine
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,jan-lammers,Jan Lammers,ensign,Ensign,,TWO_SESSION,14,25,25,75596,75596,,,,14,,,,DNQ,,,,,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,21,26,26,75845,75845,,,,21,,,,DNQ,,,,,false,
+336,1980,8,1980-07-13,British Grand Prix,Brands Hatch,brands-hatch,desire-wilson,Desiré Wilson,williams,Williams,,TWO_SESSION,43,27,27,76315,76315,,,,43,,,,DNQ,,,,,false,

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,nico-rosberg,Nico Rosberg,mercedes,Mercedes,,KNOCKOUT,6,1,1,,102520,103685,102520,102758,6,1,1,1,1,5572366,0,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,sebastian-vettel,Sebastian Vettel,ferrari,Ferrari,,KNOCKOUT,5,4,4,,103966,105062,104461,103966,5,3,3,2,2,5589062,16696,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,sergio-perez,Sergio Pérez,force-india,Force India,,KNOCKOUT,11,2,2,,103515,104462,103939,103515,11,7,7,3,3,5597607,25241,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,kimi-raikkonen,Kimi Räikkönen,ferrari,Ferrari,,KNOCKOUT,7,5,5,,104269,104936,104533,104269,7,4,4,4,4,5605468,33102,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,10,10,,103526,104259,103526,121954,44,10,10,5,5,5628701,56335,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,valtteri-bottas,Valtteri Bottas,williams,Williams,,KNOCKOUT,77,8,8,,104477,104706,104477,105246,77,8,8,6,6,5633252,60886,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,daniel-ricciardo,Daniel Ricciardo,red-bull,Red Bull,,KNOCKOUT,3,3,3,,103966,104570,104141,103966,3,2,2,7,7,5641595,69229,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,9,9,,104387,104939,104387,105570,33,9,9,8,8,5643062,70696,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,nico-hulkenberg,Nico Hülkenberg,force-india,Force India,,KNOCKOUT,27,12,12,,104824,104860,104824,,27,12,12,9,9,5650074,77708,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,felipe-massa,Felipe Massa,williams,Williams,,KNOCKOUT,19,6,6,,104483,105494,104696,104483,19,5,5,10,10,5657741,85375,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,jenson-button,Jenson Button,mclaren,McLaren,,KNOCKOUT,22,19,19,,105804,105804,,,22,19,19,11,11,5677183,104817,,51,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,felipe-nasr,Felipe Nasr,sauber,Sauber,,KNOCKOUT,12,16,16,,105549,105549,106048,,12,15,15,12,12,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,romain-grosjean,Romain Grosjean,haas,Haas,,KNOCKOUT,8,11,11,,104755,105507,104755,,8,11,11,13,13,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,kevin-magnussen,Kevin Magnussen,renault,Renault,,KNOCKOUT,20,21,21,,106348,106348,,,20,,PL,14,14,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,jolyon-palmer,Jolyon Palmer,renault,Renault,,KNOCKOUT,30,22,22,,106394,106394,,,30,21,21,15,15,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,esteban-gutierrez,Esteban Gutiérrez,haas,Haas,,KNOCKOUT,21,15,15,,105300,105300,105349,,21,14,14,16,16,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,marcus-ericsson,Marcus Ericsson,sauber,Sauber,,KNOCKOUT,9,20,20,,106231,106231,,,9,20,20,17,17,,,1,50,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,rio-haryanto,Rio Haryanto,manor,Manor,,KNOCKOUT,88,17,17,,105665,105665,,,88,16,16,18,18,,,2,49,false,
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,fernando-alonso,Fernando Alonso,mclaren,McLaren,,KNOCKOUT,14,14,14,,105270,105525,105270,,14,13,13,,DNF,,,,42,false,Gearbox
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,pascal-wehrlein,Pascal Wehrlein,manor,Manor,,KNOCKOUT,94,18,18,,105750,105750,,,94,17,17,,DNF,,,,39,false,Brakes
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,carlos-sainz-jr,Carlos Sainz Jr.,toro-rosso,Toro Rosso,,KNOCKOUT,55,13,13,,104827,104827,105000,,55,18,18,,DNF,,,,31,false,Suspension
+943,2016,8,2016-06-19,European Grand Prix,Baku City Circuit,baku,daniil-kvyat,Daniil Kvyat,toro-rosso,Toro Rosso,,KNOCKOUT,26,7,7,,104687,104694,104687,104717,26,6,6,,DNF,,,,6,false,Suspension

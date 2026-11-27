@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,1,1,69150,69150,,,,1,1,1,1,1,5044888,0,,69,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,2,2,69189,69189,,,,6,2,2,2,2,5048250,3362,,69,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,5,5,69784,69784,,,,2,5,5,3,3,5048839,3951,,69,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,17,7,7,69935,69935,,,,17,7,7,4,4,5087131,42243,,69,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,14,14,70893,70893,,,,5,14,14,5,5,5104628,59740,,69,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,10,10,70279,70279,,,,4,10,10,6,6,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,17,17,71662,71662,,,,14,,PL,7,7,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_LAP,7,6,6,69890,69890,,,,7,6,6,8,8,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,antonio-pizzonia,Antônio Pizzonia,jaguar,Jaguar,,ONE_LAP,15,8,8,70045,70045,,,,15,8,8,9,9,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,cristiano-da-matta,Cristiano da Matta,toyota,Toyota,,ONE_LAP,21,13,13,70834,70834,,,,21,13,13,10,10,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,ralph-firman,Ralph Firman,jordan,Jordan,,ONE_LAP,12,16,16,71505,71505,,,,12,16,16,11,11,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_LAP,16,12,12,70618,70618,,,,16,12,12,12,12,,,1,68,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,justin-wilson,Justin Wilson,minardi,Minardi,,ONE_LAP,18,18,18,74508,74508,,,,18,18,18,13,13,,,2,67,false,
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_LAP,11,9,9,70105,70105,,,,11,9,9,,DNF,,,,60,false,Fuel system
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_LAP,9,4,4,69725,69725,,,,9,4,4,,DNF,,,,46,false,Engine
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,19,19,80113,80113,,,,8,,PL,,DNF,,,,44,false,Engine
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,3,3,69391,69391,,,,3,3,3,,DNF,,,,32,false,Engine
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,olivier-panis,Olivier Panis,toyota,Toyota,,ONE_LAP,20,11,11,70402,70402,,,,20,11,11,,DNF,,,,6,false,Suspension
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,jos-verstappen,Jos Verstappen,minardi,Minardi,,ONE_LAP,19,20,20,,,,,,19,20,20,,DNF,,,,0,false,Launch control
+703,2003,6,2003-05-18,Austrian Grand Prix,Red Bull Ring,spielberg,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_LAP,10,15,15,71307,71307,,,,10,15,15,,DNS,,,,,false,Clutch

@@ -1,0 +1,17 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,4,4,85800,85800,,,,1,4,4,1,1,7019400,0,,80,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,16,9,9,86400,86400,,,,16,9,9,2,2,7036700,17300,,80,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,9,5,5,86000,86000,,,,9,5,5,3,3,7054000,34600,,80,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,richard-attwood,Richard Attwood,lotus,Lotus,,TWO_SESSION,2,10,10,86500,86500,,,,2,10,10,4,4,7072300,52900,,80,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,4,11,11,86700,86700,,,,4,11,11,5,5,,,1,79,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,3,12,12,86800,86800,,,,3,12,12,6,6,,,2,78,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,vic-elford,Vic Elford,cooper,Cooper,,TWO_SESSION,12,16,16,92800,92800,,,,12,16,16,7,7,,,6,74,false,
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,6,7,7,86300,86300,,,,6,7,7,,DNF,,,,48,false,Suspension
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,7,1,1,84600,84600,,,,7,1,1,,DNF,,,,22,false,Halfshaft
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,8,3,3,85400,85400,,,,8,3,3,,DNF,,,,20,false,Halfshaft
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,11,2,2,85000,85000,,,,11,2,2,,DNF,,,,16,false,Differential
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,pedro-rodriguez,Pedro Rodríguez,brm,BRM,,TWO_SESSION,10,14,14,90500,90500,,,,10,14,14,,DNF,,,,15,false,Engine
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,17,15,15,90500,90500,,,,17,15,15,,DNF,,,,15,false,Halfshaft
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,14,6,6,86000,86000,,,,14,6,6,,DNF,,,,9,false,Gearbox
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,5,8,8,86400,86400,,,,5,8,8,,DNF,,,,9,false,Accident
+176,1969,3,1969-05-18,Monaco Grand Prix,Circuit de Monaco,monaco,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,15,13,13,88400,88400,,,,15,13,13,,DNF,,,,0,false,Accident

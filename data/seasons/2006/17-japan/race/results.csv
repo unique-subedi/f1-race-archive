@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,fernando-alonso,Fernando Alonso,renault,Renault,,KNOCKOUT,1,5,5,,90357,90976,90357,90371,1,5,5,1,1,5033413,0,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,felipe-massa,Felipe Massa,ferrari,Ferrari,,KNOCKOUT,6,1,1,,89599,90112,89830,89599,6,1,1,2,2,5049564,16151,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,,KNOCKOUT,2,6,6,,90306,91696,90306,90599,2,6,6,3,3,5057366,23953,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jenson-button,Jenson Button,honda,Honda,,KNOCKOUT,12,7,7,,90268,90847,90268,90992,12,7,7,4,4,5067514,34101,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,KNOCKOUT,3,11,11,,90827,92080,90827,,3,11,11,5,5,5077009,43596,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,jarno-trulli,Jarno Trulli,toyota,Toyota,,KNOCKOUT,8,4,4,,90039,90420,90204,90039,8,4,4,6,6,5080130,46717,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,KNOCKOUT,7,3,3,,89989,90595,90299,89989,7,3,3,7,7,5082282,48869,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,nick-heidfeld,Nick Heidfeld,bmw-sauber,BMW Sauber,,KNOCKOUT,16,9,9,,90470,91811,90470,91513,16,9,9,8,8,5109508,76095,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,robert-kubica,Robert Kubica,bmw-sauber,BMW Sauber,,KNOCKOUT,17,12,12,,91094,91204,91094,,17,12,12,9,9,5110345,76932,,53,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,nico-rosberg,Nico Rosberg,williams,Williams,,KNOCKOUT,10,10,10,,90321,90585,90321,91856,10,10,10,10,10,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,pedro-de-la-rosa,Pedro de la Rosa,mclaren,McLaren,,KNOCKOUT,4,13,13,,91254,91581,91254,,4,13,13,11,11,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,rubens-barrichello,Rubens Barrichello,honda,Honda,,KNOCKOUT,11,8,8,,90598,91972,90598,91478,11,8,8,12,12,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,robert-doornbos,Robert Doornbos,red-bull,Red Bull,,KNOCKOUT,15,18,18,,92402,92402,,,15,18,18,13,13,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,vitantonio-liuzzi,Vitantonio Liuzzi,toro-rosso,Toro Rosso,,KNOCKOUT,20,15,15,,91741,91741,91943,,20,15,15,14,14,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,takuma-sato,Takuma Sato,super-aguri,Super Aguri,,KNOCKOUT,22,20,20,,93666,93666,,,22,20,20,15,15,,,1,52,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,tiago-monteiro,Tiago Monteiro,midland,Midland,,KNOCKOUT,18,21,21,,93709,93709,,,18,21,21,16,16,,,2,51,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,sakon-yamamoto,Sakon Yamamoto,super-aguri,Super Aguri,,KNOCKOUT,23,22,22,,,,,,23,22,22,17,17,,,3,50,false,
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,scott-speed,Scott Speed,toro-rosso,Toro Rosso,,KNOCKOUT,21,19,19,,92867,92867,,,21,19,19,18,18,,,,48,false,Power steering
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,mark-webber,Mark Webber,williams,Williams,,KNOCKOUT,9,14,14,,91276,91647,91276,,9,14,14,,DNF,,,,39,false,Accident
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,KNOCKOUT,5,2,2,,88954,91279,88954,89711,5,2,2,,DNF,,,,36,false,Engine
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,david-coulthard,David Coulthard,red-bull,Red Bull,,KNOCKOUT,14,17,17,,92252,92252,,,14,17,17,,DNF,,,,35,false,Gearbox
+767,2006,17,2006-10-08,Japanese Grand Prix,Suzuka Circuit,suzuka,christijan-albers,Christijan Albers,midland,Midland,,KNOCKOUT,19,16,16,,92221,92221,93750,,19,16,16,,DNF,,,,20,false,Driveshaft

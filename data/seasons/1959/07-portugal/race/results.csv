@@ -1,0 +1,17 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,stirling-moss,Stirling Moss,cooper,Cooper,,TWO_SESSION,4,1,1,122890,122890,,,,4,1,1,1,1,7915410,0,,62,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,masten-gregory,Masten Gregory,cooper,Cooper,,TWO_SESSION,2,3,3,126330,126330,,,,2,3,3,2,2,,,1,61,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,dan-gurney,Dan Gurney,ferrari,Ferrari,,TWO_SESSION,16,6,6,127990,127990,,,,16,6,6,3,3,,,1,61,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,5,4,4,127380,127380,,,,5,4,4,4,4,,,2,60,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,harry-schell,Harry Schell,brm,BRM,,TWO_SESSION,6,9,9,129080,129080,,,,6,9,9,5,5,,,3,59,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,roy-salvadori,Roy Salvadori,aston-martin,Aston Martin,,TWO_SESSION,10,12,12,133280,133280,,,,10,12,12,6,6,,,3,59,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,ron-flockhart,Ron Flockhart,brm,BRM,,TWO_SESSION,8,11,11,130980,130980,,,,8,11,11,7,7,,,3,59,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,carroll-shelby,Carroll Shelby,aston-martin,Aston Martin,,TWO_SESSION,9,13,13,133580,133580,,,,9,13,13,8,8,,,4,58,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,tony-brooks,Tony Brooks,ferrari,Ferrari,,TWO_SESSION,14,10,10,130960,130960,,,,14,10,10,9,9,,,5,57,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,mario-de-araujo-cabral,Mário de Araújo Cabral,cooper,Cooper,,TWO_SESSION,18,14,14,135250,135250,,,,18,14,14,10,10,,,6,56,false,
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,3,8,8,128170,128170,,,,3,8,8,,DNF,,,,38,false,Transmission
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,1,2,2,124950,124950,,,,1,2,2,,DNF,,,,23,false,Collision
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,jo-bonnier,Jo Bonnier,brm,BRM,,TWO_SESSION,7,5,5,127860,127860,,,,7,5,5,,DNF,,,,10,false,Engine
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,15,7,7,128020,128020,,,,15,7,7,,DNF,,,,5,false,Accident
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,11,15,15,135550,135550,,,,11,15,15,,DNF,,,,5,false,Accident
+82,1959,7,1959-08-23,Portuguese Grand Prix,Circuito de Monsanto,monsanto,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,12,16,16,138470,138470,,,,12,16,16,,DNF,,,,3,false,Gearbox

@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,max-verstappen,Max Verstappen,red-bull,Red Bull,,KNOCKOUT,33,1,1,,63841,64489,64433,63841,33,1,1,1,1,4938925,0,,71,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,lewis-hamilton,Lewis Hamilton,mercedes,Mercedes,,KNOCKOUT,44,3,3,,64067,64672,64512,64067,44,2,2,2,2,4974668,35743,,71,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,valtteri-bottas,Valtteri Bottas,mercedes,Mercedes,,KNOCKOUT,77,2,2,,64035,64537,64443,64035,77,5,5,3,3,4985832,46907,,71,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,sergio-perez,Sergio Pérez,red-bull,Red Bull,,KNOCKOUT,11,5,5,,64168,64638,64197,64168,11,4,4,4,4,4986359,47434,,71,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,lando-norris,Lando Norris,mclaren,McLaren,,KNOCKOUT,4,4,4,,64120,64584,64298,64120,4,3,3,5,5,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,Ferrari,,KNOCKOUT,55,12,12,,64800,64859,64800,,55,12,12,6,6,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,charles-leclerc,Charles Leclerc,ferrari,Ferrari,,KNOCKOUT,16,7,7,,64472,64745,64646,64472,16,7,7,7,7,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,lance-stroll,Lance Stroll,aston-martin,Aston Martin,,KNOCKOUT,18,10,10,,64663,64821,64663,64708,18,9,9,8,8,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,fernando-alonso,Fernando Alonso,alpine,Alpine,,KNOCKOUT,14,9,9,,64574,64971,64582,64574,14,8,8,9,9,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,yuki-tsunoda,Yuki Tsunoda,alphatauri,AlphaTauri,,KNOCKOUT,22,8,8,,64514,64608,64631,64514,22,11,11,10,10,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,kimi-raikkonen,Kimi Räikkönen,alfa-romeo,Alfa Romeo,,KNOCKOUT,7,18,18,,65429,65429,,,7,18,18,11,11,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,sebastian-vettel,Sebastian Vettel,aston-martin,Aston Martin,,KNOCKOUT,5,14,14,,64875,65051,64875,,5,14,14,12,12,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,daniel-ricciardo,Daniel Ricciardo,mclaren,McLaren,,KNOCKOUT,3,13,13,,64808,65142,64808,,3,13,13,13,13,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,esteban-ocon,Esteban Ocon,alpine,Alpine,,KNOCKOUT,31,17,17,,65217,65217,,,31,17,17,14,14,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,antonio-giovinazzi,Antonio Giovinazzi,alfa-romeo,Alfa Romeo,,KNOCKOUT,99,15,15,,64913,65092,64913,,99,15,15,15,15,,,1,70,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,mick-schumacher,Mick Schumacher,haas,Haas,,KNOCKOUT,47,19,19,,66041,66041,,,47,19,19,16,16,,,2,69,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,nicholas-latifi,Nicholas Latifi,williams,Williams,,KNOCKOUT,6,16,16,,65175,65175,,,6,16,16,17,17,,,3,68,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,nikita-mazepin,Nikita Mazepin,haas,Haas,,KNOCKOUT,9,20,20,,66192,66192,,,9,20,20,18,18,,,3,68,false,
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,george-russell,George Russell,williams,Williams,,KNOCKOUT,63,11,11,,64671,65033,64671,,63,10,10,,DNF,,,,36,false,Power unit
+1043,2021,8,2021-06-27,Styrian Grand Prix,Red Bull Ring,spielberg,pierre-gasly,Pierre Gasly,alphatauri,AlphaTauri,,KNOCKOUT,10,6,6,,64236,64765,64429,64236,10,6,6,,DNF,,,,1,false,Collision

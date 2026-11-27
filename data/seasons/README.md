@@ -1,4 +1,6 @@
-# Race and Sprint timing
+# Seasons and race weekends
+
+Every season from 1950 onward has a folder. Each completed Grand Prix has its own weekend folder with race and qualifying results, plus Sprint results and lap-level data where available. See the [first championship race](1950/01-great-britain/race/results.csv) and the [first Sprint](2021/10-great-britain/sprint/results.csv).
 
 The archive contains **888,365 lap times from 813 Grands Prix**, from the 1982 South African Grand Prix through the 2026 Las Vegas Grand Prix, and **7,708 lap times from 30 Sprints**. F1DB supplies 22,790 Grand Prix pit stops across 618 Grands Prix. Jolpica supplies 174 Sprint pit stops. OpenF1 supplies 10,844 weather observations for 91 Grands Prix and 24 Sprints from 2023 onward.
 
@@ -22,6 +24,8 @@ Each folder is organized as `data/seasons/<season>/<round>-<grand-prix>/<race-or
 
 | File | What it records |
 | --- | --- |
+| `results.csv` | Grand Prix race and main qualifying results in `race/`. Sprint classification in `sprint/`. |
+| `qualifying_sessions.csv` | Additional qualifying records when available. Historical sessions and pre-qualifying are in `race/`. Standalone Sprint qualifying is in `sprint/`. |
 | `laps.csv` | One row per driver and numbered lap with a lap time in milliseconds, the recorded running position at the timing line, and the pit-stop count on that lap where known. |
 | `pit_stops.csv` | One row per recorded stop, with a driver, stop number, reported lap and recorded duration in milliseconds where available. The duration may include time in the pit lane. |
 | `drivers.csv` | Coverage by driver, including the number of timed laps, number of pit-stop rows found, and the source’s reported total stops when available. |
@@ -33,7 +37,7 @@ The position is a lap-line snapshot. Drivers can pass or enter and exit the pits
 
 ## Rebuild or extend the archive
 
-Run the builders from the repository root with Python 3.9 or later.
+Run the builders from the repository root with Python 3.9 or later. `build_data.py` writes the archive-wide results and each weekend’s results from the same source rows.
 
 ```sh
 python3 scripts/build_data.py
@@ -48,7 +52,7 @@ Pass `--offline` to use existing caches in `.cache/source-audit` and `.cache/ope
 
 ## Validation
 
-The verifier checks the event and driver joins, uniqueness, pit flags, coverage totals and weather timestamps. Every Grand Prix pit-stop record reconciles with F1DB’s reported driver totals. The archive treats race-wide zero totals without detail as unknown. Contemporary reports document stops at the 1994 Monaco and 1997 Italian Grands Prix, where the F1DB export gives the entire field zero. [1994 Monaco race report](https://www.motorsportmagazine.com/archive/article/june-1994/22/a-weekend-to-be-endured/), [1997 Italian Grand Prix race replay](https://www.youtube.com/watch?v=mL4iYYykf9U).
+The verifier checks that each weekend’s results match the archive-wide tables. It also checks the event and driver joins, uniqueness, pit flags, coverage totals and weather timestamps. Every Grand Prix pit-stop record reconciles with F1DB’s reported driver totals. The archive treats race-wide zero totals without detail as unknown. Contemporary reports document stops at the 1994 Monaco and 1997 Italian Grands Prix, where the F1DB export gives the entire field zero. [1994 Monaco race report](https://www.motorsportmagazine.com/archive/article/june-1994/22/a-weekend-to-be-endured/), [1997 Italian Grand Prix race replay](https://www.youtube.com/watch?v=mL4iYYykf9U).
 
 The historical timing matched 4,997 of 5,080 F1DB fastest-lap entries with a recorded lap number to the millisecond. Of the rest, 72 differed and 11 were absent. All 76 Senna lap times at Donington agree with the independent Atlas F1 table. Piquet’s **1:33.699 on lap 5** in Austria in 1982 also matches Formula 1’s archive. [Atlas F1 Donington timings](https://www.atlasf1.com/0000/laptimes.html?raceid=2), [Formula 1 Austria fastest lap](https://www.formula1.com/en/results/1982/races/449/austria/fastest-laps).
 

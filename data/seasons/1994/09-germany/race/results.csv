@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,1,1,103582,103582,,,,28,1,1,1,1,4957272,0,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,olivier-panis,Olivier Panis,ligier,Ligier,,TWO_SESSION,26,12,12,106165,106165,,,,26,12,12,2,2,5012051,54779,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,eric-bernard,Éric Bernard,ligier,Ligier,,TWO_SESSION,25,14,14,106290,106290,,,,25,14,14,3,3,5022314,65042,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,christian-fittipaldi,Christian Fittipaldi,footwork,Footwork,,TWO_SESSION,9,17,17,107102,107102,,,,9,17,17,4,4,5038881,81609,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,gianni-morbidelli,Gianni Morbidelli,footwork,Footwork,,TWO_SESSION,10,16,16,106817,106817,,,,10,16,16,5,5,5047816,90544,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,22,22,108229,108229,,,,20,22,22,6,6,5062717,105445,,45,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,olivier-beretta,Olivier Beretta,larrousse,Larrousse,,TWO_SESSION,19,24,24,108681,108681,,,,19,24,24,7,7,,,1,44,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,3,3,104026,104026,,,,0,3,3,8,8,,,1,44,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,jean-marc-gounon,Jean-Marc Gounon,simtek,Simtek,,TWO_SESSION,32,26,26,109204,109204,,,,32,26,26,,DNF,,,,39,false,Engine
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,david-brabham,David Brabham,simtek,Simtek,,TWO_SESSION,31,25,25,108870,108870,,,,31,25,25,,DNF,,,,37,false,Clutch
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,4,4,104268,104268,,,,5,4,4,,DNF,,,,20,false,Engine
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,martin-brundle,Martin Brundle,mclaren,McLaren,,TWO_SESSION,8,13,13,106218,106218,,,,8,13,13,,DNF,,,,19,false,Engine
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,david-coulthard,David Coulthard,williams,Williams,,TWO_SESSION,2,6,6,105146,105146,,,,2,6,6,,DNF,,,,17,false,Electrical
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,jos-verstappen,Jos Verstappen,benetton,Benetton,,TWO_SESSION,6,19,19,107316,107316,,,,6,19,19,,DNF,,,,15,false,Pit fire
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,5,5,104718,104718,,,,3,5,5,,DNF,,,,6,false,Throttle
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,mark-blundell,Mark Blundell,tyrrell,Tyrrell,,TWO_SESSION,4,7,7,105474,105474,,,,4,7,7,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,TWO_SESSION,7,8,8,105487,105487,,,,7,8,8,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,21,21,107425,107425,,,,11,21,21,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,15,15,106630,106630,,,,12,15,15,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,11,11,105939,105939,,,,14,11,11,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,eddie-irvine,Eddie Irvine,jordan,Jordan,,TWO_SESSION,15,10,10,105911,105911,,,,15,10,10,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,20,20,107402,107402,,,,23,20,20,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,minardi,Minardi,,TWO_SESSION,24,23,23,108295,108295,,,,24,23,23,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,2,2,104012,104012,,,,27,2,2,,DNF,,,,0,false,Electrical
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,sauber,Sauber,,TWO_SESSION,29,18,18,107235,107235,,,,29,18,18,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,TWO_SESSION,30,9,9,105893,105893,,,,30,9,9,,DNF,,,,0,false,Collision
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,paul-belmondo,Paul Belmondo,pacific,Pacific,,TWO_SESSION,33,27,27,111122,111122,,,,33,,,,DNQ,,,,,false,
+557,1994,9,1994-07-31,German Grand Prix,Hockenheimring,hockenheimring,bertrand-gachot,Bertrand Gachot,pacific,Pacific,,TWO_SESSION,34,28,28,111292,111292,,,,34,,,,DNQ,,,,,false,

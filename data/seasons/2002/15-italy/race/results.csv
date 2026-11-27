@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,4,4,80706,80706,,,,2,4,4,1,1,4579982,0,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,2,2,80521,80521,,,,1,2,2,2,2,4580237,255,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,5,5,81606,81606,,,,16,5,5,3,3,4632561,52579,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,11,11,82383,82383,,,,14,11,11,4,4,4638201,58219,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,17,17,82714,82714,,,,15,17,17,5,5,4647752,67770,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,16,16,82645,82645,,,,12,16,16,6,6,4648473,68491,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,7,7,81803,81803,,,,3,7,7,7,7,4649029,69047,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,12,12,82515,82515,,,,9,12,12,8,8,4650873,70891,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,9,9,82126,82126,,,,11,9,9,9,9,4661050,81068,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,15,15,82601,82601,,,,7,15,15,10,10,4662028,82046,,53,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,10,10,82318,82318,,,,24,10,10,11,11,,,1,52,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,18,18,83166,83166,,,,10,18,18,12,12,,,1,52,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,20,20,85111,85111,,,,22,20,20,13,13,,,6,47,false,
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,1,1,80264,80264,,,,6,1,1,,DNF,,,,33,false,Chassis
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,6,6,81712,81712,,,,4,6,6,,DNF,,,,29,false,Engine
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,19,19,83794,83794,,,,23,19,19,,DNF,,,,20,false,Engine
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,14,14,82565,82565,,,,8,14,14,,DNF,,,,16,false,Collision damage
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,8,8,81960,81960,,,,17,8,8,,DNF,,,,15,false,Collision
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,13,13,82521,82521,,,,25,13,13,,DNF,,,,13,false,Suspension
+695,2002,15,2002-09-15,Italian Grand Prix,Autodromo Nazionale Monza,monza,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,3,3,80542,80542,,,,5,3,3,,DNF,,,,4,false,Engine

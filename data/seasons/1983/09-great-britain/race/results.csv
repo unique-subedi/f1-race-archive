@@ -1,0 +1,30 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,3,3,70170,70170,,,,15,3,3,1,1,5079780,0,,67,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,6,6,70933,70933,,,,5,6,6,2,2,5098941,19161,,67,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,patrick-tambay,Patrick Tambay,ferrari,Ferrari,,TWO_SESSION,27,2,2,70104,70104,,,,27,2,2,3,3,5106026,26246,,67,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,18,18,75133,75133,,,,12,18,18,4,4,5118732,38952,,67,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,rene-arnoux,René Arnoux,ferrari,Ferrari,,TWO_SESSION,28,1,1,69462,69462,,,,28,1,1,5,5,5138654,58874,,67,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,8,15,15,74267,74267,,,,8,15,15,6,6,,,1,66,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,mauro-baldi,Mauro Baldi,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,11,11,72860,72860,,,,23,11,11,7,7,,,1,66,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,9,9,72150,72150,,,,22,9,9,8,8,,,1,66,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,24,24,75609,75609,,,,7,24,24,9,9,,,1,66,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,25,25,25,75767,75767,,,,25,25,25,10,10,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,1,13,13,73755,73755,,,,1,13,13,11,11,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,jacques-laffite,Jacques Laffite,williams,Williams,,TWO_SESSION,2,20,20,75234,75234,,,,2,20,20,12,12,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,3,16,16,74651,74651,,,,3,16,16,13,13,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,danny-sullivan,Danny Sullivan,tyrrell,Tyrrell,,TWO_SESSION,4,23,23,75449,75449,,,,4,23,23,14,14,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,30,17,17,74964,74964,,,,30,17,17,15,15,,,2,65,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,roberto-guerrero,Roberto Guerrero,theodore,Theodore,,TWO_SESSION,33,21,21,75317,75317,,,,33,21,21,16,16,,,3,64,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,29,19,19,75135,75135,,,,29,19,19,17,17,,,3,64,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,manfred-winkelhock,Manfred Winkelhock,ats-wheels,ATS,,TWO_SESSION,9,8,8,71687,71687,,,,9,8,8,,DNF,,,,49,false,Engine
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,raul-boesel,Raul Boesel,ligier,Ligier,,TWO_SESSION,26,22,22,75386,75386,,,,26,22,22,,DNF,,,,48,false,Suspension
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,32,26,26,76544,76544,,,,32,26,26,,DNF,,,,46,false,Fuel system
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,35,10,10,72528,72528,,,,35,10,10,,DNF,,,,27,false,Gearbox
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,6,5,5,70881,70881,,,,6,5,5,,DNF,,,,9,false,Turbo
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,stefan-johansson,Stefan Johansson,spirit,Spirit,,TWO_SESSION,40,14,14,73962,73962,,,,40,14,14,,DNF,,,,5,false,Fuel system
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,eddie-cheever,Eddie Cheever,renault,Renault,,TWO_SESSION,16,7,7,71055,71055,,,,16,7,7,,DNF,,,,3,false,Engine
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,bruno-giacomelli,Bruno Giacomelli,toleman,Toleman,,TWO_SESSION,36,12,12,73422,73422,,,,36,12,12,,DNF,,,,3,false,Turbo
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,4,4,70771,70771,,,,11,4,4,,DNF,,,,1,false,Turbo
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,johnny-cecotto,Johnny Cecotto,theodore,Theodore,,TWO_SESSION,34,27,27,76714,76714,,,,34,,,,DNQ,,,,,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,corrado-fabi,Corrado Fabi,osella,Osella,,TWO_SESSION,31,28,28,77594,77594,,,,31,,,,DNQ,,,,,false,
+382,1983,9,1983-07-16,British Grand Prix,Silverstone Circuit,silverstone,kenny-acheson,Kenny Acheson,ram,RAM,,TWO_SESSION,17,29,29,78103,78103,,,,17,,,,DNQ,,,,,false,

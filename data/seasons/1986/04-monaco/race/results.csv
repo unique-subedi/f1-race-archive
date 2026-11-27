@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,1,1,1,82627,82627,,,,1,1,1,1,1,6941060,0,,78,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,keke-rosberg,Keke Rosberg,mclaren,McLaren,,TWO_SESSION,2,9,9,84701,84701,,,,2,9,9,2,2,6966082,25022,,78,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,3,3,83175,83175,,,,12,3,3,3,3,6994706,53646,,78,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,83047,83047,,,,5,2,2,4,4,7012462,71402,,78,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,12,12,85538,85538,,,,25,12,12,5,5,,,1,77,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,7,7,84402,84402,,,,26,7,7,6,6,,,1,77,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,nelson-piquet,Nelson Piquet,williams,Williams,,TWO_SESSION,6,11,11,85287,85287,,,,6,11,11,7,7,,,1,77,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,14,14,85832,85832,,,,18,14,14,8,8,,,3,75,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,marc-surer,Marc Surer,arrows,Arrows,,TWO_SESSION,17,17,17,86300,86300,,,,17,17,17,9,9,,,3,75,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,15,15,85907,85907,,,,28,15,15,10,10,,,3,75,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,philippe-streiff,Philippe Streiff,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,85720,85720,,,,4,13,13,11,11,,,4,74,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,14,19,19,86644,86644,,,,14,19,19,12,12,,,4,74,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,10,10,84860,84860,,,,3,10,10,,DNF,,,,67,false,Collision
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,patrick-tambay,Patrick Tambay,lola,Lola,,TWO_SESSION,16,8,8,84686,84686,,,,16,8,8,,DNF,,,,67,false,Collision
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,gerhard-berger,Gerhard Berger,benetton,Benetton,,TWO_SESSION,20,5,5,83960,83960,,,,20,5,5,,DNF,,,,42,false,Steering
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,4,4,83904,83904,,,,27,4,4,,DNF,,,,38,false,Turbo
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,riccardo-patrese,Riccardo Patrese,brabham,Brabham,,TWO_SESSION,7,6,6,84102,84102,,,,7,6,6,,DNF,,,,38,false,Fuel pump
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,elio-de-angelis,Elio de Angelis,brabham,Brabham,,TWO_SESSION,8,20,20,87191,87191,,,,8,20,20,,DNF,,,,31,false,Engine
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,teo-fabi,Teo Fabi,benetton,Benetton,,TWO_SESSION,19,16,16,85926,85926,,,,19,16,16,,DNF,,,,17,false,Brakes
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,alan-jones,Alan Jones,lola,Lola,,TWO_SESSION,15,18,18,86456,86456,,,,15,18,18,,DNF,,,,2,false,Accident
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,21,21,21,87288,87288,,,,21,,,,DNQ,,,,,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,johnny-dumfries,Johnny Dumfries,lotus,Lotus,,TWO_SESSION,11,22,22,87826,87826,,,,11,,,,DNQ,,,,,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,huub-rothengatter,Huub Rothengatter,zakspeed,Zakspeed,,TWO_SESSION,29,23,23,88060,88060,,,,29,,,,DNQ,,,,,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,christian-danner,Christian Danner,osella,Osella,,TWO_SESSION,22,24,24,88132,88132,,,,22,,,,DNQ,,,,,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,andrea-de-cesaris,Andrea de Cesaris,minardi,Minardi,,TWO_SESSION,23,25,25,88962,88962,,,,23,,,,DNQ,,,,,false,
+424,1986,4,1986-05-11,Monaco Grand Prix,Circuit de Monaco,monaco,alessandro-nannini,Alessandro Nannini,minardi,Minardi,,TWO_SESSION,24,26,26,89447,89447,,,,24,,,,DNQ,,,,,false,

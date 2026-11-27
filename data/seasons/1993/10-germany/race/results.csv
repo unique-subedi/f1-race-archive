@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,alain-prost,Alain Prost,williams,Williams,,TWO_SESSION,2,1,1,98748,98748,,,,2,1,1,1,1,4720885,0,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,michael-schumacher,Michael Schumacher,benetton,Benetton,,TWO_SESSION,5,3,3,99580,99580,,,,5,3,3,2,2,4737549,16664,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,mark-blundell,Mark Blundell,ligier,Ligier,,TWO_SESSION,26,5,5,100135,100135,,,,26,5,5,3,3,4780234,59349,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,8,4,4,99616,99616,,,,8,4,4,4,4,4789114,68229,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,riccardo-patrese,Riccardo Patrese,benetton,Benetton,,TWO_SESSION,6,7,7,101101,101101,,,,6,7,7,5,5,4812401,91516,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,9,9,101242,101242,,,,28,9,9,6,6,4815639,94754,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,jean-alesi,Jean Alesi,ferrari,Ferrari,,TWO_SESSION,27,10,10,101304,101304,,,,27,10,10,7,7,4816726,95841,,45,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,martin-brundle,Martin Brundle,ligier,Ligier,,TWO_SESSION,25,6,6,100855,100855,,,,25,6,6,8,8,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,karl-wendlinger,Karl Wendlinger,sauber,Sauber,,TWO_SESSION,29,14,14,101642,101642,,,,29,14,14,9,9,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,johnny-herbert,Johnny Herbert,lotus,Lotus,,TWO_SESSION,12,13,13,101564,101564,,,,12,13,13,10,10,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,christian-fittipaldi,Christian Fittipaldi,minardi,Minardi,,TWO_SESSION,23,20,20,102658,102658,,,,23,20,20,11,11,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,philippe-alliot,Philippe Alliot,larrousse,Larrousse,,TWO_SESSION,19,23,23,102910,102910,,,,19,23,23,12,12,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,thierry-boutsen,Thierry Boutsen,jordan,Jordan,,TWO_SESSION,15,24,24,103007,103007,,,,15,24,24,13,13,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,24,22,22,102786,102786,,,,24,22,22,14,14,,,1,44,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,damon-hill,Damon Hill,williams,Williams,,TWO_SESSION,0,2,2,98905,98905,,,,0,2,2,15,15,,,,43,false,Tyre
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,michele-alboreto,Michele Alboreto,lola,Lola,,TWO_SESSION,21,26,26,104166,104166,,,,21,26,26,16,16,,,2,43,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,derek-warwick,Derek Warwick,footwork,Footwork,,TWO_SESSION,9,11,11,101449,101449,,,,9,11,11,17,17,,,3,42,false,
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,TWO_SESSION,14,17,17,102025,102025,,,,14,17,17,,DNF,,,,34,false,Wheel bearing
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,TWO_SESSION,3,21,21,102682,102682,,,,3,21,21,,DNF,,,,28,false,Halfshaft
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,jj-lehto,JJ Lehto,sauber,Sauber,,TWO_SESSION,30,18,18,102032,102032,,,,30,18,18,,DNF,,,,22,false,Spun off
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,alex-zanardi,Alex Zanardi,lotus,Lotus,,TWO_SESSION,11,15,15,101858,101858,,,,11,15,15,,DNF,,,,19,false,Spun off
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,aguri-suzuki,Aguri Suzuki,footwork,Footwork,,TWO_SESSION,10,8,8,101138,101138,,,,10,8,8,,DNF,,,,9,false,Collision
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,michael-andretti,Michael Andretti,mclaren,McLaren,,TWO_SESSION,7,12,12,101531,101531,,,,7,12,12,,DNF,,,,4,false,Collision
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,luca-badoer,Luca Badoer,lola,Lola,,TWO_SESSION,22,25,25,103345,103345,,,,22,25,25,,DNF,,,,4,false,Suspension
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,andrea-de-cesaris,Andrea de Cesaris,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,102203,102203,,,,4,19,19,,DNF,,,,1,false,Gearbox
+542,1993,10,1993-07-25,German Grand Prix,Hockenheimring,hockenheimring,erik-comas,Érik Comas,larrousse,Larrousse,,TWO_SESSION,20,16,16,101945,101945,,,,20,16,16,,DNF,,,,0,false,Gearbox

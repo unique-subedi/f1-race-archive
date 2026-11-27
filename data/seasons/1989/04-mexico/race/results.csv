@@ -1,0 +1,40 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,ayrton-senna,Ayrton Senna,mclaren,McLaren,,TWO_SESSION,1,1,1,77876,77876,,,,1,1,1,1,1,5721431,0,,69,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,riccardo-patrese,Riccardo Patrese,williams,Williams,,TWO_SESSION,6,5,5,79656,79656,,,,6,5,5,2,2,5736991,15560,,69,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,7,7,80066,80066,,,,4,7,7,3,3,5752685,31254,,69,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alessandro-nannini,Alessandro Nannini,benetton,Benetton,,TWO_SESSION,19,13,13,80888,80888,,,,19,13,13,4,4,5766926,45495,,69,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,2,2,78773,78773,,,,2,2,2,5,5,5777544,56113,,69,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,gabriele-tarquini,Gabriele Tarquini,ags,AGS,,TWO_SESSION,40,17,17,81031,81031,,,,40,17,17,6,6,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,eddie-cheever,Eddie Cheever,arrows,Arrows,,TWO_SESSION,10,24,24,81716,81716,,,,10,24,24,7,7,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,olivier-grouillard,Olivier Grouillard,ligier,Ligier,,TWO_SESSION,26,11,11,80859,80859,,,,26,11,11,8,8,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,martin-brundle,Martin Brundle,brabham,Brabham,,TWO_SESSION,7,20,20,81217,81217,,,,7,20,20,9,9,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,stefano-modena,Stefano Modena,brabham,Brabham,,TWO_SESSION,8,9,9,80505,80505,,,,8,9,9,10,10,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,nelson-piquet,Nelson Piquet,lotus,Lotus,,TWO_SESSION,11,26,26,81831,81831,,,,11,26,26,11,11,,,1,68,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,christian-danner,Christian Danner,rial,Rial,,TWO_SESSION,38,23,23,81696,81696,,,,38,23,23,12,12,,,2,67,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,alex-caffi,Alex Caffi,dallara,Dallara,,TWO_SESSION,21,19,19,81139,81139,,,,21,19,19,13,13,,,2,67,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,rene-arnoux,René Arnoux,ligier,Ligier,,TWO_SESSION,25,25,25,81830,81830,,,,25,25,25,14,14,,,3,66,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,johnny-herbert,Johnny Herbert,benetton,Benetton,,TWO_SESSION,20,18,18,81105,81105,,,,20,18,18,15,15,,,3,66,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,23,22,22,81471,81471,,,,23,22,22,,DNF,,,,53,false,Engine
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,nigel-mansell,Nigel Mansell,ferrari,Ferrari,,TWO_SESSION,27,3,3,79137,79137,,,,27,3,3,,DNF,,,,43,false,Gearbox
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,derek-warwick,Derek Warwick,arrows,Arrows,,TWO_SESSION,9,10,10,80601,80601,,,,9,10,10,,DNF,,,,35,false,Electrical
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,satoru-nakajima,Satoru Nakajima,lotus,Lotus,,TWO_SESSION,12,15,15,80943,80943,,,,12,15,15,,DNF,,,,35,false,Spun off
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,philippe-alliot,Philippe Alliot,lola,Lola,,TWO_SESSION,30,16,16,81031,81031,,,,30,16,16,,NC,,,41,28,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,andrea-de-cesaris,Andrea de Cesaris,dallara,Dallara,,TWO_SESSION,22,12,12,80873,80873,,,,22,12,12,,DNF,,,,20,false,Suspension
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,gerhard-berger,Gerhard Berger,ferrari,Ferrari,,TWO_SESSION,28,6,6,79835,79835,,,,28,6,6,,DNF,,,,16,false,Gearbox
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,stefan-johansson,Stefan Johansson,onyx,Onyx,,TWO_SESSION,36,21,21,81358,81358,,,,36,21,21,,DNF,,,,16,false,Transmission
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,thierry-boutsen,Thierry Boutsen,williams,Williams,,TWO_SESSION,5,8,8,80234,80234,,,,5,8,8,,DNF,,,,15,false,Electrical
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,jonathan-palmer,Jonathan Palmer,tyrrell,Tyrrell,,TWO_SESSION,3,14,14,80888,80888,,,,3,14,14,,DNF,,,,9,false,Throttle
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,ivan-capelli,Ivan Capelli,march,March,,TWO_SESSION,16,4,4,79337,79337,,,,16,4,4,,DNF,,,,1,false,Transmission
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,luis-perez-sala,Luis Pérez-Sala,minardi,Minardi,,TWO_SESSION,24,27,27,81935,81935,,,,24,,,,DNQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,mauricio-gugelmin,Maurício Gugelmin,march,March,,TWO_SESSION,15,28,28,82081,82081,,,,15,,,,DNQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,yannick-dalmas,Yannick Dalmas,lola,Lola,,TWO_SESSION,29,29,29,85651,85651,,,,29,,,,DNQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,roberto-moreno,Roberto Moreno,coloni,Coloni,,TWO_SESSION,31,30,30,214095,214095,,,,31,,,,DNQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,bertrand-gachot,Bertrand Gachot,onyx,Onyx,,TWO_SESSION,,,,,,,,,37,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,gregor-foitek,Gregor Foitek,eurobrun,EuroBrun,,TWO_SESSION,,,,,,,,,33,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,nicola-larini,Nicola Larini,osella,Osella,,TWO_SESSION,,,,,,,,,17,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,volker-weidler,Volker Weidler,rial,Rial,,TWO_SESSION,,,,,,,,,39,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,bernd-schneider,Bernd Schneider,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,34,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,aguri-suzuki,Aguri Suzuki,zakspeed,Zakspeed,,TWO_SESSION,,,,,,,,,35,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,,,,,,,,,18,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,joachim-winkelhock,Joachim Winkelhock,ags,AGS,,TWO_SESSION,,,,,,,,,41,,,,DNPQ,,,,,false,
+472,1989,4,1989-05-28,Mexican Grand Prix,Autódromo Hermanos Rodríguez,mexico-city,pierre-henri-raphanel,Pierre-Henri Raphanel,coloni,Coloni,,TWO_SESSION,,,,,,,,,32,,,,DNPQ,,,,,false,

@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,76364,76364,,,,1,1,1,1,1,5429981,0,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_SESSION,6,4,4,77425,77425,,,,6,4,4,2,2,5465611,35630,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,3,7,7,77662,77662,,,,3,7,7,3,3,5472604,42623,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,nick-heidfeld,Nick Heidfeld,sauber,Sauber,,ONE_SESSION,7,8,8,77851,77851,,,,7,8,8,4,4,5496678,66697,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_SESSION,8,11,11,78139,78139,,,,8,11,11,5,5,5508954,78973,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,heinz-harald-frentzen,Heinz-Harald Frentzen,arrows,Arrows,,ONE_SESSION,20,10,10,78121,78121,,,,20,10,10,6,6,5510411,80430,,65,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jacques-villeneuve,Jacques Villeneuve,bar,BAR,,ONE_SESSION,11,15,15,78847,78847,,,,11,15,15,7,7,,,1,64,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,allan-mcnish,Allan McNish,toyota,Toyota,,ONE_SESSION,25,19,19,79025,79025,,,,25,19,19,8,8,,,1,64,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mika-salo,Mika Salo,toyota,Toyota,,ONE_SESSION,24,17,17,78897,78897,,,,24,17,17,9,9,,,1,64,false,
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jarno-trulli,Jarno Trulli,renault,Renault,,ONE_SESSION,14,9,9,77929,77929,,,,14,9,9,10,10,,,,63,false,Engine
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_SESSION,5,3,3,77277,77277,,,,5,3,3,11,11,,,,63,false,Engine
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,jenson-button,Jenson Button,renault,Renault,,ONE_SESSION,15,6,6,77638,77638,,,,15,6,6,12,12,,,,60,false,Hydraulics
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,olivier-panis,Olivier Panis,bar,BAR,,ONE_SESSION,12,13,13,78472,78472,,,,12,13,13,,DNF,,,,43,false,Exhaust
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,eddie-irvine,Eddie Irvine,jaguar,Jaguar,,ONE_SESSION,16,,EX,78779,78779,,,,16,20,20,,DNF,,,,41,false,Hydraulics
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,enrique-bernoldi,Enrique Bernoldi,arrows,Arrows,,ONE_SESSION,21,14,14,78515,78515,,,,21,14,14,,DNF,,,,40,false,Hydraulics
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,takuma-sato,Takuma Sato,jordan,Jordan,,ONE_SESSION,10,18,18,79002,79002,,,,10,18,18,,DNF,,,,10,false,Spin
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,giancarlo-fisichella,Giancarlo Fisichella,jordan,Jordan,,ONE_SESSION,9,12,12,78291,78291,,,,9,12,12,,DNF,,,,5,false,Hydraulics
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_SESSION,4,5,5,77519,77519,,,,4,5,5,,DNF,,,,4,false,Rear wing
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,pedro-de-la-rosa,Pedro de la Rosa,jaguar,Jaguar,,ONE_SESSION,17,16,16,78885,78885,,,,17,16,16,,DNF,,,,2,false,Spin
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_SESSION,2,2,2,76690,76690,,,,2,2,2,,DNS,,,,,false,Gearbox
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,mark-webber,Mark Webber,minardi,Minardi,,ONE_SESSION,23,20,20,79802,79802,,,,23,,,,DNS,,,,,false,Safety concerns
+685,2002,5,2002-04-28,Spanish Grand Prix,Circuit de Barcelona-Catalunya,catalunya,alex-yoong,Alex Yoong,minardi,Minardi,,ONE_SESSION,22,21,21,81415,81415,,,,22,,,,DNS,,,,,false,Safety concerns

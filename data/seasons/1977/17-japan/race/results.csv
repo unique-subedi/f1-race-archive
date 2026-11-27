@@ -1,0 +1,24 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,1,2,2,72390,72390,,,,1,2,2,1,1,5511680,0,,73,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,carlos-reutemann,Carlos Reutemann,ferrari,Ferrari,,TWO_SESSION,12,7,7,73320,73320,,,,12,7,7,2,2,5574130,62450,,73,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,15,15,74160,74160,,,,4,15,15,3,3,5578070,66390,,73,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,alan-jones,Alan Jones,shadow,Shadow,,TWO_SESSION,17,12,12,73560,73560,,,,17,12,12,4,4,5578290,66610,,73,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,5,5,73080,73080,,,,26,5,5,5,5,,,,72,false,Out of fuel
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,riccardo-patrese,Riccardo Patrese,shadow,Shadow,,TWO_SESSION,16,13,13,73580,73580,,,,16,13,13,6,6,,,1,72,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,hans-joachim-stuck,Hans-Joachim Stuck,brabham,Brabham,,TWO_SESSION,8,4,4,73010,73010,,,,8,4,4,7,7,,,1,72,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,vittorio-brambilla,Vittorio Brambilla,surtees,Surtees,,TWO_SESSION,19,9,9,73370,73370,,,,19,9,9,8,8,,,2,71,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,kunimitsu-takahashi,Kunimitsu Takahashi,tyrrell,Tyrrell,,TWO_SESSION,50,22,22,74880,74880,,,,50,22,22,9,9,,,2,71,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,jody-scheckter,Jody Scheckter,wolf,Wolf,,TWO_SESSION,20,6,6,73150,73150,,,,20,6,6,10,10,,,2,71,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,kazuyoshi-hoshino,Kazuyoshi Hoshino,kojima,Kojima,,TWO_SESSION,52,11,11,73550,73550,,,,52,11,11,11,11,,,2,71,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,alex-ribeiro,Alex Ribeiro,march,March,,TWO_SESSION,9,23,23,75010,75010,,,,9,23,23,12,12,,,4,69,false,
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,14,14,73660,73660,,,,6,14,14,,DNF,,,,63,false,Gearbox
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,22,10,10,73520,73520,,,,22,10,10,,DNF,,,,43,false,Engine
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,john-watson,John Watson,brabham,Brabham,,TWO_SESSION,7,3,3,72490,72490,,,,7,3,3,,DNF,,,,29,false,Gearbox
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,2,8,8,73370,73370,,,,2,8,8,,DNF,,,,28,false,Engine
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,patrick-tambay,Patrick Tambay,ensign,Ensign,,TWO_SESSION,23,16,16,74220,74220,,,,23,16,16,,DNF,,,,14,false,Engine
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,ronnie-peterson,Ronnie Peterson,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,74260,74260,,,,3,18,18,,DNF,,,,5,false,Accident
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,11,20,20,74510,74510,,,,11,20,20,,DNF,,,,5,false,Accident
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,jean-pierre-jarier,Jean-Pierre Jarier,ligier,Ligier,,TWO_SESSION,27,17,17,74250,74250,,,,27,17,17,,DNF,,,,3,false,Engine
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,hans-binder,Hans Binder,surtees,Surtees,,TWO_SESSION,18,21,21,74730,74730,,,,18,21,21,,DNF,,,,1,false,Collision
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,noritake-takahara,Noritake Takahara,kojima,Kojima,,TWO_SESSION,51,19,19,74360,74360,,,,51,19,19,,DNF,,,,1,false,Collision
+297,1977,17,1977-10-23,Japanese Grand Prix,Fuji Speedway,fuji,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,72230,72230,,,,5,1,1,,DNF,,,,1,false,Collision

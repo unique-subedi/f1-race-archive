@@ -1,0 +1,23 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,damon-hill,Damon Hill,williams,Williams,,ONE_SESSION,5,2,2,76058,76058,,,,5,2,2,1,1,5788795,0,,72,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jacques-villeneuve,Jacques Villeneuve,williams,Williams,,ONE_SESSION,6,6,6,76905,76905,,,,6,6,6,2,2,5796922,8127,,72,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jean-alesi,Jean Alesi,benetton,Benetton,,ONE_SESSION,3,3,3,76310,76310,,,,3,3,3,3,3,5835237,46442,,72,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,gerhard-berger,Gerhard Berger,benetton,Benetton,,ONE_SESSION,4,4,4,76592,76592,,,,4,4,4,4,4,5835654,46859,,72,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-hakkinen,Mika Häkkinen,mclaren,McLaren,,ONE_SESSION,7,5,5,76634,76634,,,,7,5,5,5,5,5851569,62774,,72,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_SESSION,8,7,7,77007,77007,,,,8,7,7,6,6,,,1,71,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,olivier-panis,Olivier Panis,ligier,Ligier,,ONE_SESSION,9,9,9,77390,77390,,,,9,9,9,7,7,,,1,71,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,martin-brundle,Martin Brundle,jordan,Jordan,,ONE_SESSION,12,8,8,77187,77187,,,,12,8,8,8,8,,,1,71,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,rubens-barrichello,Rubens Barrichello,jordan,Jordan,,ONE_SESSION,11,11,11,77665,77665,,,,11,10,10,9,9,,,1,71,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,mika-salo,Mika Salo,tyrrell,Tyrrell,,ONE_SESSION,19,14,14,78021,78021,,,,19,13,13,10,10,,,2,70,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ricardo-rosset,Ricardo Rosset,footwork,Footwork,,ONE_SESSION,16,20,20,79242,79242,,,,16,19,19,11,11,,,3,69,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-lamy,Pedro Lamy,minardi,Minardi,,ONE_SESSION,20,19,19,79210,79210,,,,20,18,18,12,12,,,3,69,false,
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,Sauber,,ONE_SESSION,15,13,13,77739,77739,,,,15,12,12,,DNF,,,,56,false,Throttle
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,ukyo-katayama,Ukyo Katayama,tyrrell,Tyrrell,,ONE_SESSION,18,15,15,78242,78242,,,,18,14,14,,DNF,,,,33,false,Engine
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,luca-badoer,Luca Badoer,forti,Forti,,ONE_SESSION,22,21,21,80562,80562,,,,22,20,20,,DNF,,,,29,false,Fuel system
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,pedro-diniz,Pedro Diniz,ligier,Ligier,,ONE_SESSION,10,12,12,77676,77676,,,,10,11,11,,DNF,,,,28,false,Engine
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,jos-verstappen,Jos Verstappen,footwork,Footwork,,ONE_SESSION,17,16,16,78324,78324,,,,17,15,15,,DNF,,,,10,false,Suspension
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,eddie-irvine,Eddie Irvine,ferrari,Ferrari,,ONE_SESSION,2,10,10,77443,77443,,,,2,22,22,,DNF,,,,5,false,Gearbox
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,giancarlo-fisichella,Giancarlo Fisichella,minardi,Minardi,,ONE_SESSION,21,18,18,78604,78604,,,,21,17,17,,DNF,,,,2,false,Fuel pump
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,andrea-montermini,Andrea Montermini,forti,Forti,,ONE_SESSION,23,22,22,80647,80647,,,,23,21,21,,DNF,,,,2,false,Electrical
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,johnny-herbert,Johnny Herbert,sauber,Sauber,,ONE_SESSION,14,17,17,78556,78556,,,,14,16,16,,DSQ,,,,70,false,Illegal bodywork
+590,1996,9,1996-06-30,French Grand Prix,Circuit de Nevers Magny-Cours,magny-cours,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_SESSION,1,1,1,75989,75989,,,,1,,,,DNS,,,,,false,Engine

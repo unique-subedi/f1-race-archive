@@ -1,0 +1,35 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,phil-hill,Phil Hill,ferrari,Ferrari,,TWO_SESSION,2,4,4,167200,167200,,,,2,4,4,1,1,7393000,0,,43,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,dan-gurney,Dan Gurney,porsche,Porsche,,TWO_SESSION,46,12,12,172000,172000,,,,46,12,12,2,2,7424200,31200,,43,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruce-mclaren,Bruce McLaren,cooper,Cooper,,TWO_SESSION,12,14,14,173400,173400,,,,12,14,14,3,3,7541400,148400,,43,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jackie-lewis,Jackie Lewis,cooper,Cooper,,TWO_SESSION,60,16,16,174000,174000,,,,60,16,16,4,4,7553400,160400,,43,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,tony-brooks,Tony Brooks,brm,BRM,,TWO_SESSION,26,13,13,172200,172200,,,,26,13,13,5,5,7553500,160500,,43,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,roy-salvadori,Roy Salvadori,cooper,Cooper,,TWO_SESSION,40,18,18,175200,175200,,,,40,18,18,6,6,,,1,42,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,Porsche,,TWO_SESSION,74,15,15,173800,173800,,,,74,15,15,7,7,,,2,41,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,lorenzo-bandini,Lorenzo Bandini,cooper,Cooper,,TWO_SESSION,62,21,21,177700,177700,,,,62,21,21,8,8,,,2,41,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,maurice-trintignant,Maurice Trintignant,cooper,Cooper,,TWO_SESSION,48,22,22,178700,178700,,,,48,22,22,9,9,,,2,41,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,tim-parnell,Tim Parnell,lotus,Lotus,,TWO_SESSION,16,27,27,185700,185700,,,,16,27,27,10,10,,,3,40,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,henry-taylor,Henry Taylor,lotus,Lotus,,TWO_SESSION,20,23,23,180600,180600,,,,20,23,23,11,11,,,4,39,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,renato-pirocchi,Renato Pirocchi,cooper,Cooper,,TWO_SESSION,58,29,29,186500,186500,,,,58,29,29,12,12,,,5,38,false,
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,stirling-moss,Stirling Moss,lotus,Lotus,,TWO_SESSION,28,11,11,171800,171800,,,,28,11,11,,DNF,,,,36,false,Wheel bearing
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,richie-ginther,Richie Ginther,ferrari,Ferrari,,TWO_SESSION,6,3,3,166800,166800,,,,6,3,3,,DNF,,,,23,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,gaetano-starrabba,Gaetano Starrabba,lotus,Lotus,,TWO_SESSION,72,30,30,187900,187900,,,,72,30,30,,DNF,,,,19,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jo-bonnier,Jo Bonnier,porsche,Porsche,,TWO_SESSION,44,8,8,169600,169600,,,,44,8,8,,DNF,,,,14,false,Suspension
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,nino-vaccarella,Nino Vaccarella,de-tomaso,De Tomaso,,TWO_SESSION,50,20,20,176000,176000,,,,50,20,20,,DNF,,,,13,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,giancarlo-baghetti,Giancarlo Baghetti,ferrari,Ferrari,,TWO_SESSION,32,6,6,169000,169000,,,,32,6,6,,DNF,,,,13,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,ricardo-rodriguez,Ricardo Rodríguez,ferrari,Ferrari,,TWO_SESSION,8,2,2,166400,166400,,,,8,2,2,,DNF,,,,13,false,Fuel system
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,masten-gregory,Masten Gregory,lotus,Lotus,,TWO_SESSION,22,17,17,175200,175200,,,,22,17,17,,DNF,,,,11,false,Suspension
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,graham-hill,Graham Hill,brm,BRM,,TWO_SESSION,24,5,5,168700,168700,,,,24,5,5,,DNF,,,,10,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-brabham,Jack Brabham,cooper,Cooper,,TWO_SESSION,10,10,10,171600,171600,,,,10,10,10,,DNF,,,,8,false,Overheating
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,brian-naylor,Brian Naylor,jbw,JBW,,TWO_SESSION,14,31,31,188100,188100,,,,14,31,31,,DNF,,,,6,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jack-fairman,Jack Fairman,cooper,Cooper,,TWO_SESSION,30,26,26,184800,184800,,,,30,26,26,,DNF,,,,5,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,innes-ireland,Innes Ireland,lotus,Lotus,,TWO_SESSION,38,9,9,170300,170300,,,,38,9,9,,DNF,,,,5,false,Chassis
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-surtees,John Surtees,cooper,Cooper,,TWO_SESSION,42,19,19,175600,175600,,,,42,19,19,,DNF,,,,2,false,Accident
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,wolfgang-seidel,Wolfgang Seidel,lotus,Lotus,,TWO_SESSION,56,28,28,186000,186000,,,,56,28,28,,DNF,,,,1,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-bussinello,Roberto Bussinello,de-tomaso,De Tomaso,,TWO_SESSION,54,24,24,181700,181700,,,,54,24,24,,DNF,,,,1,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,roberto-lippi,Roberto Lippi,de-tomaso,De Tomaso,,TWO_SESSION,52,32,32,188900,188900,,,,52,32,32,,DNF,,,,1,false,Engine
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,jim-clark,Jim Clark,lotus,Lotus,,TWO_SESSION,36,7,7,169200,169200,,,,36,7,7,,DNF,,,,1,false,Collision
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,wolfgang-von-trips,Wolfgang von Trips,ferrari,Ferrari,,TWO_SESSION,4,1,1,166300,166300,,,,4,1,1,,DNF,,,,1,false,Fatal collision
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,gerry-ashmore,Gerry Ashmore,lotus,Lotus,,TWO_SESSION,18,25,25,183000,183000,,,,18,25,25,,DNF,,,,0,false,Accident
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,massimo-natili,Massimo Natili,cooper,Cooper,,TWO_SESSION,,,,,,,,,58,,,,DNS,,,,,false,Car raced by Pirocchi
+101,1961,7,1961-09-10,Italian Grand Prix,Autodromo Nazionale Monza,monza,andre-pilette,André Pilette,emeryson,Emeryson,,TWO_SESSION,68,33,33,191600,191600,,,,68,,,,DNQ,,,,,false,

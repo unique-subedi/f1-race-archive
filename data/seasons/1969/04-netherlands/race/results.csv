@@ -1,0 +1,16 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,4,2,2,81140,81140,,,,4,2,2,1,1,7602080,0,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,10,10,10,83940,83940,,,,10,10,10,2,2,7626600,24520,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,chris-amon,Chris Amon,ferrari,Ferrari,,TWO_SESSION,8,4,4,82690,82690,,,,8,4,4,3,3,7632590,30510,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,7,7,7,83070,83070,,,,7,7,7,4,4,7639240,37160,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,12,5,5,82850,82850,,,,12,5,5,5,5,7639750,37670,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,11,8,8,83100,83100,,,,11,8,8,6,6,7672890,70810,,90,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,3,3,82010,82010,,,,1,3,3,7,7,,,2,88,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,5,11,11,84440,84440,,,,5,11,11,8,8,,,3,87,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,14,12,12,85070,85070,,,,14,12,12,9,9,,,3,87,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,vic-elford,Vic Elford,mclaren,McLaren,,TWO_SESSION,18,15,15,88470,88470,,,,18,15,15,10,10,,,6,84,false,
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,17,14,14,86500,86500,,,,17,14,14,,DNF,,,,54,false,Ignition
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,6,6,6,82870,82870,,,,6,6,6,,DNF,,,,24,false,Suspension
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,2,1,1,80850,80850,,,,2,1,1,,DNF,,,,16,false,Halfshaft
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,16,9,9,83360,83360,,,,16,9,9,,DNF,,,,12,false,Clutch
+177,1969,4,1969-06-21,Dutch Grand Prix,Circuit Zandvoort,zandvoort,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,15,13,13,85110,85110,,,,15,13,13,,DNF,,,,9,false,Gearbox

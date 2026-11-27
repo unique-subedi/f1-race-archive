@@ -1,0 +1,27 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,1,1,81007,81007,,,,12,1,1,1,1,7228006,0,,67,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,5,5,82577,82577,,,,27,5,5,2,2,7290984,62978,,67,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,12,12,84111,84111,,,,15,12,12,3,3,,,1,66,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,4,4,82159,82159,,,,11,4,4,4,4,,,1,66,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,9,9,83594,83594,,,,5,9,9,5,5,,,2,65,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,4,21,21,87284,87284,,,,4,21,21,6,6,,,2,65,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,83084,83084,,,,16,6,6,7,7,,,2,65,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,11,11,83652,83652,,,,28,11,11,8,8,,,5,62,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,26,26,90855,90855,,,,24,26,26,9,9,,,6,61,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,manfred-winkelhock,Manfred Winkelhock,ram,RAM,,TWO_SESSION,9,15,15,84721,84721,,,,9,15,15,,NC,,,17,50,false,
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,1,7,7,83288,83288,,,,1,7,7,,DNF,,,,49,false,Engine
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,14,14,84563,84563,,,,23,14,14,,DNF,,,,36,false,Engine
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,2,2,81420,81420,,,,2,2,2,,DNF,,,,30,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,25,8,8,83302,83302,,,,25,8,8,,DNF,,,,29,false,Tyre
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,16,16,84747,84747,,,,18,16,16,,DNF,,,,28,false,Electrical
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,7,10,10,83618,83618,,,,7,10,10,,DNF,,,,28,false,Tyre
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,22,22,87602,87602,,,,3,22,22,,DNF,,,,20,false,Transmission
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,mauro-baldi,Mauro Baldi,spirit,Spirit,,TWO_SESSION,21,24,24,88473,88473,,,,21,24,24,,DNF,,,,19,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,3,3,81904,81904,,,,6,3,3,,DNF,,,,16,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,18,18,84943,84943,,,,26,18,18,,DNF,,,,15,false,Tyre
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,gerhard-berger,Gerhard Berger,arrows,Arrows,,TWO_SESSION,17,17,17,84842,84842,,,,17,17,17,,DNF,,,,12,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,29,25,25,88596,88596,,,,29,25,25,,DNF,,,,12,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,13,13,84230,84230,,,,22,13,13,,DNF,,,,4,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,10,20,20,86187,86187,,,,10,20,20,,DNF,,,,3,false,Spun off
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,francois-hesnault,François Hesnault,brabham,Brabham,,TWO_SESSION,8,19,19,85717,85717,,,,8,19,19,,DNF,,,,3,false,Electrical
+406,1985,2,1985-04-21,Portuguese Grand Prix,Autódromo do Estoril,estoril,jonathan-palmer,Jonathan Palmer,zakspeed,Zakspeed,,TWO_SESSION,30,23,23,88166,88166,,,,30,23,23,,DNF,,,,2,false,Suspension

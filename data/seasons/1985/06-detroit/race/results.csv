@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,keke-rosberg,Keke Rosberg,williams,Williams,,TWO_SESSION,6,5,5,104156,104156,,,,6,5,5,1,1,6939851,0,,63,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,stefan-johansson,Stefan Johansson,ferrari,Ferrari,,TWO_SESSION,28,9,9,104921,104921,,,,28,9,9,2,2,6997400,57549,,63,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,michele-alboreto,Michele Alboreto,ferrari,Ferrari,,TWO_SESSION,27,3,3,103748,103748,,,,27,3,3,3,3,7003021,63170,,63,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,stefan-bellof,Stefan Bellof,tyrrell,Tyrrell,,TWO_SESSION,4,19,19,107911,107911,,,,4,19,19,4,4,7006076,66225,,63,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,8,8,104769,104769,,,,11,8,8,5,5,7026817,86966,,63,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,7,10,10,105194,105194,,,,7,10,10,6,6,,,1,62,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,thierry-boutsen,Thierry Boutsen,arrows,Arrows,,TWO_SESSION,18,21,21,108023,108023,,,,18,21,21,7,7,,,1,62,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,marc-surer,Marc Surer,brabham,Brabham,,TWO_SESSION,8,11,11,105979,105979,,,,8,11,11,8,8,,,1,62,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,eddie-cheever,Eddie Cheever,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,7,7,104231,104231,,,,23,7,7,9,9,,,2,61,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,andrea-de-cesaris,Andrea de Cesaris,ligier,Ligier,,TWO_SESSION,25,17,17,107393,107393,,,,25,17,17,10,10,,,2,61,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,gerhard-berger,Gerhard Berger,arrows,Arrows,,TWO_SESSION,17,24,24,125307,125307,,,,17,24,24,11,11,,,3,60,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,16,16,107267,107267,,,,26,16,16,12,12,,,5,58,false,
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,ayrton-senna,Ayrton Senna,lotus,Lotus,,TWO_SESSION,12,1,1,102051,102051,,,,12,1,1,,DNF,,,,51,false,Accident
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,martin-brundle,Martin Brundle,tyrrell,Tyrrell,,TWO_SESSION,3,18,18,107563,107563,,,,3,18,18,,DNF,,,,30,false,Collision
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,philippe-alliot,Philippe Alliot,ram,RAM,,TWO_SESSION,10,23,23,110455,110455,,,,10,23,23,,DNF,,,,27,false,Collision
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,nigel-mansell,Nigel Mansell,williams,Williams,,TWO_SESSION,5,2,2,103249,103249,,,,5,2,2,,DNF,,,,26,false,Accident
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,2,4,4,104088,104088,,,,2,4,4,,DNF,,,,19,false,Accident
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,riccardo-patrese,Riccardo Patrese,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,14,14,106592,106592,,,,22,14,14,,DNF,,,,19,false,Electrical
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,derek-warwick,Derek Warwick,renault,Renault,,TWO_SESSION,16,6,6,104163,104163,,,,16,6,6,,DNF,,,,18,false,Transmission
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,patrick-tambay,Patrick Tambay,renault,Renault,,TWO_SESSION,15,15,15,107028,107028,,,,15,15,15,,DNF,,,,15,false,Accident
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,pierluigi-martini,Pierluigi Martini,minardi,Minardi,,TWO_SESSION,29,25,25,184446,184446,,,,29,25,25,,DNF,,,,11,false,Engine
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,niki-lauda,Niki Lauda,mclaren,McLaren,,TWO_SESSION,1,12,12,106266,106266,,,,1,12,12,,DNF,,,,10,false,Brakes
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,teo-fabi,Teo Fabi,toleman,Toleman,,TWO_SESSION,19,13,13,106546,106546,,,,19,13,13,,DNF,,,,4,false,Clutch
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,manfred-winkelhock,Manfred Winkelhock,ram,RAM,,TWO_SESSION,9,20,20,107926,107926,,,,9,20,20,,DNF,,,,3,false,Turbo
+410,1985,6,1985-06-23,Detroit Grand Prix,Detroit Street Circuit,detroit,piercarlo-ghinzani,Piercarlo Ghinzani,osella,Osella,,TWO_SESSION,24,22,22,108546,108546,,,,24,22,22,,DNS,,,,,false,Accident

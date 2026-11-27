@@ -1,0 +1,21 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,juan-pablo-montoya,Juan Pablo Montoya,williams,Williams,,ONE_LAP,3,2,2,70850,70850,,,,3,2,2,1,1,5281451,0,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,kimi-raikkonen,Kimi Räikkönen,mclaren,McLaren,,ONE_LAP,6,3,3,70892,70892,,,,6,3,3,2,2,5282473,1022,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,ONE_LAP,2,1,1,70646,70646,,,,2,1,1,3,3,5305550,24099,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,fernando-alonso,Fernando Alonso,renault,Renault,,ONE_LAP,8,9,9,71454,71454,,,,8,8,8,4,4,5330359,48908,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ralf-schumacher,Ralf Schumacher,williams,Williams,,ONE_LAP,4,7,7,71131,71131,,,,4,7,7,5,5,5331191,49740,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,takuma-sato,Takuma Sato,bar,BAR,,ONE_LAP,10,6,6,71120,71120,,,,10,6,6,6,6,5331699,50248,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,ONE_LAP,1,8,8,71386,71386,,,,1,18,18,7,7,5332077,50626,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,felipe-massa,Felipe Massa,sauber,Sauber,,ONE_LAP,12,4,4,70922,70922,,,,12,4,4,8,8,5343761,62310,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,giancarlo-fisichella,Giancarlo Fisichella,sauber,Sauber,,ONE_LAP,11,11,11,71571,71571,,,,11,10,10,9,9,5345293,63842,,71,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jacques-villeneuve,Jacques Villeneuve,renault,Renault,,ONE_LAP,7,14,14,71836,71836,,,,7,13,13,10,10,,,1,70,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,david-coulthard,David Coulthard,mclaren,McLaren,,ONE_LAP,5,13,13,71750,71750,,,,5,12,12,11,11,,,1,70,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jarno-trulli,Jarno Trulli,toyota,Toyota,,ONE_LAP,16,10,10,71483,71483,,,,16,9,9,12,12,,,1,70,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,ricardo-zonta,Ricardo Zonta,toyota,Toyota,,ONE_LAP,17,15,15,71974,71974,,,,17,14,14,13,13,,,1,70,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,christian-klien,Christian Klien,jaguar,Jaguar,,ONE_LAP,15,16,16,72211,72211,,,,15,15,15,14,14,,,2,69,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,timo-glock,Timo Glock,jordan,Jordan,,ONE_LAP,19,18,18,73502,73502,,,,19,17,17,15,15,,,2,69,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,zsolt-baumgartner,Zsolt Baumgartner,minardi,Minardi,,ONE_LAP,21,19,19,73550,73550,,,,21,,PL,16,16,,,4,67,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,gianmaria-bruni,Gianmaria Bruni,minardi,Minardi,,ONE_LAP,20,20,20,,,,,,20,,PL,17,17,,,4,67,false,
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,mark-webber,Mark Webber,jaguar,Jaguar,,ONE_LAP,14,12,12,71665,71665,,,,14,11,11,,DNF,,,,23,false,Collision
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,nick-heidfeld,Nick Heidfeld,jordan,Jordan,,ONE_LAP,18,17,17,72829,72829,,,,18,16,16,,DNF,,,,15,false,Clutch
+731,2004,18,2004-10-24,Brazilian Grand Prix,Autódromo José Carlos Pace,interlagos,jenson-button,Jenson Button,bar,BAR,,ONE_LAP,9,5,5,71092,71092,,,,9,5,5,,DNF,,,,3,false,Engine

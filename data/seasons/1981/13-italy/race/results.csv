@@ -1,0 +1,31 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,alain-prost,Alain Prost,renault,Renault,,TWO_SESSION,15,3,3,94374,94374,,,,15,3,3,1,1,5193897,0,,52,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,1,5,5,95358,95358,,,,1,5,5,2,2,5216072,22175,,52,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,2,2,2,94140,94140,,,,2,2,2,3,3,5244484,50587,,52,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,11,11,11,96158,96158,,,,11,11,11,4,4,5286799,92902,,52,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,didier-pironi,Didier Pironi,ferrari,Ferrari,,TWO_SESSION,28,8,8,95596,95596,,,,28,8,8,5,5,5288419,94522,,52,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,6,6,95449,95449,,,,5,6,6,6,6,,,,51,false,Engine
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,andrea-de-cesaris,Andrea de Cesaris,mclaren,McLaren,,TWO_SESSION,8,16,16,97019,97019,,,,8,16,16,7,7,,,,51,false,Puncture
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,10,10,95946,95946,,,,23,10,10,8,8,,,2,50,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,jean-pierre-jarier,Jean-Pierre Jarier,osella,Osella,,TWO_SESSION,32,18,18,97264,97264,,,,32,18,18,9,9,,,2,50,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,brian-henton,Brian Henton,toleman,Toleman,,TWO_SESSION,35,23,23,98012,98012,,,,35,23,23,10,10,,,3,49,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,mario-andretti,Mario Andretti,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,13,13,96296,96296,,,,22,13,13,,DNF,,,,41,false,Engine
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-daly,Derek Daly,march,March,,TWO_SESSION,17,19,19,97309,97309,,,,17,19,19,,DNF,,,,37,false,Gearbox
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,patrick-tambay,Patrick Tambay,ligier,Ligier,,TWO_SESSION,25,15,15,96515,96515,,,,25,15,15,,DNF,,,,22,false,Puncture
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,nigel-mansell,Nigel Mansell,lotus,Lotus,,TWO_SESSION,12,12,12,96210,96210,,,,12,12,12,,DNF,,,,21,false,Suspension
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,7,7,95557,95557,,,,7,7,7,,DNF,,,,19,false,Accident
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,20,20,97355,97355,,,,29,20,20,,DNF,,,,19,false,Gearbox
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,michele-alboreto,Michele Alboreto,tyrrell,Tyrrell,,TWO_SESSION,4,22,22,97912,97912,,,,4,22,22,,DNF,,,,16,false,Accident
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,eliseo-salazar,Eliseo Salazar,ensign,Ensign,,TWO_SESSION,14,24,24,98053,98053,,,,14,24,24,,DNF,,,,13,false,Spun off
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,1,1,93467,93467,,,,16,1,1,,DNF,,,,12,false,Spun off
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,4,4,95062,95062,,,,26,4,4,,DNF,,,,11,false,Puncture
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,eddie-cheever,Eddie Cheever,tyrrell,Tyrrell,,TWO_SESSION,3,17,17,97160,97160,,,,3,17,17,,DNF,,,,11,false,Spun off
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,slim-borgudd,Slim Borgudd,ats-wheels,ATS,,TWO_SESSION,9,21,21,97807,97807,,,,9,21,21,,DNF,,,,10,false,Spun off
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,27,9,9,95627,95627,,,,27,9,9,,DNF,,,,6,false,Engine
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,hector-rebaque,Héctor Rebaque,brabham,Brabham,,TWO_SESSION,6,14,14,96472,96472,,,,6,14,14,,DNF,,,,0,false,Electrical
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,marc-surer,Marc Surer,theodore,Theodore,,TWO_SESSION,33,25,25,98114,98114,,,,33,,,,DNQ,,,,,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,beppe-gabbiani,Beppe Gabbiani,osella,Osella,,TWO_SESSION,31,26,26,98474,98474,,,,31,,,,DNQ,,,,,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,derek-warwick,Derek Warwick,toleman,Toleman,,TWO_SESSION,36,27,27,99279,99279,,,,36,,,,DNQ,,,,,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,siegfried-stohr,Siegfried Stohr,arrows,Arrows,,TWO_SESSION,30,28,28,99713,99713,,,,30,,,,DNQ,,,,,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,20,29,29,100345,100345,,,,20,,,,DNQ,,,,,false,
+355,1981,13,1981-09-13,Italian Grand Prix,Autodromo Nazionale Monza,monza,chico-serra,Chico Serra,fittipaldi,Fittipaldi,,TWO_SESSION,21,30,30,100437,100437,,,,21,,,,DNQ,,,,,false,

@@ -1,0 +1,29 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,2,2,70210,70210,,,,16,2,2,1,1,5812540,0,,78,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,4,4,71880,71880,,,,26,4,4,2,2,5846610,34070,,78,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,didier-pironi,Didier Pironi,ligier,Ligier,,TWO_SESSION,25,5,5,72110,72110,,,,25,5,5,3,3,5865030,52490,,78,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,5,3,3,71870,71870,,,,5,3,3,4,4,5873560,61020,,78,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,carlos-reutemann,Carlos Reutemann,williams,Williams,,TWO_SESSION,28,6,6,72150,72150,,,,28,6,6,5,5,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,19,19,73250,73250,,,,30,19,19,6,6,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,3,13,13,72700,72700,,,,3,13,13,7,7,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,20,18,18,73230,73230,,,,20,18,18,8,8,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,clay-regazzoni,Clay Regazzoni,ensign,Ensign,,TWO_SESSION,14,20,20,73250,73250,,,,14,20,20,9,9,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,ricardo-zunino,Ricardo Zunino,brabham,Brabham,,TWO_SESSION,6,17,17,73050,73050,,,,6,17,17,10,10,,,1,77,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,21,21,73610,73610,,,,7,21,21,11,11,,,2,76,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,11,15,15,72930,72930,,,,11,15,15,12,12,,,2,76,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,geoff-lees,Geoff Lees,shadow,Shadow,,TWO_SESSION,17,25,25,74460,74460,,,,17,24,24,13,13,,,,70,false,Suspension
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,Alfa Romeo,,TWO_SESSION,23,12,12,72510,72510,,,,23,12,12,,DNF,,,,69,false,Engine
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,1,1,70000,70000,,,,15,1,1,,DNF,,,,61,false,Puncture
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,derek-daly,Derek Daly,tyrrell,Tyrrell,,TWO_SESSION,4,16,16,73040,73040,,,,4,16,16,,DNF,,,,61,false,Puncture
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,keke-rosberg,Keke Rosberg,fittipaldi,Fittipaldi,,TWO_SESSION,21,24,24,73840,73840,,,,21,23,23,,DNF,,,,58,false,Accident
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,patrick-depailler,Patrick Depailler,alfa-romeo,Alfa Romeo,,TWO_SESSION,22,7,7,72160,72160,,,,22,7,7,,NC,,,25,53,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,8,8,72230,72230,,,,27,8,8,,DNF,,,,34,false,Gearbox
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,2,10,10,72380,72380,,,,2,10,10,,DNF,,,,31,false,Transmission
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,1,9,9,72320,72320,,,,1,9,9,,DNF,,,,14,false,Engine
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,11,11,72500,72500,,,,29,11,11,,DNF,,,,10,false,Spun off
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,eddie-cheever,Eddie Cheever,osella,Osella,,TWO_SESSION,31,23,23,73830,73830,,,,31,22,22,,DNF,,,,8,false,Spun off
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,elio-de-angelis,Elio de Angelis,lotus,Lotus,,TWO_SESSION,12,14,14,72740,72740,,,,12,14,14,,DNF,,,,1,false,Spun off
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,alain-prost,Alain Prost,mclaren,McLaren,,TWO_SESSION,8,22,22,73760,73760,,,,8,,,,DNS,,,,,false,Accident
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,marc-surer,Marc Surer,ats-wheels,ATS,,TWO_SESSION,9,26,26,74540,74540,,,,9,,,,DNS,,,,,false,Accident
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,david-kennedy,David Kennedy,shadow,Shadow,,TWO_SESSION,18,27,27,75230,75230,,,,18,,,,DNQ,,,,,false,
+331,1980,3,1980-03-01,South African Grand Prix,Kyalami Racing Circuit,kyalami,jan-lammers,Jan Lammers,ats-wheels,ATS,,TWO_SESSION,9,28,28,75290,75290,,,,9,,,,DNQ,,,,,false,

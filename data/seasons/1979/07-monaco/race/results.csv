@@ -1,0 +1,26 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jody-scheckter,Jody Scheckter,ferrari,Ferrari,,TWO_SESSION,11,1,1,86450,86450,,,,11,1,1,1,1,6922480,0,,76,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,clay-regazzoni,Clay Regazzoni,williams,Williams,,TWO_SESSION,28,16,16,88480,88480,,,,28,16,16,2,2,6922920,440,,76,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,carlos-reutemann,Carlos Reutemann,lotus,Lotus,,TWO_SESSION,2,11,11,87990,87990,,,,2,11,11,3,3,6931050,8570,,76,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,john-watson,John Watson,mclaren,McLaren,,TWO_SESSION,7,14,14,88230,88230,,,,7,14,14,4,4,6963790,41310,,76,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,patrick-depailler,Patrick Depailler,ligier,Ligier,,TWO_SESSION,25,3,3,87110,87110,,,,25,3,3,5,5,,,,74,false,Engine
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jochen-mass,Jochen Mass,arrows,Arrows,,TWO_SESSION,30,8,8,87470,87470,,,,30,8,8,6,6,,,7,69,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,nelson-piquet,Nelson Piquet,brabham,Brabham,,TWO_SESSION,6,18,18,88520,88520,,,,6,18,18,7,7,,,,68,false,Transmission
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-jabouille,Jean-Pierre Jabouille,renault,Renault,,TWO_SESSION,15,20,20,88680,88680,,,,15,20,20,8,8,,,8,68,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,5,5,87260,87260,,,,26,5,5,,DNF,,,,55,false,Gearbox
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gilles-villeneuve,Gilles Villeneuve,ferrari,Ferrari,,TWO_SESSION,12,2,2,86520,86520,,,,12,2,2,,DNF,,,,54,false,Transmission
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,alan-jones,Alan Jones,williams,Williams,,TWO_SESSION,27,9,9,87670,87670,,,,27,9,9,,DNF,,,,43,false,Steering
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jean-pierre-jarier,Jean-Pierre Jarier,tyrrell,Tyrrell,,TWO_SESSION,4,6,6,87420,87420,,,,4,6,6,,DNF,,,,34,false,Suspension
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,hans-joachim-stuck,Hans-Joachim Stuck,ats-wheels,ATS,,TWO_SESSION,9,12,12,88220,88220,,,,9,12,12,,DNF,,,,30,false,Wheel
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,niki-lauda,Niki Lauda,brabham,Brabham,,TWO_SESSION,5,4,4,87210,87210,,,,5,4,4,,DNF,,,,21,false,Accident
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,didier-pironi,Didier Pironi,tyrrell,Tyrrell,,TWO_SESSION,3,7,7,87420,87420,,,,3,7,7,,DNF,,,,21,false,Accident
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,1,13,13,88230,88230,,,,1,13,13,,DNF,,,,21,false,Suspension
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,14,17,17,88490,88490,,,,14,17,17,,DNF,,,,17,false,Engine
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,rene-arnoux,René Arnoux,renault,Renault,,TWO_SESSION,16,19,19,88570,88570,,,,16,19,19,,DNF,,,,8,false,Accident
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,james-hunt,James Hunt,wolf,Wolf,,TWO_SESSION,20,10,10,87960,87960,,,,20,10,10,,DNF,,,,4,false,Transmission
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,riccardo-patrese,Riccardo Patrese,arrows,Arrows,,TWO_SESSION,29,15,15,88300,88300,,,,29,15,15,,DNF,,,,4,false,Suspension
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,elio-de-angelis,Elio de Angelis,shadow,Shadow,,TWO_SESSION,18,21,21,88700,88700,,,,18,,,,DNQ,,,,,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,patrick-tambay,Patrick Tambay,mclaren,McLaren,,TWO_SESSION,8,22,22,89530,89530,,,,8,,,,DNQ,,,,,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,jan-lammers,Jan Lammers,shadow,Shadow,,TWO_SESSION,17,23,23,89990,89990,,,,17,,,,DNQ,,,,,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,derek-daly,Derek Daly,ensign,Ensign,,TWO_SESSION,22,24,24,90180,90180,,,,22,,,,DNQ,,,,,false,
+320,1979,7,1979-05-27,Monaco Grand Prix,Circuit de Monaco,monaco,gianfranco-brancatelli,Gianfranco Brancatelli,merzario,Merzario,,TWO_SESSION,,,,,,,,,24,,,,DNPQ,,,,,false,

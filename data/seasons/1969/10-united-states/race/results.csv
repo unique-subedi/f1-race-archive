@@ -1,0 +1,19 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jochen-rindt,Jochen Rindt,lotus,Lotus,,TWO_SESSION,2,1,1,63620,63620,,,,2,1,1,1,1,7076840,0,,108,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,piers-courage,Piers Courage,brabham,Brabham,,TWO_SESSION,18,9,9,64580,64580,,,,18,9,9,2,2,7123830,46990,,108,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,john-surtees,John Surtees,brm,BRM,,TWO_SESSION,14,11,11,65060,65060,,,,14,11,11,3,3,,,2,106,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jack-brabham,Jack Brabham,brabham,Brabham,,TWO_SESSION,8,10,10,64800,64800,,,,8,10,10,4,4,,,2,106,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,pedro-rodriguez,Pedro Rodríguez,ferrari,Ferrari,,TWO_SESSION,12,12,12,65940,65940,,,,12,12,12,5,5,,,7,101,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,silvio-moser,Silvio Moser,brabham,Brabham,,TWO_SESSION,19,17,17,68200,68200,,,,19,17,17,6,6,,,10,98,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,Matra,,TWO_SESSION,16,15,15,67130,67130,,,,16,15,15,,NC,,,16,92,false,
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,graham-hill,Graham Hill,lotus,Lotus,,TWO_SESSION,1,4,4,64050,64050,,,,1,4,4,,DNF,,,,90,false,Accident
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jacky-ickx,Jacky Ickx,brabham,Brabham,,TWO_SESSION,7,8,8,64320,64320,,,,7,8,8,,DNF,,,,77,false,Engine
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,george-eaton,George Eaton,brm,BRM,,TWO_SESSION,22,18,18,71270,71270,,,,22,18,18,,DNF,,,,76,false,Engine
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,Matra,,TWO_SESSION,4,7,7,64290,64290,,,,4,7,7,,DNF,,,,72,false,Engine
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,denny-hulme,Denny Hulme,mclaren,McLaren,,TWO_SESSION,5,2,2,63650,63650,,,,5,2,2,,DNF,,,,52,false,Gearbox
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-stewart,Jackie Stewart,matra,Matra,,TWO_SESSION,3,3,3,63770,63770,,,,3,3,3,,DNF,,,,35,false,Engine
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,pete-lovely,Pete Lovely,lotus,Lotus,,TWO_SESSION,21,16,16,67550,67550,,,,21,16,16,,DNF,,,,25,false,Halfshaft
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jackie-oliver,Jackie Oliver,brm,BRM,,TWO_SESSION,15,14,14,66550,66550,,,,15,14,14,,DNF,,,,23,false,Engine
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,9,13,13,66520,66520,,,,9,13,13,,DNF,,,,3,false,Suspension
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,jo-siffert,Jo Siffert,lotus,Lotus,,TWO_SESSION,10,5,5,64060,64060,,,,10,5,5,,DNF,,,,3,false,Fuel system
+183,1969,10,1969-10-05,United States Grand Prix,Watkins Glen International,watkins-glen,bruce-mclaren,Bruce McLaren,mclaren,McLaren,,TWO_SESSION,6,6,6,64220,64220,,,,6,6,6,,DNS,,,,,false,Engine

@@ -1,0 +1,28 @@
+event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,team_id,team,qualifying_date,qualifying_format,qualifying_car_number,qualifying_rank,qualifying_result,qualifying_classification_ms,qualifying_best_lap_ms,q1_ms,q2_ms,q3_ms,race_car_number,grid_rank,grid_result,race_rank,race_result,race_elapsed_ms,gap_to_winner_ms,laps_behind,laps_completed,shared_car,retirement_reason
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,mario-andretti,Mario Andretti,lotus,Lotus,,TWO_SESSION,5,1,1,72770,72770,,,,5,1,1,1,1,6238860,0,,73,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,patrick-depailler,Patrick Depailler,tyrrell,Tyrrell,,TWO_SESSION,4,13,13,74150,74150,,,,4,13,13,2,2,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,james-hunt,James Hunt,mclaren,McLaren,,TWO_SESSION,11,2,2,72800,72800,,,,11,2,2,3,3,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,alan-jones,Alan Jones,surtees,Surtees,,TWO_SESSION,19,20,20,74600,74600,,,,19,20,20,4,4,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,clay-regazzoni,Clay Regazzoni,ferrari,Ferrari,,TWO_SESSION,2,7,7,73640,73640,,,,2,7,7,5,5,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,gunnar-nilsson,Gunnar Nilsson,lotus,Lotus,,TWO_SESSION,6,16,16,74350,74350,,,,6,16,16,6,6,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,jacques-laffite,Jacques Laffite,ligier,Ligier,,TWO_SESSION,26,11,11,73880,73880,,,,26,11,11,7,7,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,harald-ertl,Harald Ertl,hesketh,Hesketh,,TWO_SESSION,24,22,22,75260,75260,,,,24,22,22,8,8,,,1,72,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,noritake-takahara,Noritake Takahara,surtees,Surtees,,TWO_SESSION,18,24,24,75770,75770,,,,18,24,24,9,9,,,3,70,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,jean-pierre-jarier,Jean-Pierre Jarier,shadow,Shadow,,TWO_SESSION,17,15,15,74320,74320,,,,17,15,15,10,10,,,4,69,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,masahiro-hasemi,Masahiro Hasemi,kojima,Kojima,,TWO_SESSION,51,10,10,73880,73880,,,,51,10,10,11,11,,,7,66,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,jody-scheckter,Jody Scheckter,tyrrell,Tyrrell,,TWO_SESSION,3,5,5,73310,73310,,,,3,5,5,,DNF,,,,58,false,Overheating
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,hans-binder,Hans Binder,wolf-williams,Wolf-Williams,,TWO_SESSION,21,25,25,77360,77360,,,,21,25,25,,DNF,,,,49,false,Wheel
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,tom-pryce,Tom Pryce,shadow,Shadow,,TWO_SESSION,16,14,14,74230,74230,,,,16,14,14,,DNF,,,,46,false,Oil pressure
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,vittorio-brambilla,Vittorio Brambilla,march,March,,TWO_SESSION,9,8,8,73720,73720,,,,9,8,8,,DNF,,,,38,false,Electrical
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,hans-joachim-stuck,Hans-Joachim Stuck,march,March,,TWO_SESSION,34,18,18,74380,74380,,,,34,18,18,,DNF,,,,37,false,Electrical
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,jochen-mass,Jochen Mass,mclaren,McLaren,,TWO_SESSION,12,12,12,74050,74050,,,,12,12,12,,DNF,,,,35,false,Accident
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,john-watson,John Watson,penske,Penske,,TWO_SESSION,28,4,4,73290,73290,,,,28,4,4,,DNF,,,,33,false,Engine
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,kazuyoshi-hoshino,Kazuyoshi Hoshino,tyrrell,Tyrrell,,TWO_SESSION,52,21,21,74650,74650,,,,52,21,21,,DNF,,,,27,false,Tyre
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,arturo-merzario,Arturo Merzario,wolf-williams,Wolf-Williams,,TWO_SESSION,20,19,19,74410,74410,,,,20,19,19,,DNF,,,,23,false,Gearbox
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,emerson-fittipaldi,Emerson Fittipaldi,fittipaldi,Fittipaldi,,TWO_SESSION,30,23,23,75300,75300,,,,30,23,23,,DNF,,,,9,false,Withdrew
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,carlos-pace,Carlos Pace,brabham,Brabham,,TWO_SESSION,8,6,6,73430,73430,,,,8,6,6,,DNF,,,,7,false,Withdrew
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,niki-lauda,Niki Lauda,ferrari,Ferrari,,TWO_SESSION,1,3,3,73080,73080,,,,1,3,3,,DNF,,,,2,false,Withdrew
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,larry-perkins,Larry Perkins,brabham,Brabham,,TWO_SESSION,7,17,17,74380,74380,,,,7,17,17,,DNF,,,,1,false,Withdrew
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,ronnie-peterson,Ronnie Peterson,march,March,,TWO_SESSION,10,9,9,73850,73850,,,,10,9,9,,DNF,,,,0,false,Engine
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,masami-kuwashima,Masami Kuwashima,wolf-williams,Wolf-Williams,,TWO_SESSION,21,26,26,77900,77900,,,,21,,,,DNS,,,,,false,
+280,1976,16,1976-10-24,Japanese Grand Prix,Fuji Speedway,fuji,tony-trimmer,Tony Trimmer,maki,Maki,,TWO_SESSION,54,27,27,90910,90910,,,,54,,,,DNQ,,,,,false,

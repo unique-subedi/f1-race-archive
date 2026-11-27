@@ -83,4 +83,8 @@ python3 -m pip install -r requirements-chart.txt
 python3 scripts/plot_driver_vs_constructor.py
 ```
 
+## Champions and race-time dominance
+
+See the [championship analysis](CHAMPIONS.md) for early-career percentiles, timing replays of the title races, and season and career dominance rankings.
+
 Regenerate this report with `python3 scripts/analyze.py`.

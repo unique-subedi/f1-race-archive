@@ -139,7 +139,15 @@ def main():
         f"{closest['grand_prix']}, where {close_winner['driver']} beat {closest['driver']}.",
     ])
     lines.extend(["", *findings_lines(season_scores(rows), LAST_SEASON, latest)])
-    lines.extend(["", "Regenerate this report with `python3 scripts/analyze.py`."])
+    lines.extend([
+        "",
+        "## Champions and race-time dominance",
+        "",
+        "See the [championship analysis](CHAMPIONS.md) for early-career percentiles, "
+        "timing replays of the title races, and season and career dominance rankings.",
+        "",
+        "Regenerate this report with `python3 scripts/analyze.py`.",
+    ])
     args.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

@@ -18,6 +18,10 @@ Thank you to the **Jolpica-F1 maintainers and contributors** for continuing the 
 
 The **FIA's final classifications and stewards’ documents** supplied official checks for race and sprint timing, penalties, disqualifications and qualifying results. The 2026 Miami Sprint qualifying classification supports the correction to Alexander Albon's best lap. [FIA Formula One World Championship](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship), [FIA documents cited in the audit](VERIFICATION.md#checks-against-official-results), [2026 Miami Sprint qualifying final classification](https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_final_sprint_qualifying_classification.pdf).
 
+## Championship and dominance analysis
+
+F1DB supplies season standings, championship-deciding rounds, entrant identities and the timing used for the championship analyses. Formula 1's results and season reviews corroborate the examples, and the FIA sporting regulations document the championship countback rules. [Analysis and example sources](CHAMPIONS.md), [FIA sporting regulations](https://api.fia.com/system/files/documents/fia_2025_formula_1_sporting_regulations_-_issue_5_-_2025-04-30.pdf).
+
 ## Chart typography
 
-The driver-versus-constructor chart uses **Barlow and Barlow Condensed** by the Barlow Project Authors. The included font files are distributed under the SIL Open Font License 1.1. [Barlow project](https://github.com/jpt/barlow), [included license](analysis/fonts/OFL.txt).
+The driver-versus-constructor and championship milestone charts use **Barlow and Barlow Condensed** by the Barlow Project Authors. The included font files are distributed under the SIL Open Font License 1.1. [Barlow project](https://github.com/jpt/barlow), [included license](analysis/fonts/OFL.txt).

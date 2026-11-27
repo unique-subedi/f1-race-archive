@@ -124,7 +124,7 @@ def main():
     known_paths = {root / row["race_directory"] for row in timing.values()}
     unexpected = {p.parent for p in (root / "seasons").glob("*/*/*/*.csv")} - known_paths
     require(not unexpected, f"Unexpected weekend directories: {sorted(unexpected)}")
-    compared = Counter()
+    compared = defaultdict(Counter)
     for (event, session), race in expected.items():
         key = event, session
         path = root / timing[key]["race_directory"]
@@ -135,18 +135,21 @@ def main():
         verify_weather(path, weather[key], event)
         if session != "race" or not laps:
             continue
+        by_source = compared[timing[key]["lap_source"]]
         for row in fastest[event]:
             lap_time = laps.get((row["driverId"], row["lap"]))
             if lap_time is None:
-                compared["missing"] += 1
+                by_source["missing"] += 1
             elif lap_time == int(row["timeMillis"]):
-                compared["exact"] += 1
+                by_source["exact"] += 1
             else:
-                compared["different"] += 1
+                by_source["different"] += 1
 
     print(f"Verified tables and coverage for {len(races)} Grands Prix and {len(expected) - len(races)} Sprints.")
-    print("F1DB fastest-lap rows in Grands Prix with timing: "
-          f"{compared['exact']:,} exact, {compared['different']:,} different, {compared['missing']:,} absent.")
+    print("F1DB fastest-lap rows in Grands Prix with timing:")
+    for source, counts in sorted(compared.items()):
+        print(f"  {source}: {counts['exact']:,} exact, "
+              f"{counts['different']:,} different, {counts['missing']:,} absent.")
 
 
 if __name__ == "__main__":

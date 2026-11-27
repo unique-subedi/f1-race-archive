@@ -22,6 +22,11 @@ ADDITIONAL_QUALIFYING = {
     "qualifying_session_2": ("races-qualifying-2-results", "qualifying2Date"),
     "sprint_qualifying": ("races-sprint-qualifying-results", "sprintQualifyingDate"),
 }
+# See VERIFICATION.md for the published decisions behind these exclusions.
+QUALIFYING_TIME_EXCLUSIONS = {
+    ("qualifying_session_1", "737", "juan-pablo-montoya"): ("timeMillis", "74858"),
+    ("sprint_qualifying", "1153", "alexander-albon"): ("q2Millis", "90216"),
+}
 
 EVENT_FIELDS = (
     "event_id", "season", "round", "race_date", "grand_prix", "circuit",
@@ -134,6 +139,13 @@ def build_tables(archive, output_dir):
         kind: load_rows(archive, name)
         for kind, (name, _) in ADDITIONAL_QUALIFYING.items()
     }
+    for kind, entries in additional.items():
+        for row in entries:
+            exclusion = QUALIFYING_TIME_EXCLUSIONS.get((kind, row["raceId"], row["driverId"]))
+            if exclusion is not None:
+                field, original = exclusion
+                if row[field] == original:
+                    row[field] = ""
     events = {row["id"]: row for row in load_rows(archive, "races")}
     gps = {row["id"]: row["fullName"] for row in load_rows(archive, "grands-prix")}
     circuits = {row["id"]: row["fullName"] for row in load_rows(archive, "circuits")}

@@ -1,6 +1,6 @@
 # First findings
 
-The snapshot covers **1,170 championship Grands Prix**, from 1950 through the 2026 Las Vegas Grand Prix. It contains 27,753 Grand Prix race result rows and 27,170 main qualifying result rows. A single-lap best is available on 26,572 of the qualifying rows (97.8%).
+The snapshot covers **1,170 championship Grands Prix**, from 1950 through the 2026 Las Vegas Grand Prix. It contains 27,753 Grand Prix race result rows and 27,170 main qualifying result rows. A single-lap best is available on 26,571 of the qualifying rows (97.8%).
 
 The additional CSVs contain 16,383 qualifying session result rows and 612 sprint race result rows.
 

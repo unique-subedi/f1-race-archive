@@ -18622,7 +18622,7 @@ event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,t
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,williams,Williams,,AGGREGATE,8,6,6,152883,75128,,,,8,6,6,2,2,6329433,13877,,78,false,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,williams,Williams,,AGGREGATE,7,3,3,151656,74584,,,,7,3,3,3,3,6334040,18484,,78,false,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,renault,Renault,,AGGREGATE,5,2,2,150406,74125,,,,5,2,2,4,4,6352043,36487,,78,false,
-737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,AGGREGATE,10,18,18,,74858,,,,10,16,16,5,5,6352203,36647,,78,false,
+737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,,AGGREGATE,10,18,18,,,,,,10,16,16,5,5,6352203,36647,,78,false,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,ralf-schumacher,Ralf Schumacher,toyota,Toyota,,AGGREGATE,17,17,17,,,,,,17,18,18,6,6,6352733,37177,,78,false,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,michael-schumacher,Michael Schumacher,ferrari,Ferrari,,AGGREGATE,1,8,8,154736,76186,,,,1,8,8,7,7,6352779,37223,,78,false,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,rubens-barrichello,Rubens Barrichello,ferrari,Ferrari,,AGGREGATE,2,10,10,154983,76142,,,,2,10,10,8,8,6353126,37570,,78,false,

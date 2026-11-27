@@ -8339,7 +8339,7 @@ event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,t
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,fernando-alonso,Fernando Alonso,renault,Renault,qualifying_session_1,,5,2,2,74125,74125,,,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,mark-webber,Mark Webber,williams,Williams,qualifying_session_1,,7,3,3,74584,74584,,,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,giancarlo-fisichella,Giancarlo Fisichella,renault,Renault,qualifying_session_1,,6,4,4,74783,74783,,,
-737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,qualifying_session_1,,10,5,5,74858,74858,,,
+737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,juan-pablo-montoya,Juan Pablo Montoya,mclaren,McLaren,qualifying_session_1,,10,5,5,,,,,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,nick-heidfeld,Nick Heidfeld,williams,Williams,qualifying_session_1,,8,6,6,75128,75128,,,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,jarno-trulli,Jarno Trulli,toyota,Toyota,qualifying_session_1,,16,7,7,75189,75189,,,
 737,2005,6,2005-05-22,Monaco Grand Prix,Circuit de Monaco,monaco,david-coulthard,David Coulthard,red-bull,Red Bull,qualifying_session_1,,14,8,8,75329,75329,,,
@@ -16293,7 +16293,7 @@ event_id,season,round,race_date,grand_prix,circuit,circuit_id,driver_id,driver,t
 1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,liam-lawson,Liam Lawson,racing-bulls,Racing Bulls,sprint_qualifying,2026-05-01,30,16,16,,91043,91043,,
 1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,esteban-ocon,Esteban Ocon,haas,Haas,sprint_qualifying,2026-05-01,31,17,17,,91245,91245,,
 1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,sergio-perez,Sergio Pérez,cadillac,Cadillac,sprint_qualifying,2026-05-01,11,18,18,,91255,91255,,
-1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2026-05-01,23,19,19,,90216,91322,90216,
+1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,alexander-albon,Alexander Albon,williams,Williams,sprint_qualifying,2026-05-01,23,19,19,,91322,91322,,
 1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,valtteri-bottas,Valtteri Bottas,cadillac,Cadillac,sprint_qualifying,2026-05-01,77,20,20,,91826,91826,,
 1153,2026,4,2026-05-03,Miami Grand Prix,Miami International Autodrome,miami,fernando-alonso,Fernando Alonso,aston-martin,Aston Martin,sprint_qualifying,2026-05-01,14,,NC,,101311,101311,,
 1154,2026,5,2026-05-24,Canadian Grand Prix,Circuit Gilles Villeneuve,montreal,george-russell,George Russell,mercedes,Mercedes,sprint_qualifying,2026-05-22,63,1,1,,72965,74772,73026,72965

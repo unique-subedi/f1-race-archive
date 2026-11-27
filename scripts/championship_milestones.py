@@ -11,7 +11,10 @@ from zipfile import ZipFile
 from analyze import read_rows
 from build_data import ROOT, load_rows, write_table
 
-LAST_SEASON = 2025
+LAST_SEASON = 2026
+LAST_COHORT_SEASON = 2025
+# The pinned archive ends at Las Vegas. The official calendar includes Qatar and Abu Dhabi.
+PARTIAL_SEASON_CALENDAR = {2026: 23}
 FIRST_DEBUT_SEASON = 1980
 LAST_DEBUT_SEASON = 2015
 ARCHIVE = ROOT / ".cache/source-audit/f1db.csv.zip"
@@ -62,6 +65,9 @@ def load_history(archive, results):
 
 def build_results(events, titles, starts, qualifying):
     calendar = Counter(int(row["year"]) for row in events.values())
+    for year, race_count in PARTIAL_SEASON_CALENDAR.items():
+        if year in calendar:
+            calendar[year] = race_count
     clinches = {
         int(row["year"]): int(row["round"]) for row in events.values()
         if row["driversChampionshipDecider"] == "true"
@@ -76,6 +82,7 @@ def build_results(events, titles, starts, qualifying):
         rows = sorted(by_event.values(), key=weekend)
         debut = int(rows[0]["season"])
         exposure = Fraction(0)
+        cohort_exposure = Fraction(0)
         first_win = None
         title_exposure = None
         early = []
@@ -87,8 +94,10 @@ def build_results(events, titles, starts, qualifying):
                 first_win = exposure
             if first_title is not None and (year, round_number) <= (first_title, clinches[first_title]):
                 title_exposure = exposure
-            if exposure <= 1:
-                early.append(row)
+            if year <= LAST_COHORT_SEASON:
+                cohort_exposure = exposure
+                if exposure <= 1:
+                    early.append(row)
 
         if first_title is not None:
             if first_win is None or title_exposure is None:
@@ -97,16 +106,16 @@ def build_results(events, titles, starts, qualifying):
                 "driver": rows[0]["driver"],
                 "debut_season": debut,
                 "first_title_season": first_title,
-                "titles_through_2025": len(titles[driver]),
+                "titles_through_2026": len(titles[driver]),
                 "season_equivalents_to_first_win": first_win,
                 "season_equivalents_to_first_title_clinch": title_exposure,
             })
 
-        if not (FIRST_DEBUT_SEASON <= debut <= LAST_DEBUT_SEASON and exposure >= 1):
+        if not (FIRST_DEBUT_SEASON <= debut <= LAST_DEBUT_SEASON and cohort_exposure >= 1):
             continue
-        group = cohorts[first_title is not None]
+        group = cohorts[first_title is not None and first_title <= LAST_COHORT_SEASON]
         group["drivers"] += 1
-        group["early_winners"] += first_win is not None and first_win <= 1
+        group["early_winners"] += any(race_rank(row) == 1 for row in early)
         group["early_podium_finishers"] += any(race_rank(row) <= 3 for row in early)
         pairs = []
         for row in early:
@@ -161,7 +170,7 @@ def main():
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     fields = (
-        "driver", "debut_season", "first_title_season", "titles_through_2025",
+        "driver", "debut_season", "first_title_season", "titles_through_2026",
         win_key, "first_win_pace_percentile", title_key, "first_title_pace_percentile",
     )
     write_table(args.output_dir / "championship-milestone-percentiles.csv", fields, champions)

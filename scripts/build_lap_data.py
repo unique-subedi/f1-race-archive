@@ -1,6 +1,7 @@
-"""Build race and Sprint lap and pit-stop CSVs from Jolpica-F1 and F1DB."""
+"""Build race and Sprint timing from TracingInsights, Jolpica-F1 and F1DB."""
 
 import argparse
+import csv
 import hashlib
 import json
 from collections import Counter, defaultdict
@@ -18,7 +19,15 @@ from verify_sources import (
     dump_rows, dump_table, load_csv, match_entries, milliseconds,
 )
 
-FIRST_LAP_SEASON = 1996
+FIRST_HISTORICAL_LAP_SEASON = 1982
+FIRST_JOLPICA_LAP_SEASON = 1996
+HISTORICAL_REVISION = "41ab91c48792bfd6e81ccb8c4458d881d3133ef1"
+HISTORICAL_URL = (
+    f"https://raw.githubusercontent.com/TracingInsights/RaceData/{HISTORICAL_REVISION}"
+    "/f1db-csv/f1db-races-lap-times.csv"
+)
+HISTORICAL_SHA256 = "4845edb0059188e78f20400e564e9d8262fda6e7bc26811f241232a22bd7a390"
+HISTORICAL_DUPLICATE_EVENTS = {"453", "469"}  # 1988 and 1989 Brazilian Grands Prix
 LAP_FIELDS = ("event_id", "driver_id", "lap_number", "lap_time_ms", "position", "pit_stop_count")
 PIT_FIELDS = ("event_id", "driver_id", "stop_number", "lap_number", "duration_ms")
 DRIVER_FIELDS = ("event_id", "driver_id", "timed_laps", "recorded_pit_stops", "reported_pit_stops")
@@ -27,6 +36,36 @@ COVERAGE_FIELDS = (
     "lap_source",
     "missing_lap_positions", "pit_stop_rows", "pit_stop_source", "pit_stop_rows_matched_to_laps",
 )
+
+
+def read_historical_laps(path, events):
+    entries = {
+        rows[0]["event_id"]: (key, {row["driver_id"] for row in rows})
+        for key, rows in events.items()
+        if key[2] == "race" and FIRST_HISTORICAL_LAP_SEASON <= int(key[0]) < FIRST_JOLPICA_LAP_SEASON
+    }
+    laps = defaultdict(dict)
+    seen_duplicates = set()
+    with path.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            year = int(row["year"])
+            if year >= FIRST_JOLPICA_LAP_SEASON or row["raceId"] not in entries:
+                continue
+            event, driver = row["raceId"], row["driverId"]
+            key, drivers = entries[event]
+            if key[:2] != (row["year"], row["round"]) or driver not in drivers:
+                raise ValueError(f"Historical lap has no matching race entry: {event}, {driver}")
+            lap_key = driver, int(row["lap"])
+            if event in HISTORICAL_DUPLICATE_EVENTS and lap_key in laps[key]:
+                if (event, lap_key) in seen_duplicates:
+                    raise ValueError(f"Unexpected third historical lap record: {event}, {lap_key}")
+                # The first series reproduces the official elapsed time of the leaders of both races.
+                seen_duplicates.add((event, lap_key))
+                continue
+            save_lap(laps[key], key, driver, row["lap"], row["time"], row["position"])
+    if missing := {key for key, _ in entries.values()} - laps.keys():
+        raise ValueError(f"Missing historical timing for {sorted(missing)}")
+    return laps
 
 
 def read_jolpica_sessions(archive, events, archive_drivers):
@@ -45,7 +84,7 @@ def read_jolpica_sessions(archive, events, archive_drivers):
             continue
         race = rounds[session["round_id"]]
         key = seasons[race["season_id"]]["year"], race["number"], session_types[session["type"]]
-        if race["is_cancelled"] == "t" or key not in events or int(key[0]) < FIRST_LAP_SEASON:
+        if race["is_cancelled"] == "t" or key not in events or int(key[0]) < FIRST_JOLPICA_LAP_SEASON:
             continue
         identity = dump_driver_identity(round_entries[entry["round_entry_id"]], memberships, drivers)
         race_entries[key].append({"session_entry_id": entry["id"], **identity})
@@ -289,10 +328,20 @@ def main():
         laps, sprint_stops = read_jolpica_sessions(archive, events, archive_drivers)
 
     sources = {key: "jolpica_dump" for key in laps}
+    if any(FIRST_HISTORICAL_LAP_SEASON <= int(key[0]) < FIRST_JOLPICA_LAP_SEASON for key in race_entries):
+        historical_path = args.cache / "tracing-insights-laps.csv"
+        if not historical_path.exists():
+            cached_download(HISTORICAL_URL, historical_path, args.offline)
+        if hashlib.sha256(historical_path.read_bytes()).hexdigest() != HISTORICAL_SHA256:
+            raise ValueError("Historical lap archive checksum differs from the pinned revision")
+        historical_laps = read_historical_laps(historical_path, events)
+        laps.update(historical_laps)
+        sources.update((key, "tracing_insights") for key in historical_laps)
+
     if not args.dump_only:
         for key, entries in sorted(race_entries.items()):
             session_key = (*key, "race")
-            if int(key[0]) >= FIRST_LAP_SEASON and not laps.get(session_key):
+            if int(key[0]) >= FIRST_JOLPICA_LAP_SEASON and not laps.get(session_key):
                 if supplement := read_api_laps(key, entries, archive_drivers, args.cache, args.offline):
                     laps[session_key] = supplement
                     sources[session_key] = "jolpica_api"

@@ -17,3 +17,7 @@ Thank you to the **Jolpica-F1 maintainers and contributors** for continuing the 
 ## Fédération Internationale de l’Automobile (FIA)
 
 The **FIA's final classifications and stewards’ documents** supplied official checks for race and sprint timing, penalties, disqualifications and qualifying results. The 2026 Miami Sprint qualifying classification supports the correction to Alexander Albon's best lap. [FIA Formula One World Championship](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship), [FIA documents cited in the audit](VERIFICATION.md#checks-against-official-results), [2026 Miami Sprint qualifying final classification](https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_final_sprint_qualifying_classification.pdf).
+
+## Chart typography
+
+The driver-versus-constructor chart uses **Barlow and Barlow Condensed** by the Barlow Project Authors. The included font files are distributed under the SIL Open Font License 1.1. [Barlow project](https://github.com/jpt/barlow), [included license](analysis/fonts/OFL.txt).

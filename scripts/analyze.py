@@ -6,6 +6,8 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import median
 
+from driver_vs_constructor import findings_lines, season_scores
+
 ROOT = Path(__file__).resolve().parents[1]
 FIRST_SEASON = 2000
 LAST_SEASON = 2025
@@ -79,7 +81,7 @@ def main():
         f"The additional CSVs contain {len(sessions):,} qualifying session result rows and "
         f"{len(sprints):,} sprint race result rows.",
         "",
-        f"The comparisons below use complete seasons through {LAST_SEASON}.",
+        f"The grid, qualifying and winning-margin comparisons use complete seasons through {LAST_SEASON}.",
         "",
         "## Starting position and race results",
         "",
@@ -135,9 +137,9 @@ def main():
         f"The median margin was {median(margins) / 1000:.3f} seconds. The smallest was "
         f"{int(closest['gap_to_winner_ms']) / 1000:.3f} seconds at the {closest['season']} "
         f"{closest['grand_prix']}, where {close_winner['driver']} beat {closest['driver']}.",
-        "",
-        "Regenerate this report with `python3 scripts/analyze.py`.",
     ])
+    lines.extend(["", *findings_lines(season_scores(rows), LAST_SEASON, latest)])
+    lines.extend(["", "Regenerate this report with `python3 scripts/analyze.py`."])
     args.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

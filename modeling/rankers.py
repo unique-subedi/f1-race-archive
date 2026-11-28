@@ -2,7 +2,10 @@
 
 import numpy as np
 
-MODELS = ("last-race", "linear-pairwise", "xgboost", "xgboost-history", "rnn", "lstm", "transformer")
+from .matchups import HEAD_TO_HEAD_MODEL
+
+DEFAULT_MODELS = ("last-race", "linear-pairwise", "xgboost", "xgboost-history", "rnn", "lstm", "transformer")
+MODELS = (*DEFAULT_MODELS, HEAD_TO_HEAD_MODEL)
 SEQUENCE_MODELS = {"rnn", "lstm", "transformer"}
 SEED = 2026
 LINEAR_PENALTY = 0.035
@@ -24,18 +27,22 @@ def sigmoid(logits):
     return np.exp(-np.logaddexp(0, -logits))
 
 
-def fit_linear(training, forecast):
+def fit_linear(training, forecast, with_matchups=False):
     from scipy.optimize import minimize
 
     center, scale = feature_scaling(training)
     rows, weights = [], []
     for race in training:
-        candidates = dict(zip(race.drivers, race.inputs[:, :-1]))
-        ordered = np.array([candidates[driver] for driver in race.outcome if driver in candidates])
-        if len(ordered) < 2:
+        candidates = {driver: i for i, driver in enumerate(race.drivers)}
+        observed = np.array([candidates[driver] for driver in race.outcome if driver in candidates])
+        if len(observed) < 2:
             continue
+        ordered = race.inputs[observed, :-1]
         left, right = np.triu_indices(len(ordered), k=1)
-        rows.append((ordered[left] - ordered[right]) / scale)
+        pair_differences = (ordered[left] - ordered[right]) / scale
+        if with_matchups:
+            pair_differences = np.column_stack((pair_differences, race.matchups[observed[left], observed[right]]))
+        rows.append(pair_differences)
         weights.append(np.full(len(left), 1 / len(left)))
     differences = np.concatenate(rows)
     sample_weight = np.concatenate(weights) / len(rows)
@@ -46,11 +53,15 @@ def fit_linear(training, forecast):
         gradient = -np.einsum("ij,i->j", differences, sample_weight * sigmoid(-margins))
         return value, gradient + LINEAR_PENALTY * beta
 
-    result = minimize(objective, np.zeros(len(center)), jac=True, method="L-BFGS-B",
+    result = minimize(objective, np.zeros(differences.shape[1]), jac=True, method="L-BFGS-B",
                       options={"gtol": 1e-6, "maxiter": 100})
     if not result.success:
         raise RuntimeError(f"Linear pairwise fit did not converge: {result.message}")
     features = (forecast.inputs[:, :-1] - center) / scale
+    if with_matchups:
+        pair_differences = features[:, None, :] - features[None, :, :]
+        inputs = np.concatenate((pair_differences, forecast.matchups), axis=2)
+        return np.einsum("ijk,k->ij", inputs, result.x)
     return np.einsum("ij,j->i", features, result.x)
 
 
@@ -165,20 +176,35 @@ def fit_scores(model, training, forecast):
     raise ValueError(f"Unknown ranker {model}")
 
 
-def score_field(model, training, forecast):
-    scores = np.asarray(fit_scores(model, training, forecast), dtype=np.float64)
-    if scores.shape != (len(forecast.drivers),) or not np.isfinite(scores).all():
+def forecast_field(model, training, forecast):
+    size = len(forecast.drivers)
+    if model == HEAD_TO_HEAD_MODEL:
+        differences = fit_linear(training, forecast, with_matchups=True)
+    else:
+        scores = np.asarray(fit_scores(model, training, forecast), dtype=np.float64)
+        if scores.shape != (size,):
+            raise ValueError(f"{model} produced invalid scores for event {forecast.event_id}")
+        centered = scores - scores.mean()
+        differences = centered[:, None] - centered[None, :]
+    if not np.isfinite(differences).all():
         raise ValueError(f"{model} produced invalid scores for event {forecast.event_id}")
-    centered = scores - scores.mean()
-    ahead = sigmoid(centered[None, :] - centered[:, None])
+    ahead = sigmoid(-differences)
     np.fill_diagonal(ahead, 0)
     expected = 1 + ahead.sum(axis=1)
-    beat_fraction = (len(scores) - expected) / (len(scores) - 1)
+    beat_fraction = (size - expected) / (size - 1)
+    if model == HEAD_TO_HEAD_MODEL:
+        centered = beat_fraction - beat_fraction.mean()
     order = np.argsort(-centered, kind="stable")
-    return [
+    rows = [
         {
             "driver_id": forecast.drivers[i], "team_id": forecast.teams[i], "forecast_rank": rank,
             "ranking_score": float(centered[i]), "implied_beat_fraction": float(beat_fraction[i]),
         }
         for rank, i in enumerate(order, start=1)
     ]
+    return rows, ahead.T
+
+
+def score_field(model, training, forecast):
+    rows, _ = forecast_field(model, training, forecast)
+    return rows

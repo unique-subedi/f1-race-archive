@@ -1,6 +1,7 @@
 """Fit one ranker at a chosen cutoff and export the next race's driver scores."""
 
 import argparse
+from itertools import combinations
 from pathlib import Path
 import sys
 
@@ -8,34 +9,61 @@ from build_data import ROOT, write_table
 
 sys.path.insert(0, str(ROOT))
 from modeling.dataset import load_dataset, training_window
-from modeling.rankers import MODELS, score_field
+from modeling.matchups import DEFAULT_RECENT_MEETINGS, HEAD_TO_HEAD_MODEL, HISTORICAL_PROBABILITY
+from modeling.rankers import MODELS, forecast_field
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", choices=MODELS, default="linear-pairwise")
     parser.add_argument("--training-data", type=Path, default=ROOT / "modeling" / "training-data")
+    parser.add_argument("--without-finish-history", action="store_true", help="Use the original feature set")
     parser.add_argument("--event-id", help="Target event ID. Defaults to the last prepared snapshot.")
     parser.add_argument("--output", type=Path, default=Path("race-forecast.csv"))
+    parser.add_argument("--matchups-output", type=Path, help="Export pair probabilities from the head-to-head model")
+    parser.add_argument("--head-to-head-meetings", type=int, metavar="N",
+                        help=f"Recent meetings to use for head-to-head fitting (default {DEFAULT_RECENT_MEETINGS})")
     args = parser.parse_args()
-    races = load_dataset(args.training_data)
+    use_matchups = args.model == HEAD_TO_HEAD_MODEL
+    if args.matchups_output and not use_matchups:
+        parser.error(f"--matchups-output requires --model {HEAD_TO_HEAD_MODEL}")
+    if args.matchups_output and args.matchups_output.resolve() == args.output.resolve():
+        parser.error("The rank and matchup outputs must use different paths")
+    if args.head_to_head_meetings is not None and (not use_matchups or args.head_to_head_meetings < 1):
+        parser.error(f"--head-to-head-meetings requires a positive value and --model {HEAD_TO_HEAD_MODEL}")
+    races = load_dataset(args.training_data, use_finish_history=not args.without_finish_history,
+                         use_matchups=use_matchups,
+                         head_to_head_meetings=args.head_to_head_meetings or DEFAULT_RECENT_MEETINGS)
     matches = [i for i, race in enumerate(races) if args.event_id is None or race.event_id == args.event_id]
     if not matches:
         parser.error("No prepared snapshot for the selected event")
     i = matches[-1]
     race = races[i]
     history = training_window(races, i)
-    rows = [
-        {
-            "model": args.model, "event_id": race.event_id, "issued_after_event_id": race.after_event_id,
-            "first_training_event_id": history[0].event_id, "last_training_event_id": history[-1].event_id,
-            **row,
-        }
-        for row in score_field(args.model, history, race)
-    ]
+    event = {
+        "model": args.model, "event_id": race.event_id, "issued_after_event_id": race.after_event_id,
+        "first_training_event_id": history[0].event_id, "last_training_event_id": history[-1].event_id,
+    }
+    if args.head_to_head_meetings is not None:
+        event["head_to_head_meetings"] = args.head_to_head_meetings
+    rankings, probabilities = forecast_field(args.model, history, race)
+    rows = [{**event, **row} for row in rankings]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     write_table(args.output, tuple(rows[0]), rows)
     print(f"Wrote {len(rows)} driver scores for the {race.season} {race.name} to {args.output}.")
+    if args.matchups_output:
+        index = {driver: i for i, driver in enumerate(race.drivers)}
+        pairs = []
+        for first, second in combinations(sorted(index), 2):
+            i, j = index[first], index[second]
+            pairs.append({
+                **event, "driver_1_id": first, "driver_2_id": second,
+                HISTORICAL_PROBABILITY: (1 + float(race.matchups[i, j, -1])) / 2,
+                "predicted_driver_1_ahead_probability": float(probabilities[i, j]),
+            })
+        args.matchups_output.parent.mkdir(parents=True, exist_ok=True)
+        write_table(args.matchups_output, tuple(pairs[0]), pairs)
+        print(f"Wrote {len(pairs)} matchup probabilities to {args.matchups_output}.")
 
 
 if __name__ == "__main__":

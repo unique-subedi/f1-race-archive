@@ -1,5 +1,7 @@
 # Predicting the next Grand Prix with pairwise ranking
 
+This comparison uses the original feature set. Use `--without-finish-history` to reproduce it or see the [five-race finish history experiment](../finish-history/README.md).
+
 The linear pairwise ranker picked **265 of 686 winners (38.6%)** across 1990–2026, the most of the seven tested models. It also got **72.9% of head-to-head finish orders** right when the forecast field matched the actual starters. Across 194 races since 2018, the LSTM picked **97 winners (50.0%)** and the RNN picked **96 (49.5%)**. [Race-by-race results](by-race.csv), [aggregate and season results](summary.csv).
 
 ## 1990 through 2026 Las Vegas

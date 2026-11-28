@@ -51,8 +51,11 @@ python scripts/prepare_ranking_data.py
 python scripts/backtest_rankings.py --first-year 2000 --last-year 2025 --head-to-head-meetings 20 \
   --model xgboost-head-to-head-recency --model xgboost-head-to-head-dynamics \
   --model xgboost-head-to-head-dynamics-recency --model xgboost-head-to-head-dynamics-deep \
-  --model xgboost-head-to-head-reliability --model xgboost-head-to-head-dynamics-auc --jobs 6
-python scripts/blend_auc_forecasts.py
+  --model xgboost-head-to-head-reliability --model xgboost-head-to-head-dynamics-auc --jobs 6 \
+  --output-dir /tmp/f1-xgboost-2000-2025
+python scripts/blend_auc_forecasts.py --experiment-dir /tmp/f1-xgboost-2000-2025
 ```
 
-[Model and season scores](summary.csv) · [Race scores](by-race.csv) · [Driver forecasts](forecasts.csv) · [Score-blend results](score-blend-summary.csv)
+[Model and season scores](summary.csv) · [Race scores](by-race.csv) · [Score-blend results](score-blend-summary.csv)
+
+Filter the [full driver forecasts](../xgboost-auc-search-full/forecasts.csv) to seasons 2000–2025 for this experiment’s driver rows. The default blend command uses that source when the period-specific forecasts have not been regenerated.

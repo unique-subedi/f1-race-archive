@@ -12,9 +12,18 @@ import sys
 from build_data import ROOT, write_table
 
 sys.path.insert(0, str(ROOT))
+from modeling.constructor_history import DEFAULT_CONSTRUCTOR_HISTORY
 from modeling.dataset import TRAIN_RACES, load_dataset, training_window
-from modeling.matchups import DEFAULT_RECENT_MEETINGS, HEAD_TO_HEAD_MODEL
-from modeling.rankers import DEFAULT_MODELS, MODELS, forecast_field
+from modeling.matchups import (CONTEXT_HEAD_TO_HEAD_MODELS, DEFAULT_FORECAST_MODEL, FORECAST_RECENT_MEETINGS,
+                               FORECAST_TARGET_MODELS, FORM_HEAD_TO_HEAD_MODELS,
+                               HEAD_TO_HEAD_MODELS, SEQUENCE_HEAD_TO_HEAD_MODELS,
+                               WINNER_MODELS, WINNER_PROFILE_MODELS, XGBOOST_AUC_MODELS, XGBOOST_CONSTRUCTOR_MODELS,
+                               XGBOOST_DYNAMICS_MODELS,
+                               XGBOOST_FEATURE_MODELS, XGBOOST_HEAD_TO_HEAD_MODEL, XGBOOST_RELIABILITY_MODEL,
+                               default_recent_meetings)
+from modeling.rankers import MODELS, forecast_field
+
+MATCHUP_METRICS = ("matchup_log_loss", "matchup_brier", "matchup_accuracy", "matchup_roc_auc")
 
 
 def evaluate(race, rows):
@@ -41,23 +50,43 @@ def evaluate(race, rows):
 
 
 def evaluate_matchups(race, probabilities):
+    from scipy.stats import rankdata
+
     candidates = {driver: i for i, driver in enumerate(race.drivers)}
     actual = [candidates[driver] for driver in race.outcome if driver in candidates]
-    pairs = [float(probabilities[i, j]) for i, j in combinations(actual, 2)]
+    observed_pairs = list(combinations(actual, 2))
+    pairs = [float(probabilities[i, j]) for i, j in observed_pairs]
+    if not pairs:
+        return dict.fromkeys(MATCHUP_METRICS)
+
+    # The winner-first orientation is positive and its reverse is negative.
+    count = len(pairs)
+    ranks = rankdata(pairs + [float(probabilities[j, i]) for i, j in observed_pairs])
+    auc = (ranks[:count].sum() - count * (count + 1) / 2) / (count * count)
     return {
-        "matchup_log_loss": mean(-log(max(p, 1e-15)) for p in pairs) if pairs else None,
-        "matchup_brier": mean((1 - p) ** 2 for p in pairs) if pairs else None,
+        "matchup_log_loss": mean(-log(max(p, 1e-15)) for p in pairs),
+        "matchup_brier": mean((1 - p) ** 2 for p in pairs),
+        "matchup_accuracy": mean(0.5 if p == 0.5 else float(p > 0.5) for p in pairs),
+        "matchup_roc_auc": float(auc),
     }
 
 
 def run_model(model, path, first_year, limit, use_finish_history=True, measure_matchups=False,
-              head_to_head_meetings=None, record_window=False):
-    uses_matchups = model == HEAD_TO_HEAD_MODEL
+              head_to_head_meetings=None, record_window=False, constructor_history=None, last_year=None):
+    uses_matchups = model in HEAD_TO_HEAD_MODELS
+    team_window = constructor_history if model in XGBOOST_CONSTRUCTOR_MODELS else None
+    matchup_window = head_to_head_meetings or default_recent_meetings(model)
     races = load_dataset(path, use_finish_history=use_finish_history, use_matchups=uses_matchups,
-                         head_to_head_meetings=head_to_head_meetings or DEFAULT_RECENT_MEETINGS)
-    trial = f"{model} ({head_to_head_meetings} meetings)" if head_to_head_meetings else model
+                         head_to_head_meetings=matchup_window,
+                         use_race_context=model in CONTEXT_HEAD_TO_HEAD_MODELS,
+                         use_race_form=model in FORM_HEAD_TO_HEAD_MODELS, constructor_history=team_window,
+                         use_dynamics=model in XGBOOST_DYNAMICS_MODELS or model in WINNER_MODELS,
+                         use_classification=model == XGBOOST_RELIABILITY_MODEL,
+                         use_winner_profile=model in WINNER_PROFILE_MODELS)
+    trial = f"{model} ({matchup_window} meetings)" if uses_matchups else model
     indices = [i for i, race in enumerate(races)
-               if i >= TRAIN_RACES and race.season >= first_year and race.outcome]
+               if i >= TRAIN_RACES and race.season >= first_year and race.outcome
+               and (last_year is None or race.season <= last_year)]
     if limit:
         indices = indices[:limit]
     if not indices:
@@ -74,7 +103,9 @@ def run_model(model, path, first_year, limit, use_finish_history=True, measure_m
             "season": race.season, "round": race.round, "grand_prix": race.name,
         }
         if record_window:
-            event["head_to_head_meetings"] = head_to_head_meetings
+            event["head_to_head_meetings"] = matchup_window if uses_matchups else None
+        if constructor_history is not None:
+            event["constructor_history"] = team_window
         metrics = evaluate(race, forecast)
         if measure_matchups:
             metrics.update(evaluate_matchups(race, probabilities))
@@ -90,7 +121,7 @@ def run_model(model, path, first_year, limit, use_finish_history=True, measure_m
 
 def summaries(rows):
     groups = defaultdict(list)
-    group_keys = ("model", "head_to_head_meetings") if "head_to_head_meetings" in rows[0] else ("model",)
+    group_keys = tuple(key for key in ("model", "head_to_head_meetings", "constructor_history") if key in rows[0])
     for row in rows:
         trial = tuple(row[key] for key in group_keys)
         sections = ["all", str(row["season"]), "2018 onward" if row["season"] >= 2018 else "before 2018"]
@@ -99,8 +130,7 @@ def summaries(rows):
             groups[trial, section].append(row)
     metrics = ("winner_correct", "podium_set_correct", "podium_order_correct", "podium_drivers_correct",
                "whole_order_correct", "place_mae", "pairwise_accuracy")
-    if "matchup_log_loss" in rows[0]:
-        metrics += ("matchup_log_loss", "matchup_brier")
+    metrics += tuple(key for key in MATCHUP_METRICS if key in rows[0])
     for (trial, section), group in groups.items():
         result = {**dict(zip(group_keys, trial)), "sample": section, "races": len(group),
                   "full_field_races": sum(row["full_field"] for row in group)}
@@ -115,40 +145,68 @@ def main():
     parser.add_argument("--training-data", type=Path, default=ROOT / "modeling" / "training-data")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--without-finish-history", action="store_true", help="Reproduce the original feature set")
-    parser.add_argument("--model", action="append", choices=MODELS)
+    parser.add_argument("--model", action="append", choices=MODELS,
+                        help=f"Model to evaluate. Repeat for comparisons (default {DEFAULT_FORECAST_MODEL}).")
     parser.add_argument("--head-to-head-meetings", type=int, action="append", metavar="N",
-                        help=f"Recent meetings to use. Repeat to compare windows (default {DEFAULT_RECENT_MEETINGS}).")
+                        help=f"Recent meetings to use. Repeat to compare windows ({FORECAST_RECENT_MEETINGS} for the default model).")
+    parser.add_argument("--constructor-history", type=int, metavar="K",
+                        help=f"Recent races and meetings for constructor features (default {DEFAULT_CONSTRUCTOR_HISTORY})")
     parser.add_argument("--first-year", type=int, default=1990)
+    parser.add_argument("--last-year", type=int, help="Final test season")
     parser.add_argument("--limit", type=int, help="Stop after this many test races for a smoke test")
     parser.add_argument("--jobs", type=int, default=1, help="Parallel model workers")
     args = parser.parse_args()
+    if args.last_year is not None and args.last_year < args.first_year:
+        parser.error("--last-year must be at least --first-year")
 
-    record_window = args.head_to_head_meetings is not None
-    windows = tuple(dict.fromkeys(args.head_to_head_meetings)) if record_window else (None,)
-    models = args.model or ((HEAD_TO_HEAD_MODEL,) if record_window else DEFAULT_MODELS)
-    measure_matchups = HEAD_TO_HEAD_MODEL in models
-    if record_window and (not measure_matchups or min(windows) < 1):
-        parser.error(f"--head-to-head-meetings requires positive values and model {HEAD_TO_HEAD_MODEL}")
+    explicit_window = args.head_to_head_meetings is not None
+    windows = tuple(dict.fromkeys(args.head_to_head_meetings)) if explicit_window else (None,)
+    models = args.model or (DEFAULT_FORECAST_MODEL,)
+    record_window = explicit_window or DEFAULT_FORECAST_MODEL in models
+    uses_head_to_head = any(model in HEAD_TO_HEAD_MODELS for model in models)
+    target_experiment = any(model in FORECAST_TARGET_MODELS for model in models)
+    measure_matchups = uses_head_to_head or target_experiment
+    uses_constructor = any(model in XGBOOST_CONSTRUCTOR_MODELS for model in models)
+    if args.constructor_history is not None and (not uses_constructor or args.constructor_history < 1):
+        parser.error("--constructor-history requires a positive value and a constructor-history model")
+    team_window = (args.constructor_history or DEFAULT_CONSTRUCTOR_HISTORY) if uses_constructor else None
+    if explicit_window and (not uses_head_to_head or min(windows) < 1):
+        parser.error("--head-to-head-meetings requires positive values and a head-to-head model")
     trials = [(model, window) for model in models
-              for window in (windows if model == HEAD_TO_HEAD_MODEL else (None,))]
+              for window in (windows if model in HEAD_TO_HEAD_MODELS else (None,))]
     settings = (args.training_data, args.first_year, args.limit, not args.without_finish_history, measure_matchups)
     evaluated, predictions = [], []
     if args.jobs > 1:
         with ProcessPoolExecutor(max_workers=min(args.jobs, len(trials))) as work:
-            futures = [work.submit(run_model, model, *settings, window, record_window) for model, window in trials]
+            futures = [work.submit(run_model, model, *settings, window, record_window, team_window, args.last_year)
+                       for model, window in trials]
             for future in futures:
                 metrics, forecasts = future.result()
                 evaluated.extend(metrics)
                 predictions.extend(forecasts)
     else:
         for model, window in trials:
-            metrics, forecasts = run_model(model, *settings, window, record_window)
+            metrics, forecasts = run_model(model, *settings, window, record_window, team_window, args.last_year)
             evaluated.extend(metrics)
             predictions.extend(forecasts)
 
     experiment = "walk-forward" if args.without_finish_history else "finish-history"
     if measure_matchups:
-        experiment = "head-to-head-windows" if record_window else "head-to-head"
+        experiment = "head-to-head-windows" if explicit_window else "head-to-head"
+    if XGBOOST_HEAD_TO_HEAD_MODEL in models:
+        experiment = "xgboost-head-to-head"
+    if any(model in XGBOOST_FEATURE_MODELS for model in models):
+        experiment = "xgboost-feature-expansion"
+    if any(model in SEQUENCE_HEAD_TO_HEAD_MODELS for model in models):
+        experiment = "sequence-head-to-head"
+    if uses_constructor:
+        experiment = "xgboost-constructor-history"
+    if any(model in XGBOOST_AUC_MODELS for model in models):
+        experiment = "xgboost-auc-search"
+    if target_experiment:
+        experiment = "forecast-targets"
+    if tuple(models) == (DEFAULT_FORECAST_MODEL,):
+        experiment = "selected-xgboost"
     output_dir = args.output_dir or ROOT / "analysis" / experiment
     output_dir.mkdir(parents=True, exist_ok=True)
     for filename, rows in (("summary.csv", list(summaries(evaluated))),

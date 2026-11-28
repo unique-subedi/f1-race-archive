@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 from build_data import ROOT, completed_races, load_rows, race_data_path, weekend_result_path
 from build_lap_data import read_pit_stops
+from build_race_positions import position_entries, read_recorded_positions
 from verify_sources import load_csv
 
 
@@ -119,6 +120,46 @@ def verify_weather(path, coverage, event):
             f"Weather coverage mismatch in {path}")
 
 
+def verify_positions(root, races, drivers, sessions):
+    index = root / "lap_position_coverage.csv"
+    if not index.exists():
+        return
+    coverage = coverage_by_session(index, sessions)
+    entries = position_entries(root, races.values(), drivers)
+    known_charts = set()
+    for key, (race, _, _, expected) in entries.items():
+        session = key[2]
+        directory = race_data_path(race, session)
+        row = coverage[race["id"], session]
+        timing_path = directory / "laps.csv"
+        chart_path = directory / "lap_chart.csv"
+        require(row["timing_position_file"] in ("", timing_path.as_posix())
+                and row["lap_chart_file"] in ("", chart_path.as_posix()),
+                f"Position index points to the wrong source files for {key}")
+        known, _ = read_recorded_positions(root / timing_path) if row["timing_position_file"] else ({}, set())
+        chart_rows = csv_rows(root / chart_path)
+        chart = {(r["driver_id"], int(r["lap_number"])): int(r["position"]) for r in chart_rows}
+        if chart:
+            known_charts.add(root / chart_path)
+        mode = ("timing_and_chart" if chart else "timing") if known else ("chart" if chart else "unavailable")
+        combined = known.keys() | chart.keys()
+        require(len(chart) == len(chart_rows) and not known.keys() & chart.keys()
+                and all(r["event_id"] == race["id"] for r in chart_rows)
+                and all(lap > 0 and rank > 0 for (_, lap), rank in chart.items()),
+                f"Invalid or overlapping chart entries for {key}")
+        require(row["position_mode"] == mode and bool(row["lap_chart_file"]) == bool(chart)
+                and bool(row["timing_position_file"]) == bool(known)
+                and int(row["timing_position_rows"]) == len(known)
+                and int(row["chart_position_rows"]) == len(chart)
+                and int(row["position_rows"]) == len(combined)
+                and int(row["drivers_with_positions"]) == len({driver for driver, _ in combined})
+                and int(row["credited_laps_to_check"]) == len(expected)
+                and int(row["credited_laps_without_position"]) == len(expected - combined),
+                f"Position coverage totals disagree for {key}")
+    published = set((root / "seasons").glob("*/*/*/lap_chart.csv"))
+    require(published == known_charts, "Missing or unexpected lap chart files")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
@@ -131,6 +172,7 @@ def main():
     }
     with ZipFile(args.archive) as archive:
         races = {race["id"]: race for race in completed_races(archive)}
+        drivers = {driver["id"]: driver for driver in load_rows(archive, "drivers")}
         official_stops, reported = read_pit_stops(archive, results["race"], races)
         fastest = defaultdict(list)
         for row in load_rows(archive, "races-fastest-laps"):
@@ -140,6 +182,7 @@ def main():
     expected = {(event, "race"): race for event, race in races.items()}
     expected.update({(event, "sprint"): race for event, race in races.items() if race["sprintRaceLaps"]})
     verify_weekend_results(root, races, expected)
+    verify_positions(root, races, drivers, expected)
     timing = coverage_by_session(root / "lap_coverage.csv", expected)
     weather = coverage_by_session(root / "weather_coverage.csv", expected)
     known_paths = {root / row["race_directory"] for row in timing.values()}

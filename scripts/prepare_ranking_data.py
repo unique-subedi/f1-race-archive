@@ -10,9 +10,16 @@ from backtest_race_predictions import (FEATURES, LAP_FORM, NON_STARTERS, Race, l
 from build_data import ROOT, write_table
 
 sys.path.insert(0, str(ROOT))
-from modeling.dataset import FINISH_HISTORY_FEATURES
+from modeling.constructor_history import (CONSTRUCTOR_HISTORY_FILE, CONSTRUCTOR_MATCHUPS_FILE, DRIVER_POINTS_FILE,
+                                          HISTORY_IDS, MATCHUP_IDS, PREPARED_CONSTRUCTOR_HISTORY,
+                                          constructor_history_fields, constructor_tables)
+from modeling.dataset import CLASSIFICATION_FILE, FINISH_HISTORY_FEATURES
+from modeling.driver_context import DRIVER_CONTEXT_FIELDS, DRIVER_CONTEXT_FILE, driver_context_rows
 from modeling.matchups import (MATCHUPS_FILE, PAIR_FIELDS, PREPARED_RECENT_MEETINGS, completed_orders,
                                matchup_rows, meeting_fields)
+from modeling.performance_dynamics import DYNAMICS_FIELDS, DYNAMICS_FILE, performance_rows
+from modeling.race_form import RACE_FORM_FIELDS, RACE_FORM_FILE, race_form_rows
+from modeling.winner_profile import WINNER_PROFILE_FIELDS, WINNER_PROFILE_FILE, winner_profile_rows
 
 FEATURE_NAMES = ("last_finish", *LAP_FORM)
 FIRST_YEAR = 1982
@@ -22,7 +29,8 @@ FEATURE_FIELDS = ("event_id", "issued_after_event_id", "season", "round", "grand
 RESULT_FIELDS = ("event_id", "rank", "driver_id")
 
 
-def prepare(data, output, upcoming=None, max_head_to_head_meetings=PREPARED_RECENT_MEETINGS):
+def prepare(data, output, upcoming=None, max_head_to_head_meetings=PREPARED_RECENT_MEETINGS,
+            max_constructor_history=PREPARED_CONSTRUCTOR_HISTORY):
     races = load_races(data, FIRST_YEAR)
     pace = load_race_lap_pace(data, races)
     if upcoming:
@@ -55,9 +63,28 @@ def prepare(data, output, upcoming=None, max_head_to_head_meetings=PREPARED_RECE
     output.mkdir(parents=True, exist_ok=True)
     write_table(output / "race_rank_features.csv", FEATURE_FIELDS, features)
     write_table(output / "race_rank_results.csv", RESULT_FIELDS, results)
+    write_table(output / CLASSIFICATION_FILE, ("event_id", "driver_id", "classified"), (
+        {"event_id": race.target.event_id, "driver_id": row["driver_id"], "classified": int(bool(row["race_rank"]))}
+        for race in rounds for row in race.target.starters
+    ))
     event_fields, result_fields = meeting_fields(max_head_to_head_meetings)
     write_table(output / MATCHUPS_FILE, (*PAIR_FIELDS, *event_fields, *result_fields),
                 matchup_rows(orders, rounds, max_head_to_head_meetings))
+    write_table(output / DRIVER_CONTEXT_FILE, ("event_id", "driver_id", *DRIVER_CONTEXT_FIELDS),
+                driver_context_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS))
+    write_table(output / RACE_FORM_FILE, ("event_id", "driver_id", *RACE_FORM_FIELDS),
+                race_form_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS))
+    write_table(output / DYNAMICS_FILE, ("event_id", "driver_id", *DYNAMICS_FIELDS),
+                performance_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS, pace))
+    write_table(output / WINNER_PROFILE_FILE, ("event_id", "driver_id", *WINNER_PROFILE_FIELDS),
+                winner_profile_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS))
+    points_path = data / DRIVER_POINTS_FILE
+    if points_path.is_file():
+        ranks, sizes, points, events, results_fields = constructor_history_fields(max_constructor_history)
+        constructor_ranks, constructor_matchups = constructor_tables(points_path, rounds, NON_STARTERS,
+                                                                     max_constructor_history)
+        write_table(output / CONSTRUCTOR_HISTORY_FILE, (*HISTORY_IDS, *ranks, *sizes, *points), constructor_ranks)
+        write_table(output / CONSTRUCTOR_MATCHUPS_FILE, (*MATCHUP_IDS, *events, *results_fields), constructor_matchups)
     print(f"Prepared {len(rounds)} forecast snapshots, {len(features):,} feature rows and {len(results):,} results.")
 
 
@@ -67,16 +94,20 @@ def main():
     parser.add_argument("--output-dir", type=Path, default=ROOT / "modeling" / "training-data")
     parser.add_argument("--max-head-to-head-meetings", type=int, default=PREPARED_RECENT_MEETINGS,
                         help=f"Store up to this many prior meetings per pair (default {PREPARED_RECENT_MEETINGS})")
+    parser.add_argument("--max-constructor-history", type=int, default=PREPARED_CONSTRUCTOR_HISTORY,
+                        help=f"Store up to this many constructor races (default {PREPARED_CONSTRUCTOR_HISTORY})")
     parser.add_argument("--next-race", nargs=5, metavar=("EVENT_ID", "SEASON", "ROUND", "NAME", "CIRCUIT_ID"),
                         help="Append the next scheduled race as an unlabeled forecast")
     args = parser.parse_args()
     if args.max_head_to_head_meetings < 1:
         parser.error("--max-head-to-head-meetings must be at least 1")
+    if args.max_constructor_history < 1:
+        parser.error("--max-constructor-history must be at least 1")
     upcoming = None
     if args.next_race:
         event_id, season, round_number, name, circuit = args.next_race
         upcoming = Race(int(season), int(round_number), event_id, name, circuit, [])
-    prepare(args.data_dir, args.output_dir, upcoming, args.max_head_to_head_meetings)
+    prepare(args.data_dir, args.output_dir, upcoming, args.max_head_to_head_meetings, args.max_constructor_history)
 
 
 if __name__ == "__main__":

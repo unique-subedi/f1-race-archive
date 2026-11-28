@@ -8,13 +8,20 @@ from pathlib import Path
 
 import numpy as np
 
-from .matchups import DEFAULT_RECENT_MEETINGS, HISTORICAL_PROBABILITY, MATCHUPS_FILE, meeting_fields
+from .constructor_history import add_constructor_matchups, load_constructor_history
+from .driver_context import DRIVER_CONTEXT_FIELDS, DRIVER_CONTEXT_FILE
+from .matchups import (CONTEXT_FIELDS, DEFAULT_RECENT_MEETINGS, HISTORICAL_PROBABILITY, MATCHUPS_FILE,
+                       matchup_context, meeting_fields)
+from .performance_dynamics import DYNAMICS_FIELDS, DYNAMICS_FILE, DYNAMICS_PAIR_MEAN_FIELDS
+from .race_form import RACE_FORM_FIELDS, RACE_FORM_FILE
+from .winner_profile import WINNER_PROFILE_FIELDS, WINNER_PROFILE_FILE
 
 HISTORY_LENGTH = 6
 FEATURE_PREFIX = "x_"
 FINISH_HISTORY_FEATURES = tuple(f"x_finish_position_lag_{lag}" for lag in range(1, 6))
 FEATURES_FILE = "race_rank_features.csv"
 RESULTS_FILE = "race_rank_results.csv"
+CLASSIFICATION_FILE = "race_rank_classification.csv"
 TRAIN_RACES = 120
 
 
@@ -31,6 +38,8 @@ class Race:
     outcome: list
     history: np.ndarray
     matchups: np.ndarray | None = None
+    matchup_context: np.ndarray | None = None
+    classified: set | None = None
 
     @property
     def inputs(self):
@@ -41,15 +50,16 @@ class Race:
         return set(self.drivers) == set(self.outcome)
 
 
-def load_matchups(path, races, meetings=DEFAULT_RECENT_MEETINGS):
+def load_matchups(path, races, meetings=DEFAULT_RECENT_MEETINGS, use_race_context=False):
     if meetings < 1:
         raise ValueError("The head-to-head window must contain at least one meeting")
-    _, result_fields = meeting_fields(meetings)
+    event_fields, result_fields = meeting_fields(meetings)
+    required = (*event_fields, *result_fields) if use_race_context else result_fields
     by_event = {race.event_id: race for race in races}
     loaded = set()
     with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
-        if not set(result_fields).issubset(reader.fieldnames or ()):
+        if not set(required).issubset(reader.fieldnames or ()):
             raise ValueError(f"{path} does not cover {meetings} meetings. Regenerate it with "
                              f"scripts/prepare_ranking_data.py --max-head-to-head-meetings {meetings}.")
         for event, rows in groupby(reader, key=lambda row: row["event_id"]):
@@ -57,6 +67,8 @@ def load_matchups(path, races, meetings=DEFAULT_RECENT_MEETINGS):
             index = {driver: i for i, driver in enumerate(race.drivers)}
             size = len(index)
             values = np.zeros((size, size, meetings + 1))
+            context = np.zeros((size, size, len(CONTEXT_FIELDS)), dtype=np.float32) if use_race_context else None
+            cutoff = int(race.after_event_id)
             seen = set()
             for row in rows:
                 i, j = index[row["driver_1_id"]], index[row["driver_2_id"]]
@@ -68,16 +80,46 @@ def load_matchups(path, races, meetings=DEFAULT_RECENT_MEETINGS):
                 historical_edge = 2 * float(row[HISTORICAL_PROBABILITY]) - 1
                 values[i, j] = (*recent, historical_edge)
                 values[j, i] = -values[i, j]
+                if context is not None:
+                    shared_team = race.teams[i] == race.teams[j]
+                    shared, experience, freshness, edge, streak = matchup_context(
+                        row, event_fields, recent, cutoff, shared_team,
+                    )
+                    context[i, j] = shared, experience, freshness, edge, streak
+                    context[j, i] = shared, experience, freshness, -edge, -streak
             if event in loaded or len(seen) != size * (size - 1) // 2:
                 raise ValueError(f"Expected one row for each matchup for event {event}")
             loaded.add(event)
             race.matchups = values
+            race.matchup_context = context
     if loaded != by_event.keys():
         raise ValueError("The matchup data must cover every forecast event")
 
 
+def load_driver_features(root, filename, fields):
+    with (root / filename).open(encoding="utf-8", newline="") as handle:
+        return {(row["event_id"], row["driver_id"]): [float(row[key]) for key in fields]
+                for row in csv.DictReader(handle)}
+
+
+def add_dynamics_matchups(races, values):
+    columns = [DYNAMICS_FIELDS.index(name) for name in DYNAMICS_PAIR_MEAN_FIELDS]
+    for race in races:
+        drivers = np.array([values[race.event_id, driver] for driver in race.drivers], dtype=np.float32)
+        traits = drivers[:, columns]
+        averages = (traits[:, None, :] + traits[None, :, :]) / 2
+        stage = np.empty((*averages.shape[:2], 2), dtype=np.float32)
+        stage[..., 0] = race.round / 24
+        stage[..., 1] = race.round == 1
+        extra = (averages, stage)
+        if race.matchup_context is not None:
+            extra = (race.matchup_context, *extra)
+        race.matchup_context = np.concatenate(extra, axis=2)
+
+
 def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
-                 head_to_head_meetings=DEFAULT_RECENT_MEETINGS):
+                 head_to_head_meetings=DEFAULT_RECENT_MEETINGS, use_race_context=False, use_race_form=False,
+                 constructor_history=None, use_dynamics=False, use_classification=False, use_winner_profile=False):
     classified = defaultdict(list)
     with (root / RESULTS_FILE).open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
@@ -92,12 +134,32 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
 
     past = deque(maxlen=HISTORY_LENGTH - 1)
     races = []
+    classification = defaultdict(dict)
+    if use_classification:
+        with (root / CLASSIFICATION_FILE).open(encoding="utf-8", newline="") as handle:
+            for row in csv.DictReader(handle):
+                classification[row["event_id"]][row["driver_id"]] = row["classified"] == "1"
+    driver_features = []
+    if use_race_context:
+        driver_features.append((DRIVER_CONTEXT_FIELDS,
+                                load_driver_features(root, DRIVER_CONTEXT_FILE, DRIVER_CONTEXT_FIELDS)))
+    if use_race_form:
+        driver_features.append((RACE_FORM_FIELDS, load_driver_features(root, RACE_FORM_FILE, RACE_FORM_FIELDS)))
+    dynamics = load_driver_features(root, DYNAMICS_FILE, DYNAMICS_FIELDS) if use_dynamics else None
+    if dynamics is not None:
+        driver_features.append((DYNAMICS_FIELDS, dynamics))
+    if use_winner_profile:
+        driver_features.append((WINNER_PROFILE_FIELDS, load_driver_features(root, WINNER_PROFILE_FILE,
+                                                                             WINNER_PROFILE_FIELDS)))
+    team_history = load_constructor_history(root, constructor_history) if constructor_history is not None else None
     with (root / FEATURES_FILE).open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         features = [name for name in reader.fieldnames
                     if name.startswith(FEATURE_PREFIX) and name not in FINISH_HISTORY_FEATURES]
         finish_features = [name for name in FINISH_HISTORY_FEATURES if use_finish_history and name in reader.fieldnames]
-        width = len(features) + 2 * len(finish_features) + 1
+        width = len(features) + 2 * len(finish_features) + 1 + sum(len(fields) for fields, _ in driver_features)
+        if team_history is not None:
+            width += 2 * constructor_history
         for event, group in groupby(reader, key=lambda row: row["event_id"]):
             rows = list(group)
             source = rows[0]
@@ -108,6 +170,10 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
                 for key in finish_features:
                     position = row[key]
                     values.extend((float(position) if position else 0.0, float(bool(position))))
+                for _, extra in driver_features:
+                    values.extend(extra[event, row["driver_id"]])
+                if team_history is not None:
+                    values.extend(team_history[event, row["team_id"]])
                 current[row["driver_id"]] = values
             if len(current) != len(drivers):
                 raise ValueError(f"Repeated forecast driver for event {event}")
@@ -119,9 +185,16 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
                     if driver in snapshot:
                         history[i, step, :-1] = snapshot[driver]
                         history[i, step, -1] = 1
+            labels = outcomes.get(event, [])
+            official = None
+            if use_classification:
+                classified = classification[event]
+                if set(classified) != set(labels):
+                    raise ValueError(f"Classification labels do not match the published starters for event {event}")
+                official = {driver for driver, is_classified in classified.items() if is_classified}
             races.append(Race(event, source["issued_after_event_id"], int(source["season"]),
                               int(source["round"]), source["grand_prix"], source["circuit_id"],
-                              drivers, [row["team_id"] for row in rows], outcomes.get(event, []), history))
+                              drivers, [row["team_id"] for row in rows], labels, history, classified=official))
             past.append(current)
 
     ids = [int(race.event_id) for race in races]
@@ -133,7 +206,11 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
     if any(not race.outcome for race in races[:-1]):
         raise ValueError("Only the last snapshot may be waiting on race results")
     if use_matchups:
-        load_matchups(root / MATCHUPS_FILE, races, head_to_head_meetings)
+        load_matchups(root / MATCHUPS_FILE, races, head_to_head_meetings, use_race_context)
+        if team_history is not None:
+            add_constructor_matchups(root, races, constructor_history)
+        if dynamics is not None:
+            add_dynamics_matchups(races, dynamics)
     return races
 
 

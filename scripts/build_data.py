@@ -42,6 +42,14 @@ RACE_FIELDS = (
     "race_elapsed_ms", "gap_to_winner_ms", "laps_behind", "laps_completed",
     "shared_car", "retirement_reason",
 )
+DRIVER_POINTS_FIELDS = ("event_id", "driver_id", "team_id", "car_number", "race_result", "race_points")
+
+
+def driver_points_rows(races):
+    for row in races:
+        values = (row["raceId"], row["driverId"], row["constructorId"], row["driverNumber"],
+                  row["positionText"], row["points"])
+        yield dict(zip(DRIVER_POINTS_FIELDS, values))
 
 
 def load_rows(archive, name):
@@ -202,6 +210,7 @@ def publish_race_tables(output, stage, coverage_file, coverage, tables):
 
 def build_tables(archive, output_dir):
     races = load_rows(archive, "races-race-results")
+    write_table(output_dir / "grand_prix_driver_points.csv", DRIVER_POINTS_FIELDS, driver_points_rows(races))
     qualifying = load_rows(archive, "races-qualifying-results")
     sprints = load_rows(archive, "races-sprint-race-results")
     additional = {

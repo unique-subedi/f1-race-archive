@@ -1,15 +1,25 @@
 """Fit a driver scoring function within a rolling window of completed races."""
 
+from dataclasses import replace
+
 import numpy as np
 
-from .matchups import HEAD_TO_HEAD_MODEL
+from .matchups import (HEAD_TO_HEAD_MODEL, HEAD_TO_HEAD_MODELS, SEQUENCE_HEAD_TO_HEAD_MODELS, WINNER_MODELS,
+                       XGBOOST_DYNAMICS_AUC_MODEL, XGBOOST_DYNAMICS_DEEP_MODEL, XGBOOST_FRONT_WEIGHTED_MODEL,
+                       XGBOOST_HEAD_TO_HEAD_MODELS,
+                       XGBOOST_RECENCY_MODELS, XGBOOST_RELIABILITY_MODEL)
 
-DEFAULT_MODELS = ("last-race", "linear-pairwise", "xgboost", "xgboost-history", "rnn", "lstm", "transformer")
-MODELS = (*DEFAULT_MODELS, HEAD_TO_HEAD_MODEL)
+INDIVIDUAL_MODELS = ("last-race", "linear-pairwise", "xgboost", "xgboost-history", "rnn", "lstm", "transformer")
+MODELS = (*INDIVIDUAL_MODELS, *HEAD_TO_HEAD_MODELS, *WINNER_MODELS)
 SEQUENCE_MODELS = {"rnn", "lstm", "transformer"}
 SEED = 2026
 LINEAR_PENALTY = 0.035
 TREE_ROUNDS = 48
+TREE_BINS = 64
+TREE_PARAMS = {
+    "tree_method": "hist", "max_bin": TREE_BINS, "max_depth": 3, "eta": 0.08,
+    "min_child_weight": 6, "lambda": 4, "seed": SEED, "nthread": 1,
+}
 NEURAL_STEPS = 48
 RACES_PER_BATCH = 8
 HIDDEN = 16
@@ -27,25 +37,43 @@ def sigmoid(logits):
     return np.exp(-np.logaddexp(0, -logits))
 
 
+def observed_pairs(race):
+    candidates = {driver: i for i, driver in enumerate(race.drivers)}
+    observed = np.array([candidates[driver] for driver in race.outcome if driver in candidates], dtype=int)
+    left, right = np.triu_indices(len(observed), k=1)
+    return observed[left], observed[right]
+
+
+def training_differences(training, scale, with_matchups, race_weights=None, winner_weight=1):
+    rows, weights = [], []
+    for i, race in enumerate(training):
+        left, right = observed_pairs(race)
+        if not len(left):
+            continue
+        pair_differences = (race.inputs[left, :-1] - race.inputs[right, :-1]) / scale
+        if with_matchups:
+            pair_differences = np.column_stack((pair_differences, race.matchups[left, right]))
+        rows.append(pair_differences)
+        weight = race_weights[i] if race_weights is not None else 1
+        if winner_weight != 1 and race.outcome[0] in race.drivers:
+            winner = race.drivers.index(race.outcome[0])
+            importance = np.where(left == winner, winner_weight, 1)
+            weights.append(weight * importance / importance.sum())
+        else:
+            weights.append(np.full(len(left), weight / len(left)))
+    return np.concatenate(rows), np.concatenate(weights) / len(rows)
+
+
+def matchup_inputs(race, features):
+    differences = features[:, None, :] - features[None, :, :]
+    return np.concatenate((differences, race.matchups), axis=2)
+
+
 def fit_linear(training, forecast, with_matchups=False):
     from scipy.optimize import minimize
 
     center, scale = feature_scaling(training)
-    rows, weights = [], []
-    for race in training:
-        candidates = {driver: i for i, driver in enumerate(race.drivers)}
-        observed = np.array([candidates[driver] for driver in race.outcome if driver in candidates])
-        if len(observed) < 2:
-            continue
-        ordered = race.inputs[observed, :-1]
-        left, right = np.triu_indices(len(ordered), k=1)
-        pair_differences = (ordered[left] - ordered[right]) / scale
-        if with_matchups:
-            pair_differences = np.column_stack((pair_differences, race.matchups[observed[left], observed[right]]))
-        rows.append(pair_differences)
-        weights.append(np.full(len(left), 1 / len(left)))
-    differences = np.concatenate(rows)
-    sample_weight = np.concatenate(weights) / len(rows)
+    differences, sample_weight = training_differences(training, scale, with_matchups)
 
     def objective(beta):
         margins = np.einsum("ij,j->i", differences, beta)
@@ -59,9 +87,7 @@ def fit_linear(training, forecast, with_matchups=False):
         raise RuntimeError(f"Linear pairwise fit did not converge: {result.message}")
     features = (forecast.inputs[:, :-1] - center) / scale
     if with_matchups:
-        pair_differences = features[:, None, :] - features[None, :, :]
-        inputs = np.concatenate((pair_differences, forecast.matchups), axis=2)
-        return np.einsum("ijk,k->ij", inputs, result.x)
+        return np.einsum("ijk,k->ij", matchup_inputs(forecast, features), result.x)
     return np.einsum("ij,j->i", features, result.x)
 
 
@@ -83,13 +109,99 @@ def fit_tree(training, forecast, with_history):
         groups.append(len(matches))
 
     matrix = xgb.QuantileDMatrix(np.concatenate(x), label=np.concatenate(relevant), group=groups,
-                                max_bin=64, nthread=1)
+                                max_bin=TREE_BINS, nthread=1)
     model = xgb.train({
-        "objective": "rank:pairwise", "tree_method": "hist", "max_bin": 64, "max_depth": 3,
-        "eta": 0.08, "min_child_weight": 6, "lambda": 4, "seed": SEED, "nthread": 1,
+        **TREE_PARAMS, "objective": "rank:pairwise",
         "lambdarank_pair_method": "mean", "lambdarank_num_pair_per_sample": 8,
     }, matrix, num_boost_round=TREE_ROUNDS)
     return model.inplace_predict(inputs(forecast))
+
+
+def fit_matchup_tree(training, forecast, recency=False, deeper=False, rank_for_auc=False, winner_weight=1):
+    import xgboost as xgb
+
+    center, scale = feature_scaling(training)
+    race_weights = None
+    if recency:
+        ages = np.array([int(forecast.after_event_id) - int(race.event_id) for race in training])
+        race_weights = np.exp2(-ages / 36)
+    differences, weights = training_differences(training, scale, with_matchups=True, race_weights=race_weights,
+                                                 winner_weight=winner_weight)
+    positive, negative = differences, -differences
+    if forecast.matchup_context is not None:
+        forward, reverse = [], []
+        for race in training:
+            left, right = observed_pairs(race)
+            forward.append(race.matchup_context[left, right])
+            reverse.append(race.matchup_context[right, left])
+        positive = np.column_stack((positive, np.concatenate(forward)))
+        negative = np.column_stack((negative, np.concatenate(reverse)))
+    inputs = np.concatenate((positive, negative), dtype=np.float32)
+    labels = np.repeat((1, 0), len(differences))
+    params = {**TREE_PARAMS, "objective": "binary:logistic"}
+    if rank_for_auc:
+        # Each race group contains both orientations of its observed matchups.
+        # Ranking the positive examples ahead of the negative ones targets within-race discrimination.
+        counts = [len(observed_pairs(race)[0]) for race in training]
+        edges = np.concatenate(([0], np.cumsum(counts)))
+        grouped = []
+        for start, end in zip(edges, edges[1:]):
+            if end > start:
+                indices = np.arange(start, end)
+                grouped.extend((indices, indices + len(differences)))
+        order = np.concatenate(grouped)
+        groups = [2 * count for count in counts if count]
+        matrix = xgb.QuantileDMatrix(inputs[order], label=labels[order], group=groups, max_bin=TREE_BINS, nthread=1)
+        params.update({"objective": "rank:pairwise", "lambdarank_pair_method": "mean",
+                       "lambdarank_num_pair_per_sample": 4})
+    else:
+        matrix = xgb.QuantileDMatrix(inputs, label=labels, weight=np.tile(weights / weights.mean(), 2),
+                                    max_bin=TREE_BINS, nthread=1)
+    rounds = TREE_ROUNDS
+    if deeper:
+        params.update({"max_depth": 4, "eta": 0.06, "min_child_weight": 8, "lambda": 6})
+        rounds = 72
+    model = xgb.train(params, matrix, num_boost_round=rounds)
+
+    features = (forecast.inputs[:, :-1] - center) / scale
+    pairs = matchup_inputs(forecast, features)
+    if forecast.matchup_context is not None:
+        pairs = np.concatenate((pairs, forecast.matchup_context), axis=2)
+    pairs = pairs.astype(np.float32)
+    size, _, width = pairs.shape
+    margins = model.inplace_predict(pairs.reshape(-1, width), predict_type="margin")
+    directed = margins.astype(np.float64).reshape(size, size)
+    # Reversing driver order must reverse the log-odds of finishing ahead.
+    return (directed - directed.T) / 2
+
+
+def fit_reliability_matchup(training, forecast):
+    import xgboost as xgb
+
+    inputs, labels, weights = [], [], []
+    for race in training:
+        actual = set(race.outcome)
+        observed = [i for i, driver in enumerate(race.drivers) if driver in actual]
+        if observed:
+            inputs.append(race.inputs[observed, :-1])
+            labels.extend(int(race.drivers[i] in race.classified) for i in observed)
+            weights.extend([1 / len(observed)] * len(observed))
+    weight = np.asarray(weights)
+    matrix = xgb.QuantileDMatrix(np.concatenate(inputs), label=labels, weight=weight / weight.mean(),
+                                max_bin=TREE_BINS, nthread=1)
+    model = xgb.train({**TREE_PARAMS, "objective": "binary:logistic", "max_depth": 2}, matrix,
+                      num_boost_round=TREE_ROUNDS)
+    p = model.inplace_predict(forecast.inputs[:, :-1]).astype(np.float64)
+
+    conditional = [replace(race, outcome=[driver for driver in race.outcome if driver in race.classified])
+                   for race in training]
+    both_finish = sigmoid(fit_matchup_tree(conditional, forecast))
+    finish_a, finish_b = p[:, None], p[None, :]
+    ahead = (finish_a * (1 - finish_b) + finish_a * finish_b * both_finish
+             + 0.5 * (1 - finish_a) * (1 - finish_b))
+    ahead = np.clip(ahead, 1e-10, 1 - 1e-10)
+    margins = np.log(ahead) - np.log1p(-ahead)
+    return (margins - margins.T) / 2
 
 
 def normalized_history(race, center, scale):
@@ -165,6 +277,14 @@ def fit_neural(training, forecast, architecture):
 
 
 def fit_scores(model, training, forecast):
+    if model in WINNER_MODELS:
+        from .winner_rankers import fit_linear_winner, fit_team_winner, fit_tree_winner
+
+        if model in ("linear-winner", "linear-winner-profile"):
+            return fit_linear_winner(training, forecast)
+        if model == "xgboost-team-winner":
+            return fit_team_winner(training, forecast)
+        return fit_tree_winner(training, forecast, recent=model == "xgboost-winner-recent")
     if model == "last-race":
         return forecast.inputs[:, 0]
     if model == "linear-pairwise":
@@ -180,6 +300,17 @@ def forecast_field(model, training, forecast):
     size = len(forecast.drivers)
     if model == HEAD_TO_HEAD_MODEL:
         differences = fit_linear(training, forecast, with_matchups=True)
+    elif model == XGBOOST_RELIABILITY_MODEL:
+        differences = fit_reliability_matchup(training, forecast)
+    elif model in XGBOOST_HEAD_TO_HEAD_MODELS:
+        differences = fit_matchup_tree(training, forecast, recency=model in XGBOOST_RECENCY_MODELS,
+                                       deeper=model == XGBOOST_DYNAMICS_DEEP_MODEL,
+                                       rank_for_auc=model == XGBOOST_DYNAMICS_AUC_MODEL,
+                                       winner_weight=4 if model == XGBOOST_FRONT_WEIGHTED_MODEL else 1)
+    elif model in SEQUENCE_HEAD_TO_HEAD_MODELS:
+        from .sequence_matchups import fit_sequence_matchups
+
+        differences = fit_sequence_matchups(training, forecast, model.split("-", 1)[0])
     else:
         scores = np.asarray(fit_scores(model, training, forecast), dtype=np.float64)
         if scores.shape != (size,):
@@ -192,7 +323,7 @@ def forecast_field(model, training, forecast):
     np.fill_diagonal(ahead, 0)
     expected = 1 + ahead.sum(axis=1)
     beat_fraction = (size - expected) / (size - 1)
-    if model == HEAD_TO_HEAD_MODEL:
+    if model in HEAD_TO_HEAD_MODELS:
         centered = beat_fraction - beat_fraction.mean()
     order = np.argsort(-centered, kind="stable")
     rows = [

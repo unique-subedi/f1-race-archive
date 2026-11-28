@@ -10,7 +10,7 @@ Explore **1,170 World Championship Grands Prix** from the 1950 British Grand Pri
 | [Seasons and race weekends](data/seasons/README.md) | Results from 1950 onward, plus lap times, running positions, pit stops and weather where available |
 | [First findings](FINDINGS.md) | Grid position, qualifying pace, winning margins and a year-by-year driver versus constructor comparison |
 | [Champions and race-time dominance](CHAMPIONS.md) | Early-career percentiles, championship timing replays, and season and career dominance |
-| [Next-race predictions](analysis/walk-forward/README.md) | Rolling backtest of pairwise rankers from 1990 onward, with [prepared training data and modeling code](modeling/README.md) |
+| [Next-race predictions](analysis/selected-xgboost/README.md) | Selected XGBoost model, all input features, and full rolling backtest metrics. [Training data and scripts](modeling/README.md) |
 | [Source verification](VERIFICATION.md) | Jolpica comparisons and checks against Formula 1 and FIA classifications |
 | [Sources and acknowledgments](ATTRIBUTION.md) | Credits, source links and data licenses |
 

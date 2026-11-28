@@ -14,9 +14,25 @@ The 2021–2022 Sprint records are mostly fastest laps. The 2023 records vary by
 
 ## Historical coverage
 
-[Grand Prix results back to 1950](../grand_prix_results.csv) include the grid, classification, and available qualifying and finish timing. Race lap timing and running positions begin with [South Africa 1982](1982/01-south-africa/race). TracingInsights supplies 248,087 laps from 224 Grands Prix in 1982–1995, including 191 races before 1994. Some individual laps are missing. Use the event coverage index to check credited and timed lap counts before comparing races.
+[Grand Prix results back to 1950](../grand_prix_results.csv) include the grid, classification, and available qualifying and finish timing. Race lap timing begins with [South Africa 1982](1982/01-south-africa/race). Earlier running positions come from historical lap charts. TracingInsights supplies 248,087 laps from 224 Grands Prix in 1982–1995, including 191 races before 1994. Some individual laps are missing. Use the event coverage index to check credited and timed lap counts before comparing races.
 
 [Donington 1993](1993/03-europe/race) includes all 76 of Senna’s timed laps. The historical lap source does not supply pit-stop detail. The Grand Prix pit-stop feed starts in 1994, so pre-1994 laps carry blank stop counts.
+
+## Running position coverage
+
+The [lap position coverage index](../lap_position_coverage.csv) links to the usable position files for every Grand Prix and Sprint. Position here means the recorded race order at the lap line. The lap number is the driver’s recorded lap. A lapped driver’s lap can occur later than the leader’s lap with the same number.
+
+| Session | At least one position | All checked driver-laps have positions | Total recorded positions |
+| --- | ---: | ---: | ---: |
+| Grand Prix | 1,159 of 1,170 | 1,112 | 1,223,855 |
+| Sprint | 24 of 30 | 23 | 9,169 |
+
+The coverage check counts race laps credited to a driver in the results, omitting shared cars because their classification may credit several drivers for one car’s laps. A zero in `credited_laps_without_position` means each of those checked records has a position. Drivers who were not credited with a lap can have observations outside that count. The 11 Indianapolis 500s from 1950–1960 and the six 2021–2022 Sprints have no per-driver lap positions in this archive. Some early charts are much sparser than others, including [Italy 1953](https://www.statsf1.com/en/1953/italie/tour-par-tour.aspx).
+
+- Use the files named in `timing_position_file` and `lap_chart_file` for that session. When both are present, combine them by `event_id`, `driver_id` and `lap_number`. Each file provides different driver-lap rows.
+- The imported lap charts supply 335,105 positions from 346 races in 1950–1981. [Silverstone 1950](1950/01-great-britain/race/lap_chart.csv) starts with Farina, Fagioli and Fangio in that order and records Fangio through lap 62. [StatsF1 lap chart](https://www.statsf1.com/en/1950/grande-bretagne/tour-par-tour.aspx).
+- In five races the lap timing feed credits laps to drivers who had already retired. Use the chart for running order at Hungary, Belgium, Italy and Japan in 2001 and Italy in 2009. At Monza in 2009 the timing feed gives Webber 52 laps, while Formula 1’s classification credits him with zero and the chart attributes those laps to Buemi. [2001 results](https://www.formula1.com/en/results/2001/races), [2009 Monza classification](https://www.formula1.com/en/results/2009/races/855/italy/race-result).
+- At the 1951 Italian Grand Prix the chart uses Jean Behra, who drove the entry listed for Maurice Trintignant. The 1959 Monaco chart data mislabeled Jean Behra as José Behra. Ten driver-laps have conflicting positions in the two races with documented car swaps, Britain 1961 and the United States 1964. Those pairs are omitted and counted in `conflicting_chart_laps`. [1951 Monza entry history](https://www.oldracingcars.com/f1/results/1951/italy/), [1959 Monaco classification](https://www.formula1.com/en/results/1959/races/169/monaco/race-result), [1961 Aintree race report](https://porschecarshistory.com/wp-content/old/biblio4/22/Aces%20Wild.%20The%20History%20of%20the%20British%20Grand%20Prix.pdf), [1964 Watkins Glen race report](https://www.motorsportmagazine.com/archive/article/november-1964/30/grand-prix-of-united-states/).
 
 ## Read a weekend
 
@@ -27,6 +43,7 @@ Each folder is organized as `data/seasons/<season>/<round>-<grand-prix>/<race-or
 | `results.csv` | Grand Prix race and main qualifying results in `race/`. Sprint classification in `sprint/`. |
 | `qualifying_sessions.csv` | Additional qualifying records when available. Historical sessions and pre-qualifying are in `race/`. Standalone Sprint qualifying is in `sprint/`. |
 | `laps.csv` | One row per driver and numbered lap with a lap time in milliseconds, the recorded running position at the timing line, and the pit-stop count on that lap where known. |
+| `lap_chart.csv` | Published running positions recovered from historical charts or used to supplement the timing feed. Consult the coverage index for the active files. |
 | `pit_stops.csv` | One row per recorded stop, with a driver, stop number, reported lap and recorded duration in milliseconds where available. The duration may include time in the pit lane. |
 | `drivers.csv` | Coverage by driver, including the number of timed laps, number of pit-stop rows found, and the source’s reported total stops when available. |
 | `weather.csv` | UTC observations with air and track temperature in °C, humidity in percent, pressure in mbar, and wind speed and direction in m/s and degrees. `rainfall` is the source’s rain flag. |
@@ -43,12 +60,13 @@ Run the builders from the repository root with Python 3.9 or later. `build_data.
 python3 scripts/build_data.py
 python3 scripts/build_lap_data.py
 python3 scripts/build_race_weather.py
+python3 scripts/build_race_positions.py
 python3 scripts/verify_lap_data.py
 ```
 
-Pass `--season 2025 --round 12` to either timing or weather builder to update one weekend, or pass only `--season` to update a season. The builders merge coverage by event and session and write the selected tables into their weekend folders. To add newly completed weekends, update the pinned F1DB release and checksum in `scripts/build_data.py`, rebuild the results and use a fresh source cache if the cached snapshot predates the weekend.
+Pass `--season 2025 --round 12` to the lap, weather or position builder to update one weekend, or pass only `--season` to update a season. The builders merge coverage by event and session and write the selected tables into their weekend folders. To add newly completed weekends, update the pinned F1DB release and checksum in `scripts/build_data.py`, rebuild the results and use a fresh source cache if the cached snapshot predates the weekend.
 
-Pass `--offline` to use existing caches in `.cache/source-audit` and `.cache/openf1`. The historical timing input is pinned by Git revision and checksum. Jolpica’s delayed dump URL and the OpenF1 endpoints can return revised data over time. To rebuild this snapshot byte for byte, use the matching cached inputs. Both builders support `--output-dir` for testing.
+Pass `--offline` to use the caches in `.cache/source-audit`, `.cache/openf1` and `.cache/position-audit`. The historical timing input is pinned by Git revision and checksum. Jolpica’s delayed dump URL and the OpenF1 endpoints can return revised data over time. To rebuild this snapshot byte for byte, use the matching cached inputs. The builders support `--output-dir` for testing. The position builder reads the published CSVs from `--data-dir`.
 
 ## Validation
 
@@ -64,6 +82,7 @@ At Silverstone in 2025, Piastri’s **1:29.337 on lap 51**, the **Verstappen–P
 
 ## Sources and acknowledgments
 
+- **F1 Results Database and StatsF1** supply the supplemental lap charts. The builder extracts the position rows from the pinned `v2.10.1+20260921` release, with SHA-256 `27b0e561ecd7e9466e390abcb66dd03160629e7481edfd9ad2cddcea87b07fc3`. The derived `lap_chart.csv` database is distributed under the **Open Database License 1.0**. [Source release](https://github.com/mclarenmp4-22/f1resultsdatabase/releases/tag/v2.10.1%2B20260921), [source database license](https://github.com/mclarenmp4-22/f1resultsdatabase/blob/main/DATA-LICENCE.txt), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), [StatsF1](https://www.statsf1.com/).
 - **TracingInsights RaceData and James Trotman** supply 1982–1995 lap times and positions. RaceData credits Trotman’s Kaggle dataset and publishes the input under CC0 1.0. The historical input is pinned at Git revision `41ab91c48792bfd6e81ccb8c4458d881d3133ef1` with SHA-256 `4845edb0059188e78f20400e564e9d8262fda6e7bc26811f241232a22bd7a390`. [RaceData and license](https://github.com/TracingInsights/RaceData#license), [pinned CSV](https://github.com/TracingInsights/RaceData/blob/41ab91c48792bfd6e81ccb8c4458d881d3133ef1/f1db-csv/f1db-races-lap-times.csv), [Trotman dataset](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data).
 - **The Jolpica-F1 contributors and Ergast** supply Grand Prix lap timing and running positions from 1996 onward and Sprint lap timing and positions, and the Sprint pit-stop records. The build uses the November 9, 2026 delayed CSV dump with SHA-256 `d322ad30ece51acc51c724cfaed02beaaf03193e3ea98d67fd77fc1f5d7160fc`. The Grand Prix lap API supplements the dump for the 2026 Las Vegas Grand Prix. The derived lap timing, running positions and Sprint pit-stop data carry Jolpica’s **CC BY-NC-SA 4.0** terms. [Jolpica project](https://github.com/jolpica/jolpica-f1), [dump documentation](https://github.com/jolpica/jolpica-f1/blob/main/docs/database_dumps.md), [lap endpoint](https://github.com/jolpica/jolpica-f1/blob/main/docs/endpoints/laps.md), [terms](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md).
 - **Marcel Overdijk and the F1DB contributors** supply the Grand Prix pit-stop feed and totals, event and driver identifiers, and classifications used for joins and checks. The pinned release is `v2026.21.0`; the F1DB data is **CC BY 4.0**. [F1DB release](https://github.com/f1db/f1db/releases/tag/v2026.21.0), [license](https://creativecommons.org/licenses/by/4.0/).

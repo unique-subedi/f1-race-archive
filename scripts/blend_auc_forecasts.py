@@ -18,6 +18,7 @@ from modeling.dataset import load_dataset
 from modeling.rankers import sigmoid
 
 EXPERIMENT = ROOT / "analysis" / "xgboost-auc-search"
+FULL_FORECASTS = ROOT / "analysis" / "xgboost-auc-search-full" / "forecasts.csv"
 BASELINE = "xgboost-head-to-head-full"
 COMPONENTS = (
     BASELINE, "xgboost-head-to-head-dynamics-recency", "xgboost-head-to-head-dynamics-deep",
@@ -66,7 +67,10 @@ def main():
     scores = defaultdict(dict)
     read_scores(ROOT / "analysis" / "xgboost-feature-expansion" / "forecasts.csv", scores,
                 args.first_year, args.last_year)
-    read_scores(args.experiment_dir / "forecasts.csv", scores, args.first_year, args.last_year)
+    forecasts = args.experiment_dir / "forecasts.csv"
+    if args.experiment_dir.resolve() == EXPERIMENT and not forecasts.is_file():
+        forecasts = FULL_FORECASTS
+    read_scores(forecasts, scores, args.first_year, args.last_year)
     results = []
     weights = weight_grid()
     past = deque(maxlen=LOOKBACK)

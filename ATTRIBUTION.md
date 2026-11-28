@@ -4,7 +4,7 @@
 
 Thank you to **Marcel Overdijk and the F1DB contributors**. F1DB **v2026.21.0** supplies the historical race, qualifying and sprint classifications, driver and constructor names, and event metadata used to build the CSVs. F1DB is published under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. [F1DB project](https://github.com/f1db/f1db), [pinned release](https://github.com/f1db/f1db/releases/tag/v2026.21.0), [license](https://creativecommons.org/licenses/by/4.0/).
 
-F1 Race Archive joins the original tables, adds readable names, selects the fastest documented single qualifying lap, and calculates gaps to the classified winner. The archive also applies the two qualifying time exclusions documented in the audit. [Data fields and build instructions](README.md#reading-the-csvs), [documented corrections](VERIFICATION.md#corrections-made-during-verification).
+F1 Race Archive joins the original tables, adds readable names, selects the fastest documented single qualifying lap, and calculates gaps to the classified winner. The archive also applies the two qualifying time exclusions documented in the audit. [Data fields and build instructions](data/README.md#reading-the-csvs), [documented corrections](VERIFICATION.md#corrections-made-during-verification).
 
 ## Jolpica-F1
 
@@ -25,6 +25,10 @@ F1DB supplies season standings, championship-deciding rounds, entrant identities
 ## Chart typography
 
 The driver-versus-constructor and championship milestone charts use **Barlow and Barlow Condensed** by the Barlow Project Authors. The included font files are distributed under the SIL Open Font License 1.1. [Barlow project](https://github.com/jpt/barlow), [included license](analysis/fonts/OFL.txt).
+
+## Cover photograph
+
+The README cover shows the opening lap of the **2016 Malaysian Grand Prix** at Sepang. Morio took the original photograph. The repository copy is cropped and resized and carries the original CC BY-SA 4.0 license. [Original photograph](https://commons.wikimedia.org/wiki/File:2016_Malaysian_GP_opening_lap_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Race and Sprint timing
 

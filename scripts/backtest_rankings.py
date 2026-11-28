@@ -12,6 +12,7 @@ import sys
 from build_data import ROOT, write_table
 
 sys.path.insert(0, str(ROOT))
+from modeling.circuit_pace import CIRCUIT_PACE_MODELS
 from modeling.constructor_history import DEFAULT_CONSTRUCTOR_HISTORY
 from modeling.dataset import TRAIN_RACES, load_dataset, training_window
 from modeling.matchups import (CONTEXT_HEAD_TO_HEAD_MODELS, DEFAULT_FORECAST_MODEL, FORECAST_RECENT_MEETINGS,
@@ -22,6 +23,7 @@ from modeling.matchups import (CONTEXT_HEAD_TO_HEAD_MODELS, DEFAULT_FORECAST_MOD
                                XGBOOST_FEATURE_MODELS, XGBOOST_HEAD_TO_HEAD_MODEL, XGBOOST_RELIABILITY_MODEL,
                                default_recent_meetings)
 from modeling.rankers import MODELS, forecast_field
+from modeling.rank_history import DEFAULT_CIRCUIT_FINISH_HISTORY, DEFAULT_RANK_HISTORY
 
 MATCHUP_METRICS = ("matchup_log_loss", "matchup_brier", "matchup_accuracy", "matchup_roc_auc")
 
@@ -72,8 +74,15 @@ def evaluate_matchups(race, probabilities):
 
 
 def run_model(model, path, first_year, limit, use_finish_history=True, measure_matchups=False,
-              head_to_head_meetings=None, record_window=False, constructor_history=None, last_year=None):
+              head_to_head_meetings=None, record_window=False, constructor_history=None, last_year=None,
+              exclude_season_openers=False, rank_history=DEFAULT_RANK_HISTORY,
+              circuit_finish_history=DEFAULT_CIRCUIT_FINISH_HISTORY, use_expected_grid=False, use_traffic_pace=False,
+              use_win_momentum=False):
     uses_matchups = model in HEAD_TO_HEAD_MODELS
+    use_circuit_pace = model in CIRCUIT_PACE_MODELS
+    use_expected_grid = use_circuit_pace and use_expected_grid
+    use_traffic_pace = use_circuit_pace and use_traffic_pace
+    use_win_momentum = use_circuit_pace and use_win_momentum
     team_window = constructor_history if model in XGBOOST_CONSTRUCTOR_MODELS else None
     matchup_window = head_to_head_meetings or default_recent_meetings(model)
     races = load_dataset(path, use_finish_history=use_finish_history, use_matchups=uses_matchups,
@@ -82,10 +91,15 @@ def run_model(model, path, first_year, limit, use_finish_history=True, measure_m
                          use_race_form=model in FORM_HEAD_TO_HEAD_MODELS, constructor_history=team_window,
                          use_dynamics=model in XGBOOST_DYNAMICS_MODELS or model in WINNER_MODELS,
                          use_classification=model == XGBOOST_RELIABILITY_MODEL,
-                         use_winner_profile=model in WINNER_PROFILE_MODELS)
+                         use_winner_profile=model in WINNER_PROFILE_MODELS,
+                         use_circuit_pace=use_circuit_pace, rank_history=rank_history if use_circuit_pace else 0,
+                         circuit_finish_history=circuit_finish_history if use_circuit_pace else 0,
+                         use_expected_grid=use_expected_grid, use_traffic_pace=use_traffic_pace,
+                         use_win_momentum=use_win_momentum)
     trial = f"{model} ({matchup_window} meetings)" if uses_matchups else model
     indices = [i for i, race in enumerate(races)
                if i >= TRAIN_RACES and race.season >= first_year and race.outcome
+               and (not exclude_season_openers or race.round != 1)
                and (last_year is None or race.season <= last_year)]
     if limit:
         indices = indices[:limit]
@@ -106,6 +120,10 @@ def run_model(model, path, first_year, limit, use_finish_history=True, measure_m
             event["head_to_head_meetings"] = matchup_window if uses_matchups else None
         if constructor_history is not None:
             event["constructor_history"] = team_window
+        if use_circuit_pace:
+            event.update(rank_history=rank_history, circuit_finish_history=circuit_finish_history)
+            event.update(expected_grid=int(use_expected_grid), traffic_pace=int(use_traffic_pace))
+            event["win_momentum"] = int(use_win_momentum)
         metrics = evaluate(race, forecast)
         if measure_matchups:
             metrics.update(evaluate_matchups(race, probabilities))
@@ -122,8 +140,11 @@ def run_model(model, path, first_year, limit, use_finish_history=True, measure_m
 def summaries(rows):
     groups = defaultdict(list)
     group_keys = tuple(key for key in ("model", "head_to_head_meetings", "constructor_history") if key in rows[0])
+    group_keys += tuple(key for key in ("rank_history", "circuit_finish_history", "expected_grid", "traffic_pace",
+                                        "win_momentum")
+                        if any(key in row for row in rows))
     for row in rows:
-        trial = tuple(row[key] for key in group_keys)
+        trial = tuple(row.get(key) for key in group_keys)
         sections = ["all", str(row["season"]), "2018 onward" if row["season"] >= 2018 else "before 2018"]
         sections.append("season opener" if row["round"] == 1 else "within season")
         for section in sections:
@@ -151,8 +172,16 @@ def main():
                         help=f"Recent meetings to use. Repeat to compare windows ({FORECAST_RECENT_MEETINGS} for the default model).")
     parser.add_argument("--constructor-history", type=int, metavar="K",
                         help=f"Recent races and meetings for constructor features (default {DEFAULT_CONSTRUCTOR_HISTORY})")
+    parser.add_argument("--rank-history", type=int, metavar="N",
+                        help=f"Recent driver and constructor ranks for circuit pace (default {DEFAULT_RANK_HISTORY})")
+    parser.add_argument("--circuit-finish-history", type=int, metavar="K",
+                        help=f"Driver finishes at the target circuit (default {DEFAULT_CIRCUIT_FINISH_HISTORY})")
+    parser.add_argument("--expected-grid", action="store_true", help="Add the expected qualifying order features")
+    parser.add_argument("--traffic-pace", action="store_true", help="Add historical pace in traffic")
+    parser.add_argument("--win-momentum", action="store_true", help="Add smoothed driver and constructor win form")
     parser.add_argument("--first-year", type=int, default=1990)
     parser.add_argument("--last-year", type=int, help="Final test season")
+    parser.add_argument("--exclude-season-openers", action="store_true", help="Score rounds two and later")
     parser.add_argument("--limit", type=int, help="Stop after this many test races for a smoke test")
     parser.add_argument("--jobs", type=int, default=1, help="Parallel model workers")
     args = parser.parse_args()
@@ -165,7 +194,15 @@ def main():
     record_window = explicit_window or DEFAULT_FORECAST_MODEL in models
     uses_head_to_head = any(model in HEAD_TO_HEAD_MODELS for model in models)
     target_experiment = any(model in FORECAST_TARGET_MODELS for model in models)
-    measure_matchups = uses_head_to_head or target_experiment
+    circuit_experiment = any(model in CIRCUIT_PACE_MODELS for model in models)
+    for window in (args.rank_history, args.circuit_finish_history):
+        if window is not None and (window < 0 or not circuit_experiment):
+            parser.error("Rank history options require a circuit pace model and nonnegative windows")
+    if (args.expected_grid or args.traffic_pace or args.win_momentum) and not circuit_experiment:
+        parser.error("--expected-grid, --traffic-pace and --win-momentum require a circuit pace model")
+    rank_history = DEFAULT_RANK_HISTORY if args.rank_history is None else args.rank_history
+    circuit_history = DEFAULT_CIRCUIT_FINISH_HISTORY if args.circuit_finish_history is None else args.circuit_finish_history
+    measure_matchups = uses_head_to_head or target_experiment or circuit_experiment
     uses_constructor = any(model in XGBOOST_CONSTRUCTOR_MODELS for model in models)
     if args.constructor_history is not None and (not uses_constructor or args.constructor_history < 1):
         parser.error("--constructor-history requires a positive value and a constructor-history model")
@@ -175,10 +212,14 @@ def main():
     trials = [(model, window) for model in models
               for window in (windows if model in HEAD_TO_HEAD_MODELS else (None,))]
     settings = (args.training_data, args.first_year, args.limit, not args.without_finish_history, measure_matchups)
+    feature_options = dict(exclude_season_openers=args.exclude_season_openers, rank_history=rank_history,
+                           circuit_finish_history=circuit_history, use_expected_grid=args.expected_grid,
+                           use_traffic_pace=args.traffic_pace, use_win_momentum=args.win_momentum)
     evaluated, predictions = [], []
     if args.jobs > 1:
         with ProcessPoolExecutor(max_workers=min(args.jobs, len(trials))) as work:
-            futures = [work.submit(run_model, model, *settings, window, record_window, team_window, args.last_year)
+            futures = [work.submit(run_model, model, *settings, window, record_window, team_window, args.last_year,
+                                   **feature_options)
                        for model, window in trials]
             for future in futures:
                 metrics, forecasts = future.result()
@@ -186,7 +227,8 @@ def main():
                 predictions.extend(forecasts)
     else:
         for model, window in trials:
-            metrics, forecasts = run_model(model, *settings, window, record_window, team_window, args.last_year)
+            metrics, forecasts = run_model(model, *settings, window, record_window, team_window, args.last_year,
+                                           **feature_options)
             evaluated.extend(metrics)
             predictions.extend(forecasts)
 
@@ -205,13 +247,16 @@ def main():
         experiment = "xgboost-auc-search"
     if target_experiment:
         experiment = "forecast-targets"
+    if circuit_experiment:
+        experiment = "circuit-pace"
     if tuple(models) == (DEFAULT_FORECAST_MODEL,):
         experiment = "selected-xgboost"
     output_dir = args.output_dir or ROOT / "analysis" / experiment
     output_dir.mkdir(parents=True, exist_ok=True)
     for filename, rows in (("summary.csv", list(summaries(evaluated))),
                            ("by-race.csv", evaluated), ("forecasts.csv", predictions)):
-        write_table(output_dir / filename, tuple(rows[0]), rows)
+        fields = dict.fromkeys(field for row in rows for field in row)
+        write_table(output_dir / filename, tuple(fields), rows)
 
 
 if __name__ == "__main__":

@@ -43,6 +43,7 @@ RACE_FIELDS = (
     "shared_car", "retirement_reason",
 )
 DRIVER_POINTS_FIELDS = ("event_id", "driver_id", "team_id", "car_number", "race_result", "race_points")
+CIRCUIT_FIELDS = ("event_id", "circuit_id", "layout_id", "length_km", "turns", "circuit_type")
 
 
 def driver_points_rows(races):
@@ -225,6 +226,11 @@ def build_tables(archive, output_dir):
                 if row[field] == original:
                     row[field] = ""
     events = {row["id"]: row for row in load_rows(archive, "races")}
+    write_table(output_dir / "grand_prix_circuits.csv", CIRCUIT_FIELDS, (
+        dict(zip(CIRCUIT_FIELDS, (row["id"], row["circuitId"], row["circuitLayoutId"],
+                                  row["courseLength"], row["turns"], row["circuitType"])))
+        for row in events.values()
+    ))
     gps = {row["id"]: row["fullName"] for row in load_rows(archive, "grands-prix")}
     circuits = {row["id"]: row["fullName"] for row in load_rows(archive, "circuits")}
     drivers = {row["id"]: row["name"] for row in load_rows(archive, "drivers")}

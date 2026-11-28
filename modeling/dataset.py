@@ -8,13 +8,17 @@ from pathlib import Path
 
 import numpy as np
 
+from .circuit_pace import CIRCUIT_PACE_FIELDS, CIRCUIT_PACE_FILE
 from .constructor_history import add_constructor_matchups, load_constructor_history
 from .driver_context import DRIVER_CONTEXT_FIELDS, DRIVER_CONTEXT_FILE
 from .matchups import (CONTEXT_FIELDS, DEFAULT_RECENT_MEETINGS, HISTORICAL_PROBABILITY, MATCHUPS_FILE,
                        matchup_context, meeting_fields)
 from .performance_dynamics import DYNAMICS_FIELDS, DYNAMICS_FILE, DYNAMICS_PAIR_MEAN_FIELDS
 from .race_form import RACE_FORM_FIELDS, RACE_FORM_FILE
-from .winner_profile import WINNER_PROFILE_FIELDS, WINNER_PROFILE_FILE
+from .rank_history import load_driver_rank_history
+from .starting_position import EXPECTED_GRID_FIELDS, EXPECTED_GRID_FILE
+from .traffic_pace import TRAFFIC_PACE_FIELDS, TRAFFIC_PACE_FILE
+from .winner_profile import WIN_MOMENTUM_FIELDS, WIN_MOMENTUM_FILE, WINNER_PROFILE_FIELDS, WINNER_PROFILE_FILE
 
 HISTORY_LENGTH = 6
 FEATURE_PREFIX = "x_"
@@ -119,7 +123,11 @@ def add_dynamics_matchups(races, values):
 
 def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
                  head_to_head_meetings=DEFAULT_RECENT_MEETINGS, use_race_context=False, use_race_form=False,
-                 constructor_history=None, use_dynamics=False, use_classification=False, use_winner_profile=False):
+                 constructor_history=None, use_dynamics=False, use_classification=False, use_winner_profile=False,
+                 use_circuit_pace=False, rank_history=0, circuit_finish_history=0, use_expected_grid=False,
+                 use_traffic_pace=False, use_win_momentum=False):
+    if min(rank_history, circuit_finish_history) < 0:
+        raise ValueError("Rank history windows must be nonnegative")
     classified = defaultdict(list)
     with (root / RESULTS_FILE).open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
@@ -140,6 +148,15 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
             for row in csv.DictReader(handle):
                 classification[row["event_id"]][row["driver_id"]] = row["classified"] == "1"
     driver_features = []
+    if use_circuit_pace:
+        driver_features.append((CIRCUIT_PACE_FIELDS, load_driver_features(root, CIRCUIT_PACE_FILE, CIRCUIT_PACE_FIELDS)))
+    if use_expected_grid:
+        driver_features.append((EXPECTED_GRID_FIELDS, load_driver_features(root, EXPECTED_GRID_FILE,
+                                                                            EXPECTED_GRID_FIELDS)))
+    if use_traffic_pace:
+        driver_features.append((TRAFFIC_PACE_FIELDS, load_driver_features(root, TRAFFIC_PACE_FILE, TRAFFIC_PACE_FIELDS)))
+    if use_win_momentum:
+        driver_features.append((WIN_MOMENTUM_FIELDS, load_driver_features(root, WIN_MOMENTUM_FILE, WIN_MOMENTUM_FIELDS)))
     if use_race_context:
         driver_features.append((DRIVER_CONTEXT_FIELDS,
                                 load_driver_features(root, DRIVER_CONTEXT_FILE, DRIVER_CONTEXT_FIELDS)))
@@ -151,15 +168,20 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
     if use_winner_profile:
         driver_features.append((WINNER_PROFILE_FIELDS, load_driver_features(root, WINNER_PROFILE_FILE,
                                                                              WINNER_PROFILE_FIELDS)))
-    team_history = load_constructor_history(root, constructor_history) if constructor_history is not None else None
+    driver_ranks = load_driver_rank_history(root, rank_history, circuit_finish_history) if (
+        rank_history or circuit_finish_history) else None
+    team_count = rank_history or constructor_history
+    team_history = load_constructor_history(root, team_count) if team_count is not None else None
     with (root / FEATURES_FILE).open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         features = [name for name in reader.fieldnames
-                    if name.startswith(FEATURE_PREFIX) and name not in FINISH_HISTORY_FEATURES]
-        finish_features = [name for name in FINISH_HISTORY_FEATURES if use_finish_history and name in reader.fieldnames]
+                    if not use_circuit_pace and name.startswith(FEATURE_PREFIX) and name not in FINISH_HISTORY_FEATURES]
+        finish_features = [name for name in FINISH_HISTORY_FEATURES
+                           if use_finish_history and not use_circuit_pace and name in reader.fieldnames]
         width = len(features) + 2 * len(finish_features) + 1 + sum(len(fields) for fields, _ in driver_features)
+        width += 4 * rank_history + 2 * circuit_finish_history
         if team_history is not None:
-            width += 2 * constructor_history
+            width += 2 * team_count
         for event, group in groupby(reader, key=lambda row: row["event_id"]):
             rows = list(group)
             source = rows[0]
@@ -172,6 +194,8 @@ def load_dataset(root: Path, use_finish_history=True, use_matchups=False,
                     values.extend((float(position) if position else 0.0, float(bool(position))))
                 for _, extra in driver_features:
                     values.extend(extra[event, row["driver_id"]])
+                if driver_ranks is not None:
+                    values.extend(driver_ranks[event, row["driver_id"]])
                 if team_history is not None:
                     values.extend(team_history[event, row["team_id"]])
                 current[row["driver_id"]] = values

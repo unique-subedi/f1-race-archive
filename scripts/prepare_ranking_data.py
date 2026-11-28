@@ -10,6 +10,8 @@ from backtest_race_predictions import (FEATURES, LAP_FORM, NON_STARTERS, Race, l
 from build_data import ROOT, write_table
 
 sys.path.insert(0, str(ROOT))
+from modeling.circuit_pace import (CIRCUIT_LAYOUT_FILE, CIRCUIT_PACE_FIELDS, CIRCUIT_PACE_FILE,
+                                   circuit_pace_rows, load_layouts)
 from modeling.constructor_history import (CONSTRUCTOR_HISTORY_FILE, CONSTRUCTOR_MATCHUPS_FILE, DRIVER_POINTS_FILE,
                                           HISTORY_IDS, MATCHUP_IDS, PREPARED_CONSTRUCTOR_HISTORY,
                                           constructor_history_fields, constructor_tables)
@@ -19,7 +21,12 @@ from modeling.matchups import (MATCHUPS_FILE, PAIR_FIELDS, PREPARED_RECENT_MEETI
                                matchup_rows, meeting_fields)
 from modeling.performance_dynamics import DYNAMICS_FIELDS, DYNAMICS_FILE, performance_rows
 from modeling.race_form import RACE_FORM_FIELDS, RACE_FORM_FILE, race_form_rows
-from modeling.winner_profile import WINNER_PROFILE_FIELDS, WINNER_PROFILE_FILE, winner_profile_rows
+from modeling.rank_history import (PREPARED_CIRCUIT_FINISH_HISTORY, PREPARED_RANK_HISTORY, RANK_HISTORY_FILE,
+                                   driver_rank_history_rows, rank_history_fields)
+from modeling.starting_position import EXPECTED_GRID_FIELDS, EXPECTED_GRID_FILE, expected_grid_rows
+from modeling.traffic_pace import TRAFFIC_PACE_FIELDS, TRAFFIC_PACE_FILE, traffic_pace_rows
+from modeling.winner_profile import (WIN_MOMENTUM_FIELDS, WIN_MOMENTUM_FILE, WINNER_PROFILE_FILE,
+                                     WINNER_PROFILE_FIELDS, winner_profile_rows)
 
 FEATURE_NAMES = ("last_finish", *LAP_FORM)
 FIRST_YEAR = 1982
@@ -30,7 +37,8 @@ RESULT_FIELDS = ("event_id", "rank", "driver_id")
 
 
 def prepare(data, output, upcoming=None, max_head_to_head_meetings=PREPARED_RECENT_MEETINGS,
-            max_constructor_history=PREPARED_CONSTRUCTOR_HISTORY):
+            max_constructor_history=PREPARED_CONSTRUCTOR_HISTORY, max_rank_history=PREPARED_RANK_HISTORY,
+            max_circuit_finish_history=PREPARED_CIRCUIT_FINISH_HISTORY):
     races = load_races(data, FIRST_YEAR)
     pace = load_race_lap_pace(data, races)
     if upcoming:
@@ -76,8 +84,24 @@ def prepare(data, output, upcoming=None, max_head_to_head_meetings=PREPARED_RECE
                 race_form_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS))
     write_table(output / DYNAMICS_FILE, ("event_id", "driver_id", *DYNAMICS_FIELDS),
                 performance_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS, pace))
-    write_table(output / WINNER_PROFILE_FILE, ("event_id", "driver_id", *WINNER_PROFILE_FIELDS),
-                winner_profile_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS))
+    winner_profiles = list(winner_profile_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS,
+                                              include_momentum=True))
+    for file, fields in ((WINNER_PROFILE_FILE, WINNER_PROFILE_FIELDS), (WIN_MOMENTUM_FILE, WIN_MOMENTUM_FIELDS)):
+        columns = ("event_id", "driver_id", *fields)
+        write_table(output / file, columns, ({key: row[key] for key in columns} for row in winner_profiles))
+    layouts_path = data / CIRCUIT_LAYOUT_FILE
+    if layouts_path.is_file():
+        layouts = load_layouts(layouts_path)
+        circuit_pace = list(circuit_pace_rows(rounds, pace, layouts))
+        write_table(output / CIRCUIT_PACE_FILE, ("event_id", "driver_id", *CIRCUIT_PACE_FIELDS), circuit_pace)
+        write_table(output / EXPECTED_GRID_FILE, ("event_id", "driver_id", *EXPECTED_GRID_FIELDS),
+                    expected_grid_rows(rounds, circuit_pace, layouts))
+        write_table(output / TRAFFIC_PACE_FILE, ("event_id", "driver_id", *TRAFFIC_PACE_FIELDS),
+                    traffic_pace_rows(data, rounds))
+    finish, qualifying, circuit = rank_history_fields(max_rank_history, max_circuit_finish_history)
+    write_table(output / RANK_HISTORY_FILE, ("event_id", "driver_id", *finish, *qualifying, *circuit),
+                driver_rank_history_rows(data / "grand_prix_results.csv", rounds, NON_STARTERS,
+                                         max_rank_history, max_circuit_finish_history))
     points_path = data / DRIVER_POINTS_FILE
     if points_path.is_file():
         ranks, sizes, points, events, results_fields = constructor_history_fields(max_constructor_history)
@@ -96,6 +120,10 @@ def main():
                         help=f"Store up to this many prior meetings per pair (default {PREPARED_RECENT_MEETINGS})")
     parser.add_argument("--max-constructor-history", type=int, default=PREPARED_CONSTRUCTOR_HISTORY,
                         help=f"Store up to this many constructor races (default {PREPARED_CONSTRUCTOR_HISTORY})")
+    parser.add_argument("--max-rank-history", type=int, default=PREPARED_RANK_HISTORY,
+                        help=f"Store driver ranks for up to this many weekends (default {PREPARED_RANK_HISTORY})")
+    parser.add_argument("--max-circuit-finish-history", type=int, default=PREPARED_CIRCUIT_FINISH_HISTORY,
+                        help=f"Store up to this many finishes per circuit (default {PREPARED_CIRCUIT_FINISH_HISTORY})")
     parser.add_argument("--next-race", nargs=5, metavar=("EVENT_ID", "SEASON", "ROUND", "NAME", "CIRCUIT_ID"),
                         help="Append the next scheduled race as an unlabeled forecast")
     args = parser.parse_args()
@@ -103,11 +131,14 @@ def main():
         parser.error("--max-head-to-head-meetings must be at least 1")
     if args.max_constructor_history < 1:
         parser.error("--max-constructor-history must be at least 1")
+    if args.max_rank_history < 1 or args.max_circuit_finish_history < 1:
+        parser.error("--max-rank-history and --max-circuit-finish-history must be at least 1")
     upcoming = None
     if args.next_race:
         event_id, season, round_number, name, circuit = args.next_race
         upcoming = Race(int(season), int(round_number), event_id, name, circuit, [])
-    prepare(args.data_dir, args.output_dir, upcoming, args.max_head_to_head_meetings, args.max_constructor_history)
+    prepare(args.data_dir, args.output_dir, upcoming, args.max_head_to_head_meetings, args.max_constructor_history,
+            args.max_rank_history, args.max_circuit_finish_history)
 
 
 if __name__ == "__main__":

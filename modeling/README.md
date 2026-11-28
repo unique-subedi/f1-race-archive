@@ -10,6 +10,14 @@ The [2000–2025 AUC search](../analysis/xgboost-auc-search/README.md) tests tim
 
 The [winner and head-to-head targets](../analysis/forecast-targets/README.md) compare winner-trained models, a constructor-first winner model, and a pair model weighted toward the front of the field. The [winner profiles](training-data/race_rank_winner_profile.csv) contain the historical win, podium, and pole features for those models.
 
+The [circuit pace comparison](../analysis/circuit-pace/README.md) trains winner and pairwise models on the same car, driver and circuit features. Use `--model circuit-pace-winner` to export a win probability for each driver or `--model circuit-pace-pairwise` to rank the field using pairwise training. Both use the [prepared circuit pace table](training-data/race_rank_circuit_pace.csv). Set `--rank-history N` to add recent [driver ranks](training-data/race_rank_recent_ranks.csv) and [points-based constructor ranks](training-data/race_rank_constructor_history.csv), or `--circuit-finish-history K` to add the driver's previous classified finishes at the target circuit. The comparison tests calendar and circuit windows of five and three.
+
+Use `--expected-grid` to add the [projected qualifying order and front-row chances](training-data/race_rank_expected_grid.csv) or `--traffic-pace` to add [estimated losses when following another car](training-data/race_rank_traffic_pace.csv). The flags work with the circuit models and can be combined.
+
+Use `--win-momentum` to add [smoothed recent wins](training-data/race_rank_win_momentum.csv). The fitted model learns how those inputs contribute to its scores. `--model circuit-pace-xgboost-winner --win-momentum` fits the winner-trained XGBoost variant in the [adaptation comparison](../analysis/circuit-pace/ADAPTATION.md#learned-win-momentum).
+
+The [learned constructor-first model](../analysis/circuit-pace/ADAPTATION.md#learned-constructor-first-model) is selectable as `--model circuit-pace-team-winner`. It estimates the constructor's win probability and each driver's share of that probability. It accepts `--win-momentum` and the other optional circuit pace inputs.
+
 | Directory | Contents |
 | --- | --- |
 | [`data/`](../data/) | Collected race archive and source-derived records |

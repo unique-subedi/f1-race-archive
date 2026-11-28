@@ -4,13 +4,15 @@ from dataclasses import replace
 
 import numpy as np
 
+from .circuit_pace import (CIRCUIT_PACE_LINEAR_MODELS, CIRCUIT_PACE_MODELS, CIRCUIT_PACE_TEAM_WINNER,
+                           CIRCUIT_PACE_TREE_WINNER, CIRCUIT_PACE_WINNER)
 from .matchups import (HEAD_TO_HEAD_MODEL, HEAD_TO_HEAD_MODELS, SEQUENCE_HEAD_TO_HEAD_MODELS, WINNER_MODELS,
                        XGBOOST_DYNAMICS_AUC_MODEL, XGBOOST_DYNAMICS_DEEP_MODEL, XGBOOST_FRONT_WEIGHTED_MODEL,
                        XGBOOST_HEAD_TO_HEAD_MODELS,
                        XGBOOST_RECENCY_MODELS, XGBOOST_RELIABILITY_MODEL)
 
 INDIVIDUAL_MODELS = ("last-race", "linear-pairwise", "xgboost", "xgboost-history", "rnn", "lstm", "transformer")
-MODELS = (*INDIVIDUAL_MODELS, *HEAD_TO_HEAD_MODELS, *WINNER_MODELS)
+MODELS = (*INDIVIDUAL_MODELS, *HEAD_TO_HEAD_MODELS, *WINNER_MODELS, *CIRCUIT_PACE_MODELS)
 SEQUENCE_MODELS = {"rnn", "lstm", "transformer"}
 SEED = 2026
 LINEAR_PENALTY = 0.035
@@ -277,6 +279,23 @@ def fit_neural(training, forecast, architecture):
 
 
 def fit_scores(model, training, forecast):
+    if model == CIRCUIT_PACE_TEAM_WINNER:
+        from .winner_rankers import fit_team_winner
+
+        return fit_team_winner(training, forecast)
+    if model == CIRCUIT_PACE_TREE_WINNER:
+        from .winner_rankers import fit_tree_winner
+
+        return fit_tree_winner(training, forecast)
+    if model in CIRCUIT_PACE_LINEAR_MODELS:
+        from .winner_rankers import fit_linear_winner
+
+        # Match the training races across objectives. A winner-choice race
+        # contributes a label only when the winner was in the forecast roster.
+        comparable = [race for race in training if race.outcome[0] in race.drivers]
+        if model == CIRCUIT_PACE_WINNER:
+            return fit_linear_winner(comparable, forecast)
+        return fit_linear(comparable, forecast)
     if model in WINNER_MODELS:
         from .winner_rankers import fit_linear_winner, fit_team_winner, fit_tree_winner
 
@@ -298,6 +317,7 @@ def fit_scores(model, training, forecast):
 
 def forecast_field(model, training, forecast):
     size = len(forecast.drivers)
+    winner_probabilities = None
     if model == HEAD_TO_HEAD_MODEL:
         differences = fit_linear(training, forecast, with_matchups=True)
     elif model == XGBOOST_RELIABILITY_MODEL:
@@ -317,6 +337,8 @@ def forecast_field(model, training, forecast):
             raise ValueError(f"{model} produced invalid scores for event {forecast.event_id}")
         centered = scores - scores.mean()
         differences = centered[:, None] - centered[None, :]
+        if model in (CIRCUIT_PACE_WINNER, CIRCUIT_PACE_TREE_WINNER, CIRCUIT_PACE_TEAM_WINNER):
+            winner_probabilities = np.exp(scores - np.logaddexp.reduce(scores))
     if not np.isfinite(differences).all():
         raise ValueError(f"{model} produced invalid scores for event {forecast.event_id}")
     ahead = sigmoid(-differences)
@@ -333,6 +355,9 @@ def forecast_field(model, training, forecast):
         }
         for rank, i in enumerate(order, start=1)
     ]
+    if winner_probabilities is not None:
+        for row, index in zip(rows, order):
+            row["win_probability"] = float(winner_probabilities[index])
     return rows, ahead.T
 
 

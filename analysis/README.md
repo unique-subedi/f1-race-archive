@@ -19,3 +19,4 @@ Start with the [selected XGBoost model](selected-xgboost/README.md) for all 82 f
 | [Feature expansion](xgboost-feature-expansion/README.md) · [Constructor history](xgboost-constructor-history/README.md) | Pace, race form, points-based team ranks and team head-to-head results |
 | [AUC search for 2000–2025](xgboost-auc-search/README.md) · [Full AUC backtest](xgboost-auc-search-full/README.md) | Recency weights, deeper trees, alternative objectives, reliability, and blends |
 | [Winner and matchup targets](forecast-targets/README.md) · [Initial prediction study](../PREDICTION.md) | Direct winner training, constructor-first forecasts, and the differences between winner, podium, and full-field accuracy |
+| [Circuit pace models](circuit-pace/README.md) | Winner and pairwise training compared using the same car, driver, and circuit features |

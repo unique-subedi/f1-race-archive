@@ -7,6 +7,7 @@ The archive covers 1,170 completed World Championship Grands Prix, from the 1950
 | Data | Contents |
 | --- | --- |
 | [Grand Prix results](grand_prix_results.csv) | Main qualifying and race classifications, qualifying laps, starting positions and gaps |
+| [Grand Prix circuit layouts](grand_prix_circuits.csv) | F1DB layout ID, length, turn count and circuit type for each event, including scheduled events in the source |
 | [Grand Prix driver points](grand_prix_driver_points.csv) | Awarded Grand Prix points per entry, including historical shared-car records |
 | [Additional qualifying sessions](qualifying_sessions.csv) | Historical qualifying rounds, pre-qualifying and standalone Sprint qualifying |
 | [Sprint results](sprint_results.csv) | Sprint starting grids, finishing positions and timing |

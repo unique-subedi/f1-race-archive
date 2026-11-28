@@ -6,6 +6,11 @@ from .driver_context import completed_races
 from .performance_dynamics import estimate
 
 WINNER_PROFILE_FILE = "race_rank_winner_profile.csv"
+WIN_MOMENTUM_FILE = "race_rank_win_momentum.csv"
+WIN_MOMENTUM_FIELDS = (
+    "x_driver_win_rate_fast", "x_constructor_win_rate_fast",
+    "x_driver_share_of_recent_team_wins", "x_team_win_rate_times_driver_share",
+)
 WINNER_PROFILE_FIELDS = (
     "x_driver_win_short", "x_driver_win_long", "x_driver_pole",
     "x_driver_podium", "x_constructor_win_short", "x_constructor_win_long",
@@ -14,7 +19,7 @@ WINNER_PROFILE_FIELDS = (
 )
 
 
-def winner_profile_rows(path, rounds, non_starters):
+def winner_profile_rows(path, rounds, non_starters, include_momentum=False):
     events = iter(completed_races(path, non_starters))
     observed = next(events, None)
     driver_form = defaultdict(lambda: deque(maxlen=40))
@@ -64,4 +69,10 @@ def winner_profile_rows(path, rounds, non_starters):
                 estimate(team_at_track[team, target.circuit], 0, cutoff, 70, long_team, 3),
                 estimate(results_at_track[driver, target.circuit], 0, cutoff, 70, long_driver, 3),
             )
-            yield {"event_id": target.event_id, "driver_id": driver, **dict(zip(WINNER_PROFILE_FIELDS, values))}
+            output = {"event_id": target.event_id, "driver_id": driver, **dict(zip(WINNER_PROFILE_FIELDS, values))}
+            if include_momentum:
+                fast_driver = estimate(individual, 0, cutoff, 2, 0.05, 1)
+                fast_team = estimate(constructor, 0, cutoff, 2, 0.1, 1)
+                share = estimate(teammate_form[driver, team], 0, cutoff, 2, 0.5, 2)
+                output.update(zip(WIN_MOMENTUM_FIELDS, (fast_driver, fast_team, share, fast_team * (share - 0.5))))
+            yield output
